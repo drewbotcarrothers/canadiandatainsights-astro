@@ -25,6 +25,97 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Maple Washing Fines Hit Loblaws and Walmart. $10,000 Is About 7 Seconds of Loblaw Grocery Sales",
+ slug: "canadian-news-roundup-2026-11-29",
+ date: "November 29, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-29.png",
+ chartType: 'bar',
+ chartTitle: "CFIA country-of-origin food complaints and non-compliance findings (2026 = January to early October; CFIA data via The Globe and Mail)",
+ chartData: [
+ { name: "Complaints 2025", value: 288 },
+ { name: "Complaints 2026", value: 441 },
+ { name: "Non-compliance 2025", value: 75 },
+ { name: "Non-compliance 2026", value: 130 },
+ ],
+ excerpt: "The Canadian Food Inspection Agency fined Loblaws, Walmart Canada and Pattison Food Group $10,000 each for labelling imported produce as Canadian. That is the standard penalty set in regulation. Spread over Loblaw's 2025 grocery sales, it works out to about seven seconds of sales, while complaints about fake 'Canadian' food are up more than 50 per cent this year.",
+ content: `
+<p><strong>TL;DR:</strong> Federal food inspectors fined three grocery giants $10,000 each for "maple washing": selling imported produce labelled as Canadian. Complaints are up more than 50% this year. But $10,000 is the standard penalty in the rules, not a special punishment. Spread over Loblaw's 2025 grocery sales, it equals about seven seconds of sales.</p>
+
+<h2 id="maple-washing-fines-loblaws-walmart">What happened</h2>
+<p>The Canadian Food Inspection Agency (CFIA) fined Loblaws, Pattison Food Group and Walmart Canada $10,000 each. The notices were issued on Oct. 22 after inspections at stores in Calgary earlier this year (<a href="https://cheknews.ca/cfia-hands-out-30k-in-fines-to-walmart-loblaws-pattison-for-misleading-product-of-canada-labels-1364101/" target="_blank" rel="noopener">CHEK News</a>).</p>
+<ul>
+<li><strong>Pattison (Save-On-Foods):</strong> inspected March 27 after a complaint about pickles. Inspectors also found wrong origin labels on peppers and tomatoes.</li>
+<li><strong>Loblaw (Real Canadian Superstore):</strong> inspected April 1 after a complaint about tomatoes. Imported tomatoes, peppers, apples, eggplant, oranges and limes were also labelled Canadian.</li>
+<li><strong>Walmart (Supercentre):</strong> inspected April 1 after a complaint about mandarins. At least nine products were mislabelled, including apples, watermelon, pears, peppers, cucumbers and onions.</li>
+</ul>
+<p>The CFIA says the extra errors found during inspection are why it issued fines instead of warnings (<a href="https://cheknews.ca/cfia-hands-out-30k-in-fines-to-walmart-loblaws-pattison-for-misleading-product-of-canada-labels-1364101/" target="_blank" rel="noopener">CHEK News</a>).</p>
+<p>The grocers call it a mistake. "With thousands of products in our stores, maintaining accurate signage can be complex," Loblaw spokesperson Candace Beres told the Toronto Star. Pattison called it an "inadvertent error." Walmart did not respond to the Star (<a href="https://www.thestar.com/business/loblaws-walmart-and-pattison-food-group-fined-10-000-for-maple-washing-imported-food-as-canadian/article_f003f6c9-e25a-45f4-a768-f3e97a14ca90.html" target="_blank" rel="noopener">Toronto Star</a>).</p>
+
+<h2>Why it matters</h2>
+<ul>
+<li><strong>You may be paying extra for an import.</strong> In a December 2025 BDC survey, 57% of Canadians said they were likely to pay more for Canadian-made products, by 23% on average (<a href="https://www.bdc.ca/en/articles-tools/blog/how-consumers-feel-about-buying-canadian" target="_blank" rel="noopener">BDC</a>). On a $5 item, that is $1.15 more. If the label is wrong, that premium buys a foreign product.</li>
+<li><strong>Complaints are climbing.</strong> The Star reports 461 country-of-origin complaints to the CFIA this year as of Nov. 1, up 58% from 292 in 2025. Loblaw-owned companies had already been fined twice and warned twice earlier this year (<a href="https://www.thestar.com/business/loblaws-walmart-and-pattison-food-group-fined-10-000-for-maple-washing-imported-food-as-canadian/article_f003f6c9-e25a-45f4-a768-f3e97a14ca90.html" target="_blank" rel="noopener">Toronto Star</a>).</li>
+<li><strong>The rules themselves are under pressure.</strong> Some food industry groups want "Product of Canada" rules loosened, saying there are not enough Canadian ingredients. The Globe and Mail's editorial board says that is the wrong fix (<a href="https://www.theglobeandmail.com/opinion/editorials/article-the-maple-leaf-shouldnt-be-a-grocers-fig-leaf/" target="_blank" rel="noopener">Globe and Mail editorial</a>).</li>
+</ul>
+
+<h2>The data: how big is $10,000?</h2>
+<p><strong>It is the default, not a maximum.</strong> Under federal rules, misleading food labelling is classed as a "very serious" violation. For a business, the penalty for a very serious violation is set at $10,000 (<a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-2000-187/FullText.html" target="_blank" rel="noopener">Agriculture and Agri-Food Administrative Monetary Penalties Regulations</a>, s. 5 and Schedule 1). The CFIA can move it up or down by as much as 50%, based on history, intent and harm (<a href="https://inspection.canada.ca/en/about-cfia/acts-and-regulations/questions-and-answers-amendments-aaamp-regu" target="_blank" rel="noopener">CFIA</a>). The law itself allows up to $25,000 (<a href="https://laws-lois.justice.gc.ca/eng/acts/a-8.8/FullText.html" target="_blank" rel="noopener">AAAMP Act</a>, s. 4(2)).</p>
+<p><strong>Against a grocer's sales, it is tiny.</strong> Loblaw Companies reported $45.2 billion in food retail sales in 2025, a 53-week year (<a href="https://www.loblaw.ca/en/loblaw-reports-adjusted-diluted-net-earnings-per-common-share-growth-of-109-in-the-fourt-quarter-on-a-12-week-comparable-basis/" target="_blank" rel="noopener">Loblaw 2025 results</a>). Spread evenly across the year, that is:</p>
+<ul>
+<li>about <strong>$122 million a day</strong></li>
+<li>about <strong>$1,411 a second</strong></li>
+<li>so a <strong>$10,000 fine is about 7 seconds</strong> of Loblaw grocery sales</li>
+<li>all three fines together ($30,000) equal about <strong>21 seconds</strong> of Loblaw grocery sales</li>
+</ul>
+<p>Counting Shoppers Drug Mart too, Loblaw's total 2025 revenue was $63.9 billion. On that basis, $10,000 is about five seconds. (CDI calculation. Stores are not open 24 hours, so this is an average, not a cash-register count. The fine went to Loblaw's western division; the sales figures are national.)</p>
+<p>There is another way to see it. Peter Chapman, a retail consultant and former Loblaw merchandising director, told the Star a store might need to sell more than $300,000 of goods to earn back a $10,000 fine. For one small store, that is two or three days of sales (<a href="https://www.thestar.com/business/loblaws-walmart-and-pattison-food-group-fined-10-000-for-maple-washing-imported-food-as-canadian/article_f003f6c9-e25a-45f4-a768-f3e97a14ca90.html" target="_blank" rel="noopener">Toronto Star</a>). For a national chain, it is seconds.</p>
+
+<h3>The contradiction: more complaints, few fines</h3>
+<p>A Globe and Mail analysis of CFIA data found 441 origin complaints from January to early October 2026. That is up 53% from 288 in all of 2025. The CFIA found about 130 cases of non-compliance this year, up 73% from 75 (<a href="https://www.theglobeandmail.com/business/article-business-brief-faux-canada/" target="_blank" rel="noopener">Globe and Mail</a>).</p>
+<p>Of 675 origin complaints since November 2024, the CFIA found 205 had merit. As of the Globe's count, none of those 205 had led to a fine. Fines have come through on-site inspections instead; 12 companies received stiffer warnings or fines that way (<a href="https://www.theglobeandmail.com/investing/article-maple-washing-complaints-spiked-this-year-food-watchdog-says/" target="_blank" rel="noopener">Globe and Mail</a>). The Calgary fines also started with complaints, but the notices came on Oct. 22, after the Globe's count.</p>
+<p>Note: counts differ by outlet and cut-off date. The Globe's figures run to early October; the Star's 461 and 292 run to Nov. 1.</p>
+
+<h3>One fix on the table</h3>
+<p>The Globe's editorial board suggests treating a fake "Canadian" label like a wrong price at the till. Under the price-scanning rule, a shopper can get up to $10 off when an item rings up higher than the shelf price. The editorial proposes an on-the-spot discount for mislabelled origin claims, with tougher penalties for repeat offenders (<a href="https://www.theglobeandmail.com/opinion/editorials/article-the-maple-leaf-shouldnt-be-a-grocers-fig-leaf/" target="_blank" rel="noopener">Globe and Mail editorial</a>).</p>
+
+<h2>How to check a label</h2>
+<p>The CFIA's definitions, as reported by <a href="https://cheknews.ca/cfia-hands-out-30k-in-fines-to-walmart-loblaws-pattison-for-misleading-product-of-canada-labels-1364101/" target="_blank" rel="noopener">CHEK News</a> and <a href="https://money.ca/news/maplewashing-complaints-canadian-food-labels" target="_blank" rel="noopener">Money.ca</a>:</p>
+<ul>
+<li><strong>"Product of Canada"</strong> means all or virtually all ingredients, processing and labour are Canadian.</li>
+<li><strong>"Made in Canada"</strong> means the last substantial transformation happened here. It must say whether ingredients were imported.</li>
+<li><strong>"100% Canadian"</strong> means every ingredient, plus processing and labour, is Canadian.</li>
+<li>A maple leaf on a shelf sign is not proof. Imported fresh fruit and vegetables must be labelled with their country of origin, so check the package or bin label.</li>
+<li>Report a wrong label to the CFIA. All three Calgary inspections started with a shopper complaint.</li>
+</ul>
+
+<h2>What to watch</h2>
+<ul>
+<li>Whether the CFIA uses its room to raise penalties above $10,000 for repeat offenders.</li>
+<li>Whether Ottawa loosens or tightens "Product of Canada" rules, as industry and critics push in opposite directions.</li>
+<li>New CFIA enforcement postings, which can lag inspections by months.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://cheknews.ca/cfia-hands-out-30k-in-fines-to-walmart-loblaws-pattison-for-misleading-product-of-canada-labels-1364101/" target="_blank" rel="noopener">CHEK News: CFIA hands out $30K in fines to Walmart, Loblaws, Pattison for misleading 'Product of Canada' labels</a></li>
+<li><a href="https://www.thestar.com/business/loblaws-walmart-and-pattison-food-group-fined-10-000-for-maple-washing-imported-food-as-canadian/article_f003f6c9-e25a-45f4-a768-f3e97a14ca90.html" target="_blank" rel="noopener">Toronto Star: Loblaws, Walmart and Pattison Food Group fined $10,000 for 'maple washing' imported food as Canadian</a></li>
+<li><a href="https://www.theglobeandmail.com/opinion/editorials/article-the-maple-leaf-shouldnt-be-a-grocers-fig-leaf/" target="_blank" rel="noopener">The Globe and Mail editorial: The Maple Leaf shouldn't be a grocer's fig leaf</a></li>
+<li><a href="https://www.theglobeandmail.com/investing/article-maple-washing-complaints-spiked-this-year-food-watchdog-says/" target="_blank" rel="noopener">The Globe and Mail: 'Maple washing' violations spiked this year, as companies struggle to source in Canada</a></li>
+<li><a href="https://www.theglobeandmail.com/business/article-business-brief-faux-canada/" target="_blank" rel="noopener">The Globe and Mail: Business Brief: Faux Canada</a></li>
+<li><a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-2000-187/FullText.html" target="_blank" rel="noopener">Justice Laws: Agriculture and Agri-Food Administrative Monetary Penalties Regulations (SOR/2000-187)</a></li>
+<li><a href="https://laws-lois.justice.gc.ca/eng/acts/a-8.8/FullText.html" target="_blank" rel="noopener">Justice Laws: Agriculture and Agri-Food Administrative Monetary Penalties Act</a></li>
+<li><a href="https://inspection.canada.ca/en/about-cfia/acts-and-regulations/questions-and-answers-amendments-aaamp-regu" target="_blank" rel="noopener">CFIA: Questions and answers on AAAMP Regulations amendments</a></li>
+<li><a href="https://www.loblaw.ca/en/loblaw-reports-adjusted-diluted-net-earnings-per-common-share-growth-of-109-in-the-fourt-quarter-on-a-12-week-comparable-basis/" target="_blank" rel="noopener">Loblaw Companies Limited: Fourth-quarter and full-year 2025 results</a></li>
+<li><a href="https://www.bdc.ca/en/articles-tools/blog/how-consumers-feel-about-buying-canadian" target="_blank" rel="noopener">BDC: How consumers feel about buying Canadian</a></li>
+<li><a href="https://money.ca/news/maplewashing-complaints-canadian-food-labels" target="_blank" rel="noopener">Money.ca: 'Maplewashing' complaints jump 53%</a></li>
+</ul>
+<p><em>For information only. Verify primary sources.</em></p>
+`,
+ },
+ {
  title: "Ottawa Will Miss Its Temporary Resident Target. Hitting 5% Means 690,000 Fewer People",
  slug: "canadian-news-roundup-2026-11-28",
  date: "November 28, 2026",
