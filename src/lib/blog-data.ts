@@ -49,6 +49,9 @@ const existingBlogPosts: BlogPost[] = [
 
 <h2 id="q3-gdp-output-per-person">The result: stronger than expected</h2>
 <p>Real GDP rose 0.5% in the third quarter, led by spending inside Canada: investment in buildings and other structures, and household spending. Lower imports also added to growth, while businesses drawing down inventories and lower exports held it back (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily</a>).</p>
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#eef0f5;">
+  <iframe src="https://www.youtube-nocookie.com/embed/ANhwfJUpjfs" title="Is Canada's GDP Per Person Finally Back?" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 <ul>
 <li><strong>About 2.2% annualized</strong> (our calculation from StatCan's figures), against a 1.3% early estimate, a 1.5% Reuters consensus and the Bank of Canada's October estimate of about 2%.</li>
 <li><strong>The spring was even stronger than thought.</strong> Second-quarter growth was revised up from 0.8% to 1.0%.</li>
