@@ -25,6 +25,80 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Canada's Q3 GDP Lands Today. Output Per Person Still Trails 2022",
+ slug: "canadian-news-roundup-2026-11-30",
+ date: "November 30, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-30.png",
+ excerpt: "Statistics Canada releases third-quarter GDP at 8:30 a.m. ET today, the last big number before Friday's jobs report and the Bank of Canada's Dec. 9 rate decision. Economists expect a slowdown. Our data check: even after a strong spring, real output per person is still below its 2022 peak. This is a preview; we will update it after the release.",
+ content: `
+<p><strong>TL;DR:</strong> At 8:30 a.m. ET today, Statistics Canada releases GDP for the third quarter (July to September). Economists polled by Reuters expect 1.5% annualized growth, down from 3.3% in the spring. It matters for your wallet because the Bank of Canada raised rates in October and decides again on Dec. 9. Our data check: Canada's economy is bigger than ever, but real GDP per person was still about $321 below its 2022 peak in the second quarter. <em>This is a preview. We will update it after the release.</em></p>
+
+<h2 id="q3-gdp-output-per-person">What lands today</h2>
+<p>Statistics Canada publishes third-quarter GDP (income and expenditure) and September GDP by industry at 8:30 a.m. ET, both under a media lockup (<a href="https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm" target="_blank" rel="noopener">Statistics Canada release schedule</a>).</p>
+<ul>
+<li>StatCan's early estimate had real GDP down 0.1% in September, on pullbacks in manufacturing and in mining, quarrying and oil and gas extraction. Growth was flat in July and August.</li>
+<li>Those early estimates pencilled in 1.3% annualized growth for the quarter. A Reuters poll of economists expects 1.5%, down from 3.3% in the second quarter (<a href="https://www.bnnbloomberg.ca/business/economics/2026/11/30/statistics-canada-set-to-report-september-third-quarter-gdp-results/" target="_blank" rel="noopener">The Canadian Press</a>).</li>
+<li>RBC also expects 1.5%, below the Bank of Canada's October estimate of about 2% (<a href="https://www.rbc.com/en/economics/forward-guidance/canadas-gdp-jobs-data-to-test-case-for-december-rate-hike/" target="_blank" rel="noopener">RBC Economics</a>).</li>
+</ul>
+
+<h2>Why your wallet cares: the Dec. 9 rate decision</h2>
+<p>On Oct. 28, the Bank of Canada raised its policy rate by a quarter point to 2.5%. It was the Bank's first increase since July 2023, after seven straight holds at 2.25% (<a href="https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/" target="_blank" rel="noopener">Bank of Canada</a>; <a href="https://www.cbc.ca/news/business/livestory/bank-of-canada-interest-rate-announcement-oct-28-9.7398140" target="_blank" rel="noopener">CBC News</a>).</p>
+<p>The Bank said CPI inflation has been around 3% since April, driven by high oil prices, and expects it to reach about 3.5% by year-end. It also said new U.S. tariffs would slow growth in the fourth quarter.</p>
+<p>Today's GDP and Friday's November jobs report are the last major numbers before the Bank's final 2026 decision on Dec. 9. RBC is calling for another quarter-point hike if the jobs data are solid. Rate hikes flow through to variable-rate mortgages, home equity lines of credit and other prime-linked borrowing.</p>
+<ul>
+<li><strong>A strong GDP number</strong> backs the case for another hike.</li>
+<li><strong>A weak one</strong> raises the risk of slow growth with high inflation, a harder call for the Bank.</li>
+</ul>
+
+<h2>The data: a bigger economy, but not more output per person</h2>
+<p>Headline GDP measures the whole economy. Dividing it by population gives a rough sense of output per Canadian. We did that with the latest StatCan figures, before today's release.</p>
+<table>
+<thead><tr><th>Quarter</th><th>Real GDP per person*</th><th>Real GDP, quarterly change</th></tr></thead>
+<tbody>
+<tr><td>Q3 2022 (peak)</td><td><strong>$60,767</strong></td><td></td></tr>
+<tr><td>Q4 2023 (low since)</td><td>$59,415</td><td></td></tr>
+<tr><td>Q2 2025</td><td>$60,068</td><td>-0.2%</td></tr>
+<tr><td>Q3 2025</td><td>$60,186</td><td>+0.5%</td></tr>
+<tr><td>Q4 2025</td><td>$59,961</td><td>-0.2%</td></tr>
+<tr><td>Q1 2026</td><td>$60,013</td><td>+0.1%</td></tr>
+<tr><td>Q2 2026</td><td><strong>$60,446</strong></td><td>+0.8%</td></tr>
+</tbody>
+</table>
+<p>*CDI calculation: real GDP (chained 2017 dollars, seasonally adjusted at annual rates) divided by the average of start- and end-of-quarter population. Sources: Statistics Canada <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610010401" target="_blank" rel="noopener">table 36-10-0104-01</a> and <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901" target="_blank" rel="noopener">table 17-10-0009-01</a>. This is not an official StatCan series.</p>
+<p>Three things stand out:</p>
+<ul>
+<li><strong>Per person, we are still below 2022.</strong> Even after a strong spring, real GDP per person in the second quarter was about $321 (0.5%) below its peak of nearly four years ago.</li>
+<li><strong>The past year zig-zagged.</strong> Real GDP shrank in two of the last five quarters (-0.2% each time). Those were not back to back, so it was not a technical recession.</li>
+<li><strong>Population growth has nearly stopped.</strong> Canada had 41,798,407 people on July 1, 2026, up just 189,425 (0.46%) in a year. The Jan. 1, 2026 estimate was slightly below Oct. 1, 2025. When population barely moves, headline growth and per-person growth become almost the same thing.</li>
+</ul>
+<p>So the question for today is simple: does the third quarter lift output per person back above 2022, or does the slowdown keep it stuck? (Population context: <a href="/location/canada/">Canada on Canadian Data Insights</a>.)</p>
+
+<h2>What to watch at 8:30</h2>
+<ul>
+<li>Annualized Q3 growth against the 1.3% early estimate and the 1.5% consensus.</li>
+<li>September: did it really shrink, and is there an early read on October?</li>
+<li>Household spending and business investment, which the Bank has called solid.</li>
+<li>Any revision to the 3.3% second quarter.</li>
+</ul>
+<p><em>Update coming after the 8:30 a.m. ET release.</em></p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm" target="_blank" rel="noopener">Statistics Canada: Release schedule, Nov. 30 to Dec. 11, 2026</a></li>
+<li><a href="https://www.bnnbloomberg.ca/business/economics/2026/11/30/statistics-canada-set-to-report-september-third-quarter-gdp-results/" target="_blank" rel="noopener">The Canadian Press via BNN Bloomberg: Statistics Canada set to report September, third quarter GDP results</a></li>
+<li><a href="https://www.rbc.com/en/economics/forward-guidance/canadas-gdp-jobs-data-to-test-case-for-december-rate-hike/" target="_blank" rel="noopener">RBC Economics: Canada's GDP, jobs data to test case for December rate hike</a></li>
+<li><a href="https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/" target="_blank" rel="noopener">Bank of Canada: Bank of Canada raises the policy rate by 25 basis points to 2½% (Oct. 28, 2026)</a></li>
+<li><a href="https://www.cbc.ca/news/business/livestory/bank-of-canada-interest-rate-announcement-oct-28-9.7398140" target="_blank" rel="noopener">CBC News: Bank of Canada rate announcement, Oct. 28</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610010401" target="_blank" rel="noopener">Statistics Canada: Table 36-10-0104-01, Gross domestic product, expenditure-based, quarterly</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901" target="_blank" rel="noopener">Statistics Canada: Table 17-10-0009-01, Population estimates, quarterly</a></li>
+</ul>
+<p><em>For information only. Verify primary sources.</em></p>
+`,
+ },
+ {
  title: "Maple Washing Fines Hit Loblaws and Walmart. $10,000 Is About 7 Seconds of Loblaw Grocery Sales",
  slug: "canadian-news-roundup-2026-11-29",
  date: "November 29, 2026",
