@@ -25,75 +25,97 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
- title: "Canada's Q3 GDP Lands Today. Output Per Person Still Trails 2022",
+ title: "Canada's Economy Beat Forecasts in Q3. Output Per Person Finally Tops 2022",
  slug: "canadian-news-roundup-2026-11-30",
  date: "November 30, 2026",
  category: "News",
- readTime: "5 min read",
+ readTime: "6 min read",
  author: "Andrew",
  heroImage: "/images/blog/canadian-news-roundup-2026-11-30.png",
- excerpt: "Statistics Canada releases third-quarter GDP at 8:30 a.m. ET today, the last big number before Friday's jobs report and the Bank of Canada's Dec. 9 rate decision. Economists expect a slowdown. Our data check: even after a strong spring, real output per person is still below its 2022 peak. This is a preview; we will update it after the release.",
+ chartType: 'bar',
+ chartTitle: "Real GDP per person, chained 2017 dollars (CDI calculation from Statistics Canada tables 36-10-0104-01 and 17-10-0009-01; Q3 2026 is a CDI estimate)",
+ chartData: [
+ { name: "Q3 2022 (peak)", value: 60767 },
+ { name: "Q4 2023 (low)", value: 59435 },
+ { name: "Q4 2025", value: 60000 },
+ { name: "Q1 2026", value: 60133 },
+ { name: "Q2 2026", value: 60679 },
+ { name: "Q3 2026 (est.)", value: 60951 },
+ ],
+ excerpt: "Real GDP grew 0.5% in the third quarter, about 2.2% annualized, beating the 1.3% early estimate and the 1.5% economists expected. By our estimate, real output per person is now above its 2022 peak for the first time. The catch: September shrank 0.3%, the worst month since December 2022, nine days before the Bank of Canada's next rate call.",
  content: `
-<p><strong>TL;DR:</strong> At 8:30 a.m. ET today, Statistics Canada releases GDP for the third quarter (July to September). Economists polled by Reuters expect 1.5% annualized growth, down from 3.3% in the spring. It matters for your wallet because the Bank of Canada raised rates in October and decides again on Dec. 9. Our data check: Canada's economy is bigger than ever, but real GDP per person was still about $321 below its 2022 peak in the second quarter. <em>This is a preview. We will update it after the release.</em></p>
+<p><strong>TL;DR:</strong> Statistics Canada says real GDP grew 0.5% in the third quarter (July to September). That works out to about 2.2% annualized, well above the 1.3% early estimate and the 1.5% economists expected. By our estimate, real GDP per person is now about $60,950, roughly $180 above its 2022 peak, the first time it has topped that level in four years. The catch: the economy shrank 0.3% in September alone, its worst month since December 2022. The Bank of Canada decides on rates on Dec. 9.</p>
+<p><em>Updated Nov. 30, 2026 after the 8:30 a.m. ET release. This post was first published as a preview.</em></p>
 
-<h2 id="q3-gdp-output-per-person">What lands today</h2>
-<p>Statistics Canada publishes third-quarter GDP (income and expenditure) and September GDP by industry at 8:30 a.m. ET, both under a media lockup (<a href="https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm" target="_blank" rel="noopener">Statistics Canada release schedule</a>).</p>
+<h2 id="q3-gdp-output-per-person">The result: stronger than expected</h2>
+<p>Real GDP rose 0.5% in the third quarter, led by spending inside Canada: investment in buildings and other structures, and household spending. Lower imports also added to growth, while businesses drawing down inventories and lower exports held it back (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily</a>).</p>
 <ul>
-<li>StatCan's early estimate had real GDP down 0.1% in September, on pullbacks in manufacturing and in mining, quarrying and oil and gas extraction. Growth was flat in July and August.</li>
-<li>Those early estimates pencilled in 1.3% annualized growth for the quarter. A Reuters poll of economists expects 1.5%, down from 3.3% in the second quarter (<a href="https://www.bnnbloomberg.ca/business/economics/2026/11/30/statistics-canada-set-to-report-september-third-quarter-gdp-results/" target="_blank" rel="noopener">The Canadian Press</a>).</li>
-<li>RBC also expects 1.5%, below the Bank of Canada's October estimate of about 2% (<a href="https://www.rbc.com/en/economics/forward-guidance/canadas-gdp-jobs-data-to-test-case-for-december-rate-hike/" target="_blank" rel="noopener">RBC Economics</a>).</li>
+<li><strong>About 2.2% annualized</strong> (our calculation from StatCan's figures), against a 1.3% early estimate, a 1.5% Reuters consensus and the Bank of Canada's October estimate of about 2%.</li>
+<li><strong>The spring was even stronger than thought.</strong> Second-quarter growth was revised up from 0.8% to 1.0%.</li>
+<li><strong>Per person:</strong> StatCan says real GDP per capita rose 0.4% in the third quarter, after 1.0% in the second.</li>
 </ul>
 
-<h2>Why your wallet cares: the Dec. 9 rate decision</h2>
-<p>On Oct. 28, the Bank of Canada raised its policy rate by a quarter point to 2.5%. It was the Bank's first increase since July 2023, after seven straight holds at 2.25% (<a href="https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/" target="_blank" rel="noopener">Bank of Canada</a>; <a href="https://www.cbc.ca/news/business/livestory/bank-of-canada-interest-rate-announcement-oct-28-9.7398140" target="_blank" rel="noopener">CBC News</a>).</p>
-<p>The Bank said CPI inflation has been around 3% since April, driven by high oil prices, and expects it to reach about 3.5% by year-end. It also said new U.S. tariffs would slow growth in the fourth quarter.</p>
-<p>Today's GDP and Friday's November jobs report are the last major numbers before the Bank's final 2026 decision on Dec. 9. RBC is calling for another quarter-point hike if the jobs data are solid. Rate hikes flow through to variable-rate mortgages, home equity lines of credit and other prime-linked borrowing.</p>
+<h2>What drove it</h2>
 <ul>
-<li><strong>A strong GDP number</strong> backs the case for another hike.</li>
-<li><strong>A weak one</strong> raises the risk of slow growth with high inflation, a harder call for the Bank.</li>
+<li><strong>Buildings:</strong> government investment in non-residential buildings jumped 7.9%, led by hospitals and universities, mainly in Ontario and Quebec. Business investment in engineering structures rose 2.2%.</li>
+<li><strong>Homes:</strong> investment in residential structures rose 2.5%, led by renovations (+4.5%). New construction was up 1.4%. Resale activity slowed to +1.2% from +6.6% in the spring.</li>
+<li><strong>Households:</strong> spending rose 0.5%, led by new trucks, vans and SUVs (+4.6%). Per person, household spending rose only 0.3%, the slowest since the third quarter of 2025.</li>
+<li><strong>Trade:</strong> imports fell 0.9% and exports fell 0.6%, with crude oil and bitumen down 2.6%, natural gas down 14.4% and passenger cars and light trucks down 7.4%.</li>
+<li><strong>Machinery and equipment</strong> spending fell for the first time since the third quarter of 2025.</li>
 </ul>
 
-<h2>The data: a bigger economy, but not more output per person</h2>
-<p>Headline GDP measures the whole economy. Dividing it by population gives a rough sense of output per Canadian. We did that with the latest StatCan figures, before today's release.</p>
+<h2>Your wallet: saving less, earning a little more</h2>
+<ul>
+<li>The household saving rate fell to 3.0% from 3.5%. Disposable income rose 0.3%, while household spending rose 1.1% before inflation.</li>
+<li>Part of the income drag was lower government transfers after the one-time GST/HST credit top-up paid in the second quarter.</li>
+<li>Compensation of employees rose 1.0%, helped by retroactive pay at Canada Post.</li>
+<li>Prices for household spending rose 0.6% in the quarter.</li>
+</ul>
+
+<h2>The catch: September shrank</h2>
+<p>Real GDP fell 0.3% in September, the largest monthly drop since December 2022, after a flat August (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130b-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily</a>).</p>
+<ul>
+<li>Goods-producing industries fell 1.0%, the biggest drop since January 2024. Services were flat for a third month.</li>
+<li>Mining, quarrying and oil and gas fell 2.7%, as maintenance at several northern Alberta upgraders cut oil sands output 5.7%.</li>
+<li>Manufacturing fell 0.9%. Machinery (-3.1%) and wood products (-4.5%) dropped as exports of machinery and forestry and building products, now hit by new U.S. tariffs, fell.</li>
+<li>Rail transport fell 3.0%. Even fewer Toronto Blue Jays games pulled arts and entertainment down 1.6%.</li>
+<li>StatCan's early read for October: +0.2%. The official October number comes Dec. 23.</li>
+</ul>
+
+<h2>The data: output per person is back above 2022</h2>
+<p>Headline GDP measures the whole economy. Dividing it by population gives a rough sense of output per Canadian. In our preview this morning, real GDP per person was still about $321 below its 2022 peak. Today's revisions and the third-quarter number change that picture.</p>
 <table>
-<thead><tr><th>Quarter</th><th>Real GDP per person*</th><th>Real GDP, quarterly change</th></tr></thead>
+<thead><tr><th>Quarter</th><th>Real GDP per person*</th></tr></thead>
 <tbody>
-<tr><td>Q3 2022 (peak)</td><td><strong>$60,767</strong></td><td></td></tr>
-<tr><td>Q4 2023 (low since)</td><td>$59,415</td><td></td></tr>
-<tr><td>Q2 2025</td><td>$60,068</td><td>-0.2%</td></tr>
-<tr><td>Q3 2025</td><td>$60,186</td><td>+0.5%</td></tr>
-<tr><td>Q4 2025</td><td>$59,961</td><td>-0.2%</td></tr>
-<tr><td>Q1 2026</td><td>$60,013</td><td>+0.1%</td></tr>
-<tr><td>Q2 2026</td><td><strong>$60,446</strong></td><td>+0.8%</td></tr>
+<tr><td>Q3 2022 (previous peak)</td><td>$60,767</td></tr>
+<tr><td>Q4 2023 (low since)</td><td>$59,435</td></tr>
+<tr><td>Q4 2025</td><td>$60,000</td></tr>
+<tr><td>Q1 2026</td><td>$60,133</td></tr>
+<tr><td>Q2 2026 (revised)</td><td>$60,679</td></tr>
+<tr><td>Q3 2026 (CDI estimate)</td><td><strong>$60,951</strong></td></tr>
 </tbody>
 </table>
-<p>*CDI calculation: real GDP (chained 2017 dollars, seasonally adjusted at annual rates) divided by the average of start- and end-of-quarter population. Sources: Statistics Canada <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610010401" target="_blank" rel="noopener">table 36-10-0104-01</a> and <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901" target="_blank" rel="noopener">table 17-10-0009-01</a>. This is not an official StatCan series.</p>
-<p>Three things stand out:</p>
+<p>*CDI calculation: real GDP (chained 2017 dollars, seasonally adjusted at annual rates) divided by the average of start- and end-of-quarter population, using StatCan <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610010401" target="_blank" rel="noopener">table 36-10-0104-01</a> (revised Nov. 30, 2026) and <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901" target="_blank" rel="noopener">table 17-10-0009-01</a>. The Q3 2026 figure is an estimate using the July 1, 2026 population (41,798,407), because the Oct. 1 estimate is not out yet. This is not an official StatCan series. As a cross-check, applying StatCan's own +0.4% per-capita growth to the revised second quarter gives about $60,920, also above the 2022 peak.</p>
 <ul>
-<li><strong>Per person, we are still below 2022.</strong> Even after a strong spring, real GDP per person in the second quarter was about $321 (0.5%) below its peak of nearly four years ago.</li>
-<li><strong>The past year zig-zagged.</strong> Real GDP shrank in two of the last five quarters (-0.2% each time). Those were not back to back, so it was not a technical recession.</li>
-<li><strong>Population growth has nearly stopped.</strong> Canada had 41,798,407 people on July 1, 2026, up just 189,425 (0.46%) in a year. The Jan. 1, 2026 estimate was slightly below Oct. 1, 2025. When population barely moves, headline growth and per-person growth become almost the same thing.</li>
+<li><strong>A milestone, barely.</strong> Output per person is about $180 (0.3%) above the third quarter of 2022, after 15 straight quarters below it.</li>
+<li><strong>Revisions helped.</strong> StatCan revised data back to 2023. The second quarter of 2026 now comes out at $60,679 per person, not $60,446.</li>
+<li><strong>Population growth has nearly stopped</strong> (up 0.46% in the year to July 1, 2026), so headline growth now shows up almost fully per person.</li>
 </ul>
-<p>So the question for today is simple: does the third quarter lift output per person back above 2022, or does the slowdown keep it stuck? (Population context: <a href="/location/canada/">Canada on Canadian Data Insights</a>.)</p>
+<p>(Population context: <a href="/location/canada/">Canada on Canadian Data Insights</a>.)</p>
 
-<h2>What to watch at 8:30</h2>
-<ul>
-<li>Annualized Q3 growth against the 1.3% early estimate and the 1.5% consensus.</li>
-<li>September: did it really shrink, and is there an early read on October?</li>
-<li>Household spending and business investment, which the Bank has called solid.</li>
-<li>Any revision to the 3.3% second quarter.</li>
-</ul>
-<p><em>Update coming after the 8:30 a.m. ET release.</em></p>
+<h2>Why it matters for the Dec. 9 rate decision</h2>
+<p>On Oct. 28, the Bank of Canada raised its policy rate by a quarter point to 2.5%, its first increase since July 2023 (<a href="https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/" target="_blank" rel="noopener">Bank of Canada</a>). It said CPI inflation has been around 3% since April and expects about 3.5% by year-end.</p>
+<p>A stronger third quarter backs the case for another hike, which would flow through to variable-rate mortgages, home equity lines of credit and other prime-linked borrowing. A weak September and new U.S. tariffs argue for caution. Friday's November jobs report (Dec. 4) is the last big number before the Bank decides.</p>
 
 <h2>Sources</h2>
 <ul>
-<li><a href="https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm" target="_blank" rel="noopener">Statistics Canada: Release schedule, Nov. 30 to Dec. 11, 2026</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily: Gross domestic product, income and expenditure, third quarter 2026</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130b-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily: Gross domestic product by industry, September 2026</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610010401" target="_blank" rel="noopener">Statistics Canada: Table 36-10-0104-01, Gross domestic product, expenditure-based, quarterly</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901" target="_blank" rel="noopener">Statistics Canada: Table 17-10-0009-01, Population estimates, quarterly</a></li>
 <li><a href="https://www.bnnbloomberg.ca/business/economics/2026/11/30/statistics-canada-set-to-report-september-third-quarter-gdp-results/" target="_blank" rel="noopener">The Canadian Press via BNN Bloomberg: Statistics Canada set to report September, third quarter GDP results</a></li>
 <li><a href="https://www.rbc.com/en/economics/forward-guidance/canadas-gdp-jobs-data-to-test-case-for-december-rate-hike/" target="_blank" rel="noopener">RBC Economics: Canada's GDP, jobs data to test case for December rate hike</a></li>
 <li><a href="https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/" target="_blank" rel="noopener">Bank of Canada: Bank of Canada raises the policy rate by 25 basis points to 2½% (Oct. 28, 2026)</a></li>
-<li><a href="https://www.cbc.ca/news/business/livestory/bank-of-canada-interest-rate-announcement-oct-28-9.7398140" target="_blank" rel="noopener">CBC News: Bank of Canada rate announcement, Oct. 28</a></li>
-<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610010401" target="_blank" rel="noopener">Statistics Canada: Table 36-10-0104-01, Gross domestic product, expenditure-based, quarterly</a></li>
-<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901" target="_blank" rel="noopener">Statistics Canada: Table 17-10-0009-01, Population estimates, quarterly</a></li>
 </ul>
 <p><em>For information only. Verify primary sources.</em></p>
 `,
