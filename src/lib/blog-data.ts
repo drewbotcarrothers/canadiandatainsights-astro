@@ -25,6 +25,92 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "AI-Assisted Hackers Got Into Ottawa's Networks. Only 11% of Canadian Businesses Use AI to Fight Back",
+ slug: "canadian-news-roundup-2026-12-01",
+ date: "December 1, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-01.png",
+ chartType: 'bar',
+ chartTitle: "Police-reported cybercrime incidents in Canada, selected police services (Statistics Canada Table 35-10-0001-01)",
+ chartData: [
+ { name: "2018", value: 33893 },
+ { name: "2019", value: 48318 },
+ { name: "2020", value: 65141 },
+ { name: "2021", value: 71727 },
+ { name: "2022", value: 80246 },
+ { name: "2023", value: 98252 },
+ { name: "2024", value: 96143 },
+ { name: "2025", value: 90643 },
+ ],
+ excerpt: "The federal government says hackers apparently using AI-enabled tools have been inside its networks for weeks, and some public web services may go offline while it patches. Police-reported cybercrime in Canada is up about 2.7 times since 2018. Yet only 11% of Canadian businesses use AI-based tools to defend themselves.",
+ content: `
+<p><strong>TL;DR:</strong> Ottawa says attackers who appear to be using AI tools got into federal networks over the past several weeks. Some government web pages and services may go offline without much warning while security patches go in. One breach is confirmed: Global Affairs Canada's export-permit system. Police-reported cybercrime is up about 2.7 times since 2018, and only 11% of Canadian businesses use AI-based security tools.</p>
+
+<h2 id="federal-ai-cyberattack">What happened</h2>
+<p>Late Monday, the Government of Canada's Chief Information Officer said it had detected "unauthorized activity" in its networks over "the past several weeks." It said the activity "appears to be the result of malicious cyber threat actors using AI-enabled tools." Other organizations in Canada and around the world have seen similar incidents (<a href="https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html" target="_blank" rel="noopener">Treasury Board Secretariat</a>).</p>
+<ul>
+<li><strong>Services may go dark.</strong> The government says it may take some public-facing web pages and services offline as a precaution while it applies security patches.</li>
+<li><strong>You will be told if your data was hit.</strong> The department responsible will notify affected people and organizations "as quickly as possible."</li>
+<li><strong>Little else is known.</strong> Ottawa did not name the attackers or the departments affected, or say whether information was stolen (<a href="https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795" target="_blank" rel="noopener">CBC News/Reuters</a>).</li>
+</ul>
+<p><strong>One breach is confirmed.</strong> Global Affairs Canada learned on Nov. 25 that its New Export Controls Online (NEXCOL) system had been breached. Businesses use it to apply for export and import permits. It was offline while fixes went in and was fully restored on Nov. 28. Foreign Affairs Minister Anita Anand said she had directed officials to contact the affected users (<a href="https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html" target="_blank" rel="noopener">Global Affairs Canada</a>).</p>
+<p><strong>It is part of a wider wave.</strong> Reuters reports AI-driven hacking has surged in recent weeks. Security researchers call it "Black October." Websites in Canada went down after researchers used AI to find long-hidden flaws in the PHP programming language. In Britain, Prime Minister Andy Burnham said an AI-enabled attack forced some welfare and pensions services offline last week (<a href="https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795" target="_blank" rel="noopener">CBC News/Reuters</a>).</p>
+
+<h2>Why it matters</h2>
+<ul>
+<li><strong>Your government services could be offline for a while.</strong> Taxes, benefits, passports and permits all run through federal websites. Ottawa has not said which ones could be paused, or for how long.</li>
+<li><strong>Speed is the new threat.</strong> The Canadian Centre for Cyber Security says AI tools can link and repeat the steps of an attack across many targets at once. The flaws are often well known. AI just finds and uses them faster, "giving organizations less time to respond" (<a href="https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html" target="_blank" rel="noopener">Treasury Board Secretariat</a>).</li>
+<li><strong>Breach news is scam bait.</strong> Fraud is already the biggest cybercrime police see (below). A headline about a government hack is an easy hook for fake "your account was affected" messages.</li>
+</ul>
+
+<h2>The data: cybercrime has nearly tripled</h2>
+<p><strong>Police-reported cybercrime is up about 2.7 times since 2018.</strong> Police services counted 33,893 cybercrime incidents in 2018. That climbed every year to a peak of 98,252 in 2023. It eased to 96,143 in 2024 and 90,643 in 2025 (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510000101" target="_blank" rel="noopener">Statistics Canada, Table 35-10-0001-01</a>).</p>
+<p><strong>Most of it is about money.</strong> In 2025, fraud (44,542), extortion (5,444), identity fraud (5,209) and identity theft (1,060) added up to 56,255 incidents, or 62% of all police-reported cybercrime (CDI calculation from the same table).</p>
+<p><strong>These counts are a floor.</strong> They only include incidents reported to police. Only 11% of businesses hit by a cyber incident in 2025 reported it to police (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261021/dq261021b-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily</a>).</p>
+
+<h3>The contradiction: attackers use AI, most defenders do not</h3>
+<p>Statistics Canada's latest business cybercrime survey covers 2025. It found (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261021/dq261021b-eng.htm" target="_blank" rel="noopener">The Daily, Oct. 21, 2026</a>):</p>
+<ul>
+<li><strong>16%</strong> of Canadian businesses were hit by a cyber security incident, about one in six. That is the same as 2023 and down from 21% in 2019.</li>
+<li><strong>23%</strong> of those hit said attackers exploited software, hardware or network flaws. That is the kind of weakness the Cyber Centre says AI now finds faster.</li>
+<li><strong>Only 11%</strong> of businesses used AI-based cyber security tools. Among large businesses, it was 46%.</li>
+<li><strong>34%</strong> had cyber risk insurance, up from 16% in 2021.</li>
+<li>Businesses spent an average of <strong>$54,772</strong> on prevention.</li>
+</ul>
+<p>Note: the survey covers businesses with 10 or more employees and leaves out public administration. It does not measure federal government systems, and none of these figures measure this attack.</p>
+<p><strong>Individuals feel it too.</strong> In 2022, 70% of Canadians aged 15 and older had a cyber security incident, such as spam, fraudulent content or malware. That was up from 58% in 2020 and 52% in 2018 (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/230720/dq230720b-eng.htm" target="_blank" rel="noopener">Statistics Canada, Canadian Internet Use Survey 2022</a>).</p>
+
+<h2>What you can do</h2>
+<ul>
+<li>If a federal site you need is down, check back later. Ottawa says outages are precautions while patches go in.</li>
+<li>Expect any notice to come from the department responsible. Be wary of texts or emails that say you were affected and ask you to click a link or share details.</li>
+<li>Go to government sites by typing the address yourself, not through a link in a message.</li>
+<li>If your business used NEXCOL, watch for contact from Global Affairs Canada.</li>
+</ul>
+
+<h2>What to watch</h2>
+<ul>
+<li>Which departments and services go offline, and for how long.</li>
+<li>Whether Ottawa confirms that personal information was taken, and how many people get notices.</li>
+<li>Whether the government names the attackers.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html" target="_blank" rel="noopener">Treasury Board of Canada Secretariat: Statement from the Office of the Chief Information Officer on cyber threat activity (Nov. 30, 2026)</a></li>
+<li><a href="https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html" target="_blank" rel="noopener">Global Affairs Canada: Statement by Minister of Foreign Affairs on cyber security breach (Nov. 30, 2026)</a></li>
+<li><a href="https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795" target="_blank" rel="noopener">CBC News (Reuters): Federal government says it has detected suspected AI-assisted cyberattack</a></li>
+<li><a href="https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37" target="_blank" rel="noopener">The Associated Press: Canadian government detects suspected AI-assisted cyberattack</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510000101" target="_blank" rel="noopener">Statistics Canada: Table 35-10-0001-01, Police-reported cybercrime by cyber-related violation</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261021/dq261021b-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily: Impact of cybercrime on Canadian businesses, 2025</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/230720/dq230720b-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily: Canadian Internet Use Survey, 2022</a></li>
+</ul>
+<p><em>For information only. Verify primary sources.</em></p>
+`,
+ },
+ {
  title: "Canada's Economy Beat Forecasts in Q3. Output Per Person Finally Tops 2022",
  slug: "canadian-news-roundup-2026-11-30",
  date: "November 30, 2026",
