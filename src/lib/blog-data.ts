@@ -50,6 +50,9 @@ const existingBlogPosts: BlogPost[] = [
 
 <h2 id="federal-ai-cyberattack">What happened</h2>
 <p>Late Monday, the Government of Canada's Chief Information Officer said it had detected "unauthorized activity" in its networks over "the past several weeks." It said the activity "appears to be the result of malicious cyber threat actors using AI-enabled tools." Other organizations in Canada and around the world have seen similar incidents (<a href="https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html" target="_blank" rel="noopener">Treasury Board Secretariat</a>).</p>
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#eef0f5;">
+  <iframe src="https://www.youtube-nocookie.com/embed/iAUOlEV9lf0" title="Could an AI Cyberattack Shut Canada's Government Sites?" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 <ul>
 <li><strong>Services may go dark.</strong> The government says it may take some public-facing web pages and services offline as a precaution while it applies security patches.</li>
 <li><strong>You will be told if your data was hit.</strong> The department responsible will notify affected people and organizations "as quickly as possible."</li>
