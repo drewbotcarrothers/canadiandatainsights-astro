@@ -25,6 +25,90 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Canada Gets a D+ for Kids' Physical Activity. Only 19% of Teens Stay Within Screen-Time Limits",
+ slug: "canadian-news-roundup-2026-12-02",
+ date: "December 2, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-02.png",
+ chartType: 'bar',
+ chartTitle: "Share of kids within recommended recreational screen-time limits, by age, 2023 (%) (Statistics Canada, CHSCY, Tables 13-10-0947-01 and 13-10-0948-01)",
+ chartData: [
+ { name: "Ages 3 to 4", value: 55.5 },
+ { name: "Ages 5 to 11", value: 68.6 },
+ { name: "Ages 12 to 17", value: 19.0 },
+ ],
+ excerpt: "A new global report card gives Canada a D+ for getting kids moving, and a D- for active play. Statistics Canada's newest child health survey adds a sharper number: only 19% of teens say they stay within recommended screen-time limits.",
+ content: `
+<p><strong>TL;DR:</strong> Canada got a D+ for kids' physical activity in a new global report card released today. We rank seventh of 58 countries on organized sport, but get a D- for active play and a D for screen time. Statistics Canada's latest child health survey shows only 19% of teens stay within recommended screen-time limits. Parents are more stressed than before the pandemic, too.</p>
+
+<h2 id="kids-activity-report-card">What happened</h2>
+<p>The Active Healthy Kids Global Alliance released its Global Matrix 5.0 on Wednesday. The Ottawa-based research network graded physical activity for kids aged 5 to 17 in 67 countries and regions (<a href="https://www.activehealthykids.org/2026/12/02/the-global-matrix-5-0-is-here/" target="_blank" rel="noopener">Active Healthy Kids Global Alliance</a>).</p>
+<ul>
+<li><strong>Canada got a D+ overall.</strong> That was also the global average. A D+ means only 34% to 39% of kids meet the benchmarks. "That's a failing grade," said Mark Tremblay, the alliance's president (<a href="https://www.cbc.ca/news/health/canada-youth-physical-activity-report-card-9.7444002" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Middle of the pack.</strong> On overall physical activity, Canada placed 31st of 55 countries. Finland and South Africa tied for first with an A-. The United States placed 46th.</li>
+<li><strong>Great at sport, bad at play.</strong> Canada placed seventh of 58 countries for organized sport. It got a B for government efforts and a B- for schools. But it got a D- for active play.</li>
+<li><strong>Screens are a weak spot.</strong> Canada got a D on sedentary behaviour. Only about 27% to 33% of kids were estimated to stay under two hours of recreational screen time a day.</li>
+<li><strong>Kids with disabilities fare worse.</strong> Canada got an F for their active play and a D+ overall. About 70% of grades for this group could not be assigned for lack of data.</li>
+</ul>
+
+<h2>Why it matters</h2>
+<ul>
+<li><strong>Health now and later.</strong> Staying active is linked to lower risk of chronic disease later in life and a stronger heart. Experts link heavy screen use to rising anxiety and depression in youth (<a href="https://www.cbc.ca/news/health/canada-youth-physical-activity-report-card-9.7444002" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>The cheap part is the weak part.</strong> Canada scores well on organized sport, which families pay for. It scores worst on free, everyday play: ball hockey on the street, biking, running around with friends.</li>
+<li><strong>The target is simple.</strong> Canada recommends at least 60 minutes a day of moderate-to-vigorous activity for ages 5 to 17. CBC cites a 2025 Statistics Canada report finding four in five teens fall short.</li>
+<li><strong>Why kids are less active.</strong> Experts point to screens, parents driving kids short distances they could walk or bike, and climate pressures like extreme heat and air pollution that keep kids indoors.</li>
+</ul>
+
+<h2>The data: the teen screen-time cliff</h2>
+<p>Statistics Canada released its 2025 Canadian Health Survey on Children and Youth on Dec. 1 (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261201/dq261201a-eng.htm" target="_blank" rel="noopener">The Daily</a>). The latest screen-time figures are from 2023.</p>
+<ul>
+<li><strong>55.5%</strong> of kids aged 3 to 4 stayed within recommended recreational screen-time limits, as reported by parents.</li>
+<li><strong>68.6%</strong> of kids aged 5 to 11 did (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310094701" target="_blank" rel="noopener">Table 13-10-0947-01</a>).</li>
+<li><strong>Only 19.0%</strong> of youth aged 12 to 17 said they did. That is fewer than one in five (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310094801" target="_blank" rel="noopener">Table 13-10-0948-01</a>).</li>
+</ul>
+<p>Note: limits differ by age, and teens answer for themselves while parents answer for younger kids. So treat the teen drop as a signal, not an exact comparison.</p>
+
+<h3>Teen mental health has not fully bounced back</h3>
+<ul>
+<li><strong>66.2%</strong> of teens rated their own mental health excellent or very good in 2019.</li>
+<li>That fell to <strong>58.4%</strong> in 2023, then rose to <strong>62.0%</strong> in 2024 and <strong>62.7%</strong> in 2025. Still below 2019.</li>
+<li>Teens who met sleep guidelines slipped from <strong>66.1%</strong> in 2019 to <strong>61.6%</strong> in 2023.</li>
+<li>One bright spot: teens reporting high life stress fell from <strong>20.2%</strong> in 2019 to <strong>17.1%</strong> in 2025.</li>
+</ul>
+
+<h3>Parents are more stressed</h3>
+<p>Among parents of kids aged 1 to 17, <strong>31.4%</strong> said their own life was quite a bit or extremely stressful in 2025. That was <strong>26.2%</strong> in 2019. Parents rated <strong>79.0%</strong> of kids' mental health as excellent or very good in 2025, down from <strong>83.2%</strong> in 2019 (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310094701" target="_blank" rel="noopener">Table 13-10-0947-01</a>).</p>
+<p>Note: the survey covers the 10 provinces. It excludes First Nations reserves and some children in foster care. It does not measure the global report card's grades directly.</p>
+
+<h2>What you can do</h2>
+<ul>
+<li>Aim for the 60 minutes. It can add up across the day: walking to school, recess, play after supper.</li>
+<li>Swap some short car trips for walking or biking when it is safe.</li>
+<li>Unstructured play counts and costs nothing. Parks, driveways and backyards all work.</li>
+<li>For teens, set screen-free times, such as meals and the hour before bed.</li>
+</ul>
+
+<h2>What to watch</h2>
+<ul>
+<li>Whether Ottawa or the provinces respond with new active-play or school-sport funding.</li>
+<li>StatCan's next release of combined 2024 and 2025 data, which will add the territories in 2027.</li>
+<li>Better data on kids with disabilities. Most of their grades could not be assigned this time.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.cbc.ca/news/health/canada-youth-physical-activity-report-card-9.7444002" target="_blank" rel="noopener">CBC News: When it comes to keeping kids active, Canada gets a D+, new global report card finds (Dec. 2, 2026)</a></li>
+<li><a href="https://www.activehealthykids.org/2026/12/02/the-global-matrix-5-0-is-here/" target="_blank" rel="noopener">Active Healthy Kids Global Alliance: The Global Matrix 5.0 Is Here! (Dec. 2, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261201/dq261201a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily: Canadian Health Survey on Children and Youth, 2025 (Dec. 1, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310094701" target="_blank" rel="noopener">Statistics Canada: Table 13-10-0947-01, Health indicator statistics for children and youth aged 1 to 17, parent reported</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310094801" target="_blank" rel="noopener">Statistics Canada: Table 13-10-0948-01, Health indicator statistics for youth aged 12 to 17, youth reported</a></li>
+</ul>
+<p><em>For information only. Verify primary sources.</em></p>
+`,
+ },
+ {
  title: "AI-Assisted Hackers Got Into Ottawa's Networks. Only 11% of Canadian Businesses Use AI to Fight Back",
  slug: "canadian-news-roundup-2026-12-01",
  date: "December 1, 2026",
