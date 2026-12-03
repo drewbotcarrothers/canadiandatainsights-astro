@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import BlogVisualization from '../../components/blog/BlogVisualization';
 import { blogPosts } from '../../lib/blog-data';
 import { blogPostingJsonLd } from '../../lib/seo';
+import { embedIdsIn, videoObjectsJsonLd } from '../../lib/video-schema';
 
 export function getStaticPaths() {
   return blogPosts.map((post) => ({
@@ -21,6 +22,9 @@ const jsonLd = blogPostingJsonLd({
   authorName: post.author,
 });
 
+const postUrl = `https://canadiandatainsights.com/blog/${post.slug}/`;
+const videoLd = videoObjectsJsonLd(embedIdsIn(post.content), postUrl);
+
 const BLOG_SUFFIX = ' | Canadian Data Insights Blog';
 const withBlogSuffix = `${post.title}${BLOG_SUFFIX}`;
 // Compare titles already carry the population figures. Drop the brand suffix
@@ -35,7 +39,7 @@ const dropBrand = post.category === 'Comparisons' && withBlogSuffix.length > 65;
   canonicalPath={`/blog/${post.slug}/`}
   ogType="article"
   ogImage={post.heroImage}
-  jsonLd={jsonLd}
+  jsonLd={[...jsonLd, ...videoLd]}
 >
   <article class="bg-background py-12 sm:py-16">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
