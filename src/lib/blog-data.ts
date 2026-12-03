@@ -25,6 +25,90 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Groceries Could Cost a Family Up to $602 More in 2027. StatCan Shows Prices Are Up 32% Since 2020",
+ slug: "canadian-news-roundup-2026-12-03",
+ date: "December 3, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-03.png",
+ chartType: 'bar',
+ chartTitle: "Grocery price inflation, October vs. a year earlier (%) (Statistics Canada, CPI food purchased from stores, Table 18-10-0004-01)",
+ chartData: [
+ { name: "Oct 2021", value: 3.9 },
+ { name: "Oct 2022", value: 11.0 },
+ { name: "Oct 2023", value: 5.4 },
+ { name: "Oct 2024", value: 2.7 },
+ { name: "Oct 2025", value: 3.4 },
+ { name: "Oct 2026", value: 2.0 },
+ ],
+ excerpt: "Canada's Food Price Report 2027 says a family of four could spend up to $17,826.50 on food next year, $602.83 more than in 2026. Statistics Canada data show grocery inflation has cooled to 2%, but prices are still up almost 32% since 2020.",
+ content: `
+<p><strong>TL;DR:</strong> Canada's Food Price Report 2027 came out this morning. It forecasts food prices rising 1.5% to 3.5% next year. At the top of that range, a family of four would spend up to <strong>$17,826.50</strong> on food, <strong>$602.83</strong> more than in 2026. That is about $50 a month. Statistics Canada data show grocery inflation has already cooled to 2.0%, below overall inflation. But grocery prices are still up <strong>31.9%</strong> since October 2020.</p>
+
+<h2 id="food-price-report-2027">What happened</h2>
+<p>The 17th edition of Canada's Food Price Report was released Thursday. It is produced by the Agri-Food Analytics Lab at Dalhousie University with the University of Guelph and other universities (<a href="https://www.cp24.com/news/canada/2026/12/03/a-just-released-report-predicts-how-much-more-canadians-will-pay-for-groceries-in-2027/" target="_blank" rel="noopener">The Canadian Press</a>).</p>
+<ul>
+<li><strong>Prices up 1.5% to 3.5% in 2027.</strong> That is gentler than the 4% to 6% the report forecast for 2026. It says actual food inflation this year came in at 3.92%.</li>
+<li><strong>Up to $602.83 more for a family of four.</strong> The reference family is two adults aged 31 to 50, a teenage boy and a girl aged 9 to 13. Their total food bill could reach $17,826.50 (<a href="https://nationalpost.com/modern-life/family-of-four-will-spend-600-more-on-food-2027-forecast/" target="_blank" rel="noopener">National Post</a>).</li>
+<li><strong>Meat and vegetables lead.</strong> The report expects meat up 3% to 5%, vegetables up 2.5% to 4.5%, fruit and nuts and restaurants up 2% to 4%, dairy and eggs up 1% to 3%, and bakery up 0.5% to 2.5% (<a href="https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/02/2027_Food_Price_Report.pdf" target="_blank" rel="noopener">Canada's Food Price Report 2027</a>).</li>
+<li><strong>Why prices keep rising.</strong> The authors point to energy costs from the war in Iran, which take six to nine months to reach grocery shelves. They also cite a near-record El Niño that threatens crops like corn, wheat, coffee and sugar, and a weaker loonie that makes imports cost more.</li>
+<li><strong>Some relief on beef.</strong> Cattle herds are showing early signs of recovery, so beef may not rise as much. A full recovery will still take a couple of years.</li>
+</ul>
+
+<h2>Why it matters</h2>
+<ul>
+<li><strong>Every household pays it.</strong> Food is a weekly bill you cannot skip. At $17,826.50 a year, the reference family would spend about $343 a week on food.</li>
+<li><strong>Slower is not cheaper.</strong> A lower rate means prices rise more slowly. It does not mean they come down. Co-author Sadaf Mollaei said prices have climbed about 33% in six years (<a href="https://www.cp24.com/news/canada/2026/12/03/a-just-released-report-predicts-how-much-more-canadians-will-pay-for-groceries-in-2027/" target="_blank" rel="noopener">The Canadian Press</a>).</li>
+<li><strong>The range is wide.</strong> The $602.83 uses the top of the forecast. At the low end, 1.5%, the same family would pay about $258 more (CDI calculation from the report's figures).</li>
+<li><strong>Lower-income families feel it most.</strong> An extra $50 a month takes a bigger bite out of a smaller budget.</li>
+</ul>
+
+<h2>The data: grocery inflation has cooled, the price level has not</h2>
+<p>Statistics Canada's Consumer Price Index tracks food bought in stores, which excludes restaurants (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401" target="_blank" rel="noopener">Table 18-10-0004-01</a>). The latest month is October 2026.</p>
+<ul>
+<li><strong>+2.0%</strong> from a year earlier. Overall inflation was <strong>+3.1%</strong>. Groceries are now rising more slowly than prices in general.</li>
+<li>Grocery prices have <strong>fallen 1.3%</strong> since their June 2026 peak.</li>
+<li>But they are <strong>up 31.9%</strong> since October 2020. Overall prices are up 23.9% over the same stretch.</li>
+<li>The worst year was 2022, when grocery prices jumped <strong>11.0%</strong> year over year in October. See the chart above.</li>
+</ul>
+
+<h3>What got pricier and what got cheaper</h3>
+<p>Statistics Canada's average retail prices for October, released Dec. 2, show big gaps between items (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501" target="_blank" rel="noopener">Table 18-10-0245-01</a>). National averages, October 2026 vs. October 2025:</p>
+<ul>
+<li><strong>Up:</strong> ground beef $15.83 to $16.96 a kilogram (+7.1%), whole chicken $7.40 to $8.58 a kilogram (+15.9%), tomatoes $4.64 to $5.26 a kilogram (+13.4%), bananas $1.67 to $1.89 a kilogram (+13.2%), grapes (+17.1%) and canned salmon (+23.5%).</li>
+<li><strong>Flat:</strong> a dozen eggs $4.76 to $4.78, ground coffee (340 g) $9.30 to $9.32. Four litres of milk rose 2.9% to $7.03 and white bread rose 2.5% to $3.62.</li>
+<li><strong>Down:</strong> beef top sirloin $28.57 to $26.11 a kilogram (-8.6%), bacon (500 g) $7.68 to $6.73 (-12.4%), strawberries (454 g) $5.17 to $4.46 (-13.7%) and margarine (907 g) $7.29 to $5.93 (-18.7%).</li>
+</ul>
+<p>Note: the report's forecast includes restaurant meals, while StatCan's grocery index does not. Average prices for fresh produce can swing a lot from month to month. Track the trend on our <a href="/inflation/groceries/">grocery inflation tracker</a> and <a href="/inflation/food/">food inflation page</a>.</p>
+
+<h2>What you can do</h2>
+<ul>
+<li>Shop the price drops. Sirloin, bacon, strawberries and margarine are cheaper than a year ago. Ground beef and whole chicken are not.</li>
+<li>Compare unit prices per kilogram or per 100 g, not package prices.</li>
+<li>Plan meals around flyers and stock up on shelf-stable staples when they go on sale.</li>
+<li>Expect the high end if energy prices stay high and the loonie stays weak.</li>
+</ul>
+
+<h2>What to watch</h2>
+<ul>
+<li>November CPI from Statistics Canada later this month, the next read on grocery inflation.</li>
+<li>Friday's Labour Force Survey and the Bank of Canada's Dec. 9 rate decision.</li>
+<li>Energy and diesel prices, which the report says show up at the grocery store six to nine months later.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.cp24.com/news/canada/2026/12/03/a-just-released-report-predicts-how-much-more-canadians-will-pay-for-groceries-in-2027/" target="_blank" rel="noopener">The Canadian Press via CP24: A just-released report predicts how much more Canadians will pay for groceries in 2027 (Dec. 3, 2026)</a></li>
+<li><a href="https://nationalpost.com/modern-life/family-of-four-will-spend-600-more-on-food-2027-forecast/" target="_blank" rel="noopener">National Post: Family of four will pay $600 more for food in 2027 (Dec. 3, 2026)</a></li>
+<li><a href="https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/02/2027_Food_Price_Report.pdf" target="_blank" rel="noopener">Canada's Food Price Report 2027 (Agri-Food Analytics Lab, Dalhousie University, PDF)</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401" target="_blank" rel="noopener">Statistics Canada: Table 18-10-0004-01, Consumer Price Index, monthly, not seasonally adjusted</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501" target="_blank" rel="noopener">Statistics Canada: Table 18-10-0245-01, Monthly average retail prices for selected products</a></li>
+</ul>
+<p><em>For information only. Verify primary sources.</em></p>
+`,
+ },
+ {
  title: "Canada Gets a D+ for Kids' Physical Activity. Only 19% of Teens Stay Within Screen-Time Limits",
  slug: "canadian-news-roundup-2026-12-02",
  date: "December 2, 2026",
