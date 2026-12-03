@@ -21,6 +21,8 @@ import {
 import { getLocationSnapshot } from '../../data/location-snapshots';
 import { formatNumber, formatPercent, formatCurrency, pct } from '../../lib/utils';
 import { locationJsonLd } from '../../lib/seo';
+import VideoEmbed from '../../components/VideoEmbed.astro';
+import { videosForLocation, videoObjectsJsonLd, getVideo, isShort as isShortVideo } from '../../lib/video-schema';
 import {
   growthSince2016,
   placeMetaDescription,
@@ -192,9 +194,11 @@ const jsonLd = locationJsonLd({
     ? { about: snapshot.about, seeAndDo: snapshot.seeAndDo }
     : undefined,
 });
+const videoIds = videosForLocation(slug!);
+const videoLd = videoObjectsJsonLd(videoIds, `https://canadiandatainsights.com/location/${slug}/`);
 ---
 
-<Layout title={pageTitle} description={description} canonicalPath={`/location/${slug}/`} jsonLd={jsonLd}>
+<Layout title={pageTitle} description={description} canonicalPath={`/location/${slug}/`} jsonLd={[...jsonLd, ...videoLd]}>
   <!-- Hero -->
   <section class="bg-surface-soft py-8 sm:py-12 md:py-16">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -290,6 +294,25 @@ const jsonLd = locationJsonLd({
       {geoLink?.cpi && <CpiCard placeName={name} cpi={geoLink.cpi} />}
     </div>
   </section>
+
+  {
+    videoIds.length > 0 && (
+      <section class="bg-background pt-10 sm:pt-12" aria-labelledby="location-videos">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <h2 id="location-videos" class="font-heading text-2xl font-bold text-primary">
+            Watch: {name} in the data
+          </h2>
+          <div class="flex flex-wrap items-start gap-x-8">
+            {videoIds.map((id) => (
+              <div class={getVideo(id) && !isShortVideo(id) ? 'w-full max-w-3xl' : undefined}>
+                <VideoEmbed id={id} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
 
   <!-- Population -->
   <section class="bg-background py-10 sm:py-16 md:py-20">
