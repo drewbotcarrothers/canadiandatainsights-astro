@@ -29,7 +29,7 @@ const existingBlogPosts: BlogPost[] = [
  slug: "canadian-news-roundup-2026-12-03",
  date: "December 3, 2026",
  category: "News",
- readTime: "5 min read",
+ readTime: "9 min read",
  author: "Andrew",
  heroImage: "/images/blog/canadian-news-roundup-2026-12-03.png",
  chartType: 'bar',
@@ -45,6 +45,7 @@ const existingBlogPosts: BlogPost[] = [
  excerpt: "Canada's Food Price Report 2027 says a family of four could spend up to $17,826.50 on food next year, $602.83 more than in 2026. Statistics Canada data show grocery inflation has cooled to 2%, but prices are still up almost 32% since 2020.",
  content: `
 <p><strong>TL;DR:</strong> Canada's Food Price Report 2027 came out this morning. It forecasts food prices rising 1.5% to 3.5% next year. At the top of that range, a family of four would spend up to <strong>$17,826.50</strong> on food, <strong>$602.83</strong> more than in 2026. That is about $50 a month. Statistics Canada data show grocery inflation has already cooled to 2.0%, below overall inflation. But grocery prices are still up <strong>31.9%</strong> since October 2020.</p>
+<p><strong>Update, Dec. 3, 11:30 a.m. ET:</strong> Prime Minister Mark Carney says Canada will miss its 2030 climate target. <a href="#carney-net-zero-climate-targets">See what the emissions data show</a>.</p>
 
 <h2 id="food-price-report-2027">What happened</h2>
 <p>The 17th edition of Canada's Food Price Report was released Thursday. It is produced by the Agri-Food Analytics Lab at Dalhousie University with the University of Guelph and other universities (<a href="https://www.cp24.com/news/canada/2026/12/03/a-just-released-report-predicts-how-much-more-canadians-will-pay-for-groceries-in-2027/" target="_blank" rel="noopener">The Canadian Press</a>).</p>
@@ -97,6 +98,57 @@ const existingBlogPosts: BlogPost[] = [
 <li>Energy and diesel prices, which the report says show up at the grocery store six to nine months later.</li>
 </ul>
 
+<h2 id="carney-net-zero-climate-targets">Breaking: Carney says Canada will miss its 2030 climate target</h2>
+<p>Prime Minister Mark Carney said Thursday that Canada will miss the 2030 climate target set under Justin Trudeau. That target was a cut of 40% to 45% below 2005 levels. Carney said Canada is on track for a cut of about a quarter instead (<a href="https://apnews.com/article/canada-climate-carney-miss-target-7bc733c2c8a9c164b88ea564fd0f3038" target="_blank" rel="noopener">AP</a>). It is the first time his government has publicly admitted the country is off track (<a href="https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239" target="_blank" rel="noopener">The Canadian Press via CBC</a>).</p>
+<ul>
+<li><strong>A new plan.</strong> Carney launched a Net-Zero Action Agenda. It leans on investment and incentives instead of bans and penalties. He said Canada can't get there "by simply banning gas-powered cars or by raising costs for Canadian families and businesses."</li>
+<li><strong>The "triple-double" by 2050.</strong> Double Canada's electricity supply. Double electricity's share of the energy we use, from about one-fifth to 40%. Double energy productivity. Ottawa says together these could cut emissions by up to two-thirds (<a href="https://www.pm.gc.ca/en/news/news-releases/2026/12/03/prime-minister-carney-launches-net-zero-action-agenda-cut-emissions" target="_blank" rel="noopener">Prime Minister's Office</a>).</li>
+<li><strong>The money.</strong> Budget 2026 proposes more than $50 billion in new investment. Total federal spending on the clean power grid would top $115 billion by 2041-42.</li>
+<li><strong>For households.</strong> A $2 billion National Heat Pump Rebate for up to 820,000 homes, and up to $5,000 toward a new electric vehicle in 2027.</li>
+<li><strong>Goals become indicators.</strong> Instead of new targets, Ottawa will track year-over-year performance indicators. Canadians can comment on the plan until Jan. 15, 2027 (<a href="https://www.canada.ca/en/environment-climate-change/services/climate-change/net-zero-action.html" target="_blank" rel="noopener">Canada.ca</a>).</li>
+</ul>
+
+<h3>The data: how far off track Canada is</h3>
+<p>Environment and Climate Change Canada's latest inventory covers emissions up to 2024 (<a href="https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/greenhouse-gas-emissions.html" target="_blank" rel="noopener">Canadian Environmental Sustainability Indicators, National Inventory Report 1990-2024</a>).</p>
+<ul>
+<li><strong>763 megatonnes</strong> in 2005, the base year. <strong>685 megatonnes</strong> in 2024. That is a cut of 78 megatonnes, or <strong>10.3%</strong>, in 19 years.</li>
+<li>A 40% cut means getting to about <strong>458 megatonnes</strong> by 2030. A 45% cut means about 420. "About a quarter" below 2005 works out to roughly <strong>572 megatonnes</strong>, about 114 megatonnes above the 40% line (CDI calculation).</li>
+<li>To reach 40% from 2024, Canada would need to cut about <strong>227 megatonnes in six years</strong>, roughly 38 megatonnes a year. Since 2005 it has averaged about 4 megatonnes a year. That is about <strong>nine times faster</strong> than anything Canada has done (CDI calculation).</li>
+<li><strong>Almost all the progress came from power plants.</strong> Electricity emissions fell from 115.9 to 49.6 megatonnes, a cut of 66 megatonnes (-57%). That is most of the national drop. Oil and gas rose 5% to 207.6 megatonnes. Transport fell just 3% to 151.4. That helps explain why the new plan bets on electricity.</li>
+<li><strong>Per person, the drop is bigger.</strong> Emissions per Canadian fell from 23.7 tonnes in 2005 to 16.6 tonnes in 2024 (-30%), because the population grew.</li>
+</ul>
+
+<h3>Province by province</h3>
+<p>Emissions in 2005 and 2024 (megatonnes of CO2 equivalent, ECCC), with 2024 emissions per person (CDI calculation using <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901" target="_blank" rel="noopener">Statistics Canada population, July 1, 2024</a>):</p>
+<table>
+<thead><tr><th>Province</th><th>2005</th><th>2024</th><th>Change</th><th>Tonnes per person, 2024</th></tr></thead>
+<tbody>
+<tr><td>Alberta</td><td>251.2</td><td>260.1</td><td>+3.5%</td><td>53.1</td></tr>
+<tr><td>Ontario</td><td>203.4</td><td>157.8</td><td>-22.4%</td><td>9.8</td></tr>
+<tr><td>Quebec</td><td>85.3</td><td>77.5</td><td>-9.1%</td><td>8.6</td></tr>
+<tr><td>Saskatchewan</td><td>82.5</td><td>71.7</td><td>-13.1%</td><td>57.6</td></tr>
+<tr><td>British Columbia</td><td>62.3</td><td>56.6</td><td>-9.1%</td><td>10.0</td></tr>
+<tr><td>Manitoba</td><td>20.8</td><td>21.4</td><td>+2.9%</td><td>14.4</td></tr>
+<tr><td>Nova Scotia</td><td>22.0</td><td>13.7</td><td>-37.7%</td><td>12.7</td></tr>
+<tr><td>New Brunswick</td><td>20.0</td><td>12.8</td><td>-36.0%</td><td>14.9</td></tr>
+<tr><td>Newfoundland and Labrador</td><td>10.7</td><td>8.6</td><td>-19.6%</td><td>15.8</td></tr>
+<tr><td>Prince Edward Island</td><td>1.9</td><td>1.5</td><td>-21.1%</td><td>8.4</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Alberta is the only big emitter above its 2005 level.</strong> It produced 38% of Canada's emissions in 2024, mostly from oil and gas.</li>
+<li><strong>Ontario made the biggest cut</strong>, 45.6 megatonnes (-22%), mainly by closing its coal-fired power plants. Nova Scotia and New Brunswick cut more than a third.</li>
+<li><strong>Per person, the gap is huge.</strong> Saskatchewan (57.6 tonnes) and Alberta (53.1 tonnes) emit roughly five to seven times more per resident than Ontario (9.8) or Quebec (8.6).</li>
+</ul>
+<p>Note: national totals exclude land use, land-use change and forestry. The 572-megatonne figure illustrates "about a quarter" below 2005. It is not a government projection. The territories are small emitters and are left out of the table.</p>
+
+<h3>What it means for you</h3>
+<ul>
+<li>Fewer rules that raise prices, more rebates. Watch for the heat pump rebate and the 2027 EV incentive if you plan to switch.</li>
+<li>Ottawa says households switching from oil heating or electric baseboards to a heat pump could save an average of $1,400 a year.</li>
+<li>The plan depends on building a lot more power, fast. Watch provincial utility plans and power bills.</li>
+</ul>
+
 <h2>Sources</h2>
 <ul>
 <li><a href="https://www.cp24.com/news/canada/2026/12/03/a-just-released-report-predicts-how-much-more-canadians-will-pay-for-groceries-in-2027/" target="_blank" rel="noopener">The Canadian Press via CP24: A just-released report predicts how much more Canadians will pay for groceries in 2027 (Dec. 3, 2026)</a></li>
@@ -104,6 +156,12 @@ const existingBlogPosts: BlogPost[] = [
 <li><a href="https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/02/2027_Food_Price_Report.pdf" target="_blank" rel="noopener">Canada's Food Price Report 2027 (Agri-Food Analytics Lab, Dalhousie University, PDF)</a></li>
 <li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401" target="_blank" rel="noopener">Statistics Canada: Table 18-10-0004-01, Consumer Price Index, monthly, not seasonally adjusted</a></li>
 <li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501" target="_blank" rel="noopener">Statistics Canada: Table 18-10-0245-01, Monthly average retail prices for selected products</a></li>
+<li><a href="https://www.pm.gc.ca/en/news/news-releases/2026/12/03/prime-minister-carney-launches-net-zero-action-agenda-cut-emissions" target="_blank" rel="noopener">Prime Minister of Canada: Prime Minister Carney launches Net-Zero Action Agenda (Dec. 3, 2026)</a></li>
+<li><a href="https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239" target="_blank" rel="noopener">The Canadian Press via CBC News: Carney says Canada won't meet climate targets (Dec. 3, 2026)</a></li>
+<li><a href="https://apnews.com/article/canada-climate-carney-miss-target-7bc733c2c8a9c164b88ea564fd0f3038" target="_blank" rel="noopener">AP: Carney concedes Canada will miss climate targets, shifts to investment-led plan (Dec. 3, 2026)</a></li>
+<li><a href="https://www.canada.ca/en/environment-climate-change/services/climate-change/net-zero-action.html" target="_blank" rel="noopener">Government of Canada: Overview: Net-Zero Action</a></li>
+<li><a href="https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/greenhouse-gas-emissions.html" target="_blank" rel="noopener">Environment and Climate Change Canada: Canadian Environmental Sustainability Indicators, Greenhouse gas emissions (National Inventory Report 1990-2024)</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901" target="_blank" rel="noopener">Statistics Canada: Table 17-10-0009-01, Population estimates, quarterly</a></li>
 </ul>
 <p><em>For information only. Verify primary sources.</em></p>
 `,
