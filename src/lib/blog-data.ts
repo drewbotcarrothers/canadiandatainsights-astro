@@ -103,6 +103,9 @@ const existingBlogPosts: BlogPost[] = [
 <div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#eef0f5;">
   <iframe src="https://www.youtube-nocookie.com/embed/FI9eqeCfv_E" title="Why Carney Gave Up on Canada&#x27;s Climate Target" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
+<div class="video-embed video-embed-short" style="position:relative;width:100%;max-width:315px;aspect-ratio:9/16;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#eef0f5;">
+  <iframe src="https://www.youtube-nocookie.com/embed/P7U6yEAYz5g" title="Can Canada Still Hit Its Emissions Target?" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 <ul>
 <li><strong>A new plan.</strong> Carney launched a Net-Zero Action Agenda. It leans on investment and incentives instead of bans and penalties. He said Canada can't get there "by simply banning gas-powered cars or by raising costs for Canadian families and businesses."</li>
 <li><strong>The "triple-double" by 2050.</strong> Double Canada's electricity supply. Double electricity's share of the energy we use, from about one-fifth to 40%. Double energy productivity. Ottawa says together these could cut emissions by up to two-thirds (<a href="https://www.pm.gc.ca/en/news/news-releases/2026/12/03/prime-minister-carney-launches-net-zero-action-agenda-cut-emissions" target="_blank" rel="noopener">Prime Minister's Office</a>).</li>
