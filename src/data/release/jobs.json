@@ -1,10 +1,10 @@
 {
   "slug": "jobs",
-  "retrieved": "2026-11-18",
-  "referenceMonth": "2026-10",
-  "previousMonth": "2026-09",
-  "yearAgoMonth": "2025-10",
-  "releaseDate": "2026-11-06",
+  "retrieved": "2026-12-04",
+  "referenceMonth": "2026-11",
+  "previousMonth": "2026-10",
+  "yearAgoMonth": "2025-11",
+  "releaseDate": "2026-12-04",
   "licence": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
   "tables": [
     {
@@ -22,22 +22,18 @@
   ],
   "adapted": "The employment change is the difference of the published seasonally adjusted employment estimates. Person counts are the published thousands multiplied by 1,000, the Web Data Service scalar for this series. The change in the unemployment rate, in percentage points, is the difference of the published rates. Census metropolitan area rates are the published three-month moving average, seasonally adjusted. Ottawa-Gatineau provincial parts are omitted because the table also publishes the combined census metropolitan area.",
   "canada": {
-    "employmentThousands": 21100.1,
-    "employmentPersons": 21100100,
-    "employmentPreviousPersons": 21104800,
-    "employmentChangePersons": -4700,
-    "unemploymentRate": 6.7,
-    "unemploymentRatePrevious": 6.5,
-    "unemploymentRateYearAgo": 6.9,
-    "monthChangePoints": 0.2,
+    "employmentThousands": 21124,
+    "employmentPersons": 21124000,
+    "employmentPreviousPersons": 21100100,
+    "employmentChangePersons": 23900,
+    "unemploymentRate": 6.4,
+    "unemploymentRatePrevious": 6.7,
+    "unemploymentRateYearAgo": 6.6,
+    "monthChangePoints": -0.3,
     "yearChangePoints": -0.2,
     "symbol": null
   },
   "trend": [
-    {
-      "month": "2024-11",
-      "value": 7
-    },
     {
       "month": "2024-12",
       "value": 6.7
@@ -129,376 +125,380 @@
     {
       "month": "2026-10",
       "value": 6.7
+    },
+    {
+      "month": "2026-11",
+      "value": 6.4
     }
   ],
   "rows": [
     {
-      "geo": "Kelowna, British Columbia",
-      "unemploymentRate": 9.6,
-      "unemploymentRatePrevious": 9.3,
-      "unemploymentRateYearAgo": 9.3,
-      "monthChangePoints": 0.3,
-      "yearChangePoints": 0.3,
-      "caution": false
-    },
-    {
       "geo": "Oshawa, Ontario",
       "unemploymentRate": 8.9,
       "unemploymentRatePrevious": 8.9,
-      "unemploymentRateYearAgo": 8.5,
+      "unemploymentRateYearAgo": 8.7,
       "monthChangePoints": 0,
-      "yearChangePoints": 0.4,
-      "caution": false
-    },
-    {
-      "geo": "London, Ontario",
-      "unemploymentRate": 8.1,
-      "unemploymentRatePrevious": 8.4,
-      "unemploymentRateYearAgo": 6.7,
-      "monthChangePoints": -0.3,
-      "yearChangePoints": 1.4,
-      "caution": false
-    },
-    {
-      "geo": "Hamilton, Ontario",
-      "unemploymentRate": 7.6,
-      "unemploymentRatePrevious": 6.9,
-      "unemploymentRateYearAgo": 6.9,
-      "monthChangePoints": 0.7,
-      "yearChangePoints": 0.7,
-      "caution": false
-    },
-    {
-      "geo": "Windsor, Ontario",
-      "unemploymentRate": 7.5,
-      "unemploymentRatePrevious": 7.3,
-      "unemploymentRateYearAgo": 9.7,
-      "monthChangePoints": 0.2,
-      "yearChangePoints": -2.2,
-      "caution": false
-    },
-    {
-      "geo": "Moncton, New Brunswick",
-      "unemploymentRate": 7.2,
-      "unemploymentRatePrevious": 7.6,
-      "unemploymentRateYearAgo": 7,
-      "monthChangePoints": -0.4,
       "yearChangePoints": 0.2,
       "caution": false
     },
     {
-      "geo": "Edmonton, Alberta",
-      "unemploymentRate": 7.1,
-      "unemploymentRatePrevious": 6.9,
-      "unemploymentRateYearAgo": 8.4,
-      "monthChangePoints": 0.2,
-      "yearChangePoints": -1.3,
-      "caution": false
-    },
-    {
-      "geo": "Kitchener-Cambridge-Waterloo, Ontario",
-      "unemploymentRate": 7.1,
-      "unemploymentRatePrevious": 7.7,
-      "unemploymentRateYearAgo": 7.6,
-      "monthChangePoints": -0.6,
-      "yearChangePoints": -0.5,
-      "caution": false
-    },
-    {
-      "geo": "Ottawa-Gatineau, Ontario/Quebec",
-      "unemploymentRate": 7.1,
-      "unemploymentRatePrevious": 7,
-      "unemploymentRateYearAgo": 7.3,
-      "monthChangePoints": 0.1,
-      "yearChangePoints": -0.2,
+      "geo": "Windsor, Ontario",
+      "unemploymentRate": 8.9,
+      "unemploymentRatePrevious": 7.5,
+      "unemploymentRateYearAgo": 8,
+      "monthChangePoints": 1.4,
+      "yearChangePoints": 0.9,
       "caution": false
     },
     {
       "geo": "Peterborough, Ontario",
-      "unemploymentRate": 7.1,
-      "unemploymentRatePrevious": 6.8,
-      "unemploymentRateYearAgo": 6.1,
-      "monthChangePoints": 0.3,
-      "yearChangePoints": 1,
+      "unemploymentRate": 8.8,
+      "unemploymentRatePrevious": 7.1,
+      "unemploymentRateYearAgo": 6.3,
+      "monthChangePoints": 1.7,
+      "yearChangePoints": 2.5,
+      "caution": false
+    },
+    {
+      "geo": "Hamilton, Ontario",
+      "unemploymentRate": 8.3,
+      "unemploymentRatePrevious": 7.6,
+      "unemploymentRateYearAgo": 7.2,
+      "monthChangePoints": 0.7,
+      "yearChangePoints": 1.1,
+      "caution": false
+    },
+    {
+      "geo": "Kelowna, British Columbia",
+      "unemploymentRate": 8,
+      "unemploymentRatePrevious": 9.6,
+      "unemploymentRateYearAgo": 10.4,
+      "monthChangePoints": -1.6,
+      "yearChangePoints": -2.4,
+      "caution": false
+    },
+    {
+      "geo": "London, Ontario",
+      "unemploymentRate": 7.8,
+      "unemploymentRatePrevious": 8.1,
+      "unemploymentRateYearAgo": 7.1,
+      "monthChangePoints": -0.3,
+      "yearChangePoints": 0.7,
       "caution": false
     },
     {
       "geo": "St. Catharines-Niagara, Ontario",
-      "unemploymentRate": 7.1,
-      "unemploymentRatePrevious": 6.7,
-      "unemploymentRateYearAgo": 7.2,
+      "unemploymentRate": 7.5,
+      "unemploymentRatePrevious": 7.1,
+      "unemploymentRateYearAgo": 6.7,
       "monthChangePoints": 0.4,
-      "yearChangePoints": -0.1,
+      "yearChangePoints": 0.8,
+      "caution": false
+    },
+    {
+      "geo": "Ottawa-Gatineau, Ontario/Quebec",
+      "unemploymentRate": 7.4,
+      "unemploymentRatePrevious": 7.1,
+      "unemploymentRateYearAgo": 7.3,
+      "monthChangePoints": 0.3,
+      "yearChangePoints": 0.1,
       "caution": false
     },
     {
       "geo": "Toronto, Ontario",
-      "unemploymentRate": 7.1,
-      "unemploymentRatePrevious": 6.9,
-      "unemploymentRateYearAgo": 8.6,
-      "monthChangePoints": 0.2,
-      "yearChangePoints": -1.5,
-      "caution": false
-    },
-    {
-      "geo": "Montréal, Quebec",
-      "unemploymentRate": 6.9,
-      "unemploymentRatePrevious": 6.8,
-      "unemploymentRateYearAgo": 6.3,
-      "monthChangePoints": 0.1,
-      "yearChangePoints": 0.6,
-      "caution": false
-    },
-    {
-      "geo": "Abbotsford-Mission, British Columbia",
-      "unemploymentRate": 6.7,
-      "unemploymentRatePrevious": 6.8,
-      "unemploymentRateYearAgo": 7.2,
-      "monthChangePoints": -0.1,
-      "yearChangePoints": -0.5,
-      "caution": false
-    },
-    {
-      "geo": "Belleville - Quinte West, Ontario",
-      "unemploymentRate": 6.7,
-      "unemploymentRatePrevious": 6.4,
-      "unemploymentRateYearAgo": 8.8,
+      "unemploymentRate": 7.4,
+      "unemploymentRatePrevious": 7.1,
+      "unemploymentRateYearAgo": 8.2,
       "monthChangePoints": 0.3,
-      "yearChangePoints": -2.1,
+      "yearChangePoints": -0.8,
       "caution": false
     },
     {
-      "geo": "Vancouver, British Columbia",
-      "unemploymentRate": 6.7,
+      "geo": "Fredericton, New Brunswick",
+      "unemploymentRate": 7.1,
       "unemploymentRatePrevious": 6.5,
-      "unemploymentRateYearAgo": 6.3,
-      "monthChangePoints": 0.2,
+      "unemploymentRateYearAgo": 6.7,
+      "monthChangePoints": 0.6,
       "yearChangePoints": 0.4,
       "caution": false
     },
     {
       "geo": "Calgary, Alberta",
-      "unemploymentRate": 6.6,
-      "unemploymentRatePrevious": 6.3,
-      "unemploymentRateYearAgo": 7.8,
+      "unemploymentRate": 6.9,
+      "unemploymentRatePrevious": 6.6,
+      "unemploymentRateYearAgo": 7.2,
       "monthChangePoints": 0.3,
-      "yearChangePoints": -1.2,
+      "yearChangePoints": -0.3,
       "caution": false
     },
     {
-      "geo": "Barrie, Ontario",
-      "unemploymentRate": 6.5,
-      "unemploymentRatePrevious": 6.4,
-      "unemploymentRateYearAgo": 8.6,
-      "monthChangePoints": 0.1,
-      "yearChangePoints": -2.1,
+      "geo": "Edmonton, Alberta",
+      "unemploymentRate": 6.9,
+      "unemploymentRatePrevious": 7.1,
+      "unemploymentRateYearAgo": 7.6,
+      "monthChangePoints": -0.2,
+      "yearChangePoints": -0.7,
       "caution": false
     },
     {
-      "geo": "Fredericton, New Brunswick",
+      "geo": "Montréal, Quebec",
+      "unemploymentRate": 6.9,
+      "unemploymentRatePrevious": 6.9,
+      "unemploymentRateYearAgo": 5.9,
+      "monthChangePoints": 0,
+      "yearChangePoints": 1,
+      "caution": false
+    },
+    {
+      "geo": "Abbotsford-Mission, British Columbia",
+      "unemploymentRate": 6.7,
+      "unemploymentRatePrevious": 6.7,
+      "unemploymentRateYearAgo": 7.2,
+      "monthChangePoints": 0,
+      "yearChangePoints": -0.5,
+      "caution": false
+    },
+    {
+      "geo": "Vancouver, British Columbia",
+      "unemploymentRate": 6.7,
+      "unemploymentRatePrevious": 6.7,
+      "unemploymentRateYearAgo": 6.2,
+      "monthChangePoints": 0,
+      "yearChangePoints": 0.5,
+      "caution": false
+    },
+    {
+      "geo": "Moncton, New Brunswick",
       "unemploymentRate": 6.5,
-      "unemploymentRatePrevious": 6,
-      "unemploymentRateYearAgo": 6.6,
-      "monthChangePoints": 0.5,
-      "yearChangePoints": -0.1,
+      "unemploymentRatePrevious": 7.2,
+      "unemploymentRateYearAgo": 6.4,
+      "monthChangePoints": -0.7,
+      "yearChangePoints": 0.1,
       "caution": false
     },
     {
       "geo": "St. John's, Newfoundland and Labrador",
       "unemploymentRate": 6.5,
-      "unemploymentRatePrevious": 6.6,
+      "unemploymentRatePrevious": 6.5,
       "unemploymentRateYearAgo": 7.5,
-      "monthChangePoints": -0.1,
+      "monthChangePoints": 0,
       "yearChangePoints": -1,
       "caution": false
     },
     {
-      "geo": "Guelph, Ontario",
-      "unemploymentRate": 6.1,
-      "unemploymentRatePrevious": 6.5,
-      "unemploymentRateYearAgo": 8.4,
-      "monthChangePoints": -0.4,
-      "yearChangePoints": -2.3,
-      "caution": false
-    },
-    {
-      "geo": "Brantford, Ontario",
-      "unemploymentRate": 6,
-      "unemploymentRatePrevious": 6.3,
-      "unemploymentRateYearAgo": 9.8,
-      "monthChangePoints": -0.3,
-      "yearChangePoints": -3.8,
-      "caution": false
-    },
-    {
-      "geo": "Kingston, Ontario",
-      "unemploymentRate": 5.9,
-      "unemploymentRatePrevious": 5.6,
-      "unemploymentRateYearAgo": 6.1,
-      "monthChangePoints": 0.3,
-      "yearChangePoints": -0.2,
-      "caution": false
-    },
-    {
-      "geo": "Regina, Saskatchewan",
-      "unemploymentRate": 5.9,
-      "unemploymentRatePrevious": 6.4,
-      "unemploymentRateYearAgo": 6.4,
-      "monthChangePoints": -0.5,
-      "yearChangePoints": -0.5,
-      "caution": false
-    },
-    {
-      "geo": "Saskatoon, Saskatchewan",
-      "unemploymentRate": 5.9,
-      "unemploymentRatePrevious": 5.9,
-      "unemploymentRateYearAgo": 5.5,
-      "monthChangePoints": 0,
-      "yearChangePoints": 0.4,
-      "caution": false
-    },
-    {
-      "geo": "Saint John, New Brunswick",
-      "unemploymentRate": 5.7,
-      "unemploymentRatePrevious": 5.6,
-      "unemploymentRateYearAgo": 7.3,
-      "monthChangePoints": 0.1,
-      "yearChangePoints": -1.6,
-      "caution": false
-    },
-    {
-      "geo": "Greater Sudbury, Ontario",
-      "unemploymentRate": 5.6,
-      "unemploymentRatePrevious": 6,
-      "unemploymentRateYearAgo": 6.5,
-      "monthChangePoints": -0.4,
-      "yearChangePoints": -0.9,
-      "caution": false
-    },
-    {
-      "geo": "Trois-Rivières, Quebec",
-      "unemploymentRate": 5.5,
-      "unemploymentRatePrevious": 5.6,
-      "unemploymentRateYearAgo": 4.3,
-      "monthChangePoints": -0.1,
-      "yearChangePoints": 1.2,
-      "caution": false
-    },
-    {
-      "geo": "Chilliwack, British Columbia",
-      "unemploymentRate": 5.4,
-      "unemploymentRatePrevious": 5.2,
-      "unemploymentRateYearAgo": 7.2,
-      "monthChangePoints": 0.2,
+      "geo": "Kitchener-Cambridge-Waterloo, Ontario",
+      "unemploymentRate": 6.2,
+      "unemploymentRatePrevious": 7.1,
+      "unemploymentRateYearAgo": 8,
+      "monthChangePoints": -0.9,
       "yearChangePoints": -1.8,
       "caution": false
     },
     {
-      "geo": "Halifax, Nova Scotia",
-      "unemploymentRate": 5.4,
-      "unemploymentRatePrevious": 5.8,
-      "unemploymentRateYearAgo": 5.8,
-      "monthChangePoints": -0.4,
-      "yearChangePoints": -0.4,
+      "geo": "Kingston, Ontario",
+      "unemploymentRate": 6,
+      "unemploymentRatePrevious": 5.9,
+      "unemploymentRateYearAgo": 5.7,
+      "monthChangePoints": 0.1,
+      "yearChangePoints": 0.3,
       "caution": false
     },
     {
-      "geo": "Red Deer, Alberta",
-      "unemploymentRate": 5.3,
-      "unemploymentRatePrevious": 6.3,
-      "unemploymentRateYearAgo": 8.6,
-      "monthChangePoints": -1,
-      "yearChangePoints": -3.3,
+      "geo": "Belleville - Quinte West, Ontario",
+      "unemploymentRate": 5.8,
+      "unemploymentRatePrevious": 6.7,
+      "unemploymentRateYearAgo": 8.8,
+      "monthChangePoints": -0.9,
+      "yearChangePoints": -3,
       "caution": false
     },
     {
-      "geo": "Lethbridge, Alberta",
-      "unemploymentRate": 5.2,
-      "unemploymentRatePrevious": 5.5,
-      "unemploymentRateYearAgo": 8.1,
+      "geo": "Chilliwack, British Columbia",
+      "unemploymentRate": 5.7,
+      "unemploymentRatePrevious": 5.4,
+      "unemploymentRateYearAgo": 7.2,
+      "monthChangePoints": 0.3,
+      "yearChangePoints": -1.5,
+      "caution": false
+    },
+    {
+      "geo": "Regina, Saskatchewan",
+      "unemploymentRate": 5.7,
+      "unemploymentRatePrevious": 5.9,
+      "unemploymentRateYearAgo": 7,
+      "monthChangePoints": -0.2,
+      "yearChangePoints": -1.3,
+      "caution": false
+    },
+    {
+      "geo": "Saskatoon, Saskatchewan",
+      "unemploymentRate": 5.6,
+      "unemploymentRatePrevious": 5.9,
+      "unemploymentRateYearAgo": 5.7,
       "monthChangePoints": -0.3,
+      "yearChangePoints": -0.1,
+      "caution": false
+    },
+    {
+      "geo": "Barrie, Ontario",
+      "unemploymentRate": 5.5,
+      "unemploymentRatePrevious": 6.5,
+      "unemploymentRateYearAgo": 8.4,
+      "monthChangePoints": -1,
       "yearChangePoints": -2.9,
       "caution": false
     },
     {
       "geo": "Drummondville, Québec",
-      "unemploymentRate": 5,
-      "unemploymentRatePrevious": 4.8,
-      "unemploymentRateYearAgo": 5.7,
+      "unemploymentRate": 5.5,
+      "unemploymentRatePrevious": 5,
+      "unemploymentRateYearAgo": 5,
+      "monthChangePoints": 0.5,
+      "yearChangePoints": 0.5,
+      "caution": false
+    },
+    {
+      "geo": "Saint John, New Brunswick",
+      "unemploymentRate": 5.5,
+      "unemploymentRatePrevious": 5.7,
+      "unemploymentRateYearAgo": 6.8,
+      "monthChangePoints": -0.2,
+      "yearChangePoints": -1.3,
+      "caution": false
+    },
+    {
+      "geo": "Guelph, Ontario",
+      "unemploymentRate": 5.4,
+      "unemploymentRatePrevious": 6.1,
+      "unemploymentRateYearAgo": 8.3,
+      "monthChangePoints": -0.7,
+      "yearChangePoints": -2.9,
+      "caution": false
+    },
+    {
+      "geo": "Lethbridge, Alberta",
+      "unemploymentRate": 5.4,
+      "unemploymentRatePrevious": 5.2,
+      "unemploymentRateYearAgo": 7.8,
       "monthChangePoints": 0.2,
-      "yearChangePoints": -0.7,
+      "yearChangePoints": -2.4,
+      "caution": false
+    },
+    {
+      "geo": "Greater Sudbury, Ontario",
+      "unemploymentRate": 5.3,
+      "unemploymentRatePrevious": 5.6,
+      "unemploymentRateYearAgo": 6.7,
+      "monthChangePoints": -0.3,
+      "yearChangePoints": -1.4,
+      "caution": false
+    },
+    {
+      "geo": "Halifax, Nova Scotia",
+      "unemploymentRate": 5.3,
+      "unemploymentRatePrevious": 5.4,
+      "unemploymentRateYearAgo": 5.6,
+      "monthChangePoints": -0.1,
+      "yearChangePoints": -0.3,
+      "caution": false
+    },
+    {
+      "geo": "Brantford, Ontario",
+      "unemploymentRate": 5.2,
+      "unemploymentRatePrevious": 6,
+      "unemploymentRateYearAgo": 9,
+      "monthChangePoints": -0.8,
+      "yearChangePoints": -3.8,
+      "caution": false
+    },
+    {
+      "geo": "Trois-Rivières, Quebec",
+      "unemploymentRate": 5.2,
+      "unemploymentRatePrevious": 5.5,
+      "unemploymentRateYearAgo": 4,
+      "monthChangePoints": -0.3,
+      "yearChangePoints": 1.2,
+      "caution": false
+    },
+    {
+      "geo": "Red Deer, Alberta",
+      "unemploymentRate": 4.9,
+      "unemploymentRatePrevious": 5.3,
+      "unemploymentRateYearAgo": 8.9,
+      "monthChangePoints": -0.4,
+      "yearChangePoints": -4,
       "caution": false
     },
     {
       "geo": "Winnipeg, Manitoba",
-      "unemploymentRate": 5,
+      "unemploymentRate": 4.9,
       "unemploymentRatePrevious": 5,
-      "unemploymentRateYearAgo": 6.4,
-      "monthChangePoints": 0,
+      "unemploymentRateYearAgo": 6.3,
+      "monthChangePoints": -0.1,
       "yearChangePoints": -1.4,
       "caution": false
     },
     {
       "geo": "Nanaimo, British Columbia",
-      "unemploymentRate": 4.9,
-      "unemploymentRatePrevious": 5.3,
-      "unemploymentRateYearAgo": 7.7,
-      "monthChangePoints": -0.4,
-      "yearChangePoints": -2.8,
+      "unemploymentRate": 4.7,
+      "unemploymentRatePrevious": 4.9,
+      "unemploymentRateYearAgo": 6.4,
+      "monthChangePoints": -0.2,
+      "yearChangePoints": -1.7,
+      "caution": false
+    },
+    {
+      "geo": "Sherbrooke, Quebec",
+      "unemploymentRate": 4.7,
+      "unemploymentRatePrevious": 4.2,
+      "unemploymentRateYearAgo": 5.4,
+      "monthChangePoints": 0.5,
+      "yearChangePoints": -0.7,
       "caution": false
     },
     {
       "geo": "Victoria, British Columbia",
-      "unemploymentRate": 4.8,
-      "unemploymentRatePrevious": 5.3,
-      "unemploymentRateYearAgo": 4.2,
-      "monthChangePoints": -0.5,
+      "unemploymentRate": 4.7,
+      "unemploymentRatePrevious": 4.8,
+      "unemploymentRateYearAgo": 4.1,
+      "monthChangePoints": -0.1,
       "yearChangePoints": 0.6,
-      "caution": false
-    },
-    {
-      "geo": "Québec, Quebec",
-      "unemploymentRate": 4.5,
-      "unemploymentRatePrevious": 4.3,
-      "unemploymentRateYearAgo": 4.4,
-      "monthChangePoints": 0.2,
-      "yearChangePoints": 0.1,
       "caution": false
     },
     {
       "geo": "Kamloops, British Columbia",
       "unemploymentRate": 4.4,
       "unemploymentRatePrevious": 4.4,
-      "unemploymentRateYearAgo": 9.6,
+      "unemploymentRateYearAgo": 8.7,
       "monthChangePoints": 0,
-      "yearChangePoints": -5.2,
-      "caution": false
-    },
-    {
-      "geo": "Sherbrooke, Quebec",
-      "unemploymentRate": 4.2,
-      "unemploymentRatePrevious": 4,
-      "unemploymentRateYearAgo": 5.5,
-      "monthChangePoints": 0.2,
-      "yearChangePoints": -1.3,
-      "caution": false
-    },
-    {
-      "geo": "Saguenay, Quebec",
-      "unemploymentRate": 3.8,
-      "unemploymentRatePrevious": 3.6,
-      "unemploymentRateYearAgo": 4.8,
-      "monthChangePoints": 0.2,
-      "yearChangePoints": -1,
+      "yearChangePoints": -4.3,
       "caution": false
     },
     {
       "geo": "Thunder Bay, Ontario",
-      "unemploymentRate": 3.6,
-      "unemploymentRatePrevious": 4.3,
-      "unemploymentRateYearAgo": 5,
-      "monthChangePoints": -0.7,
-      "yearChangePoints": -1.4,
+      "unemploymentRate": 4.2,
+      "unemploymentRatePrevious": 3.6,
+      "unemploymentRateYearAgo": 4.8,
+      "monthChangePoints": 0.6,
+      "yearChangePoints": -0.6,
+      "caution": false
+    },
+    {
+      "geo": "Saguenay, Quebec",
+      "unemploymentRate": 3.9,
+      "unemploymentRatePrevious": 3.8,
+      "unemploymentRateYearAgo": 5.1,
+      "monthChangePoints": 0.1,
+      "yearChangePoints": -1.2,
+      "caution": false
+    },
+    {
+      "geo": "Québec, Quebec",
+      "unemploymentRate": 3.7,
+      "unemploymentRatePrevious": 4.5,
+      "unemploymentRateYearAgo": 4.2,
+      "monthChangePoints": -0.8,
+      "yearChangePoints": -0.5,
       "caution": false
     }
   ]
