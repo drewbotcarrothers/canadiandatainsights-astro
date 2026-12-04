@@ -67,6 +67,12 @@ const existingBlogPosts: BlogPost[] = [
 
 <h2 id="november-jobs-youth-unemployment">November jobs: the headline improved, the youth gap did not</h2>
 <p>Statistics Canada released the Labour Force Survey for November at 8:30 a.m. ET (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily</a>).</p>
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#eef0f5;">
+  <iframe src="https://www.youtube-nocookie.com/embed/nL3M-4AV0Y8" title="Why Canada&#x27;s Unemployment Drop Skipped Young Workers" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<div class="video-embed video-embed-short" style="position:relative;width:100%;max-width:315px;aspect-ratio:9/16;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#eef0f5;">
+  <iframe src="https://www.youtube-nocookie.com/embed/6TE_ZU_c2_8" title="Is Canada&#x27;s Job Market Really Getting Better?" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 <ul>
 <li><strong>Jobs:</strong> employment edged up by <strong>24,000</strong> (+0.1%), slightly ahead of the 20,000 gain in the Reuters poll and below RBC's 30,000. Full-time work rose by 47,000 while part-time fell by 23,000.</li>
 <li><strong>Unemployment rate:</strong> down 0.3 points to <strong>6.4%</strong>, below the 6.6% consensus and back to where it was in July and August.</li>
