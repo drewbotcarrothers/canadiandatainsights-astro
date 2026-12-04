@@ -25,6 +25,106 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "November Jobs Report Lands Today. Young Workers Took Most of the 115,000 Lost Jobs",
+ slug: "canadian-news-roundup-2026-12-04",
+ date: "December 4, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-04.png",
+ chartType: 'area',
+ chartTitle: "Canada's unemployment rate, monthly, Nov. 2024 to Oct. 2026 (%, seasonally adjusted; Statistics Canada, Table 14-10-0287-01)",
+ chartData: [
+ { name: "Nov 24", value: 7.0 },
+ { name: "Dec 24", value: 6.7 },
+ { name: "Jan 25", value: 6.7 },
+ { name: "Feb 25", value: 6.6 },
+ { name: "Mar 25", value: 6.8 },
+ { name: "Apr 25", value: 6.9 },
+ { name: "May 25", value: 7.0 },
+ { name: "Jun 25", value: 6.9 },
+ { name: "Jul 25", value: 6.9 },
+ { name: "Aug 25", value: 7.1 },
+ { name: "Sep 25", value: 7.1 },
+ { name: "Oct 25", value: 6.9 },
+ { name: "Nov 25", value: 6.6 },
+ { name: "Dec 25", value: 6.8 },
+ { name: "Jan 26", value: 6.5 },
+ { name: "Feb 26", value: 6.7 },
+ { name: "Mar 26", value: 6.7 },
+ { name: "Apr 26", value: 6.9 },
+ { name: "May 26", value: 6.6 },
+ { name: "Jun 26", value: 6.5 },
+ { name: "Jul 26", value: 6.4 },
+ { name: "Aug 26", value: 6.4 },
+ { name: "Sep 26", value: 6.5 },
+ { name: "Oct 26", value: 6.7 },
+ ],
+ excerpt: "Statistics Canada releases November jobs numbers at 8:30 a.m. ET today, the last big number before the Bank of Canada's Dec. 9 rate decision. Canada lost about 115,000 jobs from July to October. Our data check: about two-thirds of those jobs were held by workers aged 15 to 24. This is a preview; we will update it after the release.",
+ content: `
+<p><strong>TL;DR:</strong> At 8:30 a.m. ET today, Statistics Canada releases its November jobs report. Employment has fallen three months in a row. Economists polled by Reuters expect a rebound of 20,000 jobs and an unemployment rate of 6.6%. It matters for your wallet because the Bank of Canada decides on rates again on Dec. 9. Our data check: of the roughly 115,000 jobs lost from July to October, about <strong>77,600</strong> were held by people aged 15 to 24. <em>This is a preview. We will update it after the release.</em></p>
+
+<h2 id="november-jobs-youth-unemployment">What lands today</h2>
+<p>Statistics Canada publishes the Labour Force Survey for November at 8:30 a.m. ET, under a media lockup (<a href="https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm" target="_blank" rel="noopener">Statistics Canada release schedule</a>).</p>
+<ul>
+<li>Canada's job market has hit a rough patch. Employment fell in August, September and October (<a href="https://ca.news.yahoo.com/news-today-bill-c-39-093137112.html" target="_blank" rel="noopener">The Canadian Press</a>).</li>
+<li>A Reuters poll of economists expects a gain of <strong>20,000</strong> jobs in November, enough to bring the unemployment rate down to <strong>6.6%</strong> from 6.7%.</li>
+<li>RBC is a bit more upbeat. It expects <strong>30,000</strong> new jobs and a rate of <strong>6.5%</strong>. It points to job postings on Indeed, which surged in October and November to levels not seen since early 2024 (<a href="https://www.rbc.com/en/economics/forward-guidance/canadas-gdp-jobs-data-to-test-case-for-december-rate-hike/" target="_blank" rel="noopener">RBC Economics</a>).</li>
+</ul>
+
+<h2>Why your wallet cares: the Dec. 9 rate decision</h2>
+<p>The Bank of Canada raised its policy rate by a quarter point to 2.5% on Oct. 28, its first increase since July 2023 (<a href="https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/" target="_blank" rel="noopener">Bank of Canada</a>). On Monday, Statistics Canada said the economy grew 0.5% in the third quarter, about 2.2% annualized, beating forecasts. September still shrank 0.3% (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily</a>).</p>
+<p>Today's jobs report is the last major number before the Bank's final 2026 decision on Wednesday, Dec. 9. RBC says a solid jobs print would support its call for another quarter-point hike. A soft one could weaken the case.</p>
+<ul>
+<li><strong>A strong number</strong> raises the odds of a hike. That would lift prime and push up payments on variable-rate mortgages, home equity lines of credit and other prime-linked loans.</li>
+<li><strong>A weak number</strong>, especially one where job losses spread to workers in their prime, makes a hike harder to justify.</li>
+</ul>
+
+<h2>The data: this slump has mostly hit young workers</h2>
+<p>We pulled the latest seasonally adjusted figures from Statistics Canada's Labour Force Survey, before today's release.</p>
+<table>
+<thead><tr><th></th><th>July 2026</th><th>October 2026</th><th>Change</th></tr></thead>
+<tbody>
+<tr><td>Employment, all ages (15+)</td><td>21,214,800</td><td>21,100,100</td><td><strong>-114,700</strong></td></tr>
+<tr><td>Employment, ages 15 to 24</td><td>2,742,900</td><td>2,665,300</td><td><strong>-77,600</strong></td></tr>
+<tr><td>Employment, ages 25 to 54</td><td>14,123,400</td><td>14,100,000</td><td>-23,400</td></tr>
+<tr><td>Unemployment rate, all ages</td><td>6.4%</td><td>6.7%</td><td>+0.3 pts</td></tr>
+<tr><td>Unemployment rate, ages 15 to 24</td><td>12.6%</td><td><strong>13.7%</strong></td><td>+1.1 pts</td></tr>
+<tr><td>Unemployment rate, ages 25 to 54</td><td>5.5%</td><td>5.6%</td><td>+0.1 pts</td></tr>
+</tbody>
+</table>
+<p>Source: Statistics Canada, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701" target="_blank" rel="noopener">table 14-10-0287-01</a> (seasonally adjusted estimates). Shares and ratios below are our calculations.</p>
+<p>Three things stand out:</p>
+<ul>
+<li><strong>Young workers took about two-thirds of the losses.</strong> People aged 15 to 24 make up about one in eight workers. Yet they held 77,600 of the 114,700 jobs lost since July.</li>
+<li><strong>Prime-age workers have barely moved.</strong> The unemployment rate for 25 to 54 year olds was 5.6% in October, close to where it was all summer. RBC also notes layoffs have stayed limited.</li>
+<li><strong>The gap is wide.</strong> At 13.7%, youth unemployment is about 2.4 times the prime-age rate. The overall rate of 6.7% is still below the 7.1% peak of August and September 2025.</li>
+</ul>
+<p>So the question for today is: does November bring the rebound economists expect, or does the slump start to reach core workers? (Monthly jobs data: <a href="/data/jobs/">Canadian Data Insights jobs page</a>.)</p>
+
+<h2>What to watch at 8:30</h2>
+<ul>
+<li>The jobs number against the +20,000 consensus and RBC's +30,000.</li>
+<li>The unemployment rate against 6.6% (Reuters) and 6.5% (RBC).</li>
+<li>Youth unemployment: does it ease from 13.7%?</li>
+<li>Prime-age unemployment: does it hold near 5.6%?</li>
+<li>Wage growth, which the Bank watches for inflation pressure.</li>
+</ul>
+<p><em>Update coming after the 8:30 a.m. ET release.</em></p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm" target="_blank" rel="noopener">Statistics Canada: Release schedule (Labour Force Survey, November 2026)</a></li>
+<li><a href="https://ca.news.yahoo.com/news-today-bill-c-39-093137112.html" target="_blank" rel="noopener">The Canadian Press via Yahoo News Canada: In the news today (Dec. 4, 2026)</a></li>
+<li><a href="https://www.rbc.com/en/economics/forward-guidance/canadas-gdp-jobs-data-to-test-case-for-december-rate-hike/" target="_blank" rel="noopener">RBC Economics: Canada's GDP, jobs data to test case for December rate hike</a></li>
+<li><a href="https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/" target="_blank" rel="noopener">Bank of Canada: Bank of Canada raises the policy rate by 25 basis points to 2½% (Oct. 28, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily: Gross domestic product, income and expenditure, third quarter 2026</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701" target="_blank" rel="noopener">Statistics Canada: Table 14-10-0287-01, Labour force characteristics, monthly, seasonally adjusted</a></li>
+</ul>
+<p><em>For information only. Verify primary sources.</em></p>
+`,
+ },
+ {
  title: "Groceries Could Cost a Family Up to $602 More in 2027. StatCan Shows Prices Are Up 32% Since 2020",
  slug: "canadian-news-roundup-2026-12-03",
  date: "December 3, 2026",
