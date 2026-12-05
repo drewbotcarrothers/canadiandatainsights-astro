@@ -25,6 +25,69 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Calgary's 28 New LRT Trains Are Stuck in California Over a $49-Million Counter-Tariff. Who Pays?",
+ slug: "canadian-news-roundup-2026-12-05",
+ date: "December 5, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-05.png",
+ chartType: 'bar',
+ chartTitle: "Tariff cost per Calgary household, by city estimate (CAD) (City of Calgary figures via Global News; 2021 Census households, CDI calculation)",
+ chartData: [
+ { name: "$49M train bill", value: 98 },
+ { name: "$308M exposure (low)", value: 613 },
+ { name: "$449M exposure (high)", value: 894 },
+ ],
+ excerpt: "Calgary Transit is holding 28 new light-rail trains at a Siemens plant in California to avoid a 25% Canadian counter-tariff worth about $49 million. The mayor wants Ottawa to exempt old contracts. Our data check: the city's full tariff-exposure estimate works out to $613 to $894 per Calgary household.",
+ content: `
+<p><strong>Calgary has 28 new light-rail trains it cannot bring home.</strong> They are sitting at a Siemens plant in Sacramento, California. Crossing the border would trigger Canada's 25% counter-tariff on U.S. goods, which city officials put at about <strong>$49 million</strong>. Mayor Jeromy Farkas asked Ottawa on Friday for an exemption.</p>
+<p>The bigger number is the city's full tariff bill. In October, Calgary administration estimated its unmitigated tariff exposure at <strong>$308 million to $449 million</strong>. Our data check: that is about <strong>$613 to $894 for every Calgary household</strong>. The trains alone are about $98 per household.</p>
+
+<h2 id="calgary-lrv-counter-tariff">What happened</h2>
+<p>Calgary Transit told Global News on Thursday that the trains are held up by tariff risk (<a href="https://globalnews.ca/news/12177248/nearly-30-calgary-transit-trains-stuck-in-california-over-tariff-concerns/" target="_blank" rel="noopener">Global News, Dec. 3</a>).</p>
+<ul>
+<li><strong>28 trains, 25% tariff, about $49 million.</strong> The 28 are part of 40 light-rail vehicles bought in three lots at an average of $6.6 million to $7 million each. Twelve have arrived. The orders were placed at least four years ago.</li>
+<li><strong>Delivery has slipped.</strong> The full order was due by March 2028. The latest schedule says June 2028.</li>
+<li><strong>The old trains keep running.</strong> The new cars replace the last of the aging U2 fleet, some in service since the 1980s. An industry analyst told Global News Calgarians could pay "either way," through higher maintenance costs.</li>
+<li><strong>The mayor wants an exemption.</strong> Farkas asked Ottawa to exempt city contracts signed before Sept. 8 and to set up a tariff relief fund for later ones. He said an October letter to Finance Minister François-Philippe Champagne went unanswered (<a href="https://globalnews.ca/news/12179487/calgary-counter-tariff-exemption-request/" target="_blank" rel="noopener">Global News, Dec. 4</a>).</li>
+<li><strong>Ottawa points to a remission process.</strong> A Finance Canada spokesperson said municipalities can seek relief in "specific and exceptional circumstances," including pre-existing contractual obligations. Siemens is also working with the federal government on a waiver. No relief has been confirmed.</li>
+<li><strong>Politics.</strong> Conservative trade critic Stephanie Kusie opposes exemptions. She says Ottawa should get a trade deal with the U.S. instead.</li>
+</ul>
+
+<h2>The data check: what the tariff bill means per household</h2>
+<p>Coverage reports totals. We divided them by Calgary's 502,301 occupied private dwellings from the 2021 Census (see our <a href="/location/calgary/">Calgary data page</a>).</p>
+<ul>
+<li><strong>$49 million train bill:</strong> about <strong>$98 per household</strong> (about $37.50 per resident).</li>
+<li><strong>$308 million low-end exposure:</strong> about <strong>$613 per household</strong>.</li>
+<li><strong>$449 million high-end exposure:</strong> about <strong>$894 per household</strong>.</li>
+<li><strong>Canadian retaliatory share only:</strong> the city says 65% of its exposure comes from Canadian counter-tariffs, with 35% from U.S. tariffs. Applied to the range, that is $200 million to $292 million, or about <strong>$399 to $581 per household</strong>.</li>
+</ul>
+<p>For scale, Calgary's median after-tax household income was $85,000 in the 2021 Census. The high-end estimate is about 1% of that.</p>
+<p><strong>Caveats.</strong> These are the city's estimates of unmitigated exposure. The city's supply chain director told council it does not mean this is what the city will pay. Our division assumes the cost is spread evenly across households, and it uses 2021 household counts. Calgary has grown since. Costs could also land on riders, other budgets or senior governments instead of property taxes.</p>
+
+<h2>Why it matters</h2>
+<p>Counter-tariffs were designed to hit U.S. exporters. Here they hit a Canadian city for trains ordered before the trade war. Few firms build light-rail vehicles, so there is no easy Canadian substitute. Calgary's newer Green Line cars are separately being sourced from a manufacturer in Spain, not California.</p>
+<p>The test is whether Ottawa uses its remission framework for municipal contracts. Other cities that buy from the same Sacramento plant could face the same question.</p>
+
+<h2>What to watch</h2>
+<ul>
+<li>Whether Finance Canada grants a remission for the 28 trains, or answers Calgary's October letter.</li>
+<li>Whether Calgary city council changes its four-year budget to cover tariff costs.</li>
+<li>The Bank of Canada's rate decision on Wednesday, Dec. 9, the next big number for household budgets.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://globalnews.ca/news/12179487/calgary-counter-tariff-exemption-request/" target="_blank" rel="noopener">Global News: Calgary calls for exemptions from Canadian counter-tariffs amid cost concerns (Dec. 4, 2026)</a></li>
+<li><a href="https://globalnews.ca/news/12177248/nearly-30-calgary-transit-trains-stuck-in-california-over-tariff-concerns/" target="_blank" rel="noopener">Global News: Nearly 30 Calgary Transit trains stuck in California over tariff concerns (Dec. 3, 2026)</a></li>
+<li><a href="https://calgaryherald.com/news/city-delaying-lrt-procurement-from-u-s-due-to-49-million-tariff-costs/" target="_blank" rel="noopener">Calgary Herald: Calgary delays LRT vehicle order to avoid tariffs (Dec. 4, 2026)</a></li>
+<li>Statistics Canada, 2021 Census of Population, via <a href="/location/calgary/">Canadian Data Insights: Calgary</a> (see our <a href="/sources/">sources page</a>)</li>
+</ul>
+<p><em>For information only. Verify primary sources.</em></p>
+`,
+ },
+ {
  title: "Canada Added 24,000 Jobs in November. Youth Unemployment Is Still Stuck at 13.4%",
  slug: "canadian-news-roundup-2026-12-04",
  date: "December 4, 2026",
