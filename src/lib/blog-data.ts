@@ -25,6 +25,80 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Quebec Has 20+ Suspected Femicides This Year. Police Counted 19 Women and Girls Killed in All of 2025.",
+ slug: "canadian-news-roundup-2026-12-06",
+ date: "December 6, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-06.png",
+ chartType: 'bar',
+ chartTitle: "Women and girls homicide victims in Quebec, police-reported, all relationships (Statistics Canada Table 35-10-0156-01)",
+ chartData: [
+ { name: "2015", value: 19 },
+ { name: "2016", value: 16 },
+ { name: "2017", value: 29 },
+ { name: "2018", value: 18 },
+ { name: "2019", value: 21 },
+ { name: "2020", value: 25 },
+ { name: "2021", value: 31 },
+ { name: "2022", value: 27 },
+ { name: "2023", value: 40 },
+ { name: "2024", value: 35 },
+ { name: "2025", value: 19 },
+ ],
+ excerpt: "On Dec. 6, Quebec is setting up an emergency cabinet task force on femicide after more than 20 suspected femicides this year. Our data check: police recorded 19 women and girls killed in Quebec in all of 2025, by anyone. Nationally, 41% of women killed in 2025 were killed by a spouse or intimate partner, versus 5% of men.",
+ content: `
+<p><strong>Today is Dec. 6, Canada's National Day of Remembrance and Action on Violence Against Women.</strong> It marks the 1989 attack at Montreal's École Polytechnique, where 14 women were killed. This year, Quebec marks it with a new emergency task force on femicide. The province has recorded <strong>more than 20 suspected femicides</strong> since January.</p>
+<p>Our data check puts that number in context. In all of 2025, police in Quebec recorded <strong>19 women and girls killed</strong>, by anyone, according to Statistics Canada. This year's suspected femicides alone already top that.</p>
+
+<h2 id="quebec-femicide-task-force">What happened</h2>
+<p>Quebec's new Parti Québécois government announced the task force in interviews on Dec. 4 (<a href="https://www.theglobeandmail.com/canada/article-quebec-launches-emergency-task-force-to-combat-femicide/" target="_blank" rel="noopener">The Canadian Press via the Globe and Mail, Dec. 5</a>).</p>
+<ul>
+<li><strong>Three ministers.</strong> Status of Women Minister Elsie Lefebvre leads it, with Justice Minister Marie-Claude Sarrazin and Domestic Security Minister Guy Jr Lapointe. They will meet every three months starting this winter. Front-line groups will be invited.</li>
+<li><strong>No new money.</strong> The task force is being created without additional funding. Its job is co-ordination: tracking promises and adjusting measures faster.</li>
+<li><strong>Promises already on the table.</strong> 70 to 80 more shelter spaces, more funding for community groups, a gradual bank of leave days for victims, prevention in schools and 800 more police officers.</li>
+<li><strong>Tools.</strong> Lapointe wants wider use of electronic monitoring bracelets. He will also oversee the "Gabie Renaud law," which lets women get information about a partner's history of domestic violence.</li>
+<li><strong>Federal backstop.</strong> Bill C-16, adopted in June 2026, makes coercive control in intimate relationships a criminal offence. It comes into force by 2028.</li>
+<li><strong>The scale.</strong> Nearly 40% of Quebec women report at least one act of intimate-partner violence in their lifetime, according to the province's statistics institute. "The statistics are staggering," Lefebvre said.</li>
+</ul>
+
+<h2>The data check: what police counted</h2>
+<p>Statistics Canada's Homicide Survey counts every police-reported homicide. The latest full year is 2025 (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm" target="_blank" rel="noopener">The Daily, July 22, 2026</a>).</p>
+<ul>
+<li><strong>Quebec, 2025:</strong> 19 women and girls were homicide victims. That is a rate of 0.42 per 100,000, the lowest since 2016 (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510015601" target="_blank" rel="noopener">Table 35-10-0156-01</a>).</li>
+<li><strong>Quebec, 2026 so far:</strong> more than 20 suspected femicides, by the government's count.</li>
+<li><strong>Not a record.</strong> Police counted 40 women and girls killed in Quebec in 2023 and 35 in 2024. 2025 was a low year. 2026 is heading back up.</li>
+<li><strong>Canada, 2025:</strong> 175 women and girls were killed, 67 fewer than in 2024. Men and boys were 74% of all victims. But women were far more likely to be killed by a partner: <strong>41% versus 5%</strong> for men.</li>
+<li><strong>Partners, nationally:</strong> among solved homicides, 59 women were killed by a spouse or other intimate partner in 2025, down from 84 in 2024. The yearly count has ranged from 55 to 84 since 2014. For men, it was 16 in 2025 (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510011901" target="_blank" rel="noopener">Table 35-10-0119-01</a>).</li>
+</ul>
+<p><strong>Caveats.</strong> These are two different measures. "Suspected femicides" is a 2026 count that may include cases still under investigation. StatCan's figures are final police-reported homicides of all women and girls, whatever the motive or relationship. Femicide is a subset of that, so the comparison is conservative. Small yearly numbers also swing a lot.</p>
+
+<h2>Why it matters</h2>
+<p>Vigils today mark an attack from 37 years ago. The numbers are current. Most women killed in Canada are not killed by strangers: in 2025, police counted 25 women killed by strangers in solved cases, against 59 killed by a partner.</p>
+<p>The test for Quebec's task force is whether co-ordination without new money changes outcomes. The province's own count suggests 2026 will finish well above 2025.</p>
+
+<h2>What to watch</h2>
+<ul>
+<li>The task force's first meeting this winter, and whether funding follows in Quebec's next budget.</li>
+<li>Statistics Canada's 2026 homicide data, due next summer, to confirm whether the rise shows up in police numbers.</li>
+<li>Coercive-control charges once Bill C-16 takes effect.</li>
+</ul>
+<p>If you or someone you know is at risk, call 911 in an emergency. In Quebec, SOS violence conjugale is free and open 24/7 at 1-800-363-9010.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.theglobeandmail.com/canada/article-quebec-launches-emergency-task-force-to-combat-femicide/" target="_blank" rel="noopener">The Canadian Press via the Globe and Mail: Quebec launches emergency task force to combat femicide (Dec. 5, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily: Police-reported crime statistics in Canada, 2025 (July 22, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510015601" target="_blank" rel="noopener">Statistics Canada Table 35-10-0156-01: Homicide victims by gender and Indigenous identity</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510011901" target="_blank" rel="noopener">Statistics Canada Table 35-10-0119-01: Victims of solved homicides by gender and accused-victim relationship</a></li>
+<li><a href="https://www.cbc.ca/player/play/9.7448756" target="_blank" rel="noopener">CBC News: A Polytechnique survivor and her daughter, now a student there (Dec. 6, 2026)</a></li>
+<li>See our <a href="/sources/">sources page</a> for how we use Statistics Canada data.</li>
+</ul>
+<p><em>For information only. Verify primary sources.</em></p>
+`,
+ },
+ {
  title: "Calgary's 28 New LRT Trains Are Stuck in California Over a $49-Million Counter-Tariff. Who Pays?",
  slug: "canadian-news-roundup-2026-12-05",
  date: "December 5, 2026",
