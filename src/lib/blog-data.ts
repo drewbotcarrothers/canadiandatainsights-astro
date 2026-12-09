@@ -25,6 +25,94 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Bank of Canada Expected to Hike Again Today. Inflation Is 5.9% in Nova Scotia but 2.5% in Ontario.",
+ slug: "canadian-news-roundup-2026-12-09",
+ date: "December 9, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-09.png",
+ chartType: 'bar',
+ chartTitle: "Consumer prices, October 2026 vs. October 2025, by province (%, all items; Statistics Canada Table 18-10-0004-01, CDI calculation)",
+ chartData: [
+ { name: "N.S.", value: 5.9 },
+ { name: "P.E.I.", value: 5.2 },
+ { name: "N.L.", value: 4.9 },
+ { name: "N.B.", value: 4.8 },
+ { name: "Man.", value: 4.2 },
+ { name: "Sask.", value: 3.7 },
+ { name: "Que.", value: 3.4 },
+ { name: "Alta.", value: 3.3 },
+ { name: "Canada", value: 3.1 },
+ { name: "B.C.", value: 2.5 },
+ { name: "Ont.", value: 2.5 },
+ ],
+ excerpt: "The Bank of Canada announces its final rate decision of 2026 at 9:45 a.m. ET, and markets see a second straight quarter-point hike to 2.75%. One rate covers the whole country, but inflation does not: prices rose 5.9% in a year in Nova Scotia and 2.5% in Ontario. This is a preview; we will update it after the announcement.",
+ content: `
+<p><strong>TL;DR:</strong> At 9:45 a.m. ET today, the Bank of Canada makes its last interest rate decision of 2026. Economists and markets expect a second straight quarter-point hike, from 2.5% to <strong>2.75%</strong>. The reason is inflation, which hit 3.1% in October, above the Bank's 1% to 3% target range. Our data check: that national number hides a big gap. Prices rose <strong>5.9%</strong> in a year in Nova Scotia, but <strong>2.5%</strong> in Ontario and British Columbia. <em>This is a preview. We will update it after the announcement.</em></p>
+
+<h2 id="bank-of-canada-december-rate-decision">What lands today</h2>
+<ul>
+<li>The Bank of Canada announces its decision at 9:45 a.m. ET (<a href="https://www.investing.com/news/economy-news/bank-of-canada-widely-expected-to-lift-rates-to-275-5075995" target="_blank" rel="noopener">Reuters</a>).</li>
+<li>Money markets are pricing in a nearly <strong>96%</strong> chance of a quarter-point hike, and most economists in a Reuters poll expect the rate to rise to 2.75%.</li>
+<li>All six big Canadian banks now forecast a hike, and most of the C.D. Howe Institute's Monetary Policy Council recommended one (<a href="https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>The U.S. Federal Reserve also announces its decision today and is widely expected to raise its rate too (Reuters).</li>
+</ul>
+
+<h2>Why the Bank wants to hike</h2>
+<p>The Bank raised its policy rate to 2.5% on Oct. 28, its first increase in more than three years (<a href="https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-set-for-final-interest-rate-decision-of-the-year/" target="_blank" rel="noopener">The Canadian Press</a>). Since then, the data has mostly backed a second move:</p>
+<ul>
+<li><strong>Inflation:</strong> 3.1% in October, mainly because of energy costs. Core measures that strip out volatile items like gasoline ranged from 1.8% to 2.5% (CBC News).</li>
+<li><strong>Growth:</strong> the economy grew at a 2.2% annualized pace in the third quarter (Reuters).</li>
+<li><strong>Jobs:</strong> employers added 24,000 jobs in November and the unemployment rate fell to 6.4% (CBC News).</li>
+</ul>
+<p>Governor Tiff Macklem has said businesses are likely to pass higher energy costs on to consumers. He has also admitted the Bank was "too slow" to react to the last inflation surge after the pandemic (CBC News). Economists say the Bank does not want a repeat of 2022 (Reuters).</p>
+<p>The case against: core inflation is still near 2%, and the economy was already weakened by tariffs. Macklem himself has said the Bank does not want to "needlessly weaken the economy" (CBC News).</p>
+
+<h2>The data: one rate, very different inflation</h2>
+<p>The Bank sets one rate for the whole country. But prices are not rising at the same speed everywhere. Here is how much the consumer price index rose from October 2025 to October 2026:</p>
+<table>
+<thead><tr><th>Province</th><th>Prices, 12-month change</th></tr></thead>
+<tbody>
+<tr><td>Nova Scotia</td><td><strong>5.9%</strong></td></tr>
+<tr><td>Prince Edward Island</td><td>5.2%</td></tr>
+<tr><td>Newfoundland and Labrador</td><td>4.9%</td></tr>
+<tr><td>New Brunswick</td><td>4.8%</td></tr>
+<tr><td>Manitoba</td><td>4.2%</td></tr>
+<tr><td>Saskatchewan</td><td>3.7%</td></tr>
+<tr><td>Quebec</td><td>3.4%</td></tr>
+<tr><td>Alberta</td><td>3.3%</td></tr>
+<tr><td><strong>Canada</strong></td><td><strong>3.1%</strong></td></tr>
+<tr><td>British Columbia</td><td>2.5%</td></tr>
+<tr><td>Ontario</td><td><strong>2.5%</strong></td></tr>
+</tbody>
+</table>
+<p>Source: Statistics Canada, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401" target="_blank" rel="noopener">table 18-10-0004-01</a> (all-items CPI, not seasonally adjusted). The 12-month changes are our calculations from the published index. See every province and city on our <a href="/data/cpi/">CPI tracker</a> and <a href="/inflation/">inflation hub</a>.</p>
+<ul>
+<li><strong>All four Atlantic provinces are above 4.8%.</strong> That is well above the top of the Bank's 1% to 3% target range.</li>
+<li><strong>Ontario and B.C. are at 2.5%</strong>, inside the target range. Together they are home to more than half of Canadians, which helps pull the national number down.</li>
+<li>So a hike aimed at 3.1% national inflation lands on households in Halifax and Toronto at the same time, even though their price pressures are very different.</li>
+</ul>
+
+<h2>What a hike would mean for your wallet</h2>
+<p>Variable-rate mortgages, home equity lines of credit and other loans tied to prime usually move when the Bank moves. Some quick math, using our own example rather than a bank quote:</p>
+<ul>
+<li>On a variable-rate mortgage with a 25-year amortization, a rate rising from 4.70% to 4.95% adds about <strong>$14 a month per $100,000</strong> borrowed. On $500,000, that is about <strong>$72 a month</strong> (CDI calculation).</li>
+<li>Counting October's hike too, the two moves together add about <strong>$143 a month</strong> on $500,000 compared with the start of the fall (CDI calculation, 4.45% to 4.95%).</li>
+<li>Savers get a small upside: rates on high-interest savings accounts and GICs tend to rise when the Bank hikes.</li>
+</ul>
+<p>The bigger picture: the Bank's rate climbed from 0.25% in early 2022 to 5% in July 2023, then was cut to 2.25% by October 2025 (<a href="https://www.bankofcanada.ca/rates/interest-rates/canadian-interest-rates/" target="_blank" rel="noopener">Bank of Canada</a>). A move to 2.75% today would put it back where it was from March to September 2025.</p>
+
+<h2>What to watch at 9:45 a.m.</h2>
+<ul>
+<li><strong>The size of the move.</strong> A quarter point is the consensus. A hold would be a surprise.</li>
+<li><strong>Hints about 2027.</strong> Fifteen of 28 economists in the Reuters poll expect at least one more hike in the first half of next year, with the rate then broadly expected to hold at 3%.</li>
+<li><strong>The energy story.</strong> Whether the Bank says higher fuel costs are spreading into other prices.</li>
+</ul>
+<p><em>This post is for information only and is not financial advice.</em></p>
+`,
+ },
+ {
  title: "Quebec Has 20+ Suspected Femicides This Year. Police Counted 19 Women and Girls Killed in All of 2025.",
  slug: "canadian-news-roundup-2026-12-06",
  date: "December 6, 2026",
