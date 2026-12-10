@@ -86,7 +86,7 @@ const existingBlogPosts: BlogPost[] = [
 `,
  },
  {
- title: "Bank of Canada Expected to Hike Again Today. Inflation Is 5.9% in Nova Scotia but 2.5% in Ontario.",
+ title: "Bank of Canada Raises Rate to 2.75% Again. Inflation Is 5.9% in Nova Scotia but 2.5% in Ontario.",
  slug: "canadian-news-roundup-2026-12-09",
  date: "December 9, 2026",
  category: "News",
@@ -108,19 +108,27 @@ const existingBlogPosts: BlogPost[] = [
  { name: "B.C.", value: 2.5 },
  { name: "Ont.", value: 2.5 },
  ],
- excerpt: "The Bank of Canada announces its final rate decision of 2026 at 9:45 a.m. ET, and markets see a second straight quarter-point hike to 2.75%. One rate covers the whole country, but inflation does not: prices rose 5.9% in a year in Nova Scotia and 2.5% in Ontario. This is a preview; we will update it after the announcement.",
+ excerpt: "The Bank of Canada raised its policy rate by a quarter point to 2.75% on Dec. 9, its second straight hike, as economists and markets expected. One rate covers the whole country, but inflation does not: prices rose 5.9% in a year in Nova Scotia and 2.5% in Ontario. The Bank's next decision is Jan. 27, 2027.",
  content: `
-<p><strong>TL;DR:</strong> At 9:45 a.m. ET today, the Bank of Canada makes its last interest rate decision of 2026. Economists and markets expect a second straight quarter-point hike, from 2.5% to <strong>2.75%</strong>. The reason is inflation, which hit 3.1% in October, above the Bank's 1% to 3% target range. Our data check: that national number hides a big gap. Prices rose <strong>5.9%</strong> in a year in Nova Scotia, but <strong>2.5%</strong> in Ontario and British Columbia. <em>This is a preview. We will update it after the announcement.</em></p>
+<p><strong>TL;DR:</strong> The Bank of Canada raised its policy rate by a quarter point, from 2.5% to <strong>2.75%</strong>, on Dec. 9, its second straight hike and its last decision of 2026. That is what economists and markets expected. The reason is inflation, which hit 3.1% in October, above the Bank's 1% to 3% target range. Our data check: that national number hides a big gap. Prices rose <strong>5.9%</strong> in a year in Nova Scotia, but <strong>2.5%</strong> in Ontario and British Columbia.</p>
 
-<h2 id="bank-of-canada-december-rate-decision">What lands today</h2>
+<h2 id="update-what-the-bank-decided">Update: what the Bank decided</h2>
+<p>At 9:45 a.m. ET on Dec. 9, the Bank of Canada increased its target for the overnight rate by <strong>25 basis points to 2.75%</strong>, with the Bank Rate at 3% and the deposit rate at 2.70% (<a href="https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/" target="_blank" rel="noopener">Bank of Canada</a>). It was the quarter-point hike that markets and economists expected. A hold would have been the surprise, and it did not happen.</p>
 <ul>
-<li>The Bank of Canada announces its decision at 9:45 a.m. ET (<a href="https://www.investing.com/news/economy-news/bank-of-canada-widely-expected-to-lift-rates-to-275-5075995" target="_blank" rel="noopener">Reuters</a>).</li>
-<li>Money markets are pricing in a nearly <strong>96%</strong> chance of a quarter-point hike, and most economists in a Reuters poll expect the rate to rise to 2.75%.</li>
-<li>All six big Canadian banks now forecast a hike, and most of the C.D. Howe Institute's Monetary Policy Council recommended one (<a href="https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058" target="_blank" rel="noopener">CBC News</a>).</li>
-<li>The U.S. Federal Reserve also announces its decision today and is widely expected to raise its rate too (Reuters).</li>
+<li><strong>Why it hiked:</strong> "The economy has proven resilient while inflation is too high and cost pressures are still elevated," the Bank said. The increase "removes the monetary policy stimulus that the economy previously needed and reduces the risk that cost pressures spread broadly and become persistent inflation."</li>
+<li><strong>What comes next:</strong> the Bank said the future path of the rate "will be guided by the implications of incoming economic data for the outlook for growth and inflation and our assessment of the risks." Its next scheduled rate announcement is <strong>Jan. 27, 2027</strong>, along with a new Monetary Policy Report.</li>
+</ul>
+<p><em>Updated Dec. 10, 2026 with the decision. This post was first published as a preview.</em></p>
+
+<h2 id="bank-of-canada-december-rate-decision">What was expected going in</h2>
+<ul>
+<li>The Bank of Canada announced its decision at 9:45 a.m. ET on Dec. 9 (<a href="https://www.investing.com/news/economy-news/bank-of-canada-widely-expected-to-lift-rates-to-275-5075995" target="_blank" rel="noopener">Reuters</a>).</li>
+<li>Before the decision, money markets were pricing in a nearly <strong>96%</strong> chance of a quarter-point hike, and most economists in a Reuters poll expected the rate to rise to 2.75%.</li>
+<li>All six big Canadian banks forecast a hike, and most of the C.D. Howe Institute's Monetary Policy Council recommended one (<a href="https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>The U.S. Federal Reserve was also due to announce its decision that day and was widely expected to raise its rate too (Reuters).</li>
 </ul>
 
-<h2>Why the Bank wants to hike</h2>
+<h2>Why the Bank wanted to hike</h2>
 <p>The Bank raised its policy rate to 2.5% on Oct. 28, its first increase in more than three years (<a href="https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-set-for-final-interest-rate-decision-of-the-year/" target="_blank" rel="noopener">The Canadian Press</a>). Since then, the data has mostly backed a second move:</p>
 <ul>
 <li><strong>Inflation:</strong> 3.1% in October, mainly because of energy costs. Core measures that strip out volatile items like gasoline ranged from 1.8% to 2.5% (CBC News).</li>
@@ -162,13 +170,13 @@ const existingBlogPosts: BlogPost[] = [
 <li>Counting October's hike too, the two moves together add about <strong>$143 a month</strong> on $500,000 compared with the start of the fall (CDI calculation, 4.45% to 4.95%).</li>
 <li>Savers get a small upside: rates on high-interest savings accounts and GICs tend to rise when the Bank hikes.</li>
 </ul>
-<p>The bigger picture: the Bank's rate climbed from 0.25% in early 2022 to 5% in July 2023, then was cut to 2.25% by October 2025 (<a href="https://www.bankofcanada.ca/rates/interest-rates/canadian-interest-rates/" target="_blank" rel="noopener">Bank of Canada</a>). A move to 2.75% today would put it back where it was from March to September 2025.</p>
+<p>The bigger picture: the Bank's rate climbed from 0.25% in early 2022 to 5% in July 2023, then was cut to 2.25% by October 2025 (<a href="https://www.bankofcanada.ca/rates/interest-rates/canadian-interest-rates/" target="_blank" rel="noopener">Bank of Canada</a>). The move to 2.75% puts it back where it was from March to September 2025.</p>
 
-<h2>What to watch at 9:45 a.m.</h2>
+<h2>What we were watching at 9:45 a.m., and what happened</h2>
 <ul>
-<li><strong>The size of the move.</strong> A quarter point is the consensus. A hold would be a surprise.</li>
-<li><strong>Hints about 2027.</strong> Fifteen of 28 economists in the Reuters poll expect at least one more hike in the first half of next year, with the rate then broadly expected to hold at 3%.</li>
-<li><strong>The energy story.</strong> Whether the Bank says higher fuel costs are spreading into other prices.</li>
+<li><strong>The size of the move.</strong> A quarter point was the consensus, and a hold would have been a surprise. The Bank raised the rate by 25 basis points, the consensus outcome.</li>
+<li><strong>Hints about 2027.</strong> Before the decision, 15 of 28 economists in the Reuters poll expected at least one more hike in the first half of next year, with the rate then broadly expected to hold at 3%. The Bank did not signal a direction. It said future decisions will be guided by what incoming data mean for growth and inflation, and by its assessment of the risks. Its next decision is Jan. 27, 2027.</li>
+<li><strong>The energy story.</strong> The Bank said "lower energy prices have improved the near-term outlook for inflation," but "elevated producer and import price inflation are expected to put upward pressure on consumer prices in the months ahead."</li>
 </ul>
 <p><em>This post is for information only and is not financial advice.</em></p>
 `,
