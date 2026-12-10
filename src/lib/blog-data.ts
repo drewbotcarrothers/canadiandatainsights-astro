@@ -25,6 +25,67 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Trump Wants Canadian Firms Out of U.S. Government Contracts. The Slice He's Targeting Is Already Down 68%.",
+ slug: "canadian-news-roundup-2026-12-10",
+ date: "December 10, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-10.png",
+ chartType: 'bar',
+ chartTitle: "U.S. civilian (non-defence) federal contract dollars to Canada-based recipients, by U.S. fiscal year (US$ millions; USAspending.gov, CDI calculation)",
+ chartData: [
+ { name: "FY2021", value: 393 },
+ { name: "FY2022", value: 695 },
+ { name: "FY2023", value: 857 },
+ { name: "FY2024", value: 560 },
+ { name: "FY2025", value: 358 },
+ { name: "FY2026", value: 274 },
+ ],
+ excerpt: "Washington filed a WTO notice to shut Canadian goods out of U.S. federal government buying. It's a real escalation in the trade war, but the civilian contracts it targets already fell 68% in three years, to US$274 million. Defence, the much bigger channel, isn't the target.",
+ content: `
+<p><strong>TL;DR:</strong> The Trump administration has filed a formal notice with the World Trade Organization to shut Canadian goods out of U.S. federal government buying. It is a real escalation, and it lands in the middle of the CUSMA review. Our data check: the part of the market the order targets, civilian (non-defence) agencies, is small and already shrinking. U.S. civilian contract dollars to Canada-based recipients fell from <strong>US$857 million</strong> in fiscal 2023 to <strong>US$274 million</strong> in fiscal 2026, a drop of <strong>68%</strong>. Most U.S. government money that flows to Canada is defence spending, and that is not what the order goes after.</p>
+
+<h2 id="us-wto-procurement-canada-ban">What happened</h2>
+<ul>
+<li>This week the Office of the U.S. Trade Representative sent a formal notice to the WTO. It proposes changing what the U.S. covers under the Agreement on Government Procurement, the deal that opens public contracts to foreign suppliers (<a href="https://www.cbc.ca/news/politics/trump-block-procurement-canadian-goods-trade-war-9.7454798" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>The notice blames Canada's "Buy Canadian" policy. It says Canada's December 2025 move took away equal access to Canadian federal contracts for every country in the agreement, including the U.S.</li>
+<li>It follows a September memorandum from President Donald Trump. That memo told staff to find Canadian-made goods in federal <em>civilian</em> purchasing and remove them.</li>
+<li>Ottawa's Buy Canadian rules first applied to federal contracts worth $25 million or more, and were designed to reach contracts of $5 million or more by spring 2026 (<a href="https://thedeepdive.ca/washington-asks-the-wto-to-let-it-shut-canadian-firms-out-of-federal-procurement/" target="_blank" rel="noopener">The Deep Dive</a>).</li>
+</ul>
+
+<h2>It isn't a ban yet</h2>
+<p>The notice is a proposal. Under the agreement's rules, other members have 45 days to object. If Canada objects, Washington can only go ahead after 150 days, about five months, and arbitration would delay it further. If the U.S. pushes ahead anyway, Canada can pull back similar access for American companies, but only for them (<a href="https://thedeepdive.ca/washington-asks-the-wto-to-let-it-shut-canadian-firms-out-of-federal-procurement/" target="_blank" rel="noopener">The Deep Dive</a>).</p>
+<p>Former U.S. trade official Kellie Meiman Hock told CBC the filing is "significant" but not "determinative", calling it "a bargaining chip" in the CUSMA review. Canada-U.S. Trade Minister Dominic LeBlanc's office says Ottawa has seen the notice and is assessing what it means for Canadian businesses.</p>
+<p>The timing matters. Prime Minister Mark Carney has talked about a possible "landing zone" with tariff relief. But U.S. Secretary of State Marco Rubio said Wednesday he doesn't expect a deal before 2027. The G20 summit in Miami opens Dec. 14.</p>
+
+<h2>Our data check: how much U.S. government money reaches Canada?</h2>
+<p>We pulled U.S. federal contract data from <a href="https://www.usaspending.gov/search" target="_blank" rel="noopener">USAspending.gov</a>, the U.S. Treasury's public spending database. We counted contract dollars awarded to recipients with an address in Canada, by U.S. fiscal year (October to September). Totals are in U.S. dollars.</p>
+<ul>
+<li><strong>Total:</strong> US$1.12 billion in fiscal 2021, a peak of US$1.85 billion in 2023, US$1.84 billion in 2025 and <strong>US$1.29 billion</strong> in fiscal 2026.</li>
+<li><strong>Defence is most of it.</strong> The Department of Defense accounted for US$1.02 billion of fiscal 2026's total, or <strong>79%</strong> (CDI calculation). The biggest single recipient was the Canadian Commercial Corporation, the federal Crown corporation that handles Canadian sales to the U.S. military, at US$944 million.</li>
+<li><strong>Civilian agencies, the order's target, are the small slice:</strong> US$274 million in fiscal 2026, down from US$857 million in 2023. The Department of Health and Human Services was the biggest civilian buyer, at US$124 million.</li>
+<li><strong>In context:</strong> U.S. agencies spent US$823.5 billion on contracts in fiscal 2026. Canada-based recipients got about <strong>0.16%</strong> of it, or 16 cents of every US$100 (CDI calculation).</li>
+</ul>
+<p>Two caveats. First, this counts where the recipient is located, not where a product was made. Canadian-made goods resold by U.S. distributors don't show up here, and those are among the most exposed. That is one reason trade expert Eric Miller's estimate, about US$1.6 billion a year of Canadian products since 2021 (CBC), is higher than ours for some years. Second, U.S. defence contract data is published with a delay of up to 90 days, so the fiscal 2026 defence total may still rise.</p>
+
+<h2>Why it matters</h2>
+<ul>
+<li><strong>For Canadian exporters:</strong> companies that sell goods to U.S. civilian agencies, directly or through American resellers, could be cut out. Private-sector sales to U.S. buyers are not affected.</li>
+<li><strong>For the trade talks:</strong> the dollars are small next to the tariffs on autos, steel and lumber, but the move gives Washington one more lever in the CUSMA review.</li>
+<li><strong>For Ottawa:</strong> Buy Canadian was meant to protect Canadian jobs. Washington is now using it to justify shutting Canadians out, which puts pressure on Ottawa to object at the WTO or trade it away in a deal.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li>The Bank of Canada raised its key rate by a quarter point to <strong>2.75%</strong> on Wednesday, its second straight hike, as expected. Our <a href="/blog/canadian-news-roundup-2026-12-09/">Dec. 9 post</a> has inflation by province.</li>
+<li>The government released "North Star: Canada's Foreign Policy", its first foreign policy in more than 20 years, which aims to diversify ties beyond the U.S.</li>
+<li>Indian Prime Minister Narendra Modi arrives for his first state visit to Canada in more than a decade.</li>
+</ul>
+<p><em>This post is for information only and is not financial advice.</em></p>
+`,
+ },
+ {
  title: "Bank of Canada Expected to Hike Again Today. Inflation Is 5.9% in Nova Scotia but 2.5% in Ontario.",
  slug: "canadian-news-roundup-2026-12-09",
  date: "December 9, 2026",
