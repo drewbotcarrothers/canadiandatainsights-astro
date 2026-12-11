@@ -25,6 +25,69 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Stellantis Keeps Its Empty Brampton Plant. Taxpayers Pay Up to $159M a Year, About $72,000 Per Laid-Off Worker.",
+ slug: "canadian-news-roundup-2026-12-11",
+ date: "December 11, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-11.png",
+ chartType: 'bar',
+ chartTitle: "Ontario motor vehicle assembly employment (NAICS 3361), annual average (Statistics Canada, table 14-10-0202-01)",
+ chartData: [
+ { name: "2018", value: 38120 },
+ { name: "2019", value: 37658 },
+ { name: "2020", value: 30195 },
+ { name: "2021", value: 31335 },
+ { name: "2022", value: 32211 },
+ { name: "2023", value: 31563 },
+ { name: "2024", value: 28815 },
+ { name: "2025", value: 29024 },
+ ],
+ excerpt: "Stellantis will keep its idled Brampton, Ont., plant instead of selling it, under a three-year deal with Ottawa, Ontario and Unifor. Governments will pay up to $159 million a year. That works out to about $72,000 per laid-off worker per year, while Ontario's auto assembly jobs are down 24% since 2018.",
+ content: `
+<p><strong>TL;DR:</strong> The sale of Stellantis's idled Brampton, Ont., assembly plant is off. Under a three-year deal announced Friday, Stellantis keeps the plant, and Ottawa and Ontario will pay it up to <strong>$159 million a year</strong>, or up to <strong>$477 million</strong> over three years. No new vehicle has been assigned to the plant. Our data check: that money is about <strong>$72,000 per laid-off worker per year</strong>, roughly three-quarters of what a typical Ontario auto assembly worker earned in 2025. And Ontario's auto assembly workforce was already down <strong>24%</strong> from 2018.</p>
+
+<h2 id="stellantis-brampton-deal">What happened</h2>
+<ul>
+<li>Stellantis, the federal government, the Ontario government and Unifor signed a three-year framework agreement. Stellantis keeps ownership of Brampton Assembly. The four parties will try to turn it into a multi-use industrial and auto park, with possible work in advanced manufacturing, electric vehicles, defence and vehicle recycling (<a href="https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-canada-ontario-and-unifor-sign-three-year-agreement-to-chart-a-new-future-for-brampton-assembly" target="_blank" rel="noopener">Stellantis</a>; <a href="https://www.unifor.org/news/all-news/four-party-agreement-reached-maintain-stellantis-ownership-brampton-assembly-plant" target="_blank" rel="noopener">joint statement via Unifor</a>).</li>
+<li>Ottawa and Ontario will provide up to $159 million a year to Stellantis for three years to support workers during the transition. Ottawa pays two-thirds and Ontario one-third. More federal money is possible (<a href="https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>Unifor confirmed that the planned sale to armoured vehicle maker Roshel, announced Nov. 9, has been reversed.</li>
+<li>The plant has been idle since December 2023. About 2,200 workers are on indefinite layoff. Retooling for the Jeep Compass stopped in early 2025 after U.S. tariffs, and Stellantis moved that production to Illinois (<a href="https://www.ctvnews.ca/business/autos/article/stellantis-agrees-to-reverse-sale-of-idled-ontario-assembly-plant-says-union/" target="_blank" rel="noopener">CTV News / The Canadian Press</a>).</li>
+</ul>
+
+<h2>Why Ottawa fought the sale</h2>
+<p>Ottawa said a sale would break Stellantis's funding agreements. A senior federal source told CBC the government projected it would be owed <strong>$831 million</strong> if the sale went ahead. Stellantis had offered to repay <strong>$24 million</strong>, the amount it says it got for Brampton, and denied breaking the agreements.</p>
+<p>Prime Minister Mark Carney had called the sale "unacceptable" and a "betrayal" of workers. Unifor president Lana Payne called the reversal "proof that fighting back makes a difference."</p>
+<p>The deal does not put cars back on the line. As of Friday, no new vehicle program has been assigned to Brampton.</p>
+
+<h2>Our data check: what $159 million a year buys</h2>
+<p>We set the deal against Statistics Canada payroll data for Ontario motor vehicle assembly (NAICS 3361), from the Survey of Employment, Payrolls and Hours.</p>
+<ul>
+<li><strong>Per worker:</strong> $159 million a year spread over about 2,200 laid-off workers is about <strong>$72,000 per worker per year</strong> (CDI calculation). The money goes to Stellantis, not straight to workers, so treat this as a scale check, not a paycheque.</li>
+<li><strong>Against real pay:</strong> Ontario auto assembly workers averaged <strong>$1,916.63 a week</strong> in 2025, including overtime (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410020401" target="_blank" rel="noopener">StatCan 14-10-0204-01</a>). That's about $99,700 a year. So the yearly support equals about <strong>73%</strong> of a full assembly salary for every laid-off worker (CDI calculation).</li>
+<li><strong>Who pays:</strong> about $106 million a year from Ottawa and $53 million from Ontario, up to $477 million in total. That's about 57% of the $831 million Ottawa said it would be owed if the sale had gone ahead (CDI calculation).</li>
+<li><strong>The bigger trend:</strong> Ontario had <strong>38,120</strong> people working in motor vehicle assembly in 2018. By 2025 it had <strong>29,024</strong>, about 9,100 fewer, a drop of <strong>24%</strong> (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410020201" target="_blank" rel="noopener">StatCan 14-10-0202-01</a>). The latest monthly reading, September 2026, was 29,770, not seasonally adjusted, and StatCan flags it as use with caution (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410020101" target="_blank" rel="noopener">14-10-0201-01</a>).</li>
+</ul>
+<p>Two caveats. The 2,200 laid-off Brampton workers are not on payroll, so they are not counted in these job numbers. And the "per worker" figure is our division of the headline total. The governments have not said how much of the money reaches workers directly. For local context, see our <a href="/location/brampton/">Brampton data page</a>.</p>
+
+<h2>Why it matters</h2>
+<ul>
+<li><strong>For Brampton workers:</strong> the plant stays an auto site, and the money is meant to carry them through the transition. But no vehicle is coming yet, and the layoff is now three years old.</li>
+<li><strong>For taxpayers:</strong> up to $477 million is committed to a plant with no product, on top of the funding already in dispute.</li>
+<li><strong>For the auto sector:</strong> timing is tough. U.S. Ambassador Pete Hoekstra said this week there is a "high probability" U.S. tariffs on Canadian vehicles and parts rise from 25% to 50% on or early in January (<a href="https://www.ctvnews.ca/world/trumps-tariffs/article/high-probability-us-ambassador-says-increased-auto-tariffs-are-coming-in-january/" target="_blank" rel="noopener">CTV News</a>). Unifor says its next focus is protecting the third shift at Stellantis's Windsor Assembly plant.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li>Bell and Telus said service was being restored after a cellular outage in Ontario and Manitoba.</li>
+<li>Dollarama raised its full-year outlook after third-quarter sales rose 6.7%, with comparable store sales in Canada up 4.6% (<a href="https://www.newswire.ca/news-releases/dollarama-reports-fiscal-2027-third-quarter-results-869223501.html" target="_blank" rel="noopener">Dollarama</a>).</li>
+<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-10/">the U.S. move to shut Canadian firms out of federal contracts</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial advice.</em></p>
+`,
+ },
+ {
  title: "Trump Wants Canadian Firms Out of U.S. Government Contracts. The Slice He's Targeting Is Already Down 68%.",
  slug: "canadian-news-roundup-2026-12-10",
  date: "December 10, 2026",
