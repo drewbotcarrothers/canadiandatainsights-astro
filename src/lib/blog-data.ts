@@ -25,6 +25,73 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "\"29,000 Died on Waitlists\" Is a Count, Not a Cause. We Checked It Against Every Death in Canada.",
+ slug: "canadian-news-roundup-2026-12-12",
+ date: "December 12, 2026",
+ category: "News",
+ readTime: "5 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-12.png",
+ chartType: 'bar',
+ chartTitle: "Waitlist cancellations due to patient death per 100 deaths, fiscal 2025-26 (SecondStreet.org FOI data; Statistics Canada 17-10-0059-01; CDI calculation)",
+ chartData: [
+ { name: "Que.", value: 14.6 },
+ { name: "P.E.I.", value: 11.0 },
+ { name: "N.S.", value: 10.5 },
+ { name: "B.C.", value: 10.0 },
+ { name: "Ont.", value: 8.3 },
+ { name: "Sask.", value: 3.9 },
+ { name: "Man.", value: 3.0 },
+ { name: "Alta.", value: 2.6 },
+ { name: "N.B.", value: 1.0 },
+ ],
+ excerpt: "A think-tank figure says 29,468 Canadians died waiting for care last year, and it has been repeated in Parliament. Experts told CBC it can't show waits caused those deaths. Our check against Statistics Canada death counts finds the rate swings from 1 to nearly 15 per 100 deaths by province, which tracks what each health body counted.",
+ content: `
+<p><strong>TL;DR:</strong> A report says <strong>29,468</strong> Canadians died on health-care waitlists in 2025-26. Pierre Poilievre has repeated it in the House of Commons. Experts told CBC News on Friday the number can't show that waiting caused those deaths. Our data check: the count equals <strong>8.8%</strong> of all deaths in Canada that year. And by province it runs from <strong>1 to nearly 15 per 100 deaths</strong>. That spread says more about what each province counted than about its care.</p>
+
+<h2 id="waitlist-deaths-data-check">What happened</h2>
+<ul>
+<li>On Nov. 25, Calgary think tank SecondStreet.org released its annual "Died on a Waiting List" report. It says at least 29,468 times in fiscal 2025-26 (April 2025 to March 2026), a surgery, scan or specialist appointment was cancelled because the patient had died (<a href="https://secondstreet.org/2026/11/25/died-on-a-waiting-list-2026-report/" target="_blank" rel="noopener">SecondStreet.org</a>).</li>
+<li>That splits into 5,931 surgeries or procedures and 23,537 diagnostic scans or specialist appointments (<a href="https://secondstreet.org/wp-content/uploads/2026/11/Policy-Brief-Died-on-a-Waiting-List-Craig-WEB-final.pdf" target="_blank" rel="noopener">report, Table 1</a>).</li>
+<li>On Dec. 11, CBC News asked experts to review it. They found the figure is mostly a count of cancelled bookings, not people. One person can hold several bookings. The report has no cause of death and no ages (<a href="https://www.cbc.ca/news/health/report-surgical-waitlist-deaths-misleading-9.7458180" target="_blank" rel="noopener">CBC News</a>).</li>
+</ul>
+
+<h2>Why the number is shaky</h2>
+<ul>
+<li><strong>No cause of death.</strong> Someone waiting a week for knee surgery who dies of a heart attack is counted.</li>
+<li><strong>Not life-saving care.</strong> Cataract surgery made up 63% of New Brunswick's cases, CBC reports.</li>
+<li><strong>Different rules by province.</strong> Four provinces counted only surgical waitlists. Several health bodies warned the data "should not be used" to link waits to deaths.</li>
+<li><strong>One outlier drives the jump.</strong> The report's 17.5% rise in surgical waitlist deaths comes from one Quebec region, Laurentides, which added endoscopies. Without it, the other 21 regions fell 1.9%.</li>
+</ul>
+<p>SecondStreet.org's president Colin Craig told CBC the group wanted to examine patients dying while waiting. He said governments could clear up the doubt by tracking better data. The report itself warns that comparing provinces "can be misleading."</p>
+
+<h2>Our data check: the count against every death in Canada</h2>
+<p>We set the report's provincial totals against Statistics Canada's quarterly death estimates for the same 12 months (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710005901" target="_blank" rel="noopener">table 17-10-0059-01</a>).</p>
+<ul>
+<li><strong>Canada:</strong> 335,270 people died from April 2025 to March 2026. The 29,468 cases equal <strong>8.8 per 100 deaths</strong> (CDI calculation).</li>
+<li><strong>Highest:</strong> Quebec at <strong>14.6</strong> per 100 deaths (11,548 cases, 79,100 deaths). Quebec sent only partial data, but seven of its regions counted specialist appointments. Most provinces did not.</li>
+<li><strong>Lowest:</strong> New Brunswick at <strong>1.0</strong> (91 cases, 9,075 deaths), surgical waitlists only. Alberta is <strong>2.6</strong> and Manitoba <strong>3.0</strong>, both surgical only.</li>
+<li><strong>Middle:</strong> P.E.I. 11.0, Nova Scotia 10.5, B.C. 10.0, Ontario 8.3, Saskatchewan 3.9. Newfoundland and Labrador refused to provide data.</li>
+</ul>
+<p>The pattern is plain. Provinces that counted scans and specialist visits sit near 10 or higher. Provinces that counted only surgery sit near 1 to 4. A 14-fold gap between Quebec and New Brunswick is a gap in record-keeping, not proof that Quebec patients die waiting 14 times as often.</p>
+<p>One more caveat. Most people who die each year are older, and older people are more likely to be waiting for care. Without ages, no one can tell whether waitlist patients die faster than expected.</p>
+
+<h2>Why it matters</h2>
+<ul>
+<li><strong>Waits are still real.</strong> CIHI data cited by CBC show 95% of patients got radiation therapy within the benchmark in 2025-26. For hip replacements it was 69%, and for knees 63%. About a third of joint patients wait too long.</li>
+<li><strong>Bad numbers crowd out good ones.</strong> A figure repeated in Parliament can steer the health-care debate. CIHI told CBC it does not collect deaths among waiting patients.</li>
+<li><strong>The fix is better data.</strong> Cause of death, age and one rule for every province would show whether waits are killing people. Right now, the data can't say.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li>Porter Airlines pilots can legally strike from Monday, but as of Friday no 72-hour notice had been filed and both sides reported progress (<a href="https://globalnews.ca/news/12189336/porter-pilot-strike-potential-talks-continue/" target="_blank" rel="noopener">Global News</a>).</li>
+<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-11/">Stellantis keeps its Brampton plant with up to $159M a year in public money</a>.</li>
+</ul>
+<p><em>This post is for information only and is not medical or financial advice.</em></p>
+`,
+ },
+ {
  title: "Stellantis Keeps Its Empty Brampton Plant. Taxpayers Pay Up to $159M a Year, About $72,000 Per Laid-Off Worker.",
  slug: "canadian-news-roundup-2026-12-11",
  date: "December 11, 2026",
