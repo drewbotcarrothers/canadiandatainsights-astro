@@ -25,6 +25,60 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Canada-India Trade Deal Cuts Tariffs on 95% of Trade. India Buys Just 0.6% of Our Exports Today.",
+ slug: "canadian-news-roundup-2026-12-13",
+ date: "December 13, 2026",
+ category: "News",
+ readTime: "4 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-13.png",
+ chartType: 'bar',
+ chartTitle: "Canada's goods exports to India, January to October, $ billions (Statistics Canada 12-10-0011-01, customs basis)",
+ chartData: [
+ { name: "2022", value: 4.11 },
+ { name: "2023", value: 4.07 },
+ { name: "2024", value: 4.43 },
+ { name: "2025", value: 3.09 },
+ { name: "2026", value: 4.27 },
+ ],
+ excerpt: "Canada and India have concluded talks on a free trade deal that cuts or removes tariffs on 95% of trade, with a $70 billion trade goal by 2030. Statistics Canada data show India took just 0.6% of Canada's goods exports this year, after a 26% drop in 2025.",
+ content: `
+<p><strong>TL;DR:</strong> Canada and India have finished negotiating a free trade deal. Prime Minister Mark Carney says it cuts or removes tariffs on <strong>95%</strong> of trade. The goal is <strong>$70 billion</strong> in two-way trade by 2030. Our data check: India bought just <strong>0.6%</strong> of Canada's goods exports so far this year. Canada ships that much to the U.S. in under three days.</p>
+
+<h2 id="canada-india-cepa">What happened</h2>
+<ul>
+<li>On Saturday in Ottawa, Carney and Indian Prime Minister Narendra Modi announced the end of talks on the Canada-India Comprehensive Economic Partnership Agreement (CEPA). Talks only began on March 2, 2026, and took seven rounds (<a href="https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng" target="_blank" rel="noopener">joint statement</a>).</li>
+<li>Carney said tariffs on potash go from "over eight per cent to zero," and farm equipment makers get tariff-free access. Trade Minister Maninder Sidhu told CBC blueberry tariffs fall to "essentially zero" and seafood tariffs drop sharply (<a href="https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>Supply management (dairy, poultry, eggs) is protected for Canada. India protects its agriculture and dairy. The deal still needs a legal review, a vote in Parliament and a signing, aimed for 2027 (<a href="https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng" target="_blank" rel="noopener">joint statement</a>; <a href="https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>The two countries also signed deals on a joint security task force, defence co-operation, classified information and a letter of intent on migration. It is Modi's first official visit to Canada since 2015, after ties froze over the 2023 killing of Sikh separatist leader Hardeep Singh Nijjar (<a href="https://www.bbc.com/news/articles/cqp9deerlrgdo" target="_blank" rel="noopener">BBC News</a>).</li>
+</ul>
+
+<h2>Our data check: how big is India for Canada today?</h2>
+<p>We pulled Statistics Canada's monthly trade figures by partner (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210001101" target="_blank" rel="noopener">table 12-10-0011-01</a>, customs basis, not seasonally adjusted).</p>
+<ul>
+<li><strong>Small slice.</strong> From January to October 2026, Canada exported <strong>$4.27 billion</strong> in goods to India. That is <strong>0.6%</strong> of all goods exports ($717.34 billion). The U.S. took <strong>68.6%</strong> ($491.85 billion) and China <strong>5.3%</strong> (CDI calculation).</li>
+<li><strong>Under three days.</strong> At this year's pace, Canada ships as much to the U.S. in about <strong>2.6 days</strong> as it shipped to India in 10 months (CDI calculation).</li>
+<li><strong>The freeze cost us.</strong> Exports to India fell from $5.31 billion in 2024 to <strong>$3.91 billion</strong> in 2025, a <strong>26%</strong> drop. This year they are back up <strong>38%</strong> over the same months of 2025.</li>
+<li><strong>We buy more than we sell.</strong> In 2025, Canada imported $9.71 billion in goods from India, leaving a goods trade gap of about <strong>$5.8 billion</strong>.</li>
+<li><strong>The $70 billion goal is a stretch.</strong> Two-way goods trade was <strong>$13.6 billion</strong> in 2025. The 2030 target also counts services, which Statistics Canada reports separately. Ottawa says the target means "more than doubling" today's trade (<a href="https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-meets-with-indias-minister-of-commerce-and-industry-and-welcomes-conclusion-of-negotiations-on-canada-india-comprehensive-economic-p.html" target="_blank" rel="noopener">Global Affairs Canada</a>).</li>
+</ul>
+
+<h2>Why it matters</h2>
+<ul>
+<li><strong>Farmers and miners first.</strong> Potash, pulses, blueberries, seafood and farm machinery are named winners. Cheaper access to a market of nearly 1.5 billion people can lift prices and jobs in the Prairies and Atlantic Canada.</li>
+<li><strong>Diversifying away from the U.S.</strong> Talks with Washington are stuck. Three senior Canadian sources told Global News a Canada-U.S. deal is unlikely at this weekend's G20 in Miami, with steel (50% U.S. tariff) and autos (25%) furthest apart (<a href="https://globalnews.ca/news/12190559/canada-us-unlikely-sign-trade-deal-g20/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>The fine print is still missing.</strong> The text is not public yet. Watch for details on migration, which supply-managed products stay protected, and how fast tariffs phase out.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li>Carney is in Miami for the AI-focused G20 summit. U.S. officials say a trade deal is not expected before early 2027 (<a href="https://globalnews.ca/news/12190559/canada-us-unlikely-sign-trade-deal-g20/" target="_blank" rel="noopener">Global News</a>).</li>
+<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-12/">"29,000 died on waitlists" is a count, not a cause</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial advice.</em></p>
+`,
+ },
+ {
  title: "\"29,000 Died on Waitlists\" Is a Count, Not a Cause. We Checked It Against Every Death in Canada.",
  slug: "canadian-news-roundup-2026-12-12",
  date: "December 12, 2026",
