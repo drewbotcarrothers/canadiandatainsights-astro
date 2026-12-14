@@ -144,11 +144,37 @@ def members(cube: dict, dimension_name: str) -> list[dict]:
     raise SystemExit(f"Cube {cube['productId']} has no dimension {dimension_name!r}")
 
 
+def member_record(cube: dict, dimension_name: str, name: str) -> dict:
+    """Return the named member, preferring an active series over a terminated one.
+
+    A discontinued series stays in the cube with ``terminated`` set. CPI-common
+    is in that state beginning with the November 2026 release: the historical
+    rates are still published, and the reference month is not.
+    """
+    dimension = next(
+        (item for item in cube["dimension"] if item["dimensionNameEn"] == dimension_name),
+        None,
+    )
+    if dimension is None:
+        raise SystemExit(f"Cube {cube['productId']} has no dimension {dimension_name!r}")
+    active = None
+    terminated = None
+    for item in dimension["member"]:
+        if item["memberNameEn"].strip() != name:
+            continue
+        if item.get("terminated"):
+            terminated = terminated or item
+        else:
+            active = item
+            break
+    chosen = active or terminated
+    if chosen is None:
+        raise SystemExit(f"Cube {cube['productId']} dimension {dimension_name!r} has no {name!r}")
+    return chosen
+
+
 def member_id(cube: dict, dimension_name: str, name: str) -> int:
-    for item in members(cube, dimension_name):
-        if item["memberNameEn"].strip() == name:
-            return int(item["memberId"])
-    raise SystemExit(f"Cube {cube['productId']} dimension {dimension_name!r} has no {name!r}")
+    return int(member_record(cube, dimension_name, name)["memberId"])
 
 
 def table_meta(cube: dict) -> dict:

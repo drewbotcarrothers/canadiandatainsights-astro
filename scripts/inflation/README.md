@@ -25,7 +25,7 @@ After a refresh, run `npm run build`.
 | 18-10-0005-01 | Annual average all-items index back to the start of the table, for the long-run chart and the purchasing-power calculator. Recent annual food, shelter, energy, rent, and transportation indexes are included. |
 | 18-10-0006-01 | Seasonally adjusted all-items index. The 1-month change is calculated here. |
 | 18-10-0007-01 | Latest basket link-month weights, distribution to selected geographies. |
-| 18-10-0256-01 | Published CPI-trim, CPI-median, and CPI-common year-over-year percent changes. These rates are copied, not recalculated. |
+| 18-10-0256-01 | Published CPI-trim, CPI-median, and CPI-common year-over-year percent changes. These rates are copied, not recalculated. CPI-common is terminated beginning with the November 2026 release: the historical rates are still copied, and a reference month with no published cell is stored as null. |
 | 18-10-0245-01 | Monthly average retail prices for a fixed grocery list, Canada. |
 | 14-10-0063-01 | Average hourly wage, median hourly wage, and average weekly wage, employees aged 15 and over, both full- and part-time, all industries. Provincial rows are the average hourly wage. |
 

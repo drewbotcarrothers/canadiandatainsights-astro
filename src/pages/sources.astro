@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import { housingExtract, cpiExtract } from '../lib/geo-links';
 import foodFile from '../data/statcan/food-prices.json';
 import { cpiRelease, housingRelease, jobsRelease } from '../lib/release';
-import { inflation } from '../lib/inflation';
+import { coreSeries, inflation, lastPublishedCore, monthLabel } from '../lib/inflation';
 import { formatRefMonth } from '../lib/utils';
 import { sourcesJsonLd } from '../lib/seo';
 
@@ -154,7 +154,10 @@ const jsonLd = sourcesJsonLd();
             is refreshed from the Web Data Service. The reference month on this build is {inflation.referenceMonth}.
             Calculated percent changes, approximate contributions, and real wages are labelled in the{' '}
             <a href="/inflation/methodology/" class="text-primary underline underline-offset-2 hover:text-tertiary">methodology</a>.
-            CPI-trim, CPI-median, and CPI-common are copied as published 12-month rates.
+            CPI-trim and CPI-median are copied as published 12-month rates.
+            {coreSeries('common').value == null
+              ? ` CPI-common has no published rate for ${monthLabel(inflation.referenceMonth)}${lastPublishedCore('common') ? `; the last published rate in this extract is kept and the series is no longer updated` : ''}.`
+              : ' CPI-common is copied as a published 12-month rate.'}
           </p>
           <ul class="mb-4 list-disc space-y-2 pl-5">
             {

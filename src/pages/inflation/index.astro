@@ -9,7 +9,9 @@ import {
   annualSeries,
   chartColors,
   coreMeasure,
+  coreSeries,
   formatDollars,
+  lastPublishedCore,
   formatWeight,
   inflation,
   inflationCoverage,
@@ -27,7 +29,8 @@ const month = monthLabel();
 const file = inflation;
 const trim = coreMeasure('trim');
 const median = coreMeasure('median');
-const common = coreMeasure('common');
+const common = coreSeries('common');
+const commonLast = lastPublishedCore('common');
 const decade = alignedYoy([
   { name: 'All-items', color: chartColors.navy, history: file.headline.history },
 ]);
@@ -114,8 +117,16 @@ const jsonLd = inflationPageJsonLd({
         </div>
         <div class="rounded-xl border border-border/40 bg-surface p-5">
           <dt class="font-sans text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">CPI-common</dt>
-          <dd class="mt-1 font-heading text-3xl font-bold text-primary">{formatSignedPercentPoints(common.value)}</dd>
-          <dd class="mt-1 font-sans text-xs text-on-surface-variant">Published 12-month rate</dd>
+          <dd class="mt-1 font-heading text-3xl font-bold text-primary">
+            {common.value == null ? 'Not published' : formatSignedPercentPoints(common.value)}
+          </dd>
+          <dd class="mt-1 font-sans text-xs text-on-surface-variant">
+            {common.value == null
+              ? commonLast
+                ? `Discontinued. Last published rate ${formatSignedPercentPoints(commonLast.value)} in ${monthLabel(commonLast.month)}`
+                : 'No published rate for this month'
+              : 'Published 12-month rate'}
+          </dd>
         </div>
       </dl>
 

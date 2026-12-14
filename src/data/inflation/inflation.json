@@ -1,14 +1,14 @@
 {
-  "retrieved": "2026-11-20",
+  "retrieved": "2026-12-14",
   "licence": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
-  "referenceMonth": "2026-10",
-  "previousMonth": "2026-09",
-  "yearAgoMonth": "2025-10",
-  "releaseDate": "2026-11-16",
+  "referenceMonth": "2026-11",
+  "previousMonth": "2026-10",
+  "yearAgoMonth": "2025-11",
+  "releaseDate": "2026-12-14",
   "indexBase": "2002=100",
   "weightYear": "2025",
   "weightMonth": "2025-01",
-  "groceryMonth": "2026-09",
+  "groceryMonth": "2026-10",
   "tables": [
     {
       "id": "18-10-0004-01",
@@ -38,7 +38,7 @@
       "id": "18-10-0256-01",
       "title": "Consumer Price Index (CPI) statistics, measures of core inflation and other related statistics - Bank of Canada definitions",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810025601",
-      "usedFor": "Published Bank of Canada CPI-trim, CPI-median, and CPI-common year-over-year percent changes. These rates are copied, not recalculated."
+      "usedFor": "Published Bank of Canada CPI-trim, CPI-median, and CPI-common year-over-year percent changes. These rates are copied, not recalculated. CPI-common is terminated and has no published value for the reference month. Earlier rates in this extract are the last published values and are not updated further."
     },
     {
       "id": "18-10-0245-01",
@@ -56,26 +56,21 @@
   "adapted": [
     "12-month and 1-month percent changes on CPI indexes are calculated by Canadian Data Insights from the published index levels. They are not a separate Statistics Canada percent-change series.",
     "The seasonally adjusted 1-month change is calculated the same way from table 18-10-0006-01.",
-    "CPI-trim, CPI-median, and CPI-common are the published year-over-year percent changes in table 18-10-0256-01.",
+    "CPI-trim, CPI-median, and CPI-common are the published year-over-year percent changes in table 18-10-0256-01. CPI-common has no published value for the reference month. The series is terminated in table 18-10-0256-01. Earlier rates in this file are the last published values and are not updated further.",
     "Approximate percentage-point contributions multiply the 2025 basket weight by the calculated 12-month component change and divide by 100. They are not Statistics Canada's published contributions, and they are shown only for the eight major components, which partition the basket. Energy, gasoline, goods, and services overlap those components and are not added in.",
     "Real wage changes divide the wage ratio by the all-items CPI ratio over the same 12 months. The result is calculated here.",
     "The purchasing-power calculator multiplies a dollar amount by the latest monthly all-items index and divides by the chosen year's published annual average all-items index. Both indexes are 2002=100.",
     "The personal calculator is a weighted average of the eight published major-component 12-month changes, using either the latest basket weights or shares entered on the page. It is not the official Consumer Price Index."
   ],
   "headline": {
-    "index": 170.4,
-    "previousIndex": 170,
-    "yearAgoIndex": 165.3,
-    "momPct": 0.2,
-    "yoyPct": 3.1,
+    "index": 169.3,
+    "previousIndex": 170.4,
+    "yearAgoIndex": 165.4,
+    "momPct": -0.6,
+    "yoyPct": 2.4,
     "symbol": null,
     "caution": false,
     "history": [
-      {
-        "month": "2015-11",
-        "index": 127.1,
-        "yoyPct": null
-      },
       {
         "month": "2015-12",
         "index": 126.5,
@@ -134,7 +129,7 @@
       {
         "month": "2016-11",
         "index": 128.6,
-        "yoyPct": 1.2
+        "yoyPct": null
       },
       {
         "month": "2016-12",
@@ -730,25 +725,27 @@
         "month": "2026-10",
         "index": 170.4,
         "yoyPct": 3.1
+      },
+      {
+        "month": "2026-11",
+        "index": 169.3,
+        "yoyPct": 2.4
       }
     ],
-    "saIndex": 170.3,
-    "saPreviousIndex": 170,
-    "saMomPct": 0.2
+    "saIndex": 169.7,
+    "saPreviousIndex": 170.2,
+    "saMomPct": -0.3
   },
   "core": [
     {
       "id": "trim",
       "name": "CPI-trim",
       "fullName": "Measure of core inflation based on a trimmed mean approach, CPI-trim (year-over-year percent change)",
-      "value": 1.8,
-      "previous": 1.9,
+      "value": 1.7,
+      "previous": 1.8,
       "symbol": null,
+      "terminated": false,
       "history": [
-        {
-          "month": "2015-11",
-          "value": 1.8
-        },
         {
           "month": "2015-12",
           "value": 1.8
@@ -1272,6 +1269,10 @@
         {
           "month": "2026-10",
           "value": 1.8
+        },
+        {
+          "month": "2026-11",
+          "value": 1.7
         }
       ]
     },
@@ -1282,11 +1283,8 @@
       "value": 2,
       "previous": 2,
       "symbol": null,
+      "terminated": false,
       "history": [
-        {
-          "month": "2015-11",
-          "value": 1.9
-        },
         {
           "month": "2015-12",
           "value": 2
@@ -1810,6 +1808,10 @@
         {
           "month": "2026-10",
           "value": 2
+        },
+        {
+          "month": "2026-11",
+          "value": 2
         }
       ]
     },
@@ -1817,14 +1819,11 @@
       "id": "common",
       "name": "CPI-common",
       "fullName": "Measure of core inflation based on a factor model, CPI-common (year-over-year percent change)",
-      "value": 2.5,
-      "previous": 2.4,
+      "value": null,
+      "previous": null,
       "symbol": null,
+      "terminated": true,
       "history": [
-        {
-          "month": "2015-11",
-          "value": 2.1
-        },
         {
           "month": "2015-12",
           "value": 2.1
@@ -2348,6 +2347,10 @@
         {
           "month": "2026-10",
           "value": 2.5
+        },
+        {
+          "month": "2026-11",
+          "value": null
         }
       ]
     }
@@ -2358,20 +2361,15 @@
       "name": "Food",
       "group": "major",
       "weight": 16.93,
-      "approxContributionPp": 0.4,
-      "index": 201.6,
-      "previousIndex": 201.8,
-      "yearAgoIndex": 196.9,
-      "momPct": -0.1,
-      "yoyPct": 2.4,
+      "approxContributionPp": 0.3,
+      "index": 203.4,
+      "previousIndex": 201.6,
+      "yearAgoIndex": 199.5,
+      "momPct": 0.9,
+      "yoyPct": 2,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 141.6,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 142.5,
@@ -2430,7 +2428,7 @@
         {
           "month": "2016-11",
           "index": 140.6,
-          "yoyPct": -0.7
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -3026,6 +3024,11 @@
           "month": "2026-10",
           "index": 201.6,
           "yoyPct": 2.4
+        },
+        {
+          "month": "2026-11",
+          "index": 203.4,
+          "yoyPct": 2
         }
       ]
     },
@@ -3035,19 +3038,14 @@
       "group": "major",
       "weight": 28.3,
       "approxContributionPp": 0.4,
-      "index": 192.1,
-      "previousIndex": 191.5,
-      "yearAgoIndex": 189.4,
-      "momPct": 0.3,
+      "index": 192.3,
+      "previousIndex": 192.1,
+      "yearAgoIndex": 189.6,
+      "momPct": 0.1,
       "yoyPct": 1.4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 134.4,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 134.5,
@@ -3106,7 +3104,7 @@
         {
           "month": "2016-11",
           "index": 137.2,
-          "yoyPct": 2.1
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -3702,6 +3700,11 @@
           "month": "2026-10",
           "index": 192.1,
           "yoyPct": 1.4
+        },
+        {
+          "month": "2026-11",
+          "index": 192.3,
+          "yoyPct": 1.4
         }
       ]
     },
@@ -3710,20 +3713,15 @@
       "name": "Household operations, furnishings and equipment",
       "group": "major",
       "weight": 12.8,
-      "approxContributionPp": 0,
-      "index": 135.2,
-      "previousIndex": 134.7,
-      "yearAgoIndex": 135,
-      "momPct": 0.4,
-      "yoyPct": 0.1,
+      "approxContributionPp": 0.1,
+      "index": 135,
+      "previousIndex": 135.2,
+      "yearAgoIndex": 134.3,
+      "momPct": -0.1,
+      "yoyPct": 0.5,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 134.1,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 135,
@@ -3782,12 +3780,17 @@
         {
           "month": "2026-09",
           "index": 134.7,
-          "yoyPct": 0.4
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 135.2,
           "yoyPct": 0.1
+        },
+        {
+          "month": "2026-11",
+          "index": 135,
+          "yoyPct": 0.5
         }
       ]
     },
@@ -3797,19 +3800,14 @@
       "group": "major",
       "weight": 4.5,
       "approxContributionPp": 0.1,
-      "index": 97.3,
-      "previousIndex": 95.1,
-      "yearAgoIndex": 94.7,
-      "momPct": 2.3,
+      "index": 97.6,
+      "previousIndex": 97.3,
+      "yearAgoIndex": 95,
+      "momPct": 0.3,
       "yoyPct": 2.7,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 93.5,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 94.7,
@@ -3868,11 +3866,16 @@
         {
           "month": "2026-09",
           "index": 95.1,
-          "yoyPct": 1.7
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 97.3,
+          "yoyPct": 2.7
+        },
+        {
+          "month": "2026-11",
+          "index": 97.6,
           "yoyPct": 2.7
         }
       ]
@@ -3882,20 +3885,15 @@
       "name": "Transportation",
       "group": "major",
       "weight": 18.54,
-      "approxContributionPp": 1.7,
-      "index": 186.4,
-      "previousIndex": 186.3,
-      "yearAgoIndex": 171.1,
-      "momPct": 0.1,
-      "yoyPct": 8.9,
+      "approxContributionPp": 1,
+      "index": 181,
+      "previousIndex": 186.4,
+      "yearAgoIndex": 171.6,
+      "momPct": -2.9,
+      "yoyPct": 5.5,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 126.3,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 125.6,
@@ -3954,7 +3952,7 @@
         {
           "month": "2016-11",
           "index": 128.1,
-          "yoyPct": 1.4
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -4550,6 +4548,11 @@
           "month": "2026-10",
           "index": 186.4,
           "yoyPct": 8.9
+        },
+        {
+          "month": "2026-11",
+          "index": 181,
+          "yoyPct": 5.5
         }
       ]
     },
@@ -4559,19 +4562,14 @@
       "group": "major",
       "weight": 5.4,
       "approxContributionPp": 0.1,
-      "index": 158.9,
-      "previousIndex": 158.5,
-      "yearAgoIndex": 155.7,
-      "momPct": 0.3,
-      "yoyPct": 2.1,
+      "index": 158.7,
+      "previousIndex": 158.9,
+      "yearAgoIndex": 156.1,
+      "momPct": -0.1,
+      "yoyPct": 1.7,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 155.8,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 155.7,
@@ -4630,12 +4628,17 @@
         {
           "month": "2026-09",
           "index": 158.5,
-          "yoyPct": 1.7
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 158.9,
           "yoyPct": 2.1
+        },
+        {
+          "month": "2026-11",
+          "index": 158.7,
+          "yoyPct": 1.7
         }
       ]
     },
@@ -4644,20 +4647,15 @@
       "name": "Recreation, education and reading",
       "group": "major",
       "weight": 9.81,
-      "approxContributionPp": 0.4,
-      "index": 135.5,
-      "previousIndex": 135.6,
-      "yearAgoIndex": 130,
-      "momPct": -0.1,
-      "yoyPct": 4.2,
+      "approxContributionPp": 0.3,
+      "index": 131.9,
+      "previousIndex": 135.5,
+      "yearAgoIndex": 127.4,
+      "momPct": -2.7,
+      "yoyPct": 3.5,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 129.6,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 130,
@@ -4716,12 +4714,17 @@
         {
           "month": "2026-09",
           "index": 135.6,
-          "yoyPct": 4.6
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 135.5,
           "yoyPct": 4.2
+        },
+        {
+          "month": "2026-11",
+          "index": 131.9,
+          "yoyPct": 3.5
         }
       ]
     },
@@ -4731,19 +4734,14 @@
       "group": "major",
       "weight": 3.73,
       "approxContributionPp": 0.1,
-      "index": 204.2,
-      "previousIndex": 204.1,
-      "yearAgoIndex": 201,
-      "momPct": 0,
-      "yoyPct": 1.6,
+      "index": 204.8,
+      "previousIndex": 204.2,
+      "yearAgoIndex": 201.1,
+      "momPct": 0.3,
+      "yoyPct": 1.8,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 200.8,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 201,
@@ -4802,12 +4800,17 @@
         {
           "month": "2026-09",
           "index": 204.1,
-          "yoyPct": 1.6
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 204.2,
           "yoyPct": 1.6
+        },
+        {
+          "month": "2026-11",
+          "index": 204.8,
+          "yoyPct": 1.8
         }
       ]
     },
@@ -4817,19 +4820,14 @@
       "group": "special",
       "weight": 76.4,
       "approxContributionPp": null,
-      "index": 159.3,
-      "previousIndex": 158.6,
-      "yearAgoIndex": 156.5,
-      "momPct": 0.4,
-      "yoyPct": 1.8,
+      "index": 158.9,
+      "previousIndex": 159.3,
+      "yearAgoIndex": 155.9,
+      "momPct": -0.3,
+      "yoyPct": 1.9,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 121.9,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 121.3,
@@ -4888,7 +4886,7 @@
         {
           "month": "2016-11",
           "index": 124,
-          "yoyPct": 1.7
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -5484,6 +5482,11 @@
           "month": "2026-10",
           "index": 159.3,
           "yoyPct": 1.8
+        },
+        {
+          "month": "2026-11",
+          "index": 158.9,
+          "yoyPct": 1.9
         }
       ]
     },
@@ -5493,19 +5496,14 @@
       "group": "special",
       "weight": 83.07,
       "approxContributionPp": null,
-      "index": 164.7,
-      "previousIndex": 164.2,
-      "yearAgoIndex": 159.6,
-      "momPct": 0.3,
-      "yoyPct": 3.2,
+      "index": 163.2,
+      "previousIndex": 164.7,
+      "yearAgoIndex": 159.3,
+      "momPct": -0.9,
+      "yoyPct": 2.4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 159.1,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 159.6,
@@ -5564,12 +5562,17 @@
         {
           "month": "2026-09",
           "index": 164.2,
-          "yoyPct": 3.2
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 164.7,
           "yoyPct": 3.2
+        },
+        {
+          "month": "2026-11",
+          "index": 163.2,
+          "yoyPct": 2.4
         }
       ]
     },
@@ -5579,19 +5582,14 @@
       "group": "special",
       "weight": 93.32,
       "approxContributionPp": null,
-      "index": 166.4,
-      "previousIndex": 165.8,
-      "yearAgoIndex": 163.2,
-      "momPct": 0.4,
-      "yoyPct": 2,
+      "index": 166.2,
+      "previousIndex": 166.4,
+      "yearAgoIndex": 163.1,
+      "momPct": -0.1,
+      "yoyPct": 1.9,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 162.4,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 163.2,
@@ -5650,12 +5648,17 @@
         {
           "month": "2026-09",
           "index": 165.8,
-          "yoyPct": 2.1
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 166.4,
           "yoyPct": 2
+        },
+        {
+          "month": "2026-11",
+          "index": 166.2,
+          "yoyPct": 1.9
         }
       ]
     },
@@ -5665,19 +5668,14 @@
       "group": "special",
       "weight": 95.99,
       "approxContributionPp": null,
-      "index": 167.4,
-      "previousIndex": 166.8,
-      "yearAgoIndex": 163.8,
-      "momPct": 0.4,
-      "yoyPct": 2.2,
+      "index": 167.2,
+      "previousIndex": 167.4,
+      "yearAgoIndex": 163.9,
+      "momPct": -0.1,
+      "yoyPct": 2,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 163.2,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 163.8,
@@ -5736,12 +5734,17 @@
         {
           "month": "2026-09",
           "index": 166.8,
-          "yoyPct": 2.2
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 167.4,
           "yoyPct": 2.2
+        },
+        {
+          "month": "2026-11",
+          "index": 167.2,
+          "yoyPct": 2
         }
       ]
     },
@@ -5751,19 +5754,14 @@
       "group": "special",
       "weight": 6.68,
       "approxContributionPp": null,
-      "index": 226.5,
-      "previousIndex": 229.7,
-      "yearAgoIndex": 186,
-      "momPct": -1.4,
-      "yoyPct": 21.8,
+      "index": 207.3,
+      "previousIndex": 226.5,
+      "yearAgoIndex": 189.4,
+      "momPct": -8.5,
+      "yoyPct": 9.5,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 146.5,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 143.4,
@@ -5822,7 +5820,7 @@
         {
           "month": "2016-11",
           "index": 146.8,
-          "yoyPct": 0.2
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -6418,6 +6416,11 @@
           "month": "2026-10",
           "index": 226.5,
           "yoyPct": 21.8
+        },
+        {
+          "month": "2026-11",
+          "index": 207.3,
+          "yoyPct": 9.5
         }
       ]
     },
@@ -6427,19 +6430,14 @@
       "group": "special",
       "weight": 4.01,
       "approxContributionPp": null,
-      "index": 261,
-      "previousIndex": 267.6,
-      "yearAgoIndex": 199.4,
-      "momPct": -2.5,
-      "yoyPct": 30.9,
+      "index": 225.6,
+      "previousIndex": 261,
+      "yearAgoIndex": 203,
+      "momPct": -13.6,
+      "yoyPct": 11.1,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 148.6,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 142.7,
@@ -6498,7 +6496,7 @@
         {
           "month": "2016-11",
           "index": 146.1,
-          "yoyPct": -1.7
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -7094,6 +7092,11 @@
           "month": "2026-10",
           "index": 261,
           "yoyPct": 30.9
+        },
+        {
+          "month": "2026-11",
+          "index": 225.6,
+          "yoyPct": 11.1
         }
       ]
     },
@@ -7103,19 +7106,14 @@
       "group": "special",
       "weight": 45.55,
       "approxContributionPp": null,
-      "index": 151.7,
-      "previousIndex": 151.4,
-      "yearAgoIndex": 145.5,
-      "momPct": 0.2,
-      "yoyPct": 4.3,
+      "index": 150.2,
+      "previousIndex": 151.7,
+      "yearAgoIndex": 146.4,
+      "momPct": -1,
+      "yoyPct": 2.6,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 146,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 145.5,
@@ -7174,12 +7172,17 @@
         {
           "month": "2026-09",
           "index": 151.4,
-          "yoyPct": 3.7
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 151.7,
           "yoyPct": 4.3
+        },
+        {
+          "month": "2026-11",
+          "index": 150.2,
+          "yoyPct": 2.6
         }
       ]
     },
@@ -7189,19 +7192,14 @@
       "group": "special",
       "weight": 54.45,
       "approxContributionPp": null,
-      "index": 188.7,
-      "previousIndex": 188.2,
-      "yearAgoIndex": 184.8,
-      "momPct": 0.3,
+      "index": 188.1,
+      "previousIndex": 188.7,
+      "yearAgoIndex": 184.2,
+      "momPct": -0.3,
       "yoyPct": 2.1,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 136.9,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 136.8,
@@ -7260,7 +7258,7 @@
         {
           "month": "2016-11",
           "index": 139.6,
-          "yoyPct": 2
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -7856,6 +7854,11 @@
           "month": "2026-10",
           "index": 188.7,
           "yoyPct": 2.1
+        },
+        {
+          "month": "2026-11",
+          "index": 188.1,
+          "yoyPct": 2.1
         }
       ]
     },
@@ -7865,19 +7868,14 @@
       "group": "food",
       "weight": 10.85,
       "approxContributionPp": null,
-      "index": 197.7,
-      "previousIndex": 198.3,
-      "yearAgoIndex": 193.8,
-      "momPct": -0.3,
-      "yoyPct": 2,
+      "index": 200.3,
+      "previousIndex": 197.7,
+      "yearAgoIndex": 197.4,
+      "momPct": 1.3,
+      "yoyPct": 1.5,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 142.2,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 143.2,
@@ -7936,7 +7934,7 @@
         {
           "month": "2016-11",
           "index": 139.4,
-          "yoyPct": -2
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -8532,6 +8530,11 @@
           "month": "2026-10",
           "index": 197.7,
           "yoyPct": 2
+        },
+        {
+          "month": "2026-11",
+          "index": 200.3,
+          "yoyPct": 1.5
         }
       ]
     },
@@ -8541,19 +8544,14 @@
       "group": "food",
       "weight": 6.08,
       "approxContributionPp": null,
-      "index": 209.2,
-      "previousIndex": 208.6,
-      "yearAgoIndex": 202.9,
-      "momPct": 0.3,
-      "yoyPct": 3.1,
+      "index": 209.4,
+      "previousIndex": 209.2,
+      "yearAgoIndex": 203.7,
+      "momPct": 0.1,
+      "yoyPct": 2.8,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 140.3,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 140.7,
@@ -8612,7 +8610,7 @@
         {
           "month": "2016-11",
           "index": 143.8,
-          "yoyPct": 2.5
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -9208,6 +9206,11 @@
           "month": "2026-10",
           "index": 209.2,
           "yoyPct": 3.1
+        },
+        {
+          "month": "2026-11",
+          "index": 209.4,
+          "yoyPct": 2.8
         }
       ]
     },
@@ -9217,19 +9220,14 @@
       "group": "food",
       "weight": 1.79,
       "approxContributionPp": null,
-      "index": 238.3,
-      "previousIndex": 235.1,
-      "yearAgoIndex": 231.2,
-      "momPct": 1.4,
-      "yoyPct": 3.1,
+      "index": 235,
+      "previousIndex": 238.3,
+      "yearAgoIndex": 232.4,
+      "momPct": -1.4,
+      "yoyPct": 1.1,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 228.2,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 231.2,
@@ -9288,12 +9286,17 @@
         {
           "month": "2026-09",
           "index": 235.1,
-          "yoyPct": 3
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 238.3,
           "yoyPct": 3.1
+        },
+        {
+          "month": "2026-11",
+          "index": 235,
+          "yoyPct": 1.1
         }
       ]
     },
@@ -9303,19 +9306,14 @@
       "group": "food",
       "weight": 1.68,
       "approxContributionPp": null,
-      "index": 178.9,
-      "previousIndex": 179.5,
-      "yearAgoIndex": 176.8,
-      "momPct": -0.3,
-      "yoyPct": 1.2,
+      "index": 179.8,
+      "previousIndex": 178.9,
+      "yearAgoIndex": 176.3,
+      "momPct": 0.5,
+      "yoyPct": 2,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 176.7,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 176.8,
@@ -9374,12 +9372,17 @@
         {
           "month": "2026-09",
           "index": 179.5,
-          "yoyPct": 1.6
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 178.9,
           "yoyPct": 1.2
+        },
+        {
+          "month": "2026-11",
+          "index": 179.8,
+          "yoyPct": 2
         }
       ]
     },
@@ -9389,19 +9392,14 @@
       "group": "food",
       "weight": 1.44,
       "approxContributionPp": null,
-      "index": 200.6,
-      "previousIndex": 200.5,
-      "yearAgoIndex": 199.6,
-      "momPct": 0,
-      "yoyPct": 0.5,
+      "index": 202.2,
+      "previousIndex": 200.6,
+      "yearAgoIndex": 203.2,
+      "momPct": 0.8,
+      "yoyPct": -0.5,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 198.5,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 199.6,
@@ -9460,12 +9458,17 @@
         {
           "month": "2026-09",
           "index": 200.5,
-          "yoyPct": 1
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 200.6,
           "yoyPct": 0.5
+        },
+        {
+          "month": "2026-11",
+          "index": 202.2,
+          "yoyPct": -0.5
         }
       ]
     },
@@ -9475,19 +9478,14 @@
       "group": "food",
       "weight": 1.22,
       "approxContributionPp": null,
-      "index": 175.7,
-      "previousIndex": 179.6,
-      "yearAgoIndex": 171.2,
-      "momPct": -2.2,
-      "yoyPct": 2.6,
+      "index": 182.8,
+      "previousIndex": 175.7,
+      "yearAgoIndex": 175.7,
+      "momPct": 4,
+      "yoyPct": 4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 173.1,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 171.2,
@@ -9546,12 +9544,17 @@
         {
           "month": "2026-09",
           "index": 179.6,
-          "yoyPct": 3.8
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 175.7,
           "yoyPct": 2.6
+        },
+        {
+          "month": "2026-11",
+          "index": 182.8,
+          "yoyPct": 4
         }
       ]
     },
@@ -9561,19 +9564,14 @@
       "group": "food",
       "weight": 1.21,
       "approxContributionPp": null,
-      "index": 186.8,
-      "previousIndex": 189.9,
-      "yearAgoIndex": 183.6,
-      "momPct": -1.6,
-      "yoyPct": 1.7,
+      "index": 198.6,
+      "previousIndex": 186.8,
+      "yearAgoIndex": 194,
+      "momPct": 6.3,
+      "yoyPct": 2.4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 192.8,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 183.6,
@@ -9632,12 +9630,17 @@
         {
           "month": "2026-09",
           "index": 189.9,
-          "yoyPct": -1.5
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 186.8,
           "yoyPct": 1.7
+        },
+        {
+          "month": "2026-11",
+          "index": 198.6,
+          "yoyPct": 2.4
         }
       ]
     },
@@ -9647,19 +9650,14 @@
       "group": "food",
       "weight": 0.25,
       "approxContributionPp": null,
-      "index": 202.6,
-      "previousIndex": 204.4,
-      "yearAgoIndex": 200.3,
-      "momPct": -0.9,
-      "yoyPct": 1.1,
+      "index": 201.1,
+      "previousIndex": 202.6,
+      "yearAgoIndex": 204,
+      "momPct": -0.7,
+      "yoyPct": -1.4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 200.4,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 200.3,
@@ -9718,12 +9716,17 @@
         {
           "month": "2026-09",
           "index": 204.4,
-          "yoyPct": 2
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 202.6,
           "yoyPct": 1.1
+        },
+        {
+          "month": "2026-11",
+          "index": 201.1,
+          "yoyPct": -1.4
         }
       ]
     },
@@ -9733,19 +9736,14 @@
       "group": "shelter",
       "weight": 7.66,
       "approxContributionPp": null,
-      "index": 168.4,
-      "previousIndex": 168.5,
-      "yearAgoIndex": 165.5,
-      "momPct": -0.1,
-      "yoyPct": 1.8,
+      "index": 168.1,
+      "previousIndex": 168.4,
+      "yearAgoIndex": 165.8,
+      "momPct": -0.2,
+      "yoyPct": 1.4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 164,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 165.5,
@@ -9804,12 +9802,17 @@
         {
           "month": "2026-09",
           "index": 168.5,
-          "yoyPct": 2.7
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 168.4,
           "yoyPct": 1.8
+        },
+        {
+          "month": "2026-11",
+          "index": 168.1,
+          "yoyPct": 1.4
         }
       ]
     },
@@ -9819,19 +9822,14 @@
       "group": "shelter",
       "weight": 7.45,
       "approxContributionPp": null,
-      "index": 169,
-      "previousIndex": 169.1,
-      "yearAgoIndex": 166.1,
-      "momPct": -0.1,
-      "yoyPct": 1.7,
+      "index": 168.7,
+      "previousIndex": 169,
+      "yearAgoIndex": 166.4,
+      "momPct": -0.2,
+      "yoyPct": 1.4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 118.8,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 118.9,
@@ -9890,7 +9888,7 @@
         {
           "month": "2016-11",
           "index": 119.4,
-          "yoyPct": 0.5
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -10486,6 +10484,11 @@
           "month": "2026-10",
           "index": 169,
           "yoyPct": 1.7
+        },
+        {
+          "month": "2026-11",
+          "index": 168.7,
+          "yoyPct": 1.4
         }
       ]
     },
@@ -10495,19 +10498,14 @@
       "group": "shelter",
       "weight": 17.52,
       "approxContributionPp": null,
-      "index": 197.3,
-      "previousIndex": 196.3,
-      "yearAgoIndex": 196.7,
-      "momPct": 0.5,
-      "yoyPct": 0.3,
+      "index": 197.6,
+      "previousIndex": 197.3,
+      "yearAgoIndex": 196.5,
+      "momPct": 0.2,
+      "yoyPct": 0.6,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 195.1,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 196.7,
@@ -10566,12 +10564,17 @@
         {
           "month": "2026-09",
           "index": 196.3,
-          "yoyPct": 0.6
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 197.3,
           "yoyPct": 0.3
+        },
+        {
+          "month": "2026-11",
+          "index": 197.6,
+          "yoyPct": 0.6
         }
       ]
     },
@@ -10581,19 +10584,14 @@
       "group": "shelter",
       "weight": 5.21,
       "approxContributionPp": null,
-      "index": 183.7,
-      "previousIndex": 183.2,
-      "yearAgoIndex": 183.7,
-      "momPct": 0.3,
-      "yoyPct": 0,
+      "index": 184,
+      "previousIndex": 183.7,
+      "yearAgoIndex": 183.8,
+      "momPct": 0.2,
+      "yoyPct": 0.1,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2015-11",
-          "index": 103.4,
-          "yoyPct": null
-        },
         {
           "month": "2015-12",
           "index": 103.3,
@@ -10652,7 +10650,7 @@
         {
           "month": "2016-11",
           "index": 102.9,
-          "yoyPct": -0.5
+          "yoyPct": null
         },
         {
           "month": "2016-12",
@@ -11248,6 +11246,11 @@
           "month": "2026-10",
           "index": 183.7,
           "yoyPct": 0
+        },
+        {
+          "month": "2026-11",
+          "index": 184,
+          "yoyPct": 0.1
         }
       ]
     },
@@ -11257,19 +11260,14 @@
       "group": "shelter",
       "weight": 4.38,
       "approxContributionPp": null,
-      "index": 200.7,
-      "previousIndex": 201.3,
-      "yearAgoIndex": 205,
-      "momPct": -0.3,
-      "yoyPct": -2.1,
+      "index": 200.3,
+      "previousIndex": 200.7,
+      "yearAgoIndex": 204.1,
+      "momPct": -0.2,
+      "yoyPct": -1.9,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 205.2,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 205,
@@ -11328,12 +11326,17 @@
         {
           "month": "2026-09",
           "index": 201.3,
-          "yoyPct": -1.9
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 200.7,
           "yoyPct": -2.1
+        },
+        {
+          "month": "2026-11",
+          "index": 200.3,
+          "yoyPct": -1.9
         }
       ]
     },
@@ -11344,18 +11347,13 @@
       "weight": 2.48,
       "approxContributionPp": null,
       "index": 218.2,
-      "previousIndex": 210.2,
+      "previousIndex": 218.2,
       "yearAgoIndex": 210.2,
-      "momPct": 3.8,
+      "momPct": 0,
       "yoyPct": 3.8,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 199.1,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 210.2,
@@ -11414,10 +11412,15 @@
         {
           "month": "2026-09",
           "index": 210.2,
-          "yoyPct": 5.6
+          "yoyPct": null
         },
         {
           "month": "2026-10",
+          "index": 218.2,
+          "yoyPct": 3.8
+        },
+        {
+          "month": "2026-11",
           "index": 218.2,
           "yoyPct": 3.8
         }
@@ -11429,19 +11432,14 @@
       "group": "shelter",
       "weight": 1.56,
       "approxContributionPp": null,
-      "index": 382.3,
-      "previousIndex": 382.5,
-      "yearAgoIndex": 368.2,
-      "momPct": -0.1,
-      "yoyPct": 3.8,
+      "index": 388,
+      "previousIndex": 382.3,
+      "yearAgoIndex": 368.1,
+      "momPct": 1.5,
+      "yoyPct": 5.4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 364.8,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 368.2,
@@ -11500,12 +11498,17 @@
         {
           "month": "2026-09",
           "index": 382.5,
-          "yoyPct": 4.9
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 382.3,
           "yoyPct": 3.8
+        },
+        {
+          "month": "2026-11",
+          "index": 388,
+          "yoyPct": 5.4
         }
       ]
     },
@@ -11515,19 +11518,14 @@
       "group": "shelter",
       "weight": 3.13,
       "approxContributionPp": null,
-      "index": 206.7,
-      "previousIndex": 205.9,
-      "yearAgoIndex": 191.7,
+      "index": 207.5,
+      "previousIndex": 206.7,
+      "yearAgoIndex": 194.7,
       "momPct": 0.4,
-      "yoyPct": 7.8,
+      "yoyPct": 6.6,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 194.8,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 191.7,
@@ -11586,12 +11584,17 @@
         {
           "month": "2026-09",
           "index": 205.9,
-          "yoyPct": 5.7
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 206.7,
           "yoyPct": 7.8
+        },
+        {
+          "month": "2026-11",
+          "index": 207.5,
+          "yoyPct": 6.6
         }
       ]
     },
@@ -11601,19 +11604,14 @@
       "group": "shelter",
       "weight": 1.67,
       "approxContributionPp": null,
-      "index": 178.4,
-      "previousIndex": 178.5,
-      "yearAgoIndex": 172.3,
-      "momPct": -0.1,
-      "yoyPct": 3.5,
+      "index": 180.9,
+      "previousIndex": 178.4,
+      "yearAgoIndex": 174.9,
+      "momPct": 1.4,
+      "yoyPct": 3.4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 172.3,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 172.3,
@@ -11672,12 +11670,17 @@
         {
           "month": "2026-09",
           "index": 178.5,
-          "yoyPct": 3.6
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 178.4,
           "yoyPct": 3.5
+        },
+        {
+          "month": "2026-11",
+          "index": 180.9,
+          "yoyPct": 3.4
         }
       ]
     },
@@ -11687,19 +11690,14 @@
       "group": "shelter",
       "weight": 0.44,
       "approxContributionPp": null,
-      "index": 129.3,
-      "previousIndex": 129.2,
-      "yearAgoIndex": 123.3,
-      "momPct": 0.1,
-      "yoyPct": 4.9,
+      "index": 129.8,
+      "previousIndex": 129.3,
+      "yearAgoIndex": 126.7,
+      "momPct": 0.4,
+      "yoyPct": 2.4,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 138.6,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 123.3,
@@ -11758,12 +11756,17 @@
         {
           "month": "2026-09",
           "index": 129.2,
-          "yoyPct": -6.8
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 129.3,
           "yoyPct": 4.9
+        },
+        {
+          "month": "2026-11",
+          "index": 129.8,
+          "yoyPct": 2.4
         }
       ]
     },
@@ -11773,19 +11776,14 @@
       "group": "shelter",
       "weight": 0.24,
       "approxContributionPp": null,
-      "index": 516.4,
-      "previousIndex": 494.8,
-      "yearAgoIndex": 320.6,
-      "momPct": 4.4,
-      "yoyPct": 61.1,
+      "index": 492.3,
+      "previousIndex": 516.4,
+      "yearAgoIndex": 337.2,
+      "momPct": -4.7,
+      "yoyPct": 46,
       "symbol": null,
       "caution": false,
       "history": [
-        {
-          "month": "2025-09",
-          "index": 313.5,
-          "yoyPct": null
-        },
         {
           "month": "2025-10",
           "index": 320.6,
@@ -11844,12 +11842,17 @@
         {
           "month": "2026-09",
           "index": 494.8,
-          "yoyPct": 57.8
+          "yoyPct": null
         },
         {
           "month": "2026-10",
           "index": 516.4,
           "yoyPct": 61.1
+        },
+        {
+          "month": "2026-11",
+          "index": 492.3,
+          "yoyPct": 46
         }
       ]
     }
@@ -13541,56 +13544,56 @@
       "geo": "Newfoundland and Labrador",
       "kind": "province",
       "allItems": {
-        "index": 173.3,
-        "previousIndex": 173,
-        "yearAgoIndex": 165.2,
-        "momPct": 0.2,
-        "yoyPct": 4.9,
+        "index": 171.7,
+        "previousIndex": 173.3,
+        "yearAgoIndex": 165.6,
+        "momPct": -0.9,
+        "yoyPct": 3.7,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 200.2,
-        "previousIndex": 200,
-        "yearAgoIndex": 196.1,
-        "momPct": 0.1,
-        "yoyPct": 2.1,
+        "index": 200.3,
+        "previousIndex": 200.2,
+        "yearAgoIndex": 197.3,
+        "momPct": 0,
+        "yoyPct": 1.5,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 217.2,
-        "previousIndex": 216.3,
-        "yearAgoIndex": 207.2,
-        "momPct": 0.4,
-        "yoyPct": 4.8,
+        "index": 216.8,
+        "previousIndex": 217.2,
+        "yearAgoIndex": 207.8,
+        "momPct": -0.2,
+        "yoyPct": 4.3,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 190.2,
-        "previousIndex": 189.1,
-        "yearAgoIndex": 169.3,
-        "momPct": 0.6,
-        "yoyPct": 12.3,
+        "index": 182.4,
+        "previousIndex": 190.2,
+        "yearAgoIndex": 169.9,
+        "momPct": -4.1,
+        "yoyPct": 7.4,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 283.7,
-        "previousIndex": 284.9,
-        "yearAgoIndex": 224.5,
-        "momPct": -0.4,
-        "yoyPct": 26.4,
+        "index": 256.6,
+        "previousIndex": 283.7,
+        "yearAgoIndex": 228.3,
+        "momPct": -9.6,
+        "yoyPct": 12.4,
         "symbol": null,
         "caution": false
       },
       "rent": {
-        "index": 178.7,
-        "previousIndex": 177.2,
-        "yearAgoIndex": 163.4,
-        "momPct": 0.8,
-        "yoyPct": 9.4,
+        "index": 178.8,
+        "previousIndex": 178.7,
+        "yearAgoIndex": 162.7,
+        "momPct": 0.1,
+        "yoyPct": 9.9,
         "symbol": null,
         "caution": false
       }
@@ -13599,56 +13602,56 @@
       "geo": "Prince Edward Island",
       "kind": "province",
       "allItems": {
-        "index": 176.6,
-        "previousIndex": 177.6,
-        "yearAgoIndex": 167.8,
-        "momPct": -0.6,
-        "yoyPct": 5.2,
+        "index": 174.9,
+        "previousIndex": 176.6,
+        "yearAgoIndex": 168.2,
+        "momPct": -1,
+        "yoyPct": 4,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 215.2,
-        "previousIndex": 215.6,
-        "yearAgoIndex": 210.7,
-        "momPct": -0.2,
-        "yoyPct": 2.1,
+        "index": 214.9,
+        "previousIndex": 215.2,
+        "yearAgoIndex": 212.2,
+        "momPct": -0.1,
+        "yoyPct": 1.3,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 192.6,
-        "previousIndex": 191.5,
-        "yearAgoIndex": 179.8,
-        "momPct": 0.6,
-        "yoyPct": 7.1,
+        "index": 193.6,
+        "previousIndex": 192.6,
+        "yearAgoIndex": 181.7,
+        "momPct": 0.5,
+        "yoyPct": 6.5,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 192.1,
-        "previousIndex": 193.9,
-        "yearAgoIndex": 171.2,
-        "momPct": -0.9,
-        "yoyPct": 12.2,
+        "index": 184.7,
+        "previousIndex": 192.1,
+        "yearAgoIndex": 171.9,
+        "momPct": -3.9,
+        "yoyPct": 7.4,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 309.1,
-        "previousIndex": 315.8,
-        "yearAgoIndex": 225.1,
-        "momPct": -2.1,
-        "yoyPct": 37.3,
+        "index": 277.2,
+        "previousIndex": 309.1,
+        "yearAgoIndex": 228.8,
+        "momPct": -10.3,
+        "yoyPct": 21.2,
         "symbol": null,
         "caution": false
       },
       "rent": {
-        "index": 173.8,
-        "previousIndex": 175.6,
-        "yearAgoIndex": 166,
-        "momPct": -1,
-        "yoyPct": 4.7,
+        "index": 179.8,
+        "previousIndex": 173.8,
+        "yearAgoIndex": 170.3,
+        "momPct": 3.5,
+        "yoyPct": 5.6,
         "symbol": null,
         "caution": false
       }
@@ -13657,56 +13660,56 @@
       "geo": "Nova Scotia",
       "kind": "province",
       "allItems": {
-        "index": 178.8,
-        "previousIndex": 178.1,
-        "yearAgoIndex": 168.8,
-        "momPct": 0.4,
-        "yoyPct": 5.9,
+        "index": 177,
+        "previousIndex": 178.8,
+        "yearAgoIndex": 169.1,
+        "momPct": -1,
+        "yoyPct": 4.7,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 207.5,
-        "previousIndex": 207.6,
-        "yearAgoIndex": 202.8,
-        "momPct": 0,
-        "yoyPct": 2.3,
+        "index": 208.4,
+        "previousIndex": 207.5,
+        "yearAgoIndex": 204.2,
+        "momPct": 0.4,
+        "yoyPct": 2.1,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 215.8,
-        "previousIndex": 212.6,
-        "yearAgoIndex": 198.5,
-        "momPct": 1.5,
-        "yoyPct": 8.7,
+        "index": 215,
+        "previousIndex": 215.8,
+        "yearAgoIndex": 199.6,
+        "momPct": -0.4,
+        "yoyPct": 7.7,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 185.2,
-        "previousIndex": 184.8,
-        "yearAgoIndex": 165.2,
-        "momPct": 0.2,
-        "yoyPct": 12.1,
+        "index": 178.2,
+        "previousIndex": 185.2,
+        "yearAgoIndex": 166.5,
+        "momPct": -3.8,
+        "yoyPct": 7,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 275.6,
-        "previousIndex": 276.2,
-        "yearAgoIndex": 209.1,
-        "momPct": -0.2,
-        "yoyPct": 31.8,
+        "index": 252.8,
+        "previousIndex": 275.6,
+        "yearAgoIndex": 214.1,
+        "momPct": -8.3,
+        "yoyPct": 18.1,
         "symbol": null,
         "caution": false
       },
       "rent": {
-        "index": 187.7,
-        "previousIndex": 182.9,
-        "yearAgoIndex": 170,
-        "momPct": 2.6,
-        "yoyPct": 10.4,
+        "index": 186.1,
+        "previousIndex": 187.7,
+        "yearAgoIndex": 171.5,
+        "momPct": -0.9,
+        "yoyPct": 8.5,
         "symbol": null,
         "caution": false
       }
@@ -13715,56 +13718,56 @@
       "geo": "New Brunswick",
       "kind": "province",
       "allItems": {
-        "index": 173,
-        "previousIndex": 172.6,
-        "yearAgoIndex": 165,
-        "momPct": 0.2,
-        "yoyPct": 4.8,
+        "index": 171.6,
+        "previousIndex": 173,
+        "yearAgoIndex": 165.9,
+        "momPct": -0.8,
+        "yoyPct": 3.4,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 212.8,
+        "index": 213.6,
         "previousIndex": 212.8,
-        "yearAgoIndex": 209.3,
-        "momPct": 0,
-        "yoyPct": 1.7,
+        "yearAgoIndex": 211,
+        "momPct": 0.4,
+        "yoyPct": 1.2,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 190.3,
-        "previousIndex": 189.3,
-        "yearAgoIndex": 180.6,
-        "momPct": 0.5,
-        "yoyPct": 5.4,
+        "index": 189.4,
+        "previousIndex": 190.3,
+        "yearAgoIndex": 182.1,
+        "momPct": -0.5,
+        "yoyPct": 4,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 186.3,
-        "previousIndex": 186.4,
-        "yearAgoIndex": 167.6,
-        "momPct": -0.1,
-        "yoyPct": 11.2,
+        "index": 179.7,
+        "previousIndex": 186.3,
+        "yearAgoIndex": 169.1,
+        "momPct": -3.5,
+        "yoyPct": 6.3,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 245.9,
-        "previousIndex": 248.6,
-        "yearAgoIndex": 200,
-        "momPct": -1.1,
-        "yoyPct": 23,
+        "index": 228.2,
+        "previousIndex": 245.9,
+        "yearAgoIndex": 204,
+        "momPct": -7.2,
+        "yoyPct": 11.9,
         "symbol": null,
         "caution": false
       },
       "rent": {
-        "index": 190.2,
-        "previousIndex": 187.2,
-        "yearAgoIndex": 171.9,
-        "momPct": 1.6,
-        "yoyPct": 10.6,
+        "index": 187.6,
+        "previousIndex": 190.2,
+        "yearAgoIndex": 174.7,
+        "momPct": -1.4,
+        "yoyPct": 7.4,
         "symbol": null,
         "caution": false
       }
@@ -13773,56 +13776,56 @@
       "geo": "Quebec",
       "kind": "province",
       "allItems": {
-        "index": 168.4,
-        "previousIndex": 167.7,
-        "yearAgoIndex": 162.9,
-        "momPct": 0.4,
-        "yoyPct": 3.4,
+        "index": 167.2,
+        "previousIndex": 168.4,
+        "yearAgoIndex": 162.6,
+        "momPct": -0.7,
+        "yoyPct": 2.8,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 201.8,
-        "previousIndex": 201,
-        "yearAgoIndex": 195.5,
+        "index": 202.7,
+        "previousIndex": 201.8,
+        "yearAgoIndex": 198.6,
         "momPct": 0.4,
-        "yoyPct": 3.2,
+        "yoyPct": 2.1,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 188.8,
-        "previousIndex": 188.1,
-        "yearAgoIndex": 183.3,
-        "momPct": 0.4,
-        "yoyPct": 3,
+        "index": 188.9,
+        "previousIndex": 188.8,
+        "yearAgoIndex": 183.2,
+        "momPct": 0.1,
+        "yoyPct": 3.1,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 183.9,
-        "previousIndex": 184,
-        "yearAgoIndex": 171.9,
-        "momPct": -0.1,
-        "yoyPct": 7,
+        "index": 179.5,
+        "previousIndex": 183.9,
+        "yearAgoIndex": 172.4,
+        "momPct": -2.4,
+        "yoyPct": 4.1,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 212,
-        "previousIndex": 215.7,
-        "yearAgoIndex": 180.3,
-        "momPct": -1.7,
-        "yoyPct": 17.6,
+        "index": 195.7,
+        "previousIndex": 212,
+        "yearAgoIndex": 182.1,
+        "momPct": -7.7,
+        "yoyPct": 7.5,
         "symbol": null,
         "caution": false
       },
       "rent": {
         "index": 174.2,
         "previousIndex": 174.2,
-        "yearAgoIndex": 169,
+        "yearAgoIndex": 167.4,
         "momPct": 0,
-        "yoyPct": 3.1,
+        "yoyPct": 4.1,
         "symbol": null,
         "caution": false
       }
@@ -13831,56 +13834,56 @@
       "geo": "Ontario",
       "kind": "province",
       "allItems": {
-        "index": 170.6,
-        "previousIndex": 170.3,
-        "yearAgoIndex": 166.4,
-        "momPct": 0.2,
-        "yoyPct": 2.5,
+        "index": 169.7,
+        "previousIndex": 170.6,
+        "yearAgoIndex": 166.6,
+        "momPct": -0.5,
+        "yoyPct": 1.9,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 203.7,
-        "previousIndex": 204.1,
-        "yearAgoIndex": 199.5,
-        "momPct": -0.2,
-        "yoyPct": 2.1,
+        "index": 205.5,
+        "previousIndex": 203.7,
+        "yearAgoIndex": 201.9,
+        "momPct": 0.9,
+        "yoyPct": 1.8,
         "symbol": null,
         "caution": false
       },
       "shelter": {
         "index": 190.6,
-        "previousIndex": 190.1,
-        "yearAgoIndex": 189.9,
-        "momPct": 0.3,
-        "yoyPct": 0.4,
+        "previousIndex": 190.6,
+        "yearAgoIndex": 190.2,
+        "momPct": 0,
+        "yoyPct": 0.2,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 186.1,
+        "index": 180.9,
         "previousIndex": 186.1,
-        "yearAgoIndex": 170.6,
-        "momPct": 0,
-        "yoyPct": 9.1,
+        "yearAgoIndex": 171.6,
+        "momPct": -2.8,
+        "yoyPct": 5.4,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 224,
-        "previousIndex": 227.6,
-        "yearAgoIndex": 180.3,
-        "momPct": -1.6,
-        "yoyPct": 24.2,
+        "index": 207.3,
+        "previousIndex": 224,
+        "yearAgoIndex": 186.2,
+        "momPct": -7.5,
+        "yoyPct": 11.3,
         "symbol": null,
         "caution": false
       },
       "rent": {
-        "index": 164.9,
-        "previousIndex": 164.4,
-        "yearAgoIndex": 163.1,
-        "momPct": 0.3,
-        "yoyPct": 1.1,
+        "index": 163.6,
+        "previousIndex": 164.9,
+        "yearAgoIndex": 163.7,
+        "momPct": -0.8,
+        "yoyPct": -0.1,
         "symbol": null,
         "caution": false
       }
@@ -13889,56 +13892,56 @@
       "geo": "Manitoba",
       "kind": "province",
       "allItems": {
-        "index": 173.2,
-        "previousIndex": 172.2,
-        "yearAgoIndex": 166.2,
-        "momPct": 0.6,
-        "yoyPct": 4.2,
+        "index": 171.8,
+        "previousIndex": 173.2,
+        "yearAgoIndex": 166.5,
+        "momPct": -0.8,
+        "yoyPct": 3.2,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 199.4,
-        "previousIndex": 200.1,
-        "yearAgoIndex": 194.5,
-        "momPct": -0.3,
-        "yoyPct": 2.5,
+        "index": 201.7,
+        "previousIndex": 199.4,
+        "yearAgoIndex": 197.2,
+        "momPct": 1.2,
+        "yoyPct": 2.3,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 210.2,
-        "previousIndex": 209.8,
-        "yearAgoIndex": 204.5,
-        "momPct": 0.2,
-        "yoyPct": 2.8,
+        "index": 211.2,
+        "previousIndex": 210.2,
+        "yearAgoIndex": 204.8,
+        "momPct": 0.5,
+        "yoyPct": 3.1,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 186.2,
-        "previousIndex": 183.9,
-        "yearAgoIndex": 166.1,
-        "momPct": 1.3,
-        "yoyPct": 12.1,
+        "index": 177.7,
+        "previousIndex": 186.2,
+        "yearAgoIndex": 166.9,
+        "momPct": -4.6,
+        "yoyPct": 6.5,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 212.9,
-        "previousIndex": 211.2,
-        "yearAgoIndex": 173,
-        "momPct": 0.8,
-        "yoyPct": 23.1,
+        "index": 186.3,
+        "previousIndex": 212.9,
+        "yearAgoIndex": 176.2,
+        "momPct": -12.5,
+        "yoyPct": 5.7,
         "symbol": null,
         "caution": false
       },
       "rent": {
-        "index": 174.9,
-        "previousIndex": 177,
-        "yearAgoIndex": 169.5,
-        "momPct": -1.2,
-        "yoyPct": 3.2,
+        "index": 177.9,
+        "previousIndex": 174.9,
+        "yearAgoIndex": 170.8,
+        "momPct": 1.7,
+        "yoyPct": 4.2,
         "symbol": null,
         "caution": false
       }
@@ -13947,56 +13950,56 @@
       "geo": "Saskatchewan",
       "kind": "province",
       "allItems": {
-        "index": 173,
-        "previousIndex": 172,
-        "yearAgoIndex": 166.8,
-        "momPct": 0.6,
-        "yoyPct": 3.7,
+        "index": 171.2,
+        "previousIndex": 173,
+        "yearAgoIndex": 166.7,
+        "momPct": -1,
+        "yoyPct": 2.7,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 205.5,
-        "previousIndex": 205.9,
-        "yearAgoIndex": 200.7,
-        "momPct": -0.2,
-        "yoyPct": 2.4,
+        "index": 208.2,
+        "previousIndex": 205.5,
+        "yearAgoIndex": 203.6,
+        "momPct": 1.3,
+        "yoyPct": 2.3,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 214.9,
-        "previousIndex": 214,
+        "index": 214.3,
+        "previousIndex": 214.9,
         "yearAgoIndex": 209,
-        "momPct": 0.4,
-        "yoyPct": 2.8,
+        "momPct": -0.3,
+        "yoyPct": 2.5,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 179,
-        "previousIndex": 177.1,
-        "yearAgoIndex": 161,
-        "momPct": 1.1,
-        "yoyPct": 11.2,
+        "index": 169.7,
+        "previousIndex": 179,
+        "yearAgoIndex": 160.2,
+        "momPct": -5.2,
+        "yoyPct": 5.9,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 208.6,
-        "previousIndex": 206.8,
-        "yearAgoIndex": 169.2,
-        "momPct": 0.9,
-        "yoyPct": 23.3,
+        "index": 181.4,
+        "previousIndex": 208.6,
+        "yearAgoIndex": 167.6,
+        "momPct": -13,
+        "yoyPct": 8.2,
         "symbol": null,
         "caution": false
       },
       "rent": {
-        "index": 180,
+        "index": 177.8,
         "previousIndex": 180,
-        "yearAgoIndex": 172.4,
-        "momPct": 0,
-        "yoyPct": 4.4,
+        "yearAgoIndex": 172.6,
+        "momPct": -1.2,
+        "yoyPct": 3,
         "symbol": null,
         "caution": false
       }
@@ -14005,56 +14008,56 @@
       "geo": "Alberta",
       "kind": "province",
       "allItems": {
-        "index": 179,
-        "previousIndex": 178.6,
-        "yearAgoIndex": 173.2,
-        "momPct": 0.2,
-        "yoyPct": 3.3,
+        "index": 178,
+        "previousIndex": 179,
+        "yearAgoIndex": 173.4,
+        "momPct": -0.6,
+        "yoyPct": 2.7,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 199.9,
-        "previousIndex": 201.1,
-        "yearAgoIndex": 195.7,
-        "momPct": -0.6,
+        "index": 202.8,
+        "previousIndex": 199.9,
+        "yearAgoIndex": 198.6,
+        "momPct": 1.5,
         "yoyPct": 2.1,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 228,
-        "previousIndex": 226.2,
-        "yearAgoIndex": 226.2,
-        "momPct": 0.8,
-        "yoyPct": 0.8,
+        "index": 228.4,
+        "previousIndex": 228,
+        "yearAgoIndex": 226.7,
+        "momPct": 0.2,
+        "yoyPct": 0.7,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 200.5,
-        "previousIndex": 201.3,
-        "yearAgoIndex": 180.5,
-        "momPct": -0.4,
-        "yoyPct": 11.1,
+        "index": 194,
+        "previousIndex": 200.5,
+        "yearAgoIndex": 180.2,
+        "momPct": -3.2,
+        "yoyPct": 7.7,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 232.1,
-        "previousIndex": 239.2,
-        "yearAgoIndex": 198.2,
-        "momPct": -3,
-        "yoyPct": 17.1,
+        "index": 204.3,
+        "previousIndex": 232.1,
+        "yearAgoIndex": 202.2,
+        "momPct": -12,
+        "yoyPct": 1,
         "symbol": null,
         "caution": false
       },
       "rent": {
-        "index": 168.9,
-        "previousIndex": 168.8,
-        "yearAgoIndex": 174,
-        "momPct": 0.1,
-        "yoyPct": -2.9,
+        "index": 169.5,
+        "previousIndex": 168.9,
+        "yearAgoIndex": 174.2,
+        "momPct": 0.4,
+        "yoyPct": -2.7,
         "symbol": null,
         "caution": false
       }
@@ -14063,56 +14066,56 @@
       "geo": "British Columbia",
       "kind": "province",
       "allItems": {
-        "index": 163.4,
-        "previousIndex": 163.5,
-        "yearAgoIndex": 159.4,
-        "momPct": -0.1,
-        "yoyPct": 2.5,
+        "index": 162.4,
+        "previousIndex": 163.4,
+        "yearAgoIndex": 159.5,
+        "momPct": -0.6,
+        "yoyPct": 1.8,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 194.4,
-        "previousIndex": 194.8,
-        "yearAgoIndex": 189.9,
-        "momPct": -0.2,
-        "yoyPct": 2.4,
+        "index": 196.5,
+        "previousIndex": 194.4,
+        "yearAgoIndex": 192.6,
+        "momPct": 1.1,
+        "yoyPct": 2,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 167.1,
-        "previousIndex": 167.2,
-        "yearAgoIndex": 166,
-        "momPct": -0.1,
-        "yoyPct": 0.7,
+        "index": 167.7,
+        "previousIndex": 167.1,
+        "yearAgoIndex": 166.3,
+        "momPct": 0.4,
+        "yoyPct": 0.8,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 178.9,
-        "previousIndex": 178.6,
-        "yearAgoIndex": 167.5,
-        "momPct": 0.2,
-        "yoyPct": 6.8,
+        "index": 174.9,
+        "previousIndex": 178.9,
+        "yearAgoIndex": 167.3,
+        "momPct": -2.2,
+        "yoyPct": 4.5,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 234,
-        "previousIndex": 236.1,
-        "yearAgoIndex": 194.5,
-        "momPct": -0.9,
-        "yoyPct": 20.3,
+        "index": 216.6,
+        "previousIndex": 234,
+        "yearAgoIndex": 193.8,
+        "momPct": -7.4,
+        "yoyPct": 11.8,
         "symbol": null,
         "caution": false
       },
       "rent": {
-        "index": 166.9,
-        "previousIndex": 169.5,
-        "yearAgoIndex": 164.7,
-        "momPct": -1.5,
-        "yoyPct": 1.3,
+        "index": 167.8,
+        "previousIndex": 166.9,
+        "yearAgoIndex": 166.1,
+        "momPct": 0.5,
+        "yoyPct": 1,
         "symbol": null,
         "caution": false
       }
@@ -14123,47 +14126,47 @@
       "geo": "Whitehorse, Yukon",
       "kind": "territorial",
       "allItems": {
-        "index": 172.9,
-        "previousIndex": 174.4,
-        "yearAgoIndex": 164.6,
-        "momPct": -0.9,
-        "yoyPct": 5,
+        "index": 173,
+        "previousIndex": 172.9,
+        "yearAgoIndex": 164.3,
+        "momPct": 0.1,
+        "yoyPct": 5.3,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 174.9,
-        "previousIndex": 175.4,
-        "yearAgoIndex": 168.5,
-        "momPct": -0.3,
-        "yoyPct": 3.8,
+        "index": 176.4,
+        "previousIndex": 174.9,
+        "yearAgoIndex": 171,
+        "momPct": 0.9,
+        "yoyPct": 3.2,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 237.2,
-        "previousIndex": 241,
-        "yearAgoIndex": 224.3,
-        "momPct": -1.6,
-        "yoyPct": 5.8,
+        "index": 237.9,
+        "previousIndex": 237.2,
+        "yearAgoIndex": 224.4,
+        "momPct": 0.3,
+        "yoyPct": 6,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 185.8,
-        "previousIndex": 183.7,
-        "yearAgoIndex": 166.7,
-        "momPct": 1.1,
-        "yoyPct": 11.5,
+        "index": 187.4,
+        "previousIndex": 185.8,
+        "yearAgoIndex": 165.6,
+        "momPct": 0.9,
+        "yoyPct": 13.2,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 280.3,
-        "previousIndex": 305.9,
-        "yearAgoIndex": 231.7,
-        "momPct": -8.4,
-        "yoyPct": 21,
+        "index": 274.7,
+        "previousIndex": 280.3,
+        "yearAgoIndex": 227.7,
+        "momPct": -2,
+        "yoyPct": 20.6,
         "symbol": null,
         "caution": false
       },
@@ -14173,47 +14176,47 @@
       "geo": "Yellowknife, Northwest Territories",
       "kind": "territorial",
       "allItems": {
-        "index": 171.2,
-        "previousIndex": 170,
-        "yearAgoIndex": 163.6,
-        "momPct": 0.7,
+        "index": 171.5,
+        "previousIndex": 171.2,
+        "yearAgoIndex": 163.9,
+        "momPct": 0.2,
         "yoyPct": 4.6,
         "symbol": null,
         "caution": false
       },
       "food": {
-        "index": 193.1,
+        "index": 196.1,
         "previousIndex": 193.1,
-        "yearAgoIndex": 187.7,
-        "momPct": 0,
-        "yoyPct": 2.9,
+        "yearAgoIndex": 191.7,
+        "momPct": 1.6,
+        "yoyPct": 2.3,
         "symbol": null,
         "caution": false
       },
       "shelter": {
-        "index": 214,
-        "previousIndex": 211.3,
-        "yearAgoIndex": 200,
-        "momPct": 1.3,
-        "yoyPct": 7,
+        "index": 215.9,
+        "previousIndex": 214,
+        "yearAgoIndex": 199.8,
+        "momPct": 0.9,
+        "yoyPct": 8.1,
         "symbol": null,
         "caution": false
       },
       "transportation": {
-        "index": 178,
-        "previousIndex": 174.9,
-        "yearAgoIndex": 162.6,
-        "momPct": 1.8,
-        "yoyPct": 9.5,
+        "index": 176.8,
+        "previousIndex": 178,
+        "yearAgoIndex": 161.8,
+        "momPct": -0.7,
+        "yoyPct": 9.3,
         "symbol": null,
         "caution": false
       },
       "energy": {
-        "index": 280.7,
-        "previousIndex": 274.4,
-        "yearAgoIndex": 229.8,
-        "momPct": 2.3,
-        "yoyPct": 22.1,
+        "index": 284.2,
+        "previousIndex": 280.7,
+        "yearAgoIndex": 229.2,
+        "momPct": 1.2,
+        "yoyPct": 24,
         "symbol": null,
         "caution": false
       },
@@ -14223,11 +14226,11 @@
       "geo": "Iqaluit, Nunavut",
       "kind": "territorial",
       "allItems": {
-        "index": 149.7,
-        "previousIndex": 149.6,
-        "yearAgoIndex": 145.1,
-        "momPct": 0.1,
-        "yoyPct": 3.2,
+        "index": 150.6,
+        "previousIndex": 149.7,
+        "yearAgoIndex": 146.1,
+        "momPct": 0.6,
+        "yoyPct": 3.1,
         "symbol": null,
         "caution": false
       },
@@ -14243,21 +14246,21 @@
       "geo": "Calgary, Alberta",
       "kind": "city",
       "allItems": {
-        "index": 182.1,
-        "previousIndex": 181.6,
+        "index": 181.2,
+        "previousIndex": 182.1,
         "yearAgoIndex": 176.6,
-        "momPct": 0.3,
-        "yoyPct": 3.1,
+        "momPct": -0.5,
+        "yoyPct": 2.6,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 238.8,
-        "previousIndex": 236.7,
-        "yearAgoIndex": 239.4,
-        "momPct": 0.9,
-        "yoyPct": -0.3,
+        "index": 239.9,
+        "previousIndex": 238.8,
+        "yearAgoIndex": 238.7,
+        "momPct": 0.5,
+        "yoyPct": 0.5,
         "symbol": null,
         "caution": false
       },
@@ -14269,21 +14272,21 @@
       "geo": "Charlottetown and Summerside, Prince Edward Island",
       "kind": "city",
       "allItems": {
-        "index": 177.4,
-        "previousIndex": 178.5,
-        "yearAgoIndex": 168.8,
-        "momPct": -0.6,
-        "yoyPct": 5.1,
+        "index": 175.9,
+        "previousIndex": 177.4,
+        "yearAgoIndex": 169.3,
+        "momPct": -0.8,
+        "yoyPct": 3.9,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 191.3,
-        "previousIndex": 191,
-        "yearAgoIndex": 179,
-        "momPct": 0.2,
-        "yoyPct": 6.9,
+        "index": 192.7,
+        "previousIndex": 191.3,
+        "yearAgoIndex": 180.9,
+        "momPct": 0.7,
+        "yoyPct": 6.5,
         "symbol": null,
         "caution": false
       },
@@ -14295,21 +14298,21 @@
       "geo": "Edmonton, Alberta",
       "kind": "city",
       "allItems": {
-        "index": 177.1,
-        "previousIndex": 176.6,
-        "yearAgoIndex": 171.2,
-        "momPct": 0.3,
-        "yoyPct": 3.4,
+        "index": 176.1,
+        "previousIndex": 177.1,
+        "yearAgoIndex": 171.5,
+        "momPct": -0.6,
+        "yoyPct": 2.7,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 222.7,
-        "previousIndex": 220.6,
-        "yearAgoIndex": 219.6,
-        "momPct": 1,
-        "yoyPct": 1.4,
+        "index": 223.1,
+        "previousIndex": 222.7,
+        "yearAgoIndex": 220.7,
+        "momPct": 0.2,
+        "yoyPct": 1.1,
         "symbol": null,
         "caution": false
       },
@@ -14321,21 +14324,21 @@
       "geo": "Halifax, Nova Scotia",
       "kind": "city",
       "allItems": {
-        "index": 177.4,
-        "previousIndex": 176.5,
-        "yearAgoIndex": 167.7,
-        "momPct": 0.5,
-        "yoyPct": 5.8,
+        "index": 175.7,
+        "previousIndex": 177.4,
+        "yearAgoIndex": 168.1,
+        "momPct": -1,
+        "yoyPct": 4.5,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 209.6,
-        "previousIndex": 206,
-        "yearAgoIndex": 194,
-        "momPct": 1.7,
-        "yoyPct": 8,
+        "index": 209.2,
+        "previousIndex": 209.6,
+        "yearAgoIndex": 195.4,
+        "momPct": -0.2,
+        "yoyPct": 7.1,
         "symbol": null,
         "caution": false
       },
@@ -14347,21 +14350,21 @@
       "geo": "Montréal, Quebec",
       "kind": "city",
       "allItems": {
-        "index": 171.6,
-        "previousIndex": 170.6,
-        "yearAgoIndex": 166,
-        "momPct": 0.6,
-        "yoyPct": 3.4,
+        "index": 170.3,
+        "previousIndex": 171.6,
+        "yearAgoIndex": 165.5,
+        "momPct": -0.8,
+        "yoyPct": 2.9,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 199.9,
-        "previousIndex": 198.4,
-        "yearAgoIndex": 194,
-        "momPct": 0.8,
-        "yoyPct": 3,
+        "index": 199.8,
+        "previousIndex": 199.9,
+        "yearAgoIndex": 193.2,
+        "momPct": -0.1,
+        "yoyPct": 3.4,
         "symbol": null,
         "caution": false
       },
@@ -14373,21 +14376,21 @@
       "geo": "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
       "kind": "city",
       "allItems": {
-        "index": 172.5,
-        "previousIndex": 172,
-        "yearAgoIndex": 167,
-        "momPct": 0.3,
-        "yoyPct": 3.3,
+        "index": 171.6,
+        "previousIndex": 172.5,
+        "yearAgoIndex": 167.3,
+        "momPct": -0.5,
+        "yoyPct": 2.6,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 202.7,
-        "previousIndex": 201.5,
+        "index": 202.5,
+        "previousIndex": 202.7,
         "yearAgoIndex": 197.5,
-        "momPct": 0.6,
-        "yoyPct": 2.6,
+        "momPct": -0.1,
+        "yoyPct": 2.5,
         "symbol": null,
         "caution": false
       },
@@ -14399,20 +14402,20 @@
       "geo": "Québec, Quebec",
       "kind": "city",
       "allItems": {
-        "index": 166.5,
-        "previousIndex": 166,
+        "index": 165.4,
+        "previousIndex": 166.5,
         "yearAgoIndex": 160.9,
-        "momPct": 0.3,
-        "yoyPct": 3.5,
+        "momPct": -0.7,
+        "yoyPct": 2.8,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 182.3,
-        "previousIndex": 182.5,
-        "yearAgoIndex": 177.5,
-        "momPct": -0.1,
+        "index": 183.2,
+        "previousIndex": 182.3,
+        "yearAgoIndex": 178.3,
+        "momPct": 0.5,
         "yoyPct": 2.7,
         "symbol": null,
         "caution": false
@@ -14425,21 +14428,21 @@
       "geo": "Regina, Saskatchewan",
       "kind": "city",
       "allItems": {
-        "index": 174.4,
-        "previousIndex": 173.5,
+        "index": 172.4,
+        "previousIndex": 174.4,
         "yearAgoIndex": 168.3,
-        "momPct": 0.5,
-        "yoyPct": 3.6,
+        "momPct": -1.1,
+        "yoyPct": 2.4,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 216.3,
-        "previousIndex": 215.5,
-        "yearAgoIndex": 211,
-        "momPct": 0.4,
-        "yoyPct": 2.5,
+        "index": 214.2,
+        "previousIndex": 216.3,
+        "yearAgoIndex": 211.3,
+        "momPct": -1,
+        "yoyPct": 1.4,
         "symbol": null,
         "caution": false
       },
@@ -14451,21 +14454,21 @@
       "geo": "Saint John, New Brunswick",
       "kind": "city",
       "allItems": {
-        "index": 172.9,
-        "previousIndex": 172.2,
-        "yearAgoIndex": 165.1,
-        "momPct": 0.4,
-        "yoyPct": 4.7,
+        "index": 171.9,
+        "previousIndex": 172.9,
+        "yearAgoIndex": 166.1,
+        "momPct": -0.6,
+        "yoyPct": 3.5,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 190,
-        "previousIndex": 188.1,
-        "yearAgoIndex": 181.3,
-        "momPct": 1,
-        "yoyPct": 4.8,
+        "index": 190.9,
+        "previousIndex": 190,
+        "yearAgoIndex": 183,
+        "momPct": 0.5,
+        "yoyPct": 4.3,
         "symbol": null,
         "caution": false
       },
@@ -14477,21 +14480,21 @@
       "geo": "Saskatoon, Saskatchewan",
       "kind": "city",
       "allItems": {
-        "index": 174.5,
-        "previousIndex": 173.6,
-        "yearAgoIndex": 168.4,
-        "momPct": 0.5,
-        "yoyPct": 3.6,
+        "index": 173,
+        "previousIndex": 174.5,
+        "yearAgoIndex": 168.2,
+        "momPct": -0.9,
+        "yoyPct": 2.9,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 219.2,
-        "previousIndex": 218.8,
-        "yearAgoIndex": 214,
-        "momPct": 0.2,
-        "yoyPct": 2.4,
+        "index": 219.5,
+        "previousIndex": 219.2,
+        "yearAgoIndex": 213.5,
+        "momPct": 0.1,
+        "yoyPct": 2.8,
         "symbol": null,
         "caution": false
       },
@@ -14503,21 +14506,21 @@
       "geo": "St. John's, Newfoundland and Labrador",
       "kind": "city",
       "allItems": {
-        "index": 172.6,
-        "previousIndex": 172.2,
-        "yearAgoIndex": 164.2,
-        "momPct": 0.2,
-        "yoyPct": 5.1,
+        "index": 170.9,
+        "previousIndex": 172.6,
+        "yearAgoIndex": 164.7,
+        "momPct": -1,
+        "yoyPct": 3.8,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 211.4,
-        "previousIndex": 210.5,
-        "yearAgoIndex": 200.7,
-        "momPct": 0.4,
-        "yoyPct": 5.3,
+        "index": 210.9,
+        "previousIndex": 211.4,
+        "yearAgoIndex": 201.5,
+        "momPct": -0.2,
+        "yoyPct": 4.7,
         "symbol": null,
         "caution": false
       },
@@ -14529,21 +14532,21 @@
       "geo": "Thunder Bay, Ontario",
       "kind": "city",
       "allItems": {
-        "index": 159.7,
-        "previousIndex": 158.5,
-        "yearAgoIndex": 154.7,
-        "momPct": 0.8,
-        "yoyPct": 3.2,
+        "index": 158.8,
+        "previousIndex": 159.7,
+        "yearAgoIndex": 154.8,
+        "momPct": -0.6,
+        "yoyPct": 2.6,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 156.5,
-        "previousIndex": 153.7,
-        "yearAgoIndex": 152.1,
-        "momPct": 1.8,
-        "yoyPct": 2.9,
+        "index": 156.2,
+        "previousIndex": 156.5,
+        "yearAgoIndex": 152.2,
+        "momPct": -0.2,
+        "yoyPct": 2.6,
         "symbol": null,
         "caution": false
       },
@@ -14555,21 +14558,21 @@
       "geo": "Toronto, Ontario",
       "kind": "city",
       "allItems": {
-        "index": 171.9,
-        "previousIndex": 171.6,
-        "yearAgoIndex": 168.4,
-        "momPct": 0.2,
-        "yoyPct": 2.1,
+        "index": 171.2,
+        "previousIndex": 171.9,
+        "yearAgoIndex": 168.6,
+        "momPct": -0.4,
+        "yoyPct": 1.5,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 190.6,
-        "previousIndex": 190.7,
-        "yearAgoIndex": 192,
-        "momPct": -0.1,
-        "yoyPct": -0.7,
+        "index": 190.7,
+        "previousIndex": 190.6,
+        "yearAgoIndex": 191.7,
+        "momPct": 0.1,
+        "yoyPct": -0.5,
         "symbol": null,
         "caution": false
       },
@@ -14581,21 +14584,21 @@
       "geo": "Vancouver, British Columbia",
       "kind": "city",
       "allItems": {
-        "index": 166.4,
-        "previousIndex": 166.8,
+        "index": 165.4,
+        "previousIndex": 166.4,
         "yearAgoIndex": 162.3,
-        "momPct": -0.2,
-        "yoyPct": 2.5,
+        "momPct": -0.6,
+        "yoyPct": 1.9,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 174.5,
-        "previousIndex": 175.3,
-        "yearAgoIndex": 173.2,
-        "momPct": -0.5,
-        "yoyPct": 0.8,
+        "index": 174.8,
+        "previousIndex": 174.5,
+        "yearAgoIndex": 173.3,
+        "momPct": 0.2,
+        "yoyPct": 0.9,
         "symbol": null,
         "caution": false
       },
@@ -14607,21 +14610,21 @@
       "geo": "Victoria, British Columbia",
       "kind": "city",
       "allItems": {
-        "index": 161,
-        "previousIndex": 160.9,
-        "yearAgoIndex": 156.8,
-        "momPct": 0.1,
-        "yoyPct": 2.7,
+        "index": 160.1,
+        "previousIndex": 161,
+        "yearAgoIndex": 156.9,
+        "momPct": -0.6,
+        "yoyPct": 2,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 163.2,
-        "previousIndex": 162.6,
-        "yearAgoIndex": 160.3,
+        "index": 163.8,
+        "previousIndex": 163.2,
+        "yearAgoIndex": 160.6,
         "momPct": 0.4,
-        "yoyPct": 1.8,
+        "yoyPct": 2,
         "symbol": null,
         "caution": false
       },
@@ -14633,21 +14636,21 @@
       "geo": "Winnipeg, Manitoba",
       "kind": "city",
       "allItems": {
-        "index": 172.8,
-        "previousIndex": 171.9,
-        "yearAgoIndex": 166,
-        "momPct": 0.5,
-        "yoyPct": 4.1,
+        "index": 171.6,
+        "previousIndex": 172.8,
+        "yearAgoIndex": 166.3,
+        "momPct": -0.7,
+        "yoyPct": 3.2,
         "symbol": null,
         "caution": false
       },
       "food": null,
       "shelter": {
-        "index": 206.1,
+        "index": 207.5,
         "previousIndex": 206.1,
-        "yearAgoIndex": 200.7,
-        "momPct": 0,
-        "yoyPct": 2.7,
+        "yearAgoIndex": 200.9,
+        "momPct": 0.7,
+        "yoyPct": 3.3,
         "symbol": null,
         "caution": false
       },
@@ -14659,15 +14662,11 @@
   "groceries": [
     {
       "name": "Ground beef, per kilogram",
-      "price": 16.92,
-      "yearAgoPrice": 14.85,
-      "yoyPct": 13.9,
+      "price": 16.96,
+      "yearAgoPrice": 15.83,
+      "yoyPct": 7.1,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 11.69
-        },
         {
           "month": "2023-10",
           "price": 11.82
@@ -14811,20 +14810,20 @@
         {
           "month": "2026-09",
           "price": 16.92
+        },
+        {
+          "month": "2026-10",
+          "price": 16.96
         }
       ]
     },
     {
       "name": "Whole chicken, per kilogram",
-      "price": 7.34,
-      "yearAgoPrice": 7.05,
-      "yoyPct": 4.1,
+      "price": 8.58,
+      "yearAgoPrice": 7.4,
+      "yoyPct": 15.9,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 6.16
-        },
         {
           "month": "2023-10",
           "price": 6.74
@@ -14968,20 +14967,20 @@
         {
           "month": "2026-09",
           "price": 7.34
+        },
+        {
+          "month": "2026-10",
+          "price": 8.58
         }
       ]
     },
     {
       "name": "Chicken breasts, per kilogram",
-      "price": 14.48,
-      "yearAgoPrice": 14.73,
-      "yoyPct": -1.7,
+      "price": 14.03,
+      "yearAgoPrice": 14.17,
+      "yoyPct": -1,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 15.48
-        },
         {
           "month": "2023-10",
           "price": 14.06
@@ -15125,20 +15124,20 @@
         {
           "month": "2026-09",
           "price": 14.48
+        },
+        {
+          "month": "2026-10",
+          "price": 14.03
         }
       ]
     },
     {
       "name": "Milk, 2 litres",
-      "price": 5.5,
-      "yearAgoPrice": 5.39,
-      "yoyPct": 2,
+      "price": 5.53,
+      "yearAgoPrice": 5.38,
+      "yoyPct": 2.8,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 5.06
-        },
         {
           "month": "2023-10",
           "price": 5.08
@@ -15282,20 +15281,20 @@
         {
           "month": "2026-09",
           "price": 5.5
+        },
+        {
+          "month": "2026-10",
+          "price": 5.53
         }
       ]
     },
     {
       "name": "Eggs, 1 dozen",
-      "price": 4.83,
-      "yearAgoPrice": 4.89,
-      "yoyPct": -1.2,
+      "price": 4.78,
+      "yearAgoPrice": 4.76,
+      "yoyPct": 0.4,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 4.48
-        },
         {
           "month": "2023-10",
           "price": 4.47
@@ -15439,20 +15438,20 @@
         {
           "month": "2026-09",
           "price": 4.83
+        },
+        {
+          "month": "2026-10",
+          "price": 4.78
         }
       ]
     },
     {
       "name": "Butter, 454 grams",
-      "price": 5.58,
-      "yearAgoPrice": 5.52,
-      "yoyPct": 1.1,
+      "price": 5.66,
+      "yearAgoPrice": 5.75,
+      "yoyPct": -1.6,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 5.53
-        },
         {
           "month": "2023-10",
           "price": 6.12
@@ -15596,20 +15595,20 @@
         {
           "month": "2026-09",
           "price": 5.58
+        },
+        {
+          "month": "2026-10",
+          "price": 5.66
         }
       ]
     },
     {
       "name": "White bread, 675 grams",
-      "price": 3.58,
-      "yearAgoPrice": 3.46,
-      "yoyPct": 3.5,
+      "price": 3.62,
+      "yearAgoPrice": 3.53,
+      "yoyPct": 2.5,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 3.54
-        },
         {
           "month": "2023-10",
           "price": 3.63
@@ -15753,20 +15752,20 @@
         {
           "month": "2026-09",
           "price": 3.58
+        },
+        {
+          "month": "2026-10",
+          "price": 3.62
         }
       ]
     },
     {
       "name": "White rice, 2 kilograms",
-      "price": 9.35,
-      "yearAgoPrice": 9.37,
-      "yoyPct": -0.2,
+      "price": 9.54,
+      "yearAgoPrice": 9.45,
+      "yoyPct": 1,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 9.84
-        },
         {
           "month": "2023-10",
           "price": 9.65
@@ -15910,20 +15909,20 @@
         {
           "month": "2026-09",
           "price": 9.35
+        },
+        {
+          "month": "2026-10",
+          "price": 9.54
         }
       ]
     },
     {
       "name": "Dry or fresh pasta, 500 grams",
-      "price": 3.4,
-      "yearAgoPrice": 3.22,
-      "yoyPct": 5.6,
+      "price": 3.42,
+      "yearAgoPrice": 3.31,
+      "yoyPct": 3.3,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 3.33
-        },
         {
           "month": "2023-10",
           "price": 3.39
@@ -16067,20 +16066,20 @@
         {
           "month": "2026-09",
           "price": 3.4
+        },
+        {
+          "month": "2026-10",
+          "price": 3.42
         }
       ]
     },
     {
       "name": "Apples, per kilogram",
-      "price": 4.79,
-      "yearAgoPrice": 4.68,
-      "yoyPct": 2.4,
+      "price": 4.37,
+      "yearAgoPrice": 4.4,
+      "yoyPct": -0.7,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 4.5
-        },
         {
           "month": "2023-10",
           "price": 4.63
@@ -16224,20 +16223,20 @@
         {
           "month": "2026-09",
           "price": 4.79
+        },
+        {
+          "month": "2026-10",
+          "price": 4.37
         }
       ]
     },
     {
       "name": "Bananas, per kilogram",
-      "price": 1.88,
+      "price": 1.89,
       "yearAgoPrice": 1.67,
-      "yoyPct": 12.6,
+      "yoyPct": 13.2,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 1.68
-        },
         {
           "month": "2023-10",
           "price": 1.68
@@ -16381,20 +16380,20 @@
         {
           "month": "2026-09",
           "price": 1.88
+        },
+        {
+          "month": "2026-10",
+          "price": 1.89
         }
       ]
     },
     {
       "name": "Potatoes, per kilogram",
-      "price": 5.12,
-      "yearAgoPrice": 4.88,
-      "yoyPct": 4.9,
+      "price": 4.99,
+      "yearAgoPrice": 5.04,
+      "yoyPct": -1,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 4.99
-        },
         {
           "month": "2023-10",
           "price": 4.99
@@ -16538,20 +16537,20 @@
         {
           "month": "2026-09",
           "price": 5.12
+        },
+        {
+          "month": "2026-10",
+          "price": 4.99
         }
       ]
     },
     {
       "name": "Tomatoes, per kilogram",
-      "price": 4.71,
-      "yearAgoPrice": 4.67,
-      "yoyPct": 0.9,
+      "price": 5.26,
+      "yearAgoPrice": 4.64,
+      "yoyPct": 13.4,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 4.27
-        },
         {
           "month": "2023-10",
           "price": 4.79
@@ -16695,20 +16694,20 @@
         {
           "month": "2026-09",
           "price": 4.71
+        },
+        {
+          "month": "2026-10",
+          "price": 5.26
         }
       ]
     },
     {
       "name": "Roasted or ground coffee, 340 grams",
-      "price": 9.27,
-      "yearAgoPrice": 9.14,
-      "yoyPct": 1.4,
+      "price": 9.32,
+      "yearAgoPrice": 9.3,
+      "yoyPct": 0.2,
       "symbol": null,
       "history": [
-        {
-          "month": "2023-09",
-          "price": 6.57
-        },
         {
           "month": "2023-10",
           "price": 6.39
@@ -16852,27 +16851,25 @@
         {
           "month": "2026-09",
           "price": 9.27
+        },
+        {
+          "month": "2026-10",
+          "price": 9.32
         }
       ]
     }
   ],
   "wages": {
-    "referenceMonth": "2026-10",
-    "releaseDate": "2026-11-06",
+    "referenceMonth": "2026-11",
+    "releaseDate": "2026-12-04",
     "population": "Employees aged 15 and over, both full- and part-time, all industries",
     "hourly": {
-      "value": 37.89,
-      "yearAgo": 37.06,
-      "yoyPct": 2.2,
-      "realYoyPct": -0.8,
+      "value": 37.88,
+      "yearAgo": 37,
+      "yoyPct": 2.4,
+      "realYoyPct": 0,
       "symbol": null,
       "history": [
-        {
-          "month": "2015-11",
-          "value": 26.28,
-          "yoyPct": null,
-          "realYoyPct": null
-        },
         {
           "month": "2015-12",
           "value": 26.25,
@@ -16942,8 +16939,8 @@
         {
           "month": "2016-11",
           "value": 26.64,
-          "yoyPct": 1.4,
-          "realYoyPct": 0.2
+          "yoyPct": null,
+          "realYoyPct": null
         },
         {
           "month": "2016-12",
@@ -17658,22 +17655,22 @@
           "value": 37.89,
           "yoyPct": 2.2,
           "realYoyPct": -0.8
+        },
+        {
+          "month": "2026-11",
+          "value": 37.88,
+          "yoyPct": 2.4,
+          "realYoyPct": 0
         }
       ]
     },
     "weekly": {
-      "value": 1384.39,
-      "yearAgo": 1349.22,
-      "yoyPct": 2.6,
-      "realYoyPct": -0.5,
+      "value": 1381.69,
+      "yearAgo": 1343.95,
+      "yoyPct": 2.8,
+      "realYoyPct": 0.4,
       "symbol": null,
       "history": [
-        {
-          "month": "2015-11",
-          "value": 961.17,
-          "yoyPct": null,
-          "realYoyPct": null
-        },
         {
           "month": "2015-12",
           "value": 957.77,
@@ -17743,8 +17740,8 @@
         {
           "month": "2016-11",
           "value": 968.06,
-          "yoyPct": 0.7,
-          "realYoyPct": -0.5
+          "yoyPct": null,
+          "realYoyPct": null
         },
         {
           "month": "2016-12",
@@ -18459,22 +18456,22 @@
           "value": 1384.39,
           "yoyPct": 2.6,
           "realYoyPct": -0.5
+        },
+        {
+          "month": "2026-11",
+          "value": 1381.69,
+          "yoyPct": 2.8,
+          "realYoyPct": 0.4
         }
       ]
     },
     "medianHourly": {
       "value": 32,
-      "yearAgo": 31.25,
-      "yoyPct": 2.4,
-      "realYoyPct": -0.7,
+      "yearAgo": 31.28,
+      "yoyPct": 2.3,
+      "realYoyPct": -0.1,
       "symbol": null,
       "history": [
-        {
-          "month": "2015-11",
-          "value": 22.6,
-          "yoyPct": null,
-          "realYoyPct": null
-        },
         {
           "month": "2015-12",
           "value": 22.51,
@@ -18544,8 +18541,8 @@
         {
           "month": "2016-11",
           "value": 22.79,
-          "yoyPct": 0.8,
-          "realYoyPct": -0.3
+          "yoyPct": null,
+          "realYoyPct": null
         },
         {
           "month": "2016-12",
@@ -19260,79 +19257,85 @@
           "value": 32,
           "yoyPct": 2.4,
           "realYoyPct": -0.7
+        },
+        {
+          "month": "2026-11",
+          "value": 32,
+          "yoyPct": 2.3,
+          "realYoyPct": -0.1
         }
       ]
     },
-    "cpiYoyPct": 3.1,
+    "cpiYoyPct": 2.4,
     "provinces": [
       {
         "geo": "Newfoundland and Labrador",
-        "value": 33.91,
-        "yearAgo": 33.67,
-        "yoyPct": 0.7,
+        "value": 34.38,
+        "yearAgo": 33.44,
+        "yoyPct": 2.8,
         "symbol": null
       },
       {
         "geo": "Prince Edward Island",
-        "value": 32.53,
-        "yearAgo": 30.96,
-        "yoyPct": 5.1,
+        "value": 33.25,
+        "yearAgo": 31.41,
+        "yoyPct": 5.9,
         "symbol": null
       },
       {
         "geo": "Nova Scotia",
-        "value": 34.02,
-        "yearAgo": 33.1,
-        "yoyPct": 2.8,
+        "value": 34.16,
+        "yearAgo": 33.38,
+        "yoyPct": 2.3,
         "symbol": null
       },
       {
         "geo": "New Brunswick",
-        "value": 33.44,
-        "yearAgo": 31.66,
-        "yoyPct": 5.6,
+        "value": 33.54,
+        "yearAgo": 32.07,
+        "yoyPct": 4.6,
         "symbol": null
       },
       {
         "geo": "Quebec",
-        "value": 37,
-        "yearAgo": 35.63,
-        "yoyPct": 3.8,
+        "value": 37.13,
+        "yearAgo": 35.69,
+        "yoyPct": 4,
         "symbol": null
       },
       {
         "geo": "Ontario",
-        "value": 38.96,
-        "yearAgo": 38.68,
-        "yoyPct": 0.7,
+        "value": 38.81,
+        "yearAgo": 38.48,
+        "yoyPct": 0.9,
         "symbol": null
       },
       {
         "geo": "Manitoba",
-        "value": 32.46,
-        "yearAgo": 31.75,
-        "yoyPct": 2.2,
+        "value": 32.76,
+        "yearAgo": 31.98,
+        "yoyPct": 2.4,
         "symbol": null
       },
       {
         "geo": "Saskatchewan",
-        "value": 34.21,
-        "yearAgo": 33.53,
-        "yoyPct": 2,
+        "value": 34.26,
+        "yearAgo": 33.61,
+        "yoyPct": 1.9,
         "symbol": null
       },
       {
         "geo": "Alberta",
-        "value": 39,
-        "yearAgo": 37.93,
-        "yoyPct": 2.8,
+        "value": 38.58,
+        "yearAgo": 37.65,
+        "yoyPct": 2.5,
         "symbol": null
       },
       {
         "geo": "British Columbia",
-        "value": 39.54,
-        "yearAgo": 38.23,
-        "yoyPct": 3.4,
+        "value": 39.79,
+        "yearAgo": 38.28,
+        "yoyPct": 3.9,
         "symbol": null
       }
     ]

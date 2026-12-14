@@ -110,12 +110,27 @@ export function component(id: string): ComponentRow & { yoyPct: number; index: n
   return row as ComponentRow & { yoyPct: number; index: number };
 }
 
-export function coreMeasure(id: string): CoreRow & { value: number } {
+export function coreSeries(id: string): CoreRow {
   const row = inflation.core.find((item) => item.id === id);
-  if (!row || row.value == null) {
+  if (!row) throw new Error(`Core measure ${id} is missing`);
+  return row;
+}
+
+export function coreMeasure(id: string): CoreRow & { value: number } {
+  const row = coreSeries(id);
+  if (row.value == null) {
     throw new Error(`Core measure ${id} is missing a published 12-month change`);
   }
   return row as CoreRow & { value: number };
+}
+
+export function lastPublishedCore(id: string): { month: string; value: number } | null {
+  const row = coreSeries(id);
+  for (let index = row.history.length - 1; index >= 0; index -= 1) {
+    const point = row.history[index];
+    if (point.value != null) return { month: point.month, value: point.value };
+  }
+  return null;
 }
 
 export function componentsIn(group: string): ComponentRow[] {
@@ -221,7 +236,8 @@ export function overviewPoints(): string[] {
   const previous = monthLabel(file.previousMonth);
   const trim = coreMeasure('trim');
   const median = coreMeasure('median');
-  const common = coreMeasure('common');
+  const common = coreSeries('common');
+  const commonLast = lastPublishedCore('common');
   const majors = componentsIn('major').filter((row) => row.yoyPct != null);
   const { high, low } = extremes(majors, (row) => row.yoyPct);
   const energy = component('energy');
@@ -245,7 +261,14 @@ export function overviewPoints(): string[] {
   } else {
     coreLine += `The all-items rate was ${formatSignedPercentPoints(file.headline.yoyPct)}. `;
   }
-  coreLine += `CPI-common was ${formatSignedPercentPoints(common.value)}. These three rates are copied from table ${tableById('18-10-0256-01').id}. They are not recalculated on this site.`;
+  if (common.value == null) {
+    const tableId = tableById('18-10-0256-01').id;
+    coreLine += commonLast
+      ? `CPI-trim and CPI-median are copied from table ${tableId} and are not recalculated on this site. CPI-common was not published for ${month}. The series is terminated in that table. The last published rate in this extract is ${formatSignedPercentPoints(commonLast.value)} in ${monthLabel(commonLast.month)}.`
+      : `CPI-trim and CPI-median are copied from table ${tableId} and are not recalculated on this site. CPI-common was not published for ${month}. The series is terminated in that table.`;
+  } else {
+    coreLine += `CPI-common was ${formatSignedPercentPoints(common.value)}. These three rates are copied from table ${tableById('18-10-0256-01').id}. They are not recalculated on this site.`;
+  }
   points.push(coreLine);
 
   const saSame = file.headline.saMomPct === file.headline.momPct;

@@ -30,6 +30,7 @@ from ingest import (  # noqa: E402
     json_num,
     load_series,
     member_id,
+    member_record,
     members,
     pct,
     quantize,
@@ -495,15 +496,21 @@ def run() -> None:
         raise SystemExit(f"Seasonally adjusted all-items is missing {reference}")
 
     # Bank of Canada core measures. The published cell is already the 12-month percent change.
+    # CPI-common is terminated as of the November 2026 release. Its member is still
+    # readable, and a reference month with no published cell stays null.
     core_canada = member_id(core_cube, "Geography", "Canada")
     core_specs = []
+    core_terminated: dict[str, bool] = {}
     for key, _short, full_name in CORE_MEASURES:
-        core_specs.append((key, [core_canada, member_id(core_cube, "Alternative measures", full_name)]))
+        record = member_record(core_cube, "Alternative measures", full_name)
+        core_terminated[key] = bool(record.get("terminated"))
+        core_specs.append((key, [core_canada, int(record["memberId"])]))
     core_loaded = fetch(18100256, core_specs, LONG_N)
     core_rows = []
     for key, short_name, full_name in CORE_MEASURES:
         series = core_loaded[key]
         point = series.at(reference)
+        history = value_history(series, months)
         if key in {"trim", "median"} and point is None:
             raise SystemExit(f"{short_name} is missing {reference}")
         if point is None:
@@ -515,7 +522,8 @@ def run() -> None:
                     "value": None,
                     "previous": None,
                     "symbol": None,
-                    "history": [],
+                    "terminated": core_terminated[key],
+                    "history": history,
                 }
             )
             continue
@@ -529,7 +537,8 @@ def run() -> None:
                 "value": json_num(point["published"]),
                 "previous": json_num(prev_point["published"]) if prev_point else None,
                 "symbol": point["symbol"],
-                "history": value_history(series, months),
+                "terminated": core_terminated[key],
+                "history": history,
             }
         )
 
@@ -670,12 +679,26 @@ def run() -> None:
         )
 
     cpi_at_wage = headline["yoyPct"]
+    common_row = next(row for row in core_rows if row["id"] == "common")
+    core_used_for = (
+        "Published Bank of Canada CPI-trim, CPI-median, and CPI-common year-over-year percent changes. These rates are copied, not recalculated."
+    )
+    core_adapted = (
+        "CPI-trim, CPI-median, and CPI-common are the published year-over-year percent changes in table 18-10-0256-01."
+    )
+    if common_row["value"] is None and common_row["terminated"]:
+        core_used_for += (
+            " CPI-common is terminated and has no published value for the reference month. Earlier rates in this extract are the last published values and are not updated further."
+        )
+        core_adapted += (
+            " CPI-common has no published value for the reference month. The series is terminated in table 18-10-0256-01. Earlier rates in this file are the last published values and are not updated further."
+        )
     tables = [
         {**monthly_table, "usedFor": "Monthly all-items and component indexes for Canada, provinces, territorial capitals, and cities."},
         {**annual_table, "usedFor": "Annual average all-items index back to the start of the table, used for the long-run chart and the purchasing-power calculator. Recent annual food, shelter, energy, rent, and transportation indexes are included."},
         {**adjusted_table, "usedFor": "Seasonally adjusted all-items index. The 1-month change is calculated here."},
         {**weight_table, "usedFor": f"Latest basket-link-month weights ({weight_year}), distribution to selected geographies. Used as the default shares in the personal calculator and for the approximate contribution of the eight major components."},
-        {**core_table, "usedFor": "Published Bank of Canada CPI-trim, CPI-median, and CPI-common year-over-year percent changes. These rates are copied, not recalculated."},
+        {**core_table, "usedFor": core_used_for},
         {**price_table, "usedFor": "Monthly average retail prices for a fixed list of grocery products, Canada."},
         {**wage_table, "usedFor": "Average hourly wage, median hourly wage, and average weekly wage for employees aged 15 and over, both full- and part-time, all industries. Provincial rows are the average hourly wage on the same cut."},
     ]
@@ -695,7 +718,7 @@ def run() -> None:
         "adapted": [
             "12-month and 1-month percent changes on CPI indexes are calculated by Canadian Data Insights from the published index levels. They are not a separate Statistics Canada percent-change series.",
             "The seasonally adjusted 1-month change is calculated the same way from table 18-10-0006-01.",
-            "CPI-trim, CPI-median, and CPI-common are the published year-over-year percent changes in table 18-10-0256-01.",
+            core_adapted,
             f"Approximate percentage-point contributions multiply the {weight_year} basket weight by the calculated 12-month component change and divide by 100. They are not Statistics Canada's published contributions, and they are shown only for the eight major components, which partition the basket. Energy, gasoline, goods, and services overlap those components and are not added in.",
             "Real wage changes divide the wage ratio by the all-items CPI ratio over the same 12 months. The result is calculated here.",
             "The purchasing-power calculator multiplies a dollar amount by the latest monthly all-items index and divides by the chosen year's published annual average all-items index. Both indexes are 2002=100.",
