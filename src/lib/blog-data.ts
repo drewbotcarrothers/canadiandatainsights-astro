@@ -25,6 +25,83 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "November Inflation Lands at 8:30 a.m. Economists See 2.6%. That Needs Prices to Fall About 0.4% in One Month.",
+ slug: "canadian-news-roundup-2026-12-14",
+ date: "December 14, 2026",
+ category: "News",
+ readTime: "4 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-14.png",
+ chartType: 'bar',
+ chartTitle: "Consumer prices, 12-month change, Canada, November 2025 to October 2026 (%, all items; Statistics Canada Table 18-10-0004-01, CDI calculation)",
+ chartData: [
+ { name: "Nov 2025", value: 2.2 },
+ { name: "Dec", value: 2.4 },
+ { name: "Jan 2026", value: 2.3 },
+ { name: "Feb", value: 1.8 },
+ { name: "Mar", value: 2.4 },
+ { name: "Apr", value: 2.8 },
+ { name: "May", value: 3.2 },
+ { name: "Jun", value: 2.8 },
+ { name: "Jul", value: 3.0 },
+ { name: "Aug", value: 3.0 },
+ { name: "Sep", value: 3.1 },
+ { name: "Oct", value: 3.1 },
+ ],
+ excerpt: "Statistics Canada releases November inflation at 8:30 a.m. ET. Economists polled by Reuters expect 2.6%, down from 3.1%, on cheaper gasoline. Our math on the price index: if prices simply held steady, inflation would only dip to 3.0%. Hitting 2.6% means prices fell about 0.4% in a single month. This is a preview; we will update it after the release.",
+ content: `
+<p><strong>TL;DR:</strong> At 8:30 a.m. ET today, Statistics Canada releases the consumer price index for November. Economists polled by Reuters expect inflation of <strong>2.6%</strong>, down from 3.1% in October, mainly because gasoline got cheaper. Our data check: last November's prices barely moved, so there is little help from the math. If prices held steady in November, inflation would only slip to <strong>3.0%</strong>. To reach 2.6%, average prices would have to fall about <strong>0.4% in a single month</strong>. <em>This is a preview. We will update it after the release.</em></p>
+
+<h2 id="november-cpi-preview">What lands today</h2>
+<ul>
+<li>Statistics Canada publishes November's consumer price index at 8:30 a.m. ET. Economists polled by Reuters expect an annual rate of <strong>2.6%</strong>, down from <strong>3.1%</strong> in October, according to LSEG Data &amp; Analytics (<a href="https://toronto.citynews.ca/2026/12/14/canadas-inflation-rate-expected-to-ease-in-november-amid-lower-gas-prices/" target="_blank" rel="noopener">The Canadian Press</a>).</li>
+<li>The main reason is lower gasoline prices. Economists will watch whether higher energy costs are spreading to other prices, and whether grocery inflation kept slowing (The Canadian Press).</li>
+<li>RBC expects 2.5%. It says gasoline and furnace oil prices fell about 10% to 15% from October to November, and it sees inflation excluding food and energy ticking up to 2.1% from 1.8% (<a href="https://www.rbc.com/en/economics/canadian-analysis/featured-analysis/insights/canadian-inflation-to-ease-in-november-as-energy-prices-drop/" target="_blank" rel="noopener">RBC Economics</a>).</li>
+<li>This is the first inflation report since the Bank of Canada raised its key rate to <strong>2.75%</strong> last Wednesday, its second hike in a row. Governor Tiff Macklem said the rate is now in the "neutral zone" (<a href="https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121" target="_blank" rel="noopener">CBC News</a>).</li>
+</ul>
+
+<h2>Our data check: what 2.6% would take</h2>
+<p>Annual inflation compares this month's price index with the same month a year earlier. We ran the numbers on Statistics Canada's all-items index (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401" target="_blank" rel="noopener">table 18-10-0004-01</a>, not seasonally adjusted, 2002=100). All figures below are CDI calculations from the published index.</p>
+<ul>
+<li><strong>Last year gives little help.</strong> The index went from 165.3 in October 2025 to 165.4 in November 2025, nearly flat. So the drop in inflation has to come from prices actually falling this November, not from an easy comparison.</li>
+<li><strong>No change = 3.0%.</strong> If the index stayed at October's 170.4, annual inflation would be <strong>3.0%</strong>.</li>
+<li><strong>2.6% = a 0.4% monthly drop.</strong> The Reuters consensus implies an index of about 169.7, down about <strong>0.4%</strong> from October. RBC's 2.5% implies a drop of about 0.5%.</li>
+<li><strong>That is a big one-month fall.</strong> In the past two years, the largest monthly declines were about 0.4%, in December 2024 and June 2026.</li>
+</ul>
+<table>
+<thead><tr><th>If November inflation is…</th><th>Implied index (Oct. 2026: 170.4)</th><th>Implied change from October</th></tr></thead>
+<tbody>
+<tr><td>3.0% (prices unchanged)</td><td>170.4</td><td>0.0%</td></tr>
+<tr><td>2.7%</td><td>169.9</td><td>-0.3%</td></tr>
+<tr><td><strong>2.6% (Reuters consensus)</strong></td><td><strong>169.7</strong></td><td><strong>-0.4%</strong></td></tr>
+<tr><td>2.5% (RBC)</td><td>169.5</td><td>-0.5%</td></tr>
+</tbody>
+</table>
+<p>Source: Statistics Canada table 18-10-0004-01; CDI calculation. Index values are rounded to one decimal, as Statistics Canada publishes them.</p>
+
+<h2>A year of inflation in one chart</h2>
+<ul>
+<li>Inflation started the year low: <strong>1.8%</strong> in February 2026, inside the Bank of Canada's 1% to 3% target range.</li>
+<li>It peaked at <strong>3.2%</strong> in May and has stayed at or above 2.8% since, pushed up by energy costs.</li>
+<li>A 2.6% reading would be the lowest since March (2.4%) and back inside the target range. See every province and city on our <a href="/data/cpi/">CPI tracker</a> and <a href="/inflation/">inflation hub</a>.</li>
+</ul>
+
+<h2>Why it matters for your wallet</h2>
+<ul>
+<li><strong>Borrowing costs.</strong> After two hikes, the Bank says further increases are not automatic. RBC still expects more hikes in the first half of 2027, while TD sees a hold (CBC News). A soft November number would support the hold camp.</li>
+<li><strong>Fuel versus everything else.</strong> If the drop is all gasoline, it can reverse quickly. Watch the core measures the Bank tracks, which strip out volatile prices.</li>
+<li><strong>Where you live.</strong> In October, inflation ranged from 2.1% in Toronto to 5.8% in Halifax (CDI calculation from the same table), so a national drop will not feel the same everywhere.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li>Former prime minister Paul Martin, who balanced the federal budget as finance minister in the 1990s, has died at 88 (<a href="https://www.cbc.ca/news/politics/paul-martin-former-prime-minister-dead-88-years-old-9.7460070" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-13/">Canada-India trade deal cuts tariffs on 95% of trade</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial advice.</em></p>
+`,
+ },
+ {
  title: "Canada-India Trade Deal Cuts Tariffs on 95% of Trade. India Buys Just 0.6% of Our Exports Today.",
  slug: "canadian-news-roundup-2026-12-13",
  date: "December 13, 2026",
