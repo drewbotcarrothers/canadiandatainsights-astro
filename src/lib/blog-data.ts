@@ -25,6 +25,74 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Canada's Average Home Is $19,000 Cheaper. The Monthly Payment Is Higher.",
+ slug: "canadian-news-roundup-2026-12-15",
+ date: "December 15, 2026",
+ category: "News",
+ readTime: "4 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-15.png",
+ chartType: 'bar',
+ chartTitle: "Monthly mortgage payment on Canada's average-priced home ($, 20% down, 25-year amortization; CREA average price, Bank of Canada prime rate, CDI calculation)",
+ chartData: [
+ { name: "Nov 2025 (~$681K, 4.45%)", value: 3001 },
+ { name: "Nov 2026 at 4.45%", value: 2917 },
+ { name: "After Oct. hike, 4.70%", value: 2991 },
+ { name: "After Dec. hike, 4.95%", value: 3066 },
+ ],
+ excerpt: "Canadian home sales fell 4.4% in November, the first full month after the Bank of Canada started raising rates again, CREA says. The average price slipped 2.8% to $662,124, about $19,000 less than a year ago. Our math: two rate hikes mean the monthly payment on that cheaper home is still about $65 higher than last year's.",
+ content: `
+<p><strong>TL;DR:</strong> Home sales across Canada fell <strong>4.4%</strong> from October to November, the Canadian Real Estate Association (CREA) said this morning. The average price dipped <strong>2.8%</strong> from a year ago to <strong>$662,124</strong>. That sounds like good news for buyers. But two Bank of Canada rate hikes changed the math. By our calculation, the monthly payment on that average home is about <strong>$65 higher</strong> than on last year's pricier one.</p>
+
+<h2 id="crea-november-home-sales">What happened</h2>
+<ul>
+<li>MLS home sales fell 4.4% month over month in November, back to the levels seen in the first four months of the year. Actual (not seasonally adjusted) sales were <strong>8.3%</strong> below November 2025 (<a href="https://www.crea.ca/media-hub/news/canadian-home-sales-and-prices-soften-in-november/" target="_blank" rel="noopener">CREA</a>).</li>
+<li>The MLS Home Price Index fell 0.5% in the month and is down <strong>2.9%</strong> from a year ago. The national average sale price was $662,124, down 2.8% (CREA).</li>
+<li>The drop was steeper in some cities: sales were down 16.6% year over year in Montreal and 12.4% in Calgary, and rose slightly in Winnipeg and Halifax (<a href="https://www.cbc.ca/news/business/crea-november-2026-sales-slide-9.7461618" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>CREA's senior economist Shaun Cathcart called the slowdown "hardly a surprise" after the Bank of Canada "kicked off yet another tightening cycle at the end of October." The Bank raised its rate to 2.5% on Oct. 28, its first hike since 2023, and to 2.75% last week.</li>
+</ul>
+
+<h2>Buyers have more choice</h2>
+<ul>
+<li>About <strong>180,000</strong> homes were listed for sale at the end of November, up 3.7% from a year earlier and close to the long-term average of about 179,000 for this time of year (CREA).</li>
+<li>That works out to <strong>5.3 months of inventory</strong>, a level CREA says has not really been seen since 2018-2019. Below 3.6 months is a seller's market. Above 6.4 is a buyer's market.</li>
+<li>The sales-to-new-listings ratio eased to 47.1% from 48.6%, still within the 45% to 65% range CREA calls balanced.</li>
+</ul>
+
+<h2>Our data check: cheaper home, bigger payment</h2>
+<p>Lower prices only help if borrowing costs do not eat the savings. We ran the numbers on the average-priced home using CREA's average price and the prime rate published by the <a href="https://www.bankofcanada.ca/rates/banking-and-financial-statistics/" target="_blank" rel="noopener">Bank of Canada</a>. Prime was 4.45% a year ago and through October, then 4.70% after the October hike. Banks set prime 2.2 points above the Bank's rate, so last week's hike to 2.75% puts it at 4.95%.</p>
+<table>
+<thead><tr><th>Scenario</th><th>Price</th><th>Mortgage (20% down)</th><th>Rate</th><th>Monthly payment</th></tr></thead>
+<tbody>
+<tr><td>November 2025</td><td>~$681,000</td><td>~$545,000</td><td>4.45%</td><td>~$3,001</td></tr>
+<tr><td>November 2026, old rate</td><td>$662,124</td><td>$529,699</td><td>4.45%</td><td>$2,917</td></tr>
+<tr><td>After October hike</td><td>$662,124</td><td>$529,699</td><td>4.70%</td><td>$2,991</td></tr>
+<tr><td><strong>After December hike</strong></td><td><strong>$662,124</strong></td><td><strong>$529,699</strong></td><td><strong>4.95%</strong></td><td><strong>$3,066</strong></td></tr>
+</tbody>
+</table>
+<p>Source: CREA (November 2026 average price; November 2025 price implied by the 2.8% drop), Bank of Canada prime rate (series V80691311); CDI calculation. Assumes a 25-year amortization and a rate equal to prime, compounded semi-annually. Many variable mortgages are priced below prime, so treat these as illustrations, not quotes.</p>
+<ul>
+<li><strong>The price drop saved about $84 a month.</strong> At last year's rate, the cheaper home would cost $2,917 instead of about $3,001.</li>
+<li><strong>Each hike took back about $74 a month.</strong> Two hikes add about $149, more than wiping out the savings.</li>
+<li><strong>Net result: about $65 a month more</strong>, or close to $800 a year, for a home that costs about $19,000 less.</li>
+</ul>
+
+<h2>Why it matters for your wallet</h2>
+<ul>
+<li><strong>The rate story may be turning.</strong> Yesterday, Statistics Canada said November inflation fell to <strong>2.4%</strong>, below the 2.6% economists expected. BMO says the case for more hikes is "fading fast," and TD sees the Bank holding in 2027 (<a href="https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429" target="_blank" rel="noopener">CBC News</a>). See the details on our <a href="/data/cpi/">CPI tracker</a>.</li>
+<li><strong>If rates stop rising, the math flips.</strong> With more listings and softer prices, a pause would let price declines show up in payments. CREA expects this round of hikes to be "moderate and brief."</li>
+<li><strong>Renewals feel it most.</strong> CREA flags first-time buyers and people renewing mortgages as the most nervous. Anyone on a variable rate has already absorbed both hikes.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li>Porter Airlines pilots filed a 72-hour strike notice Monday evening, so a strike could start as soon as Thursday evening. Porter says talks continue and it does not expect disruptions (<a href="https://www.cbc.ca/news/canada/porter-airlines-strike-notice-9.7461805" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-14/">November inflation preview</a>. The actual result came in at 2.4%.</li>
+</ul>
+<p><em>This post is for information only and is not financial advice.</em></p>
+`,
+ },
+ {
  title: "November Inflation Lands at 8:30 a.m. Economists See 2.6%. That Needs Prices to Fall About 0.4% in One Month.",
  slug: "canadian-news-roundup-2026-12-14",
  date: "December 14, 2026",
