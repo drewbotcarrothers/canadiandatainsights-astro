@@ -25,6 +25,68 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Canada's Population: Last Year's 'Drop' Turned Out to Be Growth. Today's Number Lands at 8:30",
+ slug: "canadian-news-roundup-2026-12-16",
+ date: "December 16, 2026",
+ category: "News",
+ readTime: "4 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-16.png",
+ chartType: 'bar',
+ chartTitle: "Canada's population growth, July 1 to October 1 (third quarter), by year (Statistics Canada Table 17-10-0009-01, revised estimates)",
+ chartData: [
+ { name: "Q3 2023", value: 416404 },
+ { name: "Q3 2024", value: 210503 },
+ { name: "Q3 2025 (first estimate)", value: -76068 },
+ { name: "Q3 2025 (revised)", value: 114941 },
+ ],
+ excerpt: "Statistics Canada releases its population estimate for October 1 at 8:30 a.m. ET. A year ago, the first estimate said Canada lost 76,068 people in the third quarter. The revised data now shows a gain of 114,941. Here is what to watch today, and why the first number is not always the final word.",
+ content: `
+<p><strong>TL;DR:</strong> At 8:30 a.m. ET today, Statistics Canada tells us how many people lived in Canada on October 1. The big question: did the country shrink again? Keep one thing in mind. A year ago, the first estimate said Canada <strong>lost 76,068 people</strong> from July to October 2025. StatCan's revised numbers now say the population <strong>grew by 114,941</strong> in that same quarter. That is a swing of about <strong>191,000 people</strong>.</p>
+
+<h2 id="population-q3-2026-preview">What is coming at 8:30</h2>
+<ul>
+<li>Statistics Canada publishes <em>Canada's population estimates, third quarter 2026</em> today, covering July 1 to October 1 (<a href="https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm" target="_blank" rel="noopener">StatCan release schedule</a>). The same release usually updates the number of non-permanent residents, such as international students and temporary workers.</li>
+<li>The last estimate put Canada at <strong>41,798,407</strong> people on July 1, 2026, up 80,343 (+0.2%) in the second quarter. The number of non-permanent residents fell by 18,875 to 2,779,774 (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260923/dq260923b-eng.htm" target="_blank" rel="noopener">Statistics Canada</a>).</li>
+<li>Ottawa has been cutting temporary resident numbers, and that has been the main force slowing growth. Last December, StatCan said the third-quarter drop in 2025 was "mainly driven" by 176,479 fewer non-permanent residents (<a href="https://www.cbc.ca/news/politics/canada-population-falls-9.7019359" target="_blank" rel="noopener">CBC News</a>).</li>
+</ul>
+
+<h2>Our data check: the first number can be way off</h2>
+<p>StatCan revises its estimates every September as late permit and tax data come in. We compared the first estimates with the revised series in Table 17-10-0009-01.</p>
+<table>
+<thead><tr><th>Quarter</th><th>First estimate</th><th>Revised estimate</th></tr></thead>
+<tbody>
+<tr><td>Q3 2025 (Jul. to Oct.)</td><td>-76,068</td><td><strong>+114,941</strong></td></tr>
+<tr><td>Q1 2026 (Jan. to Apr.)</td><td>-55,025</td><td><strong>+1,366</strong></td></tr>
+<tr><td>Q4 2025 (Oct. to Jan.)</td><td>n/a</td><td><strong>-7,225</strong></td></tr>
+<tr><td>Q2 2026 (Apr. to Jul.)</td><td>+80,343</td><td>first estimate, not yet revised</td></tr>
+</tbody>
+</table>
+<p>Source: Statistics Canada, The Daily (Dec. 17, 2025; June 17, 2026; Sept. 23, 2026) and Table 17-10-0009-01 (revised series); CDI calculation of quarterly change.</p>
+<ul>
+<li><strong>Two "shrinking" quarters mostly vanished.</strong> On today's revised data, only one quarter (fall 2025, -7,225) shows a dip, and it is tiny.</li>
+<li><strong>Growth has still slowed sharply.</strong> The third quarter is usually the busiest, as students arrive. Revised growth in that quarter fell from <strong>416,404</strong> in 2023 to <strong>210,503</strong> in 2024 and <strong>114,941</strong> in 2025.</li>
+<li><strong>Year over year:</strong> Canada added 189,425 people (+0.5%) between July 2025 and July 2026, down from 1,139,889 (+2.8%) two years earlier.</li>
+</ul>
+
+<h2>Why it matters for your wallet</h2>
+<ul>
+<li><strong>Rents and housing.</strong> Slower growth means fewer new households chasing rentals. StatCan also publishes its quarterly rent statistics for the third quarter at 8:30 today.</li>
+<li><strong>The economy.</strong> Fewer new workers and shoppers can drag on total GDP even when output per person holds up, which matters for the Bank of Canada's next move.</li>
+<li><strong>Read today's number with care.</strong> If StatCan reports a drop, it may be revised later, as last year's was. The trend matters more than any one quarter.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li>Prime Minister Mark Carney said Canada-U.S. trade talks have made no progress since November. Donald Trump said the U.S. will "probably" make a deal with Canada, but it must be "fair" (<a href="https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/" target="_blank" rel="noopener">Global News</a>).</li>
+<li>Porter Airlines pilots could strike as early as Thursday evening; the union says talks are "making progress" (<a href="https://www.cbc.ca/news/business/porter-airlines-strike-9.7462351" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>Indigo says some customers' personal information was accessed in a recent cyberattack (<a href="https://globalnews.ca/news/12194112/indigo-cyberattack/" target="_blank" rel="noopener">Global News</a>).</li>
+<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-15/">Home prices are down, but the monthly payment is up</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial advice. We will update it after the 8:30 a.m. ET release.</em></p>
+`,
+ },
+ {
  title: "Canada's Average Home Is $19,000 Cheaper. The Monthly Payment Is Higher.",
  slug: "canadian-news-roundup-2026-12-15",
  date: "December 15, 2026",
