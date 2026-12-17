@@ -25,6 +25,74 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
  {
+ title: "Ottawa Says Keep Emergency Cash for a Cyberattack. There's $3,032 in Bank Notes per Canadian, but the Average Wallet Holds $141",
+ slug: "canadian-news-roundup-2026-12-17",
+ date: "December 17, 2026",
+ category: "News",
+ readTime: "4 min read",
+ author: "Andrew",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-17.png",
+ chartType: 'bar',
+ chartTitle: "Bank notes in circulation in Canada, second Wednesday of December, $ billions (Statistics Canada Table 10-10-0136-01)",
+ chartData: [
+ { name: "2019", value: 90.5 },
+ { name: "2020", value: 104.9 },
+ { name: "2021", value: 112.4 },
+ { name: "2022", value: 116.9 },
+ { name: "2023", value: 117.3 },
+ { name: "2024", value: 119.0 },
+ { name: "2025", value: 122.3 },
+ { name: "2026", value: 126.9 },
+ ],
+ excerpt: "Ottawa's new digital disruption checklist tells Canadians to keep a small amount of emergency cash in small bills. Alberta's government was hit by a cyberattack the next day. Our data check: there is about $3,032 in Bank of Canada notes in circulation for every Canadian, but the average person carries just $141, and about one in four carries none.",
+ content: `
+<p><strong>TL;DR:</strong> Ottawa is telling Canadians to keep some emergency cash in small bills in case a cyberattack knocks out banking or payments. The next day, Alberta's government said hackers got into its systems. Here is the odd part. There is about <strong>$3,032 in bank notes</strong> in circulation for every person in Canada. But the average Canadian carries just <strong>$141</strong>, and about <strong>one in four</strong> carries no cash at all.</p>
+
+<h2 id="emergency-cash-cyberattack">What happened</h2>
+<ul>
+<li>On Tuesday, the Canadian Centre for Cyber Security published a <a href="https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist" target="_blank" rel="noopener">digital disruption checklist</a> for households. It says to keep more than one way to pay (debit, credit and cash), keep "a small amount of emergency cash in small bills," and print recent statements and account information. It refers to being ready for at least 72 hours.</li>
+<li>The checklist does not name a dollar amount. Experts quoted by Global News suggest $50 to $100 in small bills for a family; others say a few hundred dollars (<a href="https://globalnews.ca/news/12194926/canada-cyberattacks-cash-on-hand/" target="_blank" rel="noopener">Global News</a>).</li>
+<li>Prime Minister Mark Carney said at the G20 that cyberattacks have likely "gone up tenfold in the last few months." Bank of Canada Governor Tiff Macklem also said to "keep some cash on hand" (<a href="https://www.cbc.ca/news/business/canada-bank-account-safety-9.7464941" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>On Wednesday, Alberta's government said a cyberattack hit its IT systems and some personal information was accessed (<a href="https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-readiness-9.7464254" target="_blank" rel="noopener">CBC News</a>). Will-planning company Willful and retailer Indigo have also reported breaches this week, and Loblaw faces proposed class actions over a data breach (<a href="https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>Canada's big banks have not reported any serious breaches. Experts say there is no reason to pull out your savings (<a href="https://www.cbc.ca/news/business/canada-bank-account-safety-9.7464941" target="_blank" rel="noopener">CBC News</a>).</li>
+</ul>
+
+<h2>Our data check: lots of cash exists, little of it is in wallets</h2>
+<table>
+<thead><tr><th>Measure</th><th>Number</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Bank of Canada notes in circulation (Dec. 9, 2026)</td><td><strong>$126.9 billion</strong></td><td>StatCan Table 10-10-0136-01</td></tr>
+<tr><td>Per person (population 41,859,936 on Oct. 1)</td><td><strong>about $3,032</strong></td><td>CDI calculation; StatCan 17-10-0009-01</td></tr>
+<tr><td>Average cash on hand per Canadian, 2025</td><td><strong>$141</strong></td><td>Bank of Canada Methods-of-Payment Survey</td></tr>
+<tr><td>Share of Canadians holding any cash, 2025</td><td><strong>76%</strong> (95% in 2009)</td><td>Bank of Canada</td></tr>
+<tr><td>Cash share of in-store purchases, 2025</td><td><strong>about 18%</strong> by count, 10% by value</td><td>Bank of Canada</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Cash keeps growing even as we use it less.</strong> Notes in circulation rose 3.8% in the past year, from $122.3 billion to $126.9 billion. Yet cash use at the till fell to about 18% of purchases in 2025, from above 20% in recent years (<a href="https://www.bankofcanada.ca/banknotes/bank-notes-research-reports/methods-of-payment-survey/" target="_blank" rel="noopener">Bank of Canada</a>).</li>
+<li><strong>The average wallet already beats the expert advice.</strong> $141 is more than the $50 to $100 some experts suggest. The catch: the average hides the 24% of Canadians who carry nothing.</li>
+<li><strong>Canadians have done this before.</strong> The last time a crisis hit, people reached for cash. Notes in circulation jumped <strong>$14.4 billion (+15.9%)</strong> between December 2019 and December 2020. That is the biggest one-year jump since at least 1981. Since 2022, yearly increases have ranged from $0.4 billion to $4.6 billion.</li>
+</ul>
+<p>Source: Statistics Canada, Table 10-10-0136-01 (Bank of Canada, assets and liabilities, Wednesdays), second Wednesday of December each year; Table 17-10-0009-01; Bank of Canada 2025 Methods-of-Payment Survey. Per-person and year-over-year figures are CDI calculations.</p>
+
+<h2>Why it matters for your wallet</h2>
+<ul>
+<li><strong>Small bills matter more than the total.</strong> During an outage, stores may not have change. Experts suggest fives and tens.</li>
+<li><strong>Think 72 hours, not your whole savings.</strong> The checklist is about getting through a short disruption, like the 2022 Rogers outage that knocked out Interac payments. Your bank deposits are still the safest place for savings.</li>
+<li><strong>Watch the weekly cash data.</strong> StatCan publishes notes in circulation every week. If Canadians start pulling cash after this week's warnings, it will show up there first, like it did in 2020.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li>Porter Airlines and its pilots reached a tentative deal Wednesday night, averting a holiday strike (<a href="https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>B.C.'s deficit is now forecast above $14 billion in the fall update; the finance minister says it will take years to fix (<a href="https://www.cbc.ca/news/canada/british-columbia/bc-deficit-14b-finance-minister-9.7464515" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>Canada's population grew just 0.1% in the third quarter, to 41,859,936 on Oct. 1, the second-slowest third quarter on record (<a href="https://www.cbc.ca/news/business/canada-population-growth-second-slowest-9.7464244" target="_blank" rel="noopener">CBC News</a>).</li>
+<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-16/">Last year's population 'drop' turned out to be growth</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial advice.</em></p>
+`,
+ },
+ {
  title: "Canada's Population: Last Year's 'Drop' Turned Out to Be Growth. Today's Number Lands at 8:30",
  slug: "canadian-news-roundup-2026-12-16",
  date: "December 16, 2026",
