@@ -24,6 +24,78 @@ export interface BlogPost {
 }
 
 const existingBlogPosts: BlogPost[] = [
+  {
+    title: "CPP & OAS Arrive Early on Dec. 22 — Leaving a 36-Day Wait to Jan. 27 (and What the 2027 Raise Actually Pays)",
+    slug: "canadian-news-roundup-2026-12-18",
+    date: "December 18, 2026",
+    category: "News",
+    readTime: "4 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-18.png",
+    chartType: 'bar',
+    chartTitle: "Days between consecutive CPP & OAS payment dates, Feb 2026 – Jan 2027 (Service Canada calendar)",
+    chartData: [
+      { name: "Feb", value: 28 },
+      { name: "Mar", value: 30 },
+      { name: "Apr", value: 32 },
+      { name: "May", value: 29 },
+      { name: "Jun", value: 30 },
+      { name: "Jul", value: 33 },
+      { name: "Aug", value: 29 },
+      { name: "Sep", value: 29 },
+      { name: "Oct", value: 33 },
+      { name: "Nov", value: 29 },
+      { name: "Dec", value: 26 },
+      { name: "Jan '27", value: 36 },
+    ],
+    excerpt: "The final 2026 Canada Pension Plan and Old Age Security payments land early on Tuesday, Dec. 22 — creating a 36-day stretch until Jan. 27, 2027. Our data check breaks down the calendar gap, the $649/month divide between average and maximum CPP, and what January's +2.7% CPP and +0.4% OAS raises mean in real dollars.",
+    content: `
+<p><strong>TL;DR:</strong> Canada's final 2026 <strong>CPP and OAS</strong> deposits arrive early on <strong>Tuesday, December 22</strong> — just 26 days after November's payout, but <strong>36 days</strong> before the next deposit on <strong>January 27, 2027</strong>. When that January payment arrives, existing CPP benefits rise <strong>2.7%</strong> and OAS rises <strong>0.4%</strong>. For a typical 65-to-74 retiree collecting the average CPP ($858.34) plus full OAS ($762.50), the combined January boost works out to roughly <strong>$26 a month</strong>.</p>
+
+<h2 id="cpp-oas-december-payout-36-day-gap">What happened</h2>
+<ul>
+<li><strong>Early holiday payout:</strong> Service Canada's <a href="https://www.canada.ca/en/services/benefits/calendar.html" target="_blank" rel="noopener">official benefits calendar</a> sets the final 2026 Canada Pension Plan (CPP) and Old Age Security (OAS) payment date for <strong>Tuesday, Dec. 22, 2026</strong> — the earliest monthly deposit of the year (<a href="https://www.ctvnews.ca/canada/article/what-to-know-about-the-last-canada-pension-plan-payment-of-2026/" target="_blank" rel="noopener">CTV News</a>, <a href="https://globalnews.ca/news/12193064/cpp-oas-payments-december/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>2027 indexation kicks in January:</strong> On its <a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/receive-benefits/consumer-price-index.html" target="_blank" rel="noopener">CPI adjustment page</a>, Service Canada confirms that existing CPP benefits paid in 2026 will increase by <strong>2.7%</strong> for 2027 (up from 2.0% in 2026).</li>
+<li><strong>OAS quarterly adjustment:</strong> On its <a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html" target="_blank" rel="noopener">OAS payment amounts page</a>, Service Canada confirms OAS benefits will rise <strong>0.4%</strong> for the January-to-March 2027 quarter (bringing the 12-month OAS increase from January 2026 to January 2027 to 3.1%).</li>
+<li><strong>Search surge:</strong> "Canada Pension Plan" is one of Canada's top breakout searches on Google Trends this morning as millions of retirees check deposit timing and 2027 increases.</li>
+</ul>
+
+<h2>Our data check: the 36-day gap and the $649 headline divide</h2>
+<table>
+<thead><tr><th>Measure</th><th>2026 Amount</th><th>Est. Jan. 2027 Change</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>CPP retirement max (age 65, Jan. 2026)</td><td><strong>$1,507.65/mo</strong></td><td>+$40.71/mo (+2.7% on existing)</td><td>Service Canada; CDI calc</td></tr>
+<tr><td>CPP retirement average (new at 65, July 2026)</td><td><strong>$858.34/mo</strong></td><td>+$23.18/mo (to ~$881.52)</td><td>Service Canada; CDI calc</td></tr>
+<tr><td>OAS max (ages 65–74, Oct.–Dec. 2026)</td><td><strong>$762.50/mo</strong></td><td>+$3.05/mo (+0.4%, to ~$765.55)</td><td>Service Canada; CDI calc</td></tr>
+<tr><td>OAS max (ages 75+, Oct.–Dec. 2026)</td><td><strong>$838.75/mo</strong></td><td>+$3.36/mo (+0.4%, to ~$842.11)</td><td>Service Canada; CDI calc</td></tr>
+<tr><td>GIS max (single, Oct.–Dec. 2026)</td><td><strong>$1,138.90/mo</strong></td><td>Indexed quarterly (+0.4% Q1)</td><td>Service Canada</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>The holiday cash-flow whiplash is real.</strong> Across 2026, most CPP and OAS payments fall 29 to 33 days apart. Because December's deposit moves up to Dec. 22, it arrives just <strong>26 days</strong> after Nov. 26 — the shortest gap of the year — and is followed by a <strong>36-day stretch</strong> until Jan. 27, 2027. That is 10 full days longer than the previous cycle.</li>
+<li><strong>Most retirees collect far less than the headline maximum.</strong> Coverage often leads with the <strong>$1,507.65/month</strong> CPP maximum at age 65. Official Service Canada data shows the average monthly retirement pension for new age-65 beneficiaries (as of July 2026) is <strong>$858.34</strong> — just <strong>56.9% of the maximum</strong>, a gap of <strong>$649.31/month</strong> ($7,792 a year).</li>
+<li><strong>What the 2027 raise looks like for a typical wallet.</strong> A 65-to-74 senior receiving the average CPP ($858.34) plus full OAS ($762.50) collects <strong>$1,620.84/month</strong> ($19,450/year) in December. Applying January's +2.7% CPP adjustment and +0.4% OAS adjustment adds roughly <strong>$26.23/month</strong> (about <strong>$315/year</strong>). For someone at the maximum CPP plus full age 65–74 OAS ($2,270.15/month), the combined boost is about <strong>$43.76/month</strong>.</li>
+</ul>
+<p>Source: Service Canada Benefits Payment Calendar (2026–2027); <a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html" target="_blank" rel="noopener">CPP Monthly Payment Amounts</a>; <a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/receive-benefits/consumer-price-index.html" target="_blank" rel="noopener">CPP CPI Adjustments</a>; <a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html" target="_blank" rel="noopener">OAS Payment Amounts</a>. Dollar estimates for January 2027 are CDI calculations applying official indexation rates to 2026 figures; Service Canada publishes exact 2027 new-claimant maximums in January.</p>
+
+<h2>Why it matters for your wallet</h2>
+<ul>
+<li><strong>Budget Dec. 22 to last five weeks.</strong> Holiday spending hits right as the Dec. 22 deposit arrives, but rent, groceries and winter utility bills still have to stretch all the way to <strong>Jan. 27, 2027</strong>.</li>
+<li><strong>Check your own number, not the headline max.</strong> Your actual CPP depends on how many years you contributed near the yearly maximum pensionable earnings (YMPE — $74,600 in 2026, rising to $76,700 in 2027) and the age you started collecting. You can view your exact 2027 rate in My Service Canada Account.</li>
+<li><strong>Watch the OAS clawback threshold.</strong> For 2025 net world income (which drives the current July 2026–June 2027 recovery tax period), the OAS recovery threshold starts at <strong>$93,454</strong>.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Alberta cyberattack update:</strong> Alberta officials confirmed hackers stole roughly 500 GB of data, exposing Albertans' health-care numbers, SINs and addresses (<a href="https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Tariff warning:</strong> U.S. Ambassador Pete Hoekstra said Canada should take President Trump's Jan. 1 50% auto tariff threat "very seriously," while noting it could be delayed if trade talks progress (<a href="https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Lawful access bill &amp; ethics fine:</strong> The federal government's lawful access bill (Bill C-22) received royal assent (<a href="https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004" target="_blank" rel="noopener">CBC News</a>), and PM Mark Carney admitted a disclosure error after a $100 fine over his friendship with Telesat's CEO (<a href="https://www.ctvnews.ca/politics/article/pm-carney-says-telesat-ethics-breach-was-his-mistake/" target="_blank" rel="noopener">CTV News</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-17/">Ottawa says keep emergency cash for a cyberattack: $3,032 in bank notes per Canadian vs. $141 in the average wallet</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial advice.</em></p>
+`,
+  },
+
  {
  title: "Ottawa Says Keep Emergency Cash for a Cyberattack. There's $3,032 in Bank Notes per Canadian, but the Average Wallet Holds $141",
  slug: "canadian-news-roundup-2026-12-17",
