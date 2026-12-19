@@ -25,6 +25,76 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Air Transat Warns It May Not Survive 12 Months After $358M Loss — Even as Planes Stayed 85% Full",
+    slug: "canadian-news-roundup-2026-12-19",
+    date: "December 19, 2026",
+    category: "News",
+    readTime: "4 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-19.png",
+    chartType: 'bar',
+    chartTitle: "Transat A.T. FY2026 financial shock ($ millions CAD, year ended Oct. 31, 2026)",
+    chartData: [
+      { name: "Jet Fuel Bill", value: 829 },
+      { name: "Fed Loans Drawn", value: 400 },
+      { name: "Free Cash Outflow", value: 362 },
+      { name: "Net Loss", value: 358 },
+      { name: "Fuel EBITDA Hit", value: 275 },
+      { name: "Cash Left", value: 149 },
+    ],
+    excerpt: "Transat A.T. just issued a formal going-concern warning after posting a $357.9M annual loss and burning through $400M in federal emergency loans. Our data check shows demand wasn't the problem — revenue rose 2% and planes flew 84.8% full — it was an $829M jet fuel bill (+40%) that broke the math.",
+    content: `
+<p><strong>TL;DR:</strong> <strong>Transat A.T. Inc.</strong>, the Montreal-based parent of <strong>Air Transat</strong>, warned in year-end filings that there is "significant doubt" about its ability to continue as a going concern over the next 12 months after posting a <strong>$357.9 million</strong> annual net loss. The surprise in the numbers: planes weren't empty. Revenue rose <strong>2% to $3.48 billion</strong> and load factor held at <strong>84.8%</strong> — but an <strong>$829 million</strong> jet fuel bill (+40% year-over-year) wiped out operating profit and left just <strong>$149.4 million</strong> in cash after drawing every dollar of <strong>$400 million</strong> in federal emergency loans.</p>
+
+<h2 id="air-transat-going-concern-358m-loss">What happened</h2>
+<ul>
+<li><strong>Formal survival warning:</strong> In its fiscal 2026 year-end filings (year ended Oct. 31, 2026), Transat A.T. (TSX: TRZ) disclosed that "a material uncertainty exists that may cast significant doubt about the Corporation's ability to continue as a going concern over the next twelve months" (<a href="https://www.cbc.ca/news/canada/montreal/transat-fuel-costs-9.7465717" target="_blank" rel="noopener">CBC News</a>, <a href="https://canadianaviationnews.ca/transat-a-t-inc-reports-results-for-the-fourth-quarter-of-fiscal-2026/" target="_blank" rel="noopener">Transat Q4 release</a>).</li>
+<li><strong>Biggest loss since 2021:</strong> Transat lost <strong>$142.8 million</strong> in Q4 alone (vs. $12.5 million a year earlier) and <strong>$357.9 million</strong> ($8.75/share) for fiscal 2026 — compared with $241.9 million in net income in fiscal 2025, which had been boosted by a one-time $345.3 million debt-extinguishment gain.</li>
+<li><strong>Federal lifelines maxed out:</strong> Transat has now fully drawn <strong>$400 million</strong> in federal emergency financing obtained over the past five months — <strong>$150 million</strong> under the Liquidity for Airline Sector Resilience Facility (LASR) and <strong>$250 million</strong> via the Canada Enterprise Emergency Funding Corporation (CEEFC/LEEFF).</li>
+<li><strong>Buyout &amp; financing hunt:</strong> Management hired external financial advisors to solicit financing and strategic proposals, is in talks with federal and provincial governments, and saw TRZ shares drop 15% to <strong>$1.40</strong> — below any level seen during the pandemic.</li>
+</ul>
+
+<h2>Our data check: full planes, broken fuel math</h2>
+<table>
+<thead><tr><th>Metric (Fiscal Year Ended Oct. 31)</th><th>FY2025</th><th>FY2026</th><th>Change / Context</th></tr></thead>
+<tbody>
+<tr><td>Total revenue</td><td>$3,398.5M</td><td><strong>$3,480.3M</strong></td><td>+2.4% (despite -$146M Cuba suspension)</td></tr>
+<tr><td>Traffic / Load factor</td><td>84.8%</td><td><strong>84.8%</strong> (88.0% Q4)</td><td>Traffic +4%, capacity +4%</td></tr>
+<tr><td>Adjusted EBITDA</td><td>+$271.0M</td><td><strong>-$45.0M</strong></td><td><strong>-$316.0M swing</strong></td></tr>
+<tr><td>Net income / (loss)</td><td>+$241.9M*</td><td><strong>-$357.9M</strong></td><td>Worst year since 2021</td></tr>
+<tr><td>Free cash flow</td><td>-$45.0M</td><td><strong>-$361.9M</strong></td><td>-$365.8M in Q4 alone</td></tr>
+<tr><td>Aircraft fuel spend</td><td>~$592M</td><td><strong>&gt;$829M</strong></td><td><strong>+40% YoY</strong> (~$275M EBITDA hit)</td></tr>
+<tr><td>Federal emergency loans drawn</td><td>—</td><td><strong>$400.0M</strong></td><td>$150M LASR + $250M LEEFF (100% drawn)</td></tr>
+<tr><td>Cash &amp; cash equivalents (Oct. 31)</td><td>—</td><td><strong>$149.4M</strong></td><td>Net debt rose from $1.6B to <strong>$1.8B</strong></td></tr>
+</tbody>
+</table>
+<p><em>*FY2025 net income included a one-time $345.3M gain on long-term debt extinguishment. Sources: Transat A.T. Inc. Q4/FY2026 financial release (CNW, Dec. 17, 2026), CBC News, FlightGlobal.</em></p>
+
+<ul>
+<li><strong>The core contradiction:</strong> Canadians didn't stop flying Air Transat — Q4 load factor actually hit <strong>88.0%</strong> (+1 percentage point YoY). The problem was pricing power. With jet fuel surging from the Iran war energy crisis, Transat was only able to pass through roughly <strong>25%</strong> of the higher fuel cost to leisure travellers (<a href="https://www.flightglobal.com/airlines/2026/12/air-transat-warns-of-going-concern-risk-as-it-explores-strategic-alternatives/" target="_blank" rel="noopener">FlightGlobal</a>).</li>
+<li><strong>Compounding hits:</strong> On top of the ~$275 million fuel drag, Transat lost <strong>$146 million</strong> in annual revenue from suspending Cuba flights since Feb. 9, 2026, while absorbing higher pilot wages and ongoing Pratt &amp; Whitney GTF engine groundings.</li>
+<li><strong>Industry-wide squeeze:</strong> The fuel shock is rippling across Canadian aviation. <strong>WestJet</strong> announced it will cut <strong>4.5% of flights</strong> between Jan. 11 and Apr. 24, 2027, citing high fuel costs and federal loans to rivals (<a href="https://openjaw.com/newsroom/airline/2026/12/18/transat-casts-doubt-on-its-future-amid-unprecedented-crisis/" target="_blank" rel="noopener">Open Jaw</a>).</li>
+</ul>
+
+<h2>What it means for holiday travellers &amp; taxpayers</h2>
+<ul>
+<li><strong>Flights are operating normally right now:</strong> A going-concern note is a 12-month accounting warning, not a bankruptcy filing or grounding. Air Transat is flying its holiday schedule as normal, and CFO Jean-François Pruneau noted no debt repayments are immediately due.</li>
+<li><strong>Know your booking protections:</strong> If you booked an upcoming winter trip on a credit card, card chargeback rights protect against undelivered services if a carrier ceases operations. Travellers who booked through registered travel agencies in <strong>Quebec (FICAV / OPC)</strong>, <strong>Ontario (TICO)</strong>, or <strong>B.C. (Consumer Protection BC)</strong> have an additional provincial compensation-fund backstop.</li>
+<li><strong>Taxpayer exposure is already high:</strong> With $400 million in fresh 2026 federal emergency loans already fully drawn — on top of $1.8 billion in total net debt — any further government lifeline will face sharp scrutiny from both taxpayers and rival airlines.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>StatCan Retail Trade (Oct. 2026):</strong> Released Friday morning, Canadian retail sales fell <strong>1.0% to $74.4 billion</strong> (-1.3% in volume terms), dropping in <strong>9 of 10 provinces</strong> (only P.E.I. rose, +0.5%) and 7 of 9 subsectors, led by motor vehicle dealers (-2.5%) and e-commerce (-2.0%). The sole big gainer? <strong>Gasoline stations and fuel vendors (+1.1%)</strong> — up for a third straight month as higher fuel prices squeeze household budgets. StatCan's advance estimate points to another <strong>-0.2%</strong> dip in November (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm" target="_blank" rel="noopener">Statistics Canada</a>).</li>
+<li><strong>Bank of Canada payment-outage warning:</strong> Governor Tiff Macklem warned Friday that AI-assisted cyberattacks could take electronic payment systems offline for days and urged Canadians to "be prepared" with some cash on hand (<a href="https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/" target="_blank" rel="noopener">Global News</a>) — echoing Ottawa's emergency cash checklist we broke down <a href="/blog/canadian-news-roundup-2026-12-17/">on Dec. 17</a>.</li>
+<li><strong>Porter Airlines averts holiday strike:</strong> Porter and its 920 pilots (ALPA) reached a tentative contract agreement ahead of the walkout deadline, keeping 288 daily flights running over the holidays (<a href="https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>TTC leadership shakeup:</strong> Toronto Transit Commission CEO Mandeep Lali was ousted Friday following a special board meeting (<a href="https://globalnews.ca/news/12198352/mandeep-lali-ttc-ceo-special-board-meeting/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-18/">CPP &amp; OAS arrive early on Dec. 22 — leaving a 36-day wait to Jan. 27 (and what the 2027 raise actually pays)</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial or travel advice.</em></p>
+`,
+  },
+  {
     title: "CPP & OAS Arrive Early on Dec. 22 — Leaving a 36-Day Wait to Jan. 27 (and What the 2027 Raise Actually Pays)",
     slug: "canadian-news-roundup-2026-12-18",
     date: "December 18, 2026",
