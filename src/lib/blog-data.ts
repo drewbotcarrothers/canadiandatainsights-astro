@@ -25,6 +25,74 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Asking Rents Fell 4.1% Across Canada — but Tenants Are Paying 5.6% More. Here's Why",
+    slug: "canadian-news-roundup-2026-12-20",
+    date: "December 20, 2026",
+    category: "News",
+    readTime: "4 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-20.png",
+    chartType: 'bar',
+    chartTitle: "Asking vs. paid rent for a 2-bedroom apartment, all CMAs ($ per month, Q3 of each year)",
+    chartData: [
+      { name: "Asking Q3 2023", value: 2210 },
+      { name: "Paid Q3 2023", value: 1370 },
+      { name: "Asking Q3 2025", value: 2220 },
+      { name: "Paid Q3 2025", value: 1620 },
+      { name: "Asking Q3 2026", value: 2130 },
+      { name: "Paid Q3 2026", value: 1710 },
+    ],
+    excerpt: "Statistics Canada says the average asking rent for a vacant two-bedroom fell 4.1% to $2,130 in Q3 2026, while the average rent tenants actually paid rose 5.6% to $1,710. Our data check of the full StatCan series: the gap between the two is now $420 a month, the smallest since 2019 — less than half its $860 peak.",
+    content: `
+<p><strong>TL;DR:</strong> Rents in Canada are moving in two directions at once. In the third quarter of 2026, the average <strong>asking rent</strong> for a two-bedroom apartment across Canada's census metropolitan areas fell <strong>4.1% to $2,130</strong> a month — but the average <strong>paid rent</strong> (what current tenants actually pay) rose <strong>5.6% to $1,710</strong>, according to Statistics Canada's Quarterly Rent Statistics (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216c-eng.htm" target="_blank" rel="noopener">The Daily, Dec. 16</a>), a split <a href="https://www.ctvnews.ca/business/real-estate/article/asking-rents-are-falling-across-canada-but-tenants-are-paying-more-heres-why/" target="_blank" rel="noopener">CTV News explained Saturday night</a>. Our check of the full StatCan table: the gap between asking and paid rent is now <strong>$420 a month</strong>, the smallest in the series going back to 2019 and less than half its <strong>$860</strong> peak in late 2023.</p>
+
+<h2 id="asking-rents-down-tenants-pay-more">What happened</h2>
+<ul>
+<li><strong>Listings got cheaper:</strong> Average asking rent for a two-bedroom fell or was unchanged year over year in <strong>31 of 40 CMAs</strong> and rose in 9. The biggest drops were in Kelowna (-9.7%), Calgary (-8.0%), Sherbrooke (-5.7%), Abbotsford–Mission (-5.3%) and Montréal (-5.2%).</li>
+<li><strong>Tenants paid more anyway:</strong> Average paid rent for a two-bedroom rose in <strong>all 17 CMAs</strong> where StatCan could release city-level paid-rent data, led by Montréal (+11.3%), Saguenay (+9.5%), London (+8.2%), Regina (+8.2%) and Kingston (+7.2%).</li>
+<li><strong>Why both can be true:</strong> Asking rent is the advertised price of vacant units on listing platforms; paid rent is what existing tenants pay under leases signed months or years ago. Rent-control caps (Ontario's 2026 guideline is 2.1%, per CTV) and turnover mean long-time tenants are slowly catching up to a market that peaked in 2023.</li>
+<li><strong>Why listings are falling:</strong> CMHC says government financing and municipal incentives spurred rental construction, with new apartments arriving just as population growth slowed, while unsold condos in Toronto and Vancouver are being listed for rent (CTV News).</li>
+</ul>
+
+<h2>Our data check: the asking–paid gap is the smallest since 2019</h2>
+<table>
+<thead><tr><th>Period (two-bedroom apartments, all CMAs)</th><th>Asking rent</th><th>Paid rent</th><th>Gap (asking − paid)</th></tr></thead>
+<tbody>
+<tr><td>Q3 2019</td><td>$1,630</td><td>$1,120</td><td>$510 (45.5%)</td></tr>
+<tr><td>Q3 2022</td><td>$2,020</td><td>$1,270</td><td>$750 (59.1%)</td></tr>
+<tr><td>Q3 2023</td><td>$2,210</td><td>$1,370</td><td>$840 (61.3%)</td></tr>
+<tr><td>Q4 2023 (peak gap)</td><td>$2,250</td><td>$1,390</td><td><strong>$860 (61.9%)</strong></td></tr>
+<tr><td>Q3 2025</td><td>$2,220</td><td>$1,620</td><td>$600 (37.0%)</td></tr>
+<tr><td><strong>Q3 2026</strong></td><td><strong>$2,130</strong></td><td><strong>$1,710</strong></td><td><strong>$420 (24.6%)</strong></td></tr>
+</tbody>
+</table>
+<p><em>Source: Statistics Canada, Quarterly Rent Statistics, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610009201" target="_blank" rel="noopener">table 46-10-0092-01</a> (experimental estimates, produced with CMHC). Gap percentages are CDI calculations.</em></p>
+
+<ul>
+<li><strong>Asking rents peaked, paid rents never stopped climbing:</strong> Average asking rent hit a series high of <strong>$2,250</strong> in Q4 2023 and has since slipped to $2,130. Paid rent rose in every quarter of the series, from $1,120 in Q3 2019 to $1,710 today — so the gap closed from both ends.</li>
+<li><strong>Two cities have flipped:</strong> In <strong>Calgary</strong>, existing tenants now pay an average of <strong>$1,900</strong> for a two-bedroom while new listings ask <strong>$1,850</strong>; in <strong>Regina</strong>, paid rent (<strong>$1,580</strong>) is also above asking rent (<strong>$1,470</strong>). A year ago, asking rent was 11.0% above paid rent in Calgary.</li>
+<li><strong>The biggest gaps are narrowing fastest in some cities:</strong> In Montréal, asking rent was 55.6% higher than paid rent a year ago and is now 32.6% higher. In London, the gap shrank from 34.7% to 18.2%.</li>
+<li><strong>Not everywhere is cooling:</strong> Asking rents jumped <strong>18.6%</strong> in St. John's and <strong>14.4%</strong> in Saint John, the two largest increases among CMAs.</li>
+</ul>
+
+<h2>What it means for renters</h2>
+<ul>
+<li><strong>Movers have leverage they didn't have in 2023:</strong> With more supply and softer listings, some landlords are cutting asking rents or offering incentives such as two months' free rent, realtors told CTV.</li>
+<li><strong>Staying put doesn't guarantee a deal:</strong> Paid rents are still rising, so tenants who signed at the 2023–2024 peak may be paying close to — or more than — what comparable units now list for. StatCan cautions that asking and paid rents can also differ because of unit age, location and what the rent includes.</li>
+<li><strong>Watch the trend, not one quarter:</strong> StatCan's Quarterly Rent Statistics are experimental and subject to revision, and some 2025 asking-rent estimates were modelled because of missing data from one provider.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Alberta cyberattack estimate:</strong> The Alberta government says about <strong>350,000 people</strong> may be affected by the cyberattack on provincial systems revealed Dec. 16, and will offer credit monitoring; exposed data may include names, birthdates, addresses, health-care and social insurance numbers (<a href="https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Carney defends Stellantis funding:</strong> In a year-end CTV interview, the prime minister defended <strong>$423 million</strong> in federal funding for Stellantis as a response to an "external shock" from U.S. tariffs, saying "there are not guarantees in the economy" (<a href="https://www.ctvnews.ca/politics/article/analysis-what-will-this-trade-war-cost-canadians/" target="_blank" rel="noopener">CTV News</a>). He also insisted Canadians support the Building Canada Strong Act (Bill C-39), pointing to byelection wins.</li>
+<li><strong>Neurological disease burden:</strong> UBC research finds neurological diseases account for about <strong>1 in 6 deaths</strong> in Canada, with Parkinson's prevalence rising from an estimated 19,800 in 1990 to 98,400 in 2023 (<a href="https://www.ctvnews.ca/health/article/neurological-diseases-the-cause-of-around-1-in-6-deaths-in-canada-research/" target="_blank" rel="noopener">CTV News</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-19/">Air Transat's parent warns it may not survive 12 months after a $358M loss — even as planes stayed 85% full</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial or housing advice.</em></p>
+`,
+  },
+  {
     title: "Air Transat Warns It May Not Survive 12 Months After $358M Loss — Even as Planes Stayed 85% Full",
     slug: "canadian-news-roundup-2026-12-19",
     date: "December 19, 2026",
