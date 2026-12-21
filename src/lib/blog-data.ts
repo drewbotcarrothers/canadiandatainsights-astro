@@ -25,6 +25,73 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "No Snow, No Lifts: Ontario Ski Hills Sit Idle Before Christmas — Last Poor-Snow Season, Ontario Ski Revenue Fell 7.7%",
+    slug: "canadian-news-roundup-2026-12-21",
+    date: "December 21, 2026",
+    category: "News",
+    readTime: "4 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-21.png",
+    chartType: 'bar',
+    chartTitle: "Operating revenue of skiing facilities ($ millions): Canada and Ontario, 2019–2025",
+    chartData: [
+      { name: "Canada 2023", value: 1511.7 },
+      { name: "Canada 2024", value: 1460.3 },
+      { name: "Canada 2025", value: 1645.2 },
+      { name: "Ontario 2023", value: 179.8 },
+      { name: "Ontario 2024", value: 166.0 },
+      { name: "Ontario 2025", value: 198.6 },
+    ],
+    excerpt: "Days before Christmas, Mount St. Louis Moonstone north of Barrie still hasn't opened and its staff of almost 600 haven't been paid, after the second-warmest fall on record. Our data check of StatCan's ski-industry figures: the last poor-snow season cut Ontario ski-facility revenue 7.7%, more than double the 3.4% national drop.",
+    content: `
+<p><strong>TL;DR:</strong> A warm, snowless start to winter has left ski hills in Ontario idle days before Christmas. At Mount St. Louis Moonstone near Coldwater, north of Barrie, all 12 lifts sat idle on Sunday and the resort has yet to welcome its first skiers of a season that usually starts in late November or early December, <a href="https://www.ctvnews.ca/climate-and-environment/article/a-tough-christmas-for-workers-at-an-ontario-ski-resort-all-12-lifts-sit-idle/" target="_blank" rel="noopener">CTV News reported Sunday night</a>. Our check of Statistics Canada's ski-industry data: the last season with poor snow conditions (2023/24) cut Ontario ski-facility revenue by <strong>7.7%</strong>, more than double the <strong>3.4%</strong> national decline.</p>
+
+<h2 id="warm-december-ski-resorts-idle">What happened</h2>
+<ul>
+<li><strong>Mud instead of snow:</strong> General manager Robert Huter dug his boot into a patch of snow on Sunday and kicked up mud: "It's half grass, a little bit of mud mixed in it." He said the resort would normally have 2,500 to 3,000 people on the property this close to Christmas, with at least half the terrain open (CTV News).</li>
+<li><strong>The second-warmest fall on record:</strong> Environment and Climate Change Canada climatologist David Phillips compared this fall's temperatures with nearly 80 years of national records: "It turned out to be the second-warmest fall on record, so nature didn't get the email" (CTV News).</li>
+<li><strong>A mild winter ahead:</strong> Environment Canada expects above-normal temperatures from December through February across much of the country, partly because of a very strong El Niño. "Winter is not cancelled," Phillips said, "but the problem is it'll be short-lived."</li>
+<li><strong>Snowmaking is the stopgap:</strong> Mount St. Louis Moonstone ran 250 snow guns over 36 hours and hopes to open on Boxing Day or Dec. 27. In Haliburton, Winterdance Dogsled Tours refunded about $10,000 of business in one week and says December bookings are down about 50% from the same time in the last two years.</li>
+</ul>
+
+<h2>What it means for workers and winter businesses</h2>
+<ul>
+<li><strong>Unpaid seasonal staff:</strong> "We have a staff of almost 600 people, so those people have not been earning any paycheques," Huter told CTV. "And so that's going to make a tough Christmas for them."</li>
+<li><strong>The holidays carry the season:</strong> "Christmas represents a large portion of the year, and if we don't have Christmas, we put ourselves in a bit of a hole," Huter said.</li>
+<li><strong>Beyond the slopes:</strong> Ice-fishing operators on Lake Simcoe are also waiting for ice; one Innisfil outfitter is taking bookings for early February. A Toronto retail analyst told CTV that ski resorts plus winter clothing and equipment sales add up to a market of "over $5 billion," and that some retailers have already marked down coats and boots.</li>
+</ul>
+
+<h2>Our data check: what a poor-snow season did last time</h2>
+<table>
+<thead><tr><th>Skiing facilities, operating revenue</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th></tr></thead>
+<tbody>
+<tr><td><strong>Canada</strong></td><td>$1,302.5M</td><td>$1,511.7M</td><td>$1,460.3M (<strong>−3.4%</strong>)</td><td>$1,645.2M (+12.7%)</td></tr>
+<tr><td><strong>Ontario</strong></td><td>$165.6M</td><td>$179.8M</td><td>$166.0M (<strong>−7.7%</strong>)</td><td>$198.6M (+19.6%)</td></tr>
+<tr><td>Quebec</td><td>$376.7M</td><td>$426.7M</td><td>$407.1M (−4.6%)</td><td>$466.3M (+14.5%)</td></tr>
+<tr><td>British Columbia</td><td>$508.3M</td><td>$580.1M</td><td>$562.1M (−3.1%)</td><td>$616.3M (+9.6%)</td></tr>
+<tr><td>Alberta</td><td>$218.3M</td><td>$282.5M</td><td>$282.0M (−0.2%)</td><td>$315.3M (+11.8%)</td></tr>
+</tbody>
+</table>
+<p><em>Source: Statistics Canada, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110005701" target="_blank" rel="noopener">table 21-10-0057-01</a>, skiing facilities (NAICS 713920). Percentage changes are CDI calculations.</em></p>
+
+<ul>
+<li><strong>Ontario fell hardest:</strong> StatCan says the 2023/24 ski season saw Canadian operators post lower revenues "amid poor snow conditions." In the 2024 data, national ski-facility revenue fell <strong>$51.4 million (−3.4%)</strong>, while Ontario's fell <strong>$13.8 million (−7.7%)</strong> — more than double the national rate. Skier visits fell to 17.9 million that season, according to the Canadian Ski Council figures cited by StatCan.</li>
+<li><strong>The rebound was strong, too:</strong> With skier visits recovering to 19.5 million in 2024/25, revenue rose <strong>12.7%</strong> nationally to <strong>$1.6 billion</strong> in 2025 and <strong>19.6%</strong> in Ontario to <strong>$198.6 million</strong>. Ontario accounted for 12.1% of national ski-facility revenue in 2025.</li>
+<li><strong>Wages are a big slice:</strong> Salaries, wages, commissions and benefits at Canadian ski facilities totalled <strong>$606.9 million</strong> in 2025, or <strong>36.9%</strong> of operating revenue (35.3% in Ontario). When lifts don't run, labour is one of the costs operators can hold back — which is why seasonal staff feel a late start first.</li>
+<li><strong>Caveat:</strong> StatCan's figures are annual and cover facilities' whole fiscal picture, so a single year's change reflects more than snow (prices, visits and pandemic closures in 2020–2021 also matter). They show how sensitive the industry has been to a poor season, not a forecast for 2026/27.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Newfoundland storm:</strong> A winter storm knocked out power to more than <strong>3,000 customers</strong> near Gander and closed schools in central and western Newfoundland, with 40 to 70 cm of snow forecast for central Newfoundland and gusts up to 140 km/h on parts of the southern Avalon (<a href="https://www.cbc.ca/news/canada/newfoundland-labrador/winter-storm-knocks-out-power-and-closes-schools-in-central-and-western-newfoundland-9.7469928" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Temporary residents and removals:</strong> Advocates say the Canada Border Services Agency is pursuing out-of-status temporary residents more aggressively as Ottawa works toward its goal of cutting temporary residents to 5% of the population by the end of 2027; temporary residents were 6.5% of the population, and nearly 1.94 million study, work and visitor permits are slated to expire by the end of 2026 (<a href="https://www.thestar.com/news/canada/temporary-residents-in-canada-without-status-surprised-by-unusually-aggressive-removal-efforts/article_6a16fc6f-ddc1-48e3-b0ff-87742ed4120a.html" target="_blank" rel="noopener">Toronto Star</a>).</li>
+<li><strong>Keystone XL claim dismissed:</strong> An international tribunal dismissed Alberta's claim for at least <strong>$1.6 billion</strong> over the cancelled Keystone XL pipeline, and Alberta must pay the U.S. State Department <strong>US$1.6 million</strong> in legal fees (<a href="https://www.cbc.ca/news/canada/calgary/bakx-kxl-alberta-icsid-keystone-xl-nafta-9.7469859" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-20/">Asking rents fell 4.1% across Canada — but tenants are paying 5.6% more</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial or business advice.</em></p>
+`,
+  },
+  {
     title: "Asking Rents Fell 4.1% Across Canada — but Tenants Are Paying 5.6% More. Here's Why",
     slug: "canadian-news-roundup-2026-12-20",
     date: "December 20, 2026",
