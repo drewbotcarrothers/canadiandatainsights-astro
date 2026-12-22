@@ -25,6 +25,81 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Airport Workers Protest Privatization at Canada's Four Biggest Airports — Those Four Handled 70.7% of Canada's Air Passengers in 2025",
+    slug: "canadian-news-roundup-2026-12-22",
+    date: "December 22, 2026",
+    category: "News",
+    readTime: "4 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-22.webp",
+    chartType: 'bar',
+    chartTitle: "Share of passengers enplaned and deplaned in Canada at Pearson, Vancouver, Montreal-Trudeau and Calgary (%, 2015–2025)",
+    chartData: [
+      { name: "2015", value: 66.5 },
+      { name: "2016", value: 67.4 },
+      { name: "2017", value: 68.1 },
+      { name: "2018", value: 68.2 },
+      { name: "2019", value: 68.6 },
+      { name: "2020", value: 66.2 },
+      { name: "2021", value: 65.4 },
+      { name: "2022", value: 70.0 },
+      { name: "2023", value: 70.7 },
+      { name: "2024", value: 70.9 },
+      { name: "2025", value: 70.7 },
+    ],
+    excerpt: "Airport workers rallied at Toronto Pearson, Montreal-Trudeau, Calgary and Vancouver against Ottawa's plan to lease operations of the four largest airports to private investors for 40 to 50 years. Our data check of StatCan's airport figures: those four airports handled 112.3 million passengers in 2025, 70.7% of all passengers enplaned and deplaned in Canada.",
+    content: `
+<p><strong>TL;DR:</strong> Airport workers, unions and community groups protested at four of Canada's busiest airports on Monday — Toronto Pearson, Montreal-Trudeau, Calgary and Vancouver — against the federal plan to hand long-term control of airport operations to private investors, <a href="https://www.cbc.ca/news/canada/montreal/federal-privatization-plan-canadian-airports-protests-9.7470593" target="_blank" rel="noopener">CBC News and The Canadian Press reported</a>. Our check of Statistics Canada's airport data: those four airports handled <strong>112.3 million</strong> passengers enplaned and deplaned in 2025, or <strong>70.7%</strong> of the 158.9 million recorded across Canada.</p>
+
+<h2 id="airport-privatization-protests-four-airports-71-percent">What happened</h2>
+<ul>
+<li><strong>A day of action at four airports:</strong> Unifor, Canada's largest private-sector union, said airport workers and community organizations demonstrated at Pearson, Montreal-Trudeau, Calgary and Vancouver. "We need to make sure that the travelling public … knows what their federal government is proposing," said Tammy Moore, chairperson of the union's aviation council. She said the rallies aimed to raise awareness and did not disrupt flights or travellers (CBC News).</li>
+<li><strong>The plan:</strong> Prime Minister Mark Carney said earlier this year that he wants private investors to manage the four largest airports for lease periods of 40 to 50 years, while oversight and ownership would remain with the federal government. In September he said private investment would "unlock their true value," bringing Ottawa tens of billions of dollars that could be reinvested in regional airports and infrastructure.</li>
+<li><strong>Moving ahead:</strong> Measures in the Liberals' budget implementation act, <a href="https://www.cbc.ca/news/politics/airport-privatization-oversight-measures-9.7463854" target="_blank" rel="noopener">reported by The Canadian Press on Dec. 16</a>, would let the government direct airport authorities "to do or refrain from doing anything" necessary for the transition to a private investment model.</li>
+<li><strong>The current model:</strong> Commercial airports in Canada are owned by the government and run by not-for-profit authorities that lease them. Those authorities paid <strong>$556 million</strong> in rent to Ottawa last year, according to the Canadian Airports Council, as cited by CBC.</li>
+</ul>
+
+<h2>What it could mean for travellers and workers</h2>
+<ul>
+<li><strong>Costs:</strong> Moore argued privatization will drive up travel prices: "The investors are in it to make money," she said, suggesting airports might charge airlines more to land and take off, offer more expensive food or look for cheaper labour. A Canadian Labour Congress report estimated airports would need to generate 15 to 20% more revenue to provide competitive returns for private investors (CBC News).</li>
+<li><strong>Jobs and regional flights:</strong> The union also warned of possible job losses and cuts to flights between smaller, regional airports.</li>
+<li><strong>The other side:</strong> Carney has said part of the money raised could reduce traveller expenses at regional hubs. An Australian commission cited by CBC found passengers there saw increased costs after privatization, but most major airports kept "good" ratings in passenger surveys.</li>
+</ul>
+
+<h2>Our data check: how much of Canada's air traffic runs through the four airports</h2>
+<table>
+<thead><tr><th>Passengers enplaned and deplaned, 2025</th><th>Passengers</th><th>Share of Canada</th><th>Change vs. 2019</th><th>Domestic</th><th>To/from U.S.</th><th>Other international</th></tr></thead>
+<tbody>
+<tr><td><strong>Toronto Pearson</strong></td><td>45,998,881</td><td><strong>28.9%</strong></td><td>−6.5%</td><td>35.7%</td><td>24.9%</td><td>39.3%</td></tr>
+<tr><td><strong>Vancouver</strong></td><td>26,013,167</td><td>16.4%</td><td>+1.1%</td><td>49.3%</td><td>23.3%</td><td>27.4%</td></tr>
+<tr><td><strong>Montreal-Trudeau</strong></td><td>21,531,258</td><td>13.5%</td><td>+10.0%</td><td>29.6%</td><td>21.3%</td><td>49.0%</td></tr>
+<tr><td><strong>Calgary</strong></td><td>18,803,183</td><td>11.8%</td><td>+9.3%</td><td>67.0%</td><td>19.5%</td><td>13.5%</td></tr>
+<tr><td><strong>Four airports combined</strong></td><td><strong>112,346,489</strong></td><td><strong>70.7%</strong></td><td>+0.6%</td><td>43.0%</td><td>23.0%</td><td>34.1%</td></tr>
+<tr><td>All other Canadian airports</td><td>46,565,412</td><td>29.3%</td><td>−8.9%</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td><strong>Canada</strong></td><td>158,911,901</td><td>100%</td><td>−2.4%</td><td>55.6%</td><td>18.5%</td><td>25.9%</td></tr>
+</tbody>
+</table>
+<p><em>Source: Statistics Canada, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310025301" target="_blank" rel="noopener">table 23-10-0253-01</a>, airport activity. Shares and percentage changes are CDI calculations. Passengers are counted each time they board or leave a plane, so a connecting passenger can be counted more than once.</em></p>
+
+<ul>
+<li><strong>Seven in ten passengers:</strong> The four airports slated for private concessions handled <strong>70.7%</strong> of all passengers enplaned and deplaned in Canada in 2025. Their share was 68.6% in 2019 and has stayed around 70% to 71% since 2022, so the decision covers the bulk of Canadian air travel.</li>
+<li><strong>Pearson is the biggest piece:</strong> Toronto Pearson alone accounted for <strong>28.9%</strong> of national passenger traffic, but it is also the only one of the four still below its pre-pandemic level, at <strong>6.5%</strong> under 2019. Montreal-Trudeau (+10.0%) and Calgary (+9.3%) are well above 2019, and Vancouver is 1.1% above.</li>
+<li><strong>Four different airports:</strong> The route mix varies widely. Calgary's traffic is <strong>67.0%</strong> domestic, while Montreal-Trudeau's is <strong>49.0%</strong> international flights outside the U.S. Any change in fees or airline charges would land differently depending on who flies through each airport.</li>
+<li><strong>Caveat:</strong> Passenger counts show how many travellers pass through these airports, not what privatization would do to fares or fees. StatCan's figures are for 2025, the latest full year available.</li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Cyberattack preparedness:</strong> CBC answered readers' questions about preparing for a cyberattack after Ottawa advised Canadians to make a plan, while Conservative Leader Pierre Poilievre said the Liberals' messaging "caused more panic and fear" (<a href="https://www.cbc.ca/news" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>C-39 becomes law:</strong> The Building Canada Strong Act received royal assent despite opposition from First Nations leaders, who pledged to keep fighting it (<a href="https://www.cbc.ca/news" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Black Hawk deal cleared:</strong> The U.S. Congress cleared a Black Hawk helicopter sale to Canada, a package Global News valued at $1.8 billion, after a trade-war delay (<a href="https://globalnews.ca/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>Coming Wednesday:</strong> Statistics Canada releases October GDP by industry on Dec. 23.</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-21/">No snow, no lifts: Ontario ski hills sit idle before Christmas</a>.</li>
+</ul>
+<p><em>This post is for information only and is not financial or business advice.</em></p>
+`,
+  },
+  {
     title: "No Snow, No Lifts: Ontario Ski Hills Sit Idle Before Christmas — Last Poor-Snow Season, Ontario Ski Revenue Fell 7.7%",
     slug: "canadian-news-roundup-2026-12-21",
     date: "December 21, 2026",
