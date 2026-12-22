@@ -29,7 +29,7 @@ const rest = cities.slice(PREVIEW);
           <tr class="border-b border-border/20 last:border-0 hover:bg-surface-soft/60">
             <td class="px-4 py-3">
               <a
-                href={`/location/${generateSlug(city.GEO_NAME)}/`}
+                href={`/location/${generateSlug(city.GEO_NAME, city.PROVINCE)}/`}
                 class="font-medium text-primary no-underline hover:underline"
               >
                 {displayName(city.GEO_NAME)}
@@ -69,7 +69,7 @@ const rest = cities.slice(PREVIEW);
               <tr class="border-b border-border/20 last:border-0 hover:bg-surface-soft/60">
                 <td class="px-4 py-3">
                   <a
-                    href={`/location/${generateSlug(city.GEO_NAME)}/`}
+                    href={`/location/${generateSlug(city.GEO_NAME, city.PROVINCE)}/`}
                     class="font-medium text-primary no-underline hover:underline"
                   >
                     {displayName(city.GEO_NAME)}

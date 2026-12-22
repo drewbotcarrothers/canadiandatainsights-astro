@@ -47,7 +47,7 @@ const mapCities: MapCity[] = mapSourceCities
       pop: c.POP_2021 ?? 0,
       age: c.POP_AVG_AGE ?? 0,
       income: c.HH_INCOME_MEDIAN_AFTER_TAX || null,
-      slug: generateSlug(c.GEO_NAME),
+      slug: generateSlug(c.GEO_NAME, c.PROVINCE),
       coords,
     } satisfies MapCity;
   })
@@ -226,7 +226,7 @@ const kpis = [
         {
           topCities.map((c) => (
             <a
-              href={`/location/${generateSlug(c.GEO_NAME)}/`}
+              href={`/location/${generateSlug(c.GEO_NAME, c.PROVINCE)}/`}
               class="rounded-lg border border-border/40 bg-surface px-4 py-3 font-medium text-primary no-underline shadow-sm transition-colors hover:border-primary/40 hover:bg-primary/5"
             >
               <span class="font-heading font-bold">{displayName(c.GEO_NAME)}</span>

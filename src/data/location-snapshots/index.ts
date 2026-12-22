@@ -81,10 +81,10 @@ function assertSnapshot(slug: string, data: unknown): LocationSnapshot {
   return snapshot;
 }
 
-export function getLocationSnapshot(slug: string): LocationSnapshot | undefined {
-  return snapshots[slug];
+export function getLocationSnapshot(slug: string, legacySlug?: string): LocationSnapshot | undefined {
+  return snapshots[slug] ?? (legacySlug ? snapshots[legacySlug] : undefined);
 }
 
-export function hasLocationSnapshot(slug: string): boolean {
-  return slug in snapshots;
+export function hasLocationSnapshot(slug: string, legacySlug?: string): boolean {
+  return slug in snapshots || (legacySlug ? legacySlug in snapshots : false);
 }

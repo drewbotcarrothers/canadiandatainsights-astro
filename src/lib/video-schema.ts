@@ -23,8 +23,8 @@ export function isShort(id: string): boolean {
   return /^PT\d+S$/.test(d) && parseInt(d.slice(2), 10) <= 65;
 }
 
-export function videosForLocation(slug: string): string[] {
-  return byLocation[slug] ?? [];
+export function videosForLocation(slug: string, legacySlug?: string): string[] {
+  return byLocation[slug] ?? (legacySlug ? byLocation[legacySlug] : undefined) ?? [];
 }
 
 /** Every YouTube embed id found in a block of HTML, in order, de-duplicated. */

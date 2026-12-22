@@ -31,7 +31,7 @@ const existingBlogPosts: BlogPost[] = [
     category: "News",
     readTime: "4 min read",
     author: "Andrew",
-    heroImage: "/images/blog/canadian-news-roundup-2026-12-21.png",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-21.webp",
     chartType: 'bar',
     chartTitle: "Operating revenue of skiing facilities ($ millions): Canada and Ontario, 2019–2025",
     chartData: [
@@ -98,7 +98,7 @@ const existingBlogPosts: BlogPost[] = [
     category: "News",
     readTime: "4 min read",
     author: "Andrew",
-    heroImage: "/images/blog/canadian-news-roundup-2026-12-20.png",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-20.webp",
     chartType: 'bar',
     chartTitle: "Asking vs. paid rent for a 2-bedroom apartment, all CMAs ($ per month, Q3 of each year)",
     chartData: [
@@ -166,7 +166,7 @@ const existingBlogPosts: BlogPost[] = [
     category: "News",
     readTime: "4 min read",
     author: "Andrew",
-    heroImage: "/images/blog/canadian-news-roundup-2026-12-19.png",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-19.webp",
     chartType: 'bar',
     chartTitle: "Transat A.T. FY2026 financial shock ($ millions CAD, year ended Oct. 31, 2026)",
     chartData: [
@@ -236,7 +236,7 @@ const existingBlogPosts: BlogPost[] = [
     category: "News",
     readTime: "4 min read",
     author: "Andrew",
-    heroImage: "/images/blog/canadian-news-roundup-2026-12-18.png",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-18.webp",
     chartType: 'bar',
     chartTitle: "Days between consecutive CPP & OAS payment dates, Feb 2026 – Jan 2027 (Service Canada calendar)",
     chartData: [
@@ -308,7 +308,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "4 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-17.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-17.webp",
  chartType: 'bar',
  chartTitle: "Bank notes in circulation in Canada, second Wednesday of December, $ billions (Statistics Canada Table 10-10-0136-01)",
  chartData: [
@@ -376,7 +376,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "4 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-16.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-16.webp",
  chartType: 'bar',
  chartTitle: "Canada's population growth, July 1 to October 1 (third quarter), by year (Statistics Canada Table 17-10-0009-01, revised estimates)",
  chartData: [
@@ -438,7 +438,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "4 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-15.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-15.webp",
  chartType: 'bar',
  chartTitle: "Monthly mortgage payment on Canada's average-priced home ($, 20% down, 25-year amortization; CREA average price, Bank of Canada prime rate, CDI calculation)",
  chartData: [
@@ -506,7 +506,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "4 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-14.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-14.webp",
  chartType: 'bar',
  chartTitle: "Consumer prices, 12-month change, Canada, November 2025 to October 2026 (%, all items; Statistics Canada Table 18-10-0004-01, CDI calculation)",
  chartData: [
@@ -583,7 +583,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "4 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-13.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-13.webp",
  chartType: 'bar',
  chartTitle: "Canada's goods exports to India, January to October, $ billions (Statistics Canada 12-10-0011-01, customs basis)",
  chartData: [
@@ -637,7 +637,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-12.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-12.webp",
  chartType: 'bar',
  chartTitle: "Waitlist cancellations due to patient death per 100 deaths, fiscal 2025-26 (SecondStreet.org FOI data; Statistics Canada 17-10-0059-01; CDI calculation)",
  chartData: [
@@ -704,7 +704,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-11.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-11.webp",
  chartType: 'bar',
  chartTitle: "Ontario motor vehicle assembly employment (NAICS 3361), annual average (Statistics Canada, table 14-10-0202-01)",
  chartData: [
@@ -767,7 +767,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-10.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-10.webp",
  chartType: 'bar',
  chartTitle: "U.S. civilian (non-defence) federal contract dollars to Canada-based recipients, by U.S. fiscal year (US$ millions; USAspending.gov, CDI calculation)",
  chartData: [
@@ -828,7 +828,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-09.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-09.webp",
  chartType: 'bar',
  chartTitle: "Consumer prices, October 2026 vs. October 2025, by province (%, all items; Statistics Canada Table 18-10-0004-01, CDI calculation)",
  chartData: [
@@ -924,7 +924,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-06.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-06.webp",
  chartType: 'bar',
  chartTitle: "Women and girls homicide victims in Quebec, police-reported, all relationships (Statistics Canada Table 35-10-0156-01)",
  chartData: [
@@ -998,7 +998,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-05.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-05.webp",
  chartType: 'bar',
  chartTitle: "Tariff cost per Calgary household, by city estimate (CAD) (City of Calgary figures via Global News; 2021 Census households, CDI calculation)",
  chartData: [
@@ -1061,7 +1061,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-04.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-04.webp",
  chartType: 'area',
  chartTitle: "Canada's unemployment rate, monthly, Nov. 2024 to Nov. 2026 (%, seasonally adjusted; Statistics Canada, Table 14-10-0287-01)",
  chartData: [
@@ -1162,7 +1162,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "9 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-03.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-03.webp",
  chartType: 'bar',
  chartTitle: "Grocery price inflation, October vs. a year earlier (%) (Statistics Canada, CPI food purchased from stores, Table 18-10-0004-01)",
  chartData: [
@@ -1310,7 +1310,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-02.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-02.webp",
  chartType: 'bar',
  chartTitle: "Share of kids within recommended recreational screen-time limits, by age, 2023 (%) (Statistics Canada, CHSCY, Tables 13-10-0947-01 and 13-10-0948-01)",
  chartData: [
@@ -1394,7 +1394,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-12-01.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-12-01.webp",
  chartType: 'bar',
  chartTitle: "Police-reported cybercrime incidents in Canada, selected police services (Statistics Canada Table 35-10-0001-01)",
  chartData: [
@@ -1486,7 +1486,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "6 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-30.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-30.webp",
  chartType: 'bar',
  chartTitle: "Real GDP per person, chained 2017 dollars (CDI calculation from Statistics Canada tables 36-10-0104-01 and 17-10-0009-01; Q3 2026 is a CDI estimate)",
  chartData: [
@@ -1588,7 +1588,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-29.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-29.webp",
  chartType: 'bar',
  chartTitle: "CFIA country-of-origin food complaints and non-compliance findings (2026 = January to early October; CFIA data via The Globe and Mail)",
  chartData: [
@@ -1679,7 +1679,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-28.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-28.webp",
  chartType: 'bar',
  chartTitle: "Non-permanent residents as a share of population, July 1, 2026 (%, Statistics Canada)",
  chartData: [
@@ -1765,7 +1765,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "8 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-27.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-27.webp",
  excerpt: "The Supreme Court of Canada has largely upheld Quebec's Bill 21, ruling that the province validly used the notwithstanding clause. The one exception: members of the National Assembly. Later Friday, the CRTC found that some device and SIM fees at Bell, Rogers and Telus violate the ban on charges for activating or changing plans, and ordered those fees stopped by Dec. 27.",
  content: `
 <p><strong>TL;DR:</strong> The Supreme Court of Canada has largely upheld Bill 21, Quebec's 2019 law banning religious symbols for some public-sector workers. It ruled Quebec validly used the notwithstanding clause and dismissed all the appeals. The one part struck: the law cannot stop elected members of the National Assembly who wear religious face coverings from taking part in the legislature. The census adds context the legal debate often skips: Quebec's Catholic share fell from 74.7% to 53.8% in a decade, and about 87% of the province's Muslims live in Greater Montreal. Later Friday, the CRTC found that some device and SIM fees charged by Bell, Rogers and Telus violate the June 2026 ban on fees for activating or changing plans, and ordered those fees stopped by Dec. 27. See <a href="#crtc-telecom-fees-ruling">the CRTC ruling</a>. <em>Updated Nov. 27 after the 9:45 a.m. ET ruling, and again after the CRTC decision.</em></p>
@@ -1940,7 +1940,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-26.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-26.webp",
  excerpt: "Montreal's 2027 budget raises average residential property taxes 9.8%, about $515 per home and nearly double the city's previous 22-year high. The mayor broke her inflation promise, then apologized for a Kraft Dinner remark. Here is the three-year path, and what Quebec's rent formula actually passes on to renters.",
  content: `
 <p><strong>TL;DR:</strong> Montreal's 2027 budget raises average residential property taxes by 9.8%, about $515 a year for the average home. That is roughly three times Canada's 3.1% inflation rate and nearly double the 5.3% hike of 2010, which had been the city's highest in 22 years. Mayor Soraya Martinez Ferrada promised to keep increases in line with inflation; she now says she takes "full responsibility." Then a "Kraft Dinner" remark turned the budget into a national affordability fight. For renters, the math is smaller than the headline: under Quebec's new rent formula, only the part of the tax hike above inflation is passed on.</p>
@@ -1972,7 +1972,7 @@ const existingBlogPosts: BlogPost[] = [
 </table>
 <p>Sources: <a href="https://www.ctvnews.ca/montreal/article/montreal-budget-municipal-taxes-are-going-up-by-38/" target="_blank" rel="noopener">CTV News</a> and <a href="https://www.ledevoir.com/economie/947379/montreal-hausse-taxes-residentielles-3-8-2026" target="_blank" rel="noopener">Le Devoir</a> (2025-26), CBC News (2027, 2010). Canada's consumer price index rose 3.1% in the year to October 2026 (Statistics Canada).</p>
 <p>So in two budgets, the yearly increase on the average home has gone from about $188 to about $515. It isn't even across the island: Montréal-Nord homeowners face an average 11.5%, while Côte-des-Neiges–Notre-Dame-de-Grâce (8.2%) and Ville-Marie (8.7%) are lowest (CBC News).</p>
-<p>For scale: the median household in the City of Montreal had $56,000 after tax in the 2021 Census, so $515 is a bit under 1% of that (<a href="/location/montr-al/">Montreal on Canadian Data Insights</a>).</p>
+<p>For scale: the median household in the City of Montreal had $56,000 after tax in the 2021 Census, so $515 is a bit under 1% of that (<a href="/location/montreal/">Montreal on Canadian Data Insights</a>).</p>
 
 <h2>What renters will actually pay</h2>
 <p>About 63.6% of households in the City of Montreal rent (2021 Census, via <a href="https://censusmapper.ca/maps/3493" target="_blank" rel="noopener">CensusMapper</a>). Alneus warned landlords will pass the hike on. Quebec's new rent formula, in force since January 2026, limits how much:</p>
@@ -2017,7 +2017,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-25.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-25.webp",
  excerpt: "The Pentagon now says it is ready to 'up the ante' on Canada. Defence Minister David McGuinty says Canada doesn't report to the United States. But the U.S. readiness numbers sit right next to National Defence's own: 42.3% of key aircraft fleets serviceable against an 85% target.",
  content: `
 <p><strong>TL;DR:</strong> A senior Pentagon official said Tuesday the U.S. is "postured to up the ante" and may take "more significant mitigation measures" if Canada doesn't turn its defence pledges into North American defence. Defence Minister David McGuinty fired back: "We don't report to the United States." The awkward part for Ottawa: the Pentagon's readiness numbers are close to National Defence's own. In 2024-25, only 42.3% of the military's key aerospace fleets were serviceable, against an 85% target, and every readiness target was missed and pushed back to 2032.</p>
@@ -2087,7 +2087,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "6 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-24.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-24.webp",
  excerpt: "In his first speech since announcing he will leave in June 2027, Bank of Canada Governor Tiff Macklem admitted the Bank was too slow on inflation and is reviving CPIX, a core gauge that excludes mortgage interest costs. Headline inflation is 3.1%, CPI-trim is 1.8%, and Equifax says 90-day mortgage delinquencies just hit a 13-year high.",
  content: `
 <p><strong>TL;DR:</strong> In Toronto today, Governor Tiff Macklem said the Bank of Canada was "too slow" to see how persistent inflation was, and that its talk about core measures confused Canadians. Total CPI inflation will be "front and centre," and the Bank is bringing back an old core measure, CPIX, which excludes eight sets of items including gasoline, fruits and vegetables, and mortgage interest costs. He also warned a second round of the oil shock will add to inflation next year. Headline inflation is 3.1% and CPI-trim is 1.8%. The same morning, Equifax said the 90-day mortgage delinquency rate hit 0.32%, a 13-year high, up 31.1% in a year. The next rate decision is Dec. 9. <em>Updated 2:10 p.m. ET with the speech. Press conference remarks were not yet reported at the time of this update.</em></p>
@@ -2172,7 +2172,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-23.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-23.webp",
  excerpt: "Trump's trade chief Jamieson Greer says Washington and Ottawa are 'fairly close' to a deal, while slamming Canada's China moves. The sticking point is still the 25% U.S. tariff on Canadian cars, which Trump has threatened to double to 50% on Jan. 1. Here's what's on the table and what it means for Canadians.",
  content: `
 <p><strong>TL;DR:</strong> U.S. Trade Representative Jamieson Greer said on Sunday, Nov. 22, that the U.S. and Canada are "fairly close on finding a landing zone" for a trade deal. It's the most upbeat signal from Washington since talks collapsed in August. But Greer also attacked Canada's new trade opening with China. And Canada's chief negotiator has told advisers that "multiple trade issues" remain, led by the 25% U.S. tariff on Canadian cars. If there's no deal, Trump has said that tariff doubles to 50% on Jan. 1, 2027, 39 days from today.</p>
@@ -2252,7 +2252,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-22.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-22.webp",
  excerpt: "U.S. Defence Secretary Pete Hegseth signed a classified memo restricting military ties with Canada, and Ottawa says it learned about it from the Washington Post. A U.S. senator says it limits top-brass meetings and think-tank events, not NORAD or NATO. Here's what changed, what didn't, and why it matters for Canada.",
  content: `
 <p><strong>TL;DR:</strong> The Washington Post reported late Friday, Nov. 20, that U.S. Defence Secretary Pete Hegseth circulated a classified memo last week putting new restrictions on military co-operation with Canada. Canada's top military leaders say they learned about it from the newspaper. On Saturday in Halifax, U.S. Sen. Mike Rounds confirmed the memo: it limits meetings between generals and admirals, and U.S. officials now need permission to attend Canadian think-tank or social events. The Pentagon says NORAD, NATO and intelligence sharing are not affected. The message, Rounds said, is pressure on defence spending.</p>
@@ -2327,7 +2327,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-21.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-21.webp",
  excerpt: "Canada's main stock index fell 2.47% on Friday to 33,189.85, its seventh straight loss, and is now more than 10% below its August record: a correction. A tech rout after Anthropic's IPO fell flat dragged down Wall Street, gold and Canadian tech stocks. Here's the full scoreboard, why Canadian savers got hit, and the TFSA rule that makes panic-selling costly.",
  content: `
 <p><strong>TL;DR:</strong> The S&amp;P/TSX composite index fell 838.88 points, or 2.47%, on Friday, Nov. 20, closing at 33,189.85. It was the index's seventh straight loss, and it is now more than 10% below its record high from late August. That's a technical correction. The Globe and Mail reports the TSX fell 8.1% over five days, its worst week since March 2020. The trigger: a tech and AI sell-off on Wall Street that also pushed the S&amp;P 500 and Dow into corrections and wiped out the Nasdaq's 2026 gain.</p>
@@ -2412,7 +2412,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "4 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-20.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-20.webp",
  excerpt: "Industry Minister Melanie Joly, Ontario and Unifor sit down with Stellantis global CEO Antonio Filosa in Toronto today in what could be the last chance to stop the sale of the idled Brampton Assembly Plant to Roshel. About 2,200 laid-off workers, hundreds of millions in taxpayer subsidies and a 30-day default notice are on the line. We will update this post with the outcome.",
  content: `
 <p><strong>TL;DR:</strong> Today in Toronto, Industry Minister Melanie Joly, Ontario officials and the Unifor union meet Stellantis global CEO Antonio Filosa to try to stop the sale of the idled Brampton Assembly Plant to armoured-vehicle maker Roshel. About 2,200 workers have been on layoff pay since 2023. Ottawa says Stellantis owes "hundreds of millions" in subsidies; Stellantis has offered $24 million. <em>This is a preview. We will update it with the outcome, and our video goes up tonight.</em></p>
@@ -2481,7 +2481,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "4 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-19.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-19.webp",
  excerpt: "Leaked emails show the Canadian Armed Forces has paused most cadet weekend training, competitions and regional activities until March 31, 2027, citing the fiscal environment. Weekly parade nights continue. It comes as National Defence must find $459 million in operating savings this year, even while Ottawa promises historic defence spending.",
  content: `
 <p><strong>TL;DR:</strong> The Canadian Armed Forces has paused most cadet activities until the end of March: weekend training, competitions and regional events are off, and only weekly parade nights continue. The program had more than 61,000 young Canadians aged 12 to 18 last year. The reason is a $459-million operating cut National Defence must find this year, even as Ottawa pours tens of billions of new dollars into the military.</p>
@@ -2538,7 +2538,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-18.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-18.webp",
  chartType: 'bar',
  chartTitle: "Federal public debt charges per Canadian, Budget 2026 projection ($ per person, Parliamentary Budget Officer)",
  chartData: [
@@ -2598,7 +2598,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-17.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-17.webp",
  chartType: 'bar',
  chartTitle: "Canadian exports covered by Tuesday's Chinese tariff relief ($ millions, 2024 trade values, Prime Minister's Office)",
  chartData: [
@@ -2659,7 +2659,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-16.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-16.webp",
  chartType: 'bar',
  chartTitle: "Share of Canadians who would support a U.S. trade deal that keeps tariffs on Canadian goods (Nanos Research for CTV News, %)",
  chartData: [
@@ -2720,7 +2720,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-15.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-15.webp",
  chartType: 'bar',
  chartTitle: "CFB Wainwright fire (Oct. 17, 2026): soldiers' status as of Nov. 14, per the Canadian Armed Forces (CBC; Global News; CTV News)",
  chartData: [
@@ -2787,7 +2787,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "6 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-14.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-14.webp",
  chartType: 'bar',
  chartTitle: "FAA ground stop, Nov. 13, 2026: flights cancelled at Canadian airports, as reported (Pearson 120+ U.S. plus 20 international; Montreal-Trudeau 40; Vancouver 8 of 22 U.S.-bound as of 5:45 p.m. PT) (CP24; CTV News; CBC News)",
  chartData: [
@@ -2861,7 +2861,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-13.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-13.webp",
  chartType: 'bar',
  chartTitle: "Microsoft outage, Nov. 12, 2026: Downdetector reports, Canada vs. Outlook peak across 74 countries (CBC; Globe and Mail)",
  chartData: [
@@ -2915,7 +2915,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-12.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-12.webp",
  chartType: 'bar',
  chartTitle: "CHL import draft 2026: players selected from Russia vs. all other countries (CHL via The Canadian Press)",
  chartData: [
@@ -2971,7 +2971,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-11.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-11.webp",
  chartType: 'bar',
  chartTitle: "CFB Wainwright fire, Oct. 17, 2026: soldiers killed, injured and still in hospital (National Defence; Canadian Press; Acute Care Alberta via CBC News)",
  chartData: [
@@ -3032,7 +3032,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "6 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-10.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-10.webp",
  chartType: 'bar',
  chartTitle: "Ontario motor vehicle manufacturing employment (NAICS 3361), 2015–2025 — Statistics Canada Table 14-10-0202-01",
  chartData: [
@@ -3101,7 +3101,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "6 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-09.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-09.webp",
  chartType: 'bar',
  chartTitle: "Firearm homicide victims in Canada, 2015–2025 — Statistics Canada Table 35-10-0170-01",
  chartData: [
@@ -3171,7 +3171,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "6 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-08.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-08.webp",
  chartType: 'bar',
  chartTitle: "Quebec population on July 1, 2026 — Statistics Canada Table 17-10-0005-01",
  chartData: [
@@ -3236,7 +3236,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-07.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-07.webp",
  chartType: 'bar',
  chartTitle: "Canadians aged 71 on July 1 — Statistics Canada Table 17-10-0005-01",
  chartData: [
@@ -3298,7 +3298,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-06.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-06.webp",
  chartType: 'bar',
  chartTitle: "Defence spending per capita, 2024 (CAD) — Statistics Canada CCOFOG",
  chartData: [
@@ -3362,7 +3362,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-05.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-05.webp",
  chartType: 'bar',
  chartTitle: "Canada cobalt production 2024 (tonnes), Natural Resources Canada",
  chartData: [
@@ -3417,7 +3417,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-04.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-04.webp",
  chartType: 'bar',
  chartTitle: "Price change to September 2026 (%), Statistics Canada CPI",
  chartData: [
@@ -3431,7 +3431,7 @@ const existingBlogPosts: BlogPost[] = [
  <p><strong>TL;DR:</strong> Toys "R" Us is returning to Canada, but not as big-box stores. Staples Canada says it will open Toys "R" Us and new Parties "R" Us departments inside its stores, starting with a pilot in <strong>Richmond Hill, Ont., on Nov. 14</strong> and growing to roughly <strong>300 Staples stores</strong> by the end of 2027. The number the big outlets aren't showing you: Statistics Canada's price index for <strong>toys, games and hobby supplies was 99.5 in September 2026</strong>, slightly <em>below</em> its 2002 base of 100. Over the same stretch, all consumer prices rose about <strong>70%</strong> (index 170.0). Toys are one of the few things in the basket that cost about what they did 24 years ago.</p>
 
  <h2 id="toys-r-us-staples">What Staples and Toys R Us announced</h2>
- <p>On Nov. 3, Staples Canada said it has been named the official and exclusive Canadian retail partner for Toys "R" Us Canada and Parties "R" Us Canada (Staples Canada). The first shop-in-shop opens at the Staples store at 45 Red Maple Road in <a href="/location/richmond-hill-town-t/">Richmond Hill</a>, with a grand opening on Saturday, Nov. 14, plus an online experience on staples.ca.</p>
+ <p>On Nov. 3, Staples Canada said it has been named the official and exclusive Canadian retail partner for Toys "R" Us Canada and Parties "R" Us Canada (Staples Canada). The first shop-in-shop opens at the Staples store at 45 Red Maple Road in <a href="/location/richmond-hill/">Richmond Hill</a>, with a grand opening on Saturday, Nov. 14, plus an online experience on staples.ca.</p>
  <div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#eef0f5;"><iframe src="https://www.youtube-nocookie.com/embed/INZjj2ld004" title="Why Toys R Us Is Moving Into Staples" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <div class="video-embed video-embed-short" style="position:relative;width:100%;max-width:315px;aspect-ratio:9/16;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#eef0f5;">
   <iframe src="https://www.youtube-nocookie.com/embed/WA6TesGvTMU" title="Toy Prices Haven&#x27;t Budged in 24 Years" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -3462,7 +3462,7 @@ const existingBlogPosts: BlogPost[] = [
  <p>An index of 99.5 means toy prices, on average, are about where they were in 2002, while the overall basket is up 70%. That's a tough place for a big-box toy chain: shelf prices barely move, while the costs the company itself pointed to, like labour and rent, don't stand still.</p>
  <p><strong>The online squeeze:</strong> Canadian retail e-commerce sales hit <strong>$5.27 billion</strong> in August 2026, <strong>6.9%</strong> of all retail sales, up from 6.2% a year earlier. Online sales grew <strong>15.5%</strong> in a year, versus 4.5% for retail overall (Statistics Canada, unadjusted).</p>
  <p><strong>The category still sells:</strong> sporting goods, hobby, musical instrument and book retailers rang up <strong>$1.55 billion</strong> in August 2026, up 4.9% from a year earlier (Statistics Canada, unadjusted).</p>
- <p><strong>The customers:</strong> Canada had <strong>6,012,795</strong> children under 15 in the 2021 Census, 16.3% of the population (<a href="/location/canada/">Canada profile</a>). Richmond Hill, home of the pilot store, had 29,970 children under 15 out of 202,022 residents (<a href="/location/richmond-hill-town-t/">Richmond Hill profile</a>).</p>
+ <p><strong>The customers:</strong> Canada had <strong>6,012,795</strong> children under 15 in the 2021 Census, 16.3% of the population (<a href="/location/canada/">Canada profile</a>). Richmond Hill, home of the pilot store, had 29,970 children under 15 out of 202,022 residents (<a href="/location/richmond-hill/">Richmond Hill profile</a>).</p>
 
  <h2 id="why-it-matters">Why it matters to you</h2>
  <p>For parents, the good news in the data is that toys are one of the rare categories where prices haven't run away. For the brand, a department inside about 300 existing Staples stores means no new big-box leases, the cost that helped sink the old chain. Whether a shop-in-shop can win back holiday shoppers from online retailers is the question to watch, starting Nov. 14 in Richmond Hill.</p>
@@ -3477,7 +3477,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-03.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-03.webp",
  chartType: 'bar',
  chartTitle: "Sales at supermarkets and other grocery retailers, August 2026 (billions of dollars, unadjusted)",
  chartData: [
@@ -3549,7 +3549,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "5 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-02.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-02.webp",
  chartType: 'bar',
  chartTitle: "Share of residents under 15, 2021 Census (percent)",
  chartData: [
@@ -3581,7 +3581,7 @@ const existingBlogPosts: BlogPost[] = [
  <p>Setting a suspicious treat aside, rather than throwing it out, gives investigators something to trace.</p>
 
  <h2 id="by-the-numbers">By the numbers: a young town in an older province</h2>
- <p>The candy reports come from one of the youngest communities in Newfoundland and Labrador. Here is how <a href="/location/happy-valley-goose-bay-town-t/#population">Happy Valley-Goose Bay</a> compares with <a href="/location/newfoundland-and-labrador/#population">Newfoundland and Labrador</a> and <a href="/location/canada/#population">Canada</a> in the 2021 Census:</p>
+ <p>The candy reports come from one of the youngest communities in Newfoundland and Labrador. Here is how <a href="/location/happy-valley-goose-bay/#population">Happy Valley-Goose Bay</a> compares with <a href="/location/newfoundland-and-labrador/#population">Newfoundland and Labrador</a> and <a href="/location/canada/#population">Canada</a> in the 2021 Census:</p>
  <table>
  <thead><tr><th></th><th>Happy Valley-Goose Bay</th><th>Newfoundland and Labrador</th><th>Canada</th></tr></thead>
  <tbody>
@@ -3608,7 +3608,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "8 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-11-01.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-11-01.webp",
  chartType: 'bar',
  chartTitle: "Transportation and warehousing share of the labour force, 2021 Census (percent)",
  chartData: [
@@ -3631,7 +3631,7 @@ const existingBlogPosts: BlogPost[] = [
  <p><strong>Where it has spread:</strong> smaller numbers of infections have appeared in Uganda, Kenya and Nigeria, which reported its first Ebola infection in a decade (CBC News).</p>
  <p><strong>What Canada has done:</strong> Canada committed <strong>$8 million</strong> to the response in May, including <strong>$2 million</strong> for Africa CDC. In late July, Health Canada authorized Moderna to launch a clinical trial of its Bundibugyo vaccine. University of Winnipeg microbiologist Jason Kindrachuk says Canadian and Congolese scientists have sequenced more than <strong>1,000</strong> genomes, but that "there's a real need for Canada and other countries to step up" (CBC News).</p>
  <p><strong>Canada's official risk and travel rules:</strong> the Public Health Agency of Canada says the overall risk to the general population in Canada remains low, and no importations of Ebola disease have previously occurred in Canada (PHAC). Temporary border measures apply to anyone who has visited or lives in Uganda, South Sudan or the DRC, even in transit, and last until <strong>Nov. 27, 2026</strong> at 11:59 pm (PHAC). Asymptomatic travellers who were in those countries in the past 21 days must quarantine for <strong>21 days</strong>, and foreign nationals who were in the DRC in that window can't enter (Canada Gazette).</p>
- <p><strong>By the numbers (2021 Census):</strong> <a href="/location/laval/">Laval</a>, where Kaseya's family lives, had <strong>438,366</strong> residents, next to <a href="/location/montr-al/">Montreal</a> at <strong>1,762,949</strong>. Across <a href="/location/canada/#industry">Canada</a>, health care and social assistance employed <strong>12.7%</strong> of the labour force (2,446,370 of 19,310,340), the front line if a case ever were imported.</p>
+ <p><strong>By the numbers (2021 Census):</strong> <a href="/location/laval/">Laval</a>, where Kaseya's family lives, had <strong>438,366</strong> residents, next to <a href="/location/montreal/">Montreal</a> at <strong>1,762,949</strong>. Across <a href="/location/canada/#industry">Canada</a>, health care and social assistance employed <strong>12.7%</strong> of the labour force (2,446,370 of 19,310,340), the front line if a case ever were imported.</p>
  <p><strong>Why it matters to you:</strong> the risk in Canada is officially low. If you or family travel to or from Uganda, South Sudan or the DRC, check the border rules before Nov. 27.</p>
  <p>Sources: <a href="https://www.cbc.ca/news/health/africa-top-doctor-ebola-9.7403252" target="_blank" rel="noopener">CBC News</a> · <a href="https://www.canada.ca/en/public-health/services/emergency-preparedness-response/rapid-risk-assessments-public-health-professionals/ebola-disease-bundibugyo-virus-democratic-republic-congo-uganda-2026-07-07.html" target="_blank" rel="noopener">PHAC risk assessment</a> · <a href="https://www.canada.ca/en/public-health/services/diseases/ebola/border-measures.html" target="_blank" rel="noopener">PHAC border measures</a> · <a href="https://gazette.gc.ca/rp-pr/p1/2026/2026-10-10/html/notice-avis-eng.html" target="_blank" rel="noopener">Canada Gazette</a></p>
 
@@ -3672,7 +3672,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "Labour",
  readTime: "9 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadas-industry-towns.png",
+ heroImage: "/images/blog/canadas-industry-towns.webp",
  chartType: 'bar',
  chartTitle: "Mining, quarrying, and oil and gas extraction, places of 50,000 or more (percent)",
  chartData: [
@@ -3687,11 +3687,11 @@ const existingBlogPosts: BlogPost[] = [
  ],
  excerpt: "Wood Buffalo led Canadian places of 50,000 or more: 29.6% of the labour force worked in mining, quarrying, and oil and gas extraction. Thunder Bay led health care and social assistance, at 20.0%. Gatineau led public administration, at 26.2%. Canada was 1.2%, 12.7%, and 6.2%.",
  content: `
- <p>In the 2021 Census, <strong>29.6%</strong> of <a href="/location/wood-buffalo-specialized-municipality-sm/#industry">Wood Buffalo</a>'s labour force worked in mining, quarrying, and oil and gas extraction — the highest share among Canada's <strong>101</strong> census subdivisions with <strong>50,000</strong> or more residents. <a href="/location/grande-prairie/#industry">Grande Prairie</a> was next, at 10.2%. Across <a href="/location/canada/#industry">Canada</a>, the same share was <strong>1.2%</strong>.</p>
+ <p>In the 2021 Census, <strong>29.6%</strong> of <a href="/location/wood-buffalo/#industry">Wood Buffalo</a>'s labour force worked in mining, quarrying, and oil and gas extraction — the highest share among Canada's <strong>101</strong> census subdivisions with <strong>50,000</strong> or more residents. <a href="/location/grande-prairie/#industry">Grande Prairie</a> was next, at 10.2%. Across <a href="/location/canada/#industry">Canada</a>, the same share was <strong>1.2%</strong>.</p>
 
  <p>Two other rankings use the same labour-force total. <a href="/location/thunder-bay/#industry">Thunder Bay</a> led health care and social assistance, at <strong>20.0%</strong>. Canada's share was <strong>12.7%</strong>. <a href="/location/gatineau/#industry">Gatineau</a> led public administration, at <strong>26.2%</strong>. Canada's share was <strong>6.2%</strong>. <a href="/location/ottawa/#industry">Ottawa</a> was second on that list, at 21.1%, and has the largest public-administration count in the group of 101. A separate list further down covers places of 10,000 to 49,999. None of those smaller places rank above Wood Buffalo on mining, oil and gas. Fourteen rank above Thunder Bay on health care. Three rank above Gatineau on public administration.</p>
 
- <p>The percentage is the published count for that industry, divided by the published labour-force total. On this site that total is the labour force aged 15 and over. It is the same calculation as the <a href="/location/wood-buffalo-specialized-municipality-sm/#industry">industry section</a> on each location page. The census gives each person one industry, the North American Industry Classification System (NAICS) sector of their job. These shares describe the labour force living in the place. They are not a count of workplaces located there.</p>
+ <p>The percentage is the published count for that industry, divided by the published labour-force total. On this site that total is the labour force aged 15 and over. It is the same calculation as the <a href="/location/wood-buffalo/#industry">industry section</a> on each location page. The census gives each person one industry, the North American Industry Classification System (NAICS) sector of their job. These shares describe the labour force living in the place. They are not a count of workplaces located there.</p>
 
  <p>Mining, quarrying, and oil and gas extraction is one sector. The file does not split oil and gas from mining or quarrying. Health care and social assistance is one sector. The file does not split hospitals and clinics from social assistance. Public administration is one sector. This file does not split federal, provincial, territorial, local, or defence employment into separate columns.</p>
 
@@ -3718,13 +3718,13 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td class="num">1</td><td><a href="/location/wood-buffalo-specialized-municipality-sm/#industry">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">12,625</td><td class="num">42,655</td><td class="num">29.6%</td></tr>
+ <tr><td class="num">1</td><td><a href="/location/wood-buffalo/#industry">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">12,625</td><td class="num">42,655</td><td class="num">29.6%</td></tr>
  <tr><td class="num">2</td><td><a href="/location/grande-prairie/#industry">Grande Prairie</a></td><td>Alberta</td><td class="num">64,141</td><td class="num">3,750</td><td class="num">36,645</td><td class="num">10.2%</td></tr>
  <tr><td class="num">3</td><td><a href="/location/greater-sudbury-grand-sudbury/#industry">Greater Sudbury</a></td><td>Ontario</td><td class="num">166,004</td><td class="num">7,620</td><td class="num">84,000</td><td class="num">9.1%</td></tr>
  <tr><td class="num">4</td><td><a href="/location/red-deer/#industry">Red Deer</a></td><td>Alberta</td><td class="num">100,844</td><td class="num">2,940</td><td class="num">53,415</td><td class="num">5.5%</td></tr>
  <tr><td class="num">5</td><td><a href="/location/medicine-hat/#industry">Medicine Hat</a></td><td>Alberta</td><td class="num">63,271</td><td class="num">1,445</td><td class="num">31,715</td><td class="num">4.6%</td></tr>
  <tr><td class="num">6</td><td><a href="/location/calgary/#industry">Calgary</a></td><td>Alberta</td><td class="num">1,306,784</td><td class="num">32,410</td><td class="num">730,050</td><td class="num">4.4%</td></tr>
- <tr><td class="num">7</td><td><a href="/location/strathcona-county-specialized-municipality-sm/#industry">Strathcona County</a></td><td>Alberta</td><td class="num">99,225</td><td class="num">2,090</td><td class="num">54,405</td><td class="num">3.8%</td></tr>
+ <tr><td class="num">7</td><td><a href="/location/strathcona-county/#industry">Strathcona County</a></td><td>Alberta</td><td class="num">99,225</td><td class="num">2,090</td><td class="num">54,405</td><td class="num">3.8%</td></tr>
  <tr><td class="num">8</td><td><a href="/location/airdrie/#industry">Airdrie</a></td><td>Alberta</td><td class="num">74,100</td><td class="num">1,560</td><td class="num">41,335</td><td class="num">3.8%</td></tr>
  <tr><td class="num">9</td><td><a href="/location/kamloops/#industry">Kamloops</a></td><td>British Columbia</td><td class="num">97,902</td><td class="num">1,575</td><td class="num">51,030</td><td class="num">3.1%</td></tr>
  <tr><td class="num">10</td><td><a href="/location/north-bay/#industry">North Bay</a></td><td>Ontario</td><td class="num">52,662</td><td class="num">640</td><td class="num">25,420</td><td class="num">2.5%</td></tr>
@@ -3737,13 +3737,13 @@ const existingBlogPosts: BlogPost[] = [
  </table>
  </div>
 
- <p>Shares are shown to one decimal place, matching the location pages. <a href="/location/strathcona-county-specialized-municipality-sm/#industry">Strathcona County</a> (2,090 of 54,405) ranks just ahead of <a href="/location/airdrie/#industry">Airdrie</a> (1,560 of 41,335), and <a href="/location/st-john-s/#industry">St. John's</a> (1,210 of 57,380) just ahead of <a href="/location/saskatoon/#industry">Saskatoon</a> (2,975 of 144,115), on the unrounded share. Both pairs round to the same tenth, 3.8% and 2.1%.</p>
+ <p>Shares are shown to one decimal place, matching the location pages. <a href="/location/strathcona-county/#industry">Strathcona County</a> (2,090 of 54,405) ranks just ahead of <a href="/location/airdrie/#industry">Airdrie</a> (1,560 of 41,335), and <a href="/location/st-john-s/#industry">St. John's</a> (1,210 of 57,380) just ahead of <a href="/location/saskatoon/#industry">Saskatoon</a> (2,975 of 144,115), on the unrounded share. Both pairs round to the same tenth, 3.8% and 2.1%.</p>
 
  <p><a href="/location/greater-sudbury-grand-sudbury/#industry">Greater Sudbury</a> in this table is the census subdivision named Greater Sudbury / Grand Sudbury, population 166,004. It is 3rd, at 9.1% (7,620 of 84,000). A high share here is the whole sector, mining and quarrying included. The file does not say how much of that 7,620 is oil and gas.</p>
 
- <p>Three more places round above Canada's 1.2% and sit just outside the table. <a href="/location/cape-breton-regional-municipality-rgm/#industry">Cape Breton</a> is 16th, at 1.4% (570 of 41,585). <a href="/location/lethbridge/#industry">Lethbridge</a> is 17th, at 1.3% (685 of 51,775). <a href="/location/sarnia/#industry">Sarnia</a> is 18th, at 1.3% (425 of 33,035). Lethbridge ranks just ahead of Sarnia on the unrounded share.</p>
+ <p>Three more places round above Canada's 1.2% and sit just outside the table. <a href="/location/cape-breton/#industry">Cape Breton</a> is 16th, at 1.4% (570 of 41,585). <a href="/location/lethbridge/#industry">Lethbridge</a> is 17th, at 1.3% (685 of 51,775). <a href="/location/sarnia/#industry">Sarnia</a> is 18th, at 1.3% (425 of 33,035). Lethbridge ranks just ahead of Sarnia on the unrounded share.</p>
 
- <p><a href="/location/wood-buffalo-specialized-municipality-sm/#industry">Wood Buffalo</a>, first on this list, is last on health care among the same 101 places, at 6.6% (2,815 of 42,655).</p>
+ <p><a href="/location/wood-buffalo/#industry">Wood Buffalo</a>, first on this list, is last on health care among the same 101 places, at 6.6% (2,815 of 42,655).</p>
 
  <h2>Health care and social assistance</h2>
  <p>The same 101 places, ranked on health care and social assistance. Five of the top 15 are in Ontario. Four are in Quebec, two in Alberta, and one each in Nova Scotia, Manitoba, New Brunswick, and British Columbia.</p>
@@ -3765,9 +3765,9 @@ const existingBlogPosts: BlogPost[] = [
  </thead>
  <tbody>
  <tr><td class="num">1</td><td><a href="/location/thunder-bay/#industry">Thunder Bay</a></td><td>Ontario</td><td class="num">108,843</td><td class="num">10,685</td><td class="num">53,350</td><td class="num">20.0%</td></tr>
- <tr><td class="num">2</td><td><a href="/location/cape-breton-regional-municipality-rgm/#industry">Cape Breton</a></td><td>Nova Scotia</td><td class="num">93,694</td><td class="num">8,125</td><td class="num">41,585</td><td class="num">19.5%</td></tr>
+ <tr><td class="num">2</td><td><a href="/location/cape-breton/#industry">Cape Breton</a></td><td>Nova Scotia</td><td class="num">93,694</td><td class="num">8,125</td><td class="num">41,585</td><td class="num">19.5%</td></tr>
  <tr><td class="num">3</td><td><a href="/location/sherbrooke/#industry">Sherbrooke</a></td><td>Quebec</td><td class="num">172,950</td><td class="num">16,415</td><td class="num">89,165</td><td class="num">18.4%</td></tr>
- <tr><td class="num">4</td><td><a href="/location/trois-rivi-res/#industry">Trois-Rivières</a></td><td>Quebec</td><td class="num">139,163</td><td class="num">12,085</td><td class="num">67,075</td><td class="num">18.0%</td></tr>
+ <tr><td class="num">4</td><td><a href="/location/trois-rivieres/#industry">Trois-Rivières</a></td><td>Quebec</td><td class="num">139,163</td><td class="num">12,085</td><td class="num">67,075</td><td class="num">18.0%</td></tr>
  <tr><td class="num">5</td><td><a href="/location/north-bay/#industry">North Bay</a></td><td>Ontario</td><td class="num">52,662</td><td class="num">4,515</td><td class="num">25,420</td><td class="num">17.8%</td></tr>
  <tr><td class="num">6</td><td><a href="/location/peterborough/#industry">Peterborough</a></td><td>Ontario</td><td class="num">83,651</td><td class="num">7,005</td><td class="num">39,850</td><td class="num">17.6%</td></tr>
  <tr><td class="num">7</td><td><a href="/location/sault-ste-marie/#industry">Sault Ste. Marie</a></td><td>Ontario</td><td class="num">72,051</td><td class="num">5,835</td><td class="num">33,215</td><td class="num">17.6%</td></tr>
@@ -3785,7 +3785,7 @@ const existingBlogPosts: BlogPost[] = [
 
  <p><a href="/location/peterborough/#industry">Peterborough</a> (7,005 of 39,850) ranks just ahead of <a href="/location/sault-ste-marie/#industry">Sault Ste. Marie</a> (5,835 of 33,215). Both round to 17.6%. <a href="/location/brandon/#industry">Brandon</a> (4,725 of 27,405) ranks just ahead of <a href="/location/kingston/#industry">Kingston</a> (11,520 of 66,980). Both round to 17.2%. <a href="/location/saint-john/#industry">Saint John</a> (5,720 of 35,225) ranks just ahead of <a href="/location/saguenay/#industry">Saguenay</a> (11,620 of 71,660). Both round to 16.2%.</p>
 
- <p><a href="/location/cape-breton-regional-municipality-rgm/#industry">Cape Breton</a> in this table is the regional municipality, population 93,694. <a href="/location/thunder-bay/#industry">Thunder Bay</a>, first here, is 15th on mining, at 1.5% (780 of 53,350), and 18th on public administration, at 7.2% (3,865 of 53,350).</p>
+ <p><a href="/location/cape-breton/#industry">Cape Breton</a> in this table is the regional municipality, population 93,694. <a href="/location/thunder-bay/#industry">Thunder Bay</a>, first here, is 15th on mining, at 1.5% (780 of 53,350), and 18th on public administration, at 7.2% (3,865 of 53,350).</p>
 
  <h2>Public administration</h2>
  <p>The same 101 places, ranked on public administration. Four of the top 15 are in Ontario. Three are in Quebec, two in British Columbia, two in Nova Scotia, and one each in New Brunswick, Newfoundland and Labrador, Alberta, and Saskatchewan.</p>
@@ -3808,26 +3808,26 @@ const existingBlogPosts: BlogPost[] = [
  <tbody>
  <tr><td class="num">1</td><td><a href="/location/gatineau/#industry">Gatineau</a></td><td>Quebec</td><td class="num">291,041</td><td class="num">40,725</td><td class="num">155,315</td><td class="num">26.2%</td></tr>
  <tr><td class="num">2</td><td><a href="/location/ottawa/#industry">Ottawa</a></td><td>Ontario</td><td class="num">1,017,449</td><td class="num">116,235</td><td class="num">549,985</td><td class="num">21.1%</td></tr>
- <tr><td class="num">3</td><td><a href="/location/qu-bec/#industry">Québec</a></td><td>Quebec</td><td class="num">549,459</td><td class="num">39,380</td><td class="num">293,660</td><td class="num">13.4%</td></tr>
+ <tr><td class="num">3</td><td><a href="/location/quebec-city/#industry">Québec</a></td><td>Quebec</td><td class="num">549,459</td><td class="num">39,380</td><td class="num">293,660</td><td class="num">13.4%</td></tr>
  <tr><td class="num">4</td><td><a href="/location/victoria/#industry">Victoria</a></td><td>British Columbia</td><td class="num">91,867</td><td class="num">6,915</td><td class="num">53,400</td><td class="num">12.9%</td></tr>
  <tr><td class="num">5</td><td><a href="/location/fredericton/#industry">Fredericton</a></td><td>New Brunswick</td><td class="num">63,116</td><td class="num">4,425</td><td class="num">34,905</td><td class="num">12.7%</td></tr>
- <tr><td class="num">6</td><td><a href="/location/saanich-district-municipality-dm/#industry">Saanich</a></td><td>British Columbia</td><td class="num">117,735</td><td class="num">7,410</td><td class="num">62,535</td><td class="num">11.8%</td></tr>
+ <tr><td class="num">6</td><td><a href="/location/saanich/#industry">Saanich</a></td><td>British Columbia</td><td class="num">117,735</td><td class="num">7,410</td><td class="num">62,535</td><td class="num">11.8%</td></tr>
  <tr><td class="num">7</td><td><a href="/location/kingston/#industry">Kingston</a></td><td>Ontario</td><td class="num">132,485</td><td class="num">7,710</td><td class="num">66,980</td><td class="num">11.5%</td></tr>
  <tr><td class="num">8</td><td><a href="/location/st-john-s/#industry">St. John's</a></td><td>Newfoundland and Labrador</td><td class="num">110,525</td><td class="num">6,020</td><td class="num">57,380</td><td class="num">10.5%</td></tr>
  <tr><td class="num">9</td><td><a href="/location/st-albert/#industry">St. Albert</a></td><td>Alberta</td><td class="num">68,232</td><td class="num">3,775</td><td class="num">36,040</td><td class="num">10.5%</td></tr>
- <tr><td class="num">10</td><td><a href="/location/halifax-regional-municipality-rgm/#industry">Halifax</a></td><td>Nova Scotia</td><td class="num">439,819</td><td class="num">24,935</td><td class="num">242,690</td><td class="num">10.3%</td></tr>
+ <tr><td class="num">10</td><td><a href="/location/halifax/#industry">Halifax</a></td><td>Nova Scotia</td><td class="num">439,819</td><td class="num">24,935</td><td class="num">242,690</td><td class="num">10.3%</td></tr>
  <tr><td class="num">11</td><td><a href="/location/regina/#industry">Regina</a></td><td>Saskatchewan</td><td class="num">226,404</td><td class="num">11,795</td><td class="num">121,685</td><td class="num">9.7%</td></tr>
  <tr><td class="num">12</td><td><a href="/location/greater-sudbury-grand-sudbury/#industry">Greater Sudbury</a></td><td>Ontario</td><td class="num">166,004</td><td class="num">7,545</td><td class="num">84,000</td><td class="num">9.0%</td></tr>
- <tr><td class="num">13</td><td><a href="/location/l-vis/#industry">Lévis</a></td><td>Quebec</td><td class="num">149,683</td><td class="num">7,435</td><td class="num">82,795</td><td class="num">9.0%</td></tr>
- <tr><td class="num">14</td><td><a href="/location/cape-breton-regional-municipality-rgm/#industry">Cape Breton</a></td><td>Nova Scotia</td><td class="num">93,694</td><td class="num">3,520</td><td class="num">41,585</td><td class="num">8.5%</td></tr>
+ <tr><td class="num">13</td><td><a href="/location/levis/#industry">Lévis</a></td><td>Quebec</td><td class="num">149,683</td><td class="num">7,435</td><td class="num">82,795</td><td class="num">9.0%</td></tr>
+ <tr><td class="num">14</td><td><a href="/location/cape-breton/#industry">Cape Breton</a></td><td>Nova Scotia</td><td class="num">93,694</td><td class="num">3,520</td><td class="num">41,585</td><td class="num">8.5%</td></tr>
  <tr><td class="num">15</td><td><a href="/location/north-bay/#industry">North Bay</a></td><td>Ontario</td><td class="num">52,662</td><td class="num">2,045</td><td class="num">25,420</td><td class="num">8.0%</td></tr>
  </tbody>
  </table>
  </div>
 
- <p><a href="/location/st-john-s/#industry">St. John's</a> (6,020 of 57,380) ranks just ahead of <a href="/location/st-albert/#industry">St. Albert</a> (3,775 of 36,040). Both round to 10.5%. <a href="/location/greater-sudbury-grand-sudbury/#industry">Greater Sudbury</a> (7,545 of 84,000) ranks just ahead of <a href="/location/l-vis/#industry">Lévis</a> (7,435 of 82,795). Both round to 9.0%.</p>
+ <p><a href="/location/st-john-s/#industry">St. John's</a> (6,020 of 57,380) ranks just ahead of <a href="/location/st-albert/#industry">St. Albert</a> (3,775 of 36,040). Both round to 10.5%. <a href="/location/greater-sudbury-grand-sudbury/#industry">Greater Sudbury</a> (7,545 of 84,000) ranks just ahead of <a href="/location/levis/#industry">Lévis</a> (7,435 of 82,795). Both round to 9.0%.</p>
 
- <p><a href="/location/qu-bec/#industry">Québec</a> in that table is the city, population 549,459, not <a href="/location/quebec/#industry">the province</a>. The city's share is 13.4% (39,380 of 293,660). The province's share is 6.6% (290,765 of 4,435,460). <a href="/location/saanich-district-municipality-dm/#industry">Saanich</a> is the district municipality, population 117,735. <a href="/location/victoria/#industry">Victoria</a> is the city, 4th at 12.9% (6,915 of 53,400). <a href="/location/halifax-regional-municipality-rgm/#industry">Halifax</a> is the regional municipality, population 439,819.</p>
+ <p><a href="/location/quebec-city/#industry">Québec</a> in that table is the city, population 549,459, not <a href="/location/quebec/#industry">the province</a>. The city's share is 13.4% (39,380 of 293,660). The province's share is 6.6% (290,765 of 4,435,460). <a href="/location/saanich/#industry">Saanich</a> is the district municipality, population 117,735. <a href="/location/victoria/#industry">Victoria</a> is the city, 4th at 12.9% (6,915 of 53,400). <a href="/location/halifax/#industry">Halifax</a> is the regional municipality, population 439,819.</p>
 
  <p><a href="/location/ottawa/#industry">Ottawa</a>, at 21.1% (116,235 of 549,985), sits well above <a href="/location/ontario/#industry">Ontario</a>, at 5.8% (428,030 of 7,399,205). <a href="/location/fredericton/#industry">Fredericton</a>, at 12.7% (4,425 of 34,905), sits above <a href="/location/new-brunswick/#industry">New Brunswick</a>, at 9.1% (35,260 of 389,470).</p>
 
@@ -3847,7 +3847,7 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td><a href="/location/wood-buffalo-specialized-municipality-sm/#industry">Wood Buffalo</a></td><td class="num">29.6%</td><td class="num">6.6%</td><td class="num">4.8%</td><td class="num">2.0%</td><td class="num">0.2%</td></tr>
+ <tr><td><a href="/location/wood-buffalo/#industry">Wood Buffalo</a></td><td class="num">29.6%</td><td class="num">6.6%</td><td class="num">4.8%</td><td class="num">2.0%</td><td class="num">0.2%</td></tr>
  <tr><td><a href="/location/thunder-bay/#industry">Thunder Bay</a></td><td class="num">1.5%</td><td class="num">20.0%</td><td class="num">7.2%</td><td class="num">3.6%</td><td class="num">1.5%</td></tr>
  <tr><td><a href="/location/gatineau/#industry">Gatineau</a></td><td class="num">0.2%</td><td class="num">12.5%</td><td class="num">26.2%</td><td class="num">2.7%</td><td class="num">0.4%</td></tr>
  <tr><td><a href="/location/ottawa/#industry">Ottawa</a></td><td class="num">0.1%</td><td class="num">11.4%</td><td class="num">21.1%</td><td class="num">3.0%</td><td class="num">0.4%</td></tr>
@@ -3858,12 +3858,12 @@ const existingBlogPosts: BlogPost[] = [
  </table>
  </div>
 
- <p><a href="/location/wood-buffalo-specialized-municipality-sm/#industry">Wood Buffalo</a> is 2.0% manufacturing (850 of 42,655) and 0.2% agriculture (90 of 42,655). Both are below Canada. <a href="/location/sherbrooke/#industry">Sherbrooke</a>, 3rd on health care, is 12.4% manufacturing (11,045 of 89,165), above Canada's 8.0% (1,540,490 of 19,310,340).</p>
+ <p><a href="/location/wood-buffalo/#industry">Wood Buffalo</a> is 2.0% manufacturing (850 of 42,655) and 0.2% agriculture (90 of 42,655). Both are below Canada. <a href="/location/sherbrooke/#industry">Sherbrooke</a>, 3rd on health care, is 12.4% manufacturing (11,045 of 89,165), above Canada's 8.0% (1,540,490 of 19,310,340).</p>
 
  <p>Among the 101 places, <a href="/location/granby/#industry">Granby</a> leads manufacturing, at <strong>21.1%</strong> (7,095 of 33,700). <a href="/location/norfolk-county/#industry">Norfolk County</a> leads agriculture, forestry, fishing and hunting, at <strong>8.1%</strong> (2,570 of 31,620). Canada's agriculture share is 2.3% (434,800 of 19,310,340). Norfolk County was 3rd on the occupation ranking in the trades-towns post, at 24.3% (7,685 of 31,620). A job in the trades and a job in agriculture are different census facts, and both are different from the industry of the employer.</p>
 
  <h2>Where the largest cities land</h2>
- <p>Five census subdivisions in the file have 1,000,000 residents or more. On mining, oil and gas, <a href="/location/calgary/#industry">Calgary</a> is 6th, at <strong>4.4%</strong> (32,410 of 730,050). <a href="/location/edmonton/#industry">Edmonton</a> is 14th, at <strong>1.8%</strong> (10,225 of 554,040). <a href="/location/toronto/#industry">Toronto</a> is 82nd, at <strong>0.1%</strong> (1,985 of 1,518,420). <a href="/location/montr-al/#industry">Montréal</a> is 86th, at <strong>0.1%</strong> (1,195 of 959,130). <a href="/location/ottawa/#industry">Ottawa</a> is 94th, at <strong>0.1%</strong> (550 of 549,985).</p>
+ <p>Five census subdivisions in the file have 1,000,000 residents or more. On mining, oil and gas, <a href="/location/calgary/#industry">Calgary</a> is 6th, at <strong>4.4%</strong> (32,410 of 730,050). <a href="/location/edmonton/#industry">Edmonton</a> is 14th, at <strong>1.8%</strong> (10,225 of 554,040). <a href="/location/toronto/#industry">Toronto</a> is 82nd, at <strong>0.1%</strong> (1,985 of 1,518,420). <a href="/location/montreal/#industry">Montréal</a> is 86th, at <strong>0.1%</strong> (1,195 of 959,130). <a href="/location/ottawa/#industry">Ottawa</a> is 94th, at <strong>0.1%</strong> (550 of 549,985).</p>
 
  <p><a href="/location/winnipeg/#industry">Winnipeg</a>, at 749,607 residents, is 69th on mining, at 0.2% (665 of 402,365). <a href="/location/vancouver/#industry">Vancouver</a>, at 662,248 residents, is 38th, at 0.3% (1,250 of 394,670).</p>
 
@@ -3918,10 +3918,10 @@ const existingBlogPosts: BlogPost[] = [
  </thead>
  <tbody>
  <tr><td class="num">97</td><td><a href="/location/brampton/#industry">Brampton</a></td><td>Ontario</td><td class="num">656,480</td><td class="num">30,440</td><td class="num">355,755</td><td class="num">8.6%</td></tr>
- <tr><td class="num">98</td><td><a href="/location/aurora-town-t/#industry">Aurora</a></td><td>Ontario</td><td class="num">62,057</td><td class="num">2,835</td><td class="num">34,205</td><td class="num">8.3%</td></tr>
- <tr><td class="num">99</td><td><a href="/location/halton-hills-town-t/#industry">Halton Hills</a></td><td>Ontario</td><td class="num">62,951</td><td class="num">2,785</td><td class="num">36,155</td><td class="num">7.7%</td></tr>
- <tr><td class="num">100</td><td><a href="/location/caledon-town-t/#industry">Caledon</a></td><td>Ontario</td><td class="num">76,581</td><td class="num">3,235</td><td class="num">43,140</td><td class="num">7.5%</td></tr>
- <tr><td class="num">101</td><td><a href="/location/wood-buffalo-specialized-municipality-sm/#industry">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">2,815</td><td class="num">42,655</td><td class="num">6.6%</td></tr>
+ <tr><td class="num">98</td><td><a href="/location/aurora/#industry">Aurora</a></td><td>Ontario</td><td class="num">62,057</td><td class="num">2,835</td><td class="num">34,205</td><td class="num">8.3%</td></tr>
+ <tr><td class="num">99</td><td><a href="/location/halton-hills/#industry">Halton Hills</a></td><td>Ontario</td><td class="num">62,951</td><td class="num">2,785</td><td class="num">36,155</td><td class="num">7.7%</td></tr>
+ <tr><td class="num">100</td><td><a href="/location/caledon/#industry">Caledon</a></td><td>Ontario</td><td class="num">76,581</td><td class="num">3,235</td><td class="num">43,140</td><td class="num">7.5%</td></tr>
+ <tr><td class="num">101</td><td><a href="/location/wood-buffalo/#industry">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">2,815</td><td class="num">42,655</td><td class="num">6.6%</td></tr>
  </tbody>
  </table>
  </div>
@@ -3958,7 +3958,7 @@ const existingBlogPosts: BlogPost[] = [
  <h2>The national figure</h2>
  <p>For <a href="/location/canada/#industry">Canada</a>, 239,030 people worked in mining, quarrying, and oil and gas extraction out of a labour force of 19,310,340, which is <strong>1.2%</strong>. Health care and social assistance was 2,446,370, which is <strong>12.7%</strong>. Public administration was 1,188,915, which is <strong>6.2%</strong>. The country's 2021 population was 36,991,981. That Canada figure is the country's published counts in the location file. It is not the sum of the municipal rows above.</p>
 
- <p>Among the 101 places of 50,000 or more, the median mining share was <strong>0.2%</strong>. <a href="/location/victoria/#industry">Victoria</a> holds that middle place, 51st, at 0.2% (130 of 53,400). The median health-care share was <strong>13.1%</strong>. <a href="/location/st-albert/#industry">St. Albert</a> holds that middle place, 51st, at 13.1% (4,735 of 36,040). <a href="/location/fredericton/#industry">Fredericton</a> is 50th and also rounds to 13.1% (4,590 of 34,905). The median public-administration share was <strong>4.9%</strong>. <a href="/location/ajax-town-t/#industry">Ajax</a> holds that middle place, 51st, at 4.9% (3,350 of 68,525).</p>
+ <p>Among the 101 places of 50,000 or more, the median mining share was <strong>0.2%</strong>. <a href="/location/victoria/#industry">Victoria</a> holds that middle place, 51st, at 0.2% (130 of 53,400). The median health-care share was <strong>13.1%</strong>. <a href="/location/st-albert/#industry">St. Albert</a> holds that middle place, 51st, at 13.1% (4,735 of 36,040). <a href="/location/fredericton/#industry">Fredericton</a> is 50th and also rounds to 13.1% (4,590 of 34,905). The median public-administration share was <strong>4.9%</strong>. <a href="/location/ajax/#industry">Ajax</a> holds that middle place, 51st, at 4.9% (3,350 of 68,525).</p>
 
  <p>On the one-decimal shares used in the tables, 18 places round above Canada's 1.2% on mining and 83 round lower. None round to 1.2%. On health care, 53 places round above Canada's 12.7%, <a href="/location/mirabel/#industry">Mirabel</a> (4,530 of 35,560) and <a href="/location/oshawa/#industry">Oshawa</a> (11,115 of 87,550) round to the same 12.7%, and 46 round lower. On public administration, 28 places round above Canada's 6.2%, three round to the same 6.2% — <a href="/location/medicine-hat/#industry">Medicine Hat</a> (1,965 of 31,715), <a href="/location/sault-ste-marie/#industry">Sault Ste. Marie</a> (2,050 of 33,215), and <a href="/location/kawartha-lakes/#industry">Kawartha Lakes</a> (2,245 of 36,500) — and 70 round lower.</p>
 
@@ -3973,7 +3973,7 @@ const existingBlogPosts: BlogPost[] = [
  <p>Nunavut was the highest on public administration, at <strong>29.3%</strong> (4,220 of 14,380). The Northwest Territories were next, at <strong>27.4%</strong> (6,185 of 22,550). <a href="/location/yukon/#industry">Yukon</a> was 24.6% (5,785 of 23,520). Among provinces, Prince Edward Island was the highest, at <strong>10.9%</strong> (9,105 of 83,500). Alberta was the lowest province or territory, at <strong>5.2%</strong> (118,270 of 2,295,380).</p>
 
  <h2>Places of 10,000 to 49,999</h2>
- <p>Dropping the floor to 10,000 residents, and stopping below 50,000, leaves <strong>314</strong> census subdivisions. None of them exceed Wood Buffalo's 29.6% on mining, oil and gas. <a href="/location/bonnyville-no-87-municipal-district-md/#industry">Bonnyville No. 87</a>, at 12,897 residents, is first, at <strong>19.7%</strong>. The top 10 are below. Seven are in Alberta, and one each in Ontario, Quebec, and Saskatchewan.</p>
+ <p>Dropping the floor to 10,000 residents, and stopping below 50,000, leaves <strong>314</strong> census subdivisions. None of them exceed Wood Buffalo's 29.6% on mining, oil and gas. <a href="/location/bonnyville-no-87/#industry">Bonnyville No. 87</a>, at 12,897 residents, is first, at <strong>19.7%</strong>. The top 10 are below. Seven are in Alberta, and one each in Ontario, Quebec, and Saskatchewan.</p>
 
  <div class="table-wrap">
  <table>
@@ -3989,25 +3989,25 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td class="num">1</td><td><a href="/location/bonnyville-no-87-municipal-district-md/#industry">Bonnyville No. 87</a></td><td>Alberta</td><td class="num">12,897</td><td class="num">1,345</td><td class="num">6,815</td><td class="num">19.7%</td></tr>
- <tr><td class="num">2</td><td><a href="/location/yellowhead-county-municipal-district-md/#industry">Yellowhead County</a></td><td>Alberta</td><td class="num">10,426</td><td class="num">785</td><td class="num">5,220</td><td class="num">15.0%</td></tr>
+ <tr><td class="num">1</td><td><a href="/location/bonnyville-no-87/#industry">Bonnyville No. 87</a></td><td>Alberta</td><td class="num">12,897</td><td class="num">1,345</td><td class="num">6,815</td><td class="num">19.7%</td></tr>
+ <tr><td class="num">2</td><td><a href="/location/yellowhead-county/#industry">Yellowhead County</a></td><td>Alberta</td><td class="num">10,426</td><td class="num">785</td><td class="num">5,220</td><td class="num">15.0%</td></tr>
  <tr><td class="num">3</td><td><a href="/location/timmins/#industry">Timmins</a></td><td>Ontario</td><td class="num">41,145</td><td class="num">3,145</td><td class="num">21,010</td><td class="num">15.0%</td></tr>
  <tr><td class="num">4</td><td><a href="/location/val-d-or/#industry">Val-d'Or</a></td><td>Quebec</td><td class="num">32,752</td><td class="num">2,615</td><td class="num">17,545</td><td class="num">14.9%</td></tr>
  <tr><td class="num">5</td><td><a href="/location/lloydminster-part/#industry">Lloydminster (Part)</a></td><td>Alberta</td><td class="num">19,739</td><td class="num">1,520</td><td class="num">10,735</td><td class="num">14.2%</td></tr>
  <tr><td class="num">6</td><td><a href="/location/estevan/#industry">Estevan</a></td><td>Saskatchewan</td><td class="num">10,851</td><td class="num">835</td><td class="num">5,980</td><td class="num">14.0%</td></tr>
- <tr><td class="num">7</td><td><a href="/location/clearwater-county-municipal-district-md/#industry">Clearwater County</a></td><td>Alberta</td><td class="num">11,865</td><td class="num">845</td><td class="num">6,475</td><td class="num">13.1%</td></tr>
+ <tr><td class="num">7</td><td><a href="/location/clearwater-county/#industry">Clearwater County</a></td><td>Alberta</td><td class="num">11,865</td><td class="num">845</td><td class="num">6,475</td><td class="num">13.1%</td></tr>
  <tr><td class="num">8</td><td><a href="/location/cold-lake/#industry">Cold Lake</a></td><td>Alberta</td><td class="num">15,661</td><td class="num">1,120</td><td class="num">8,740</td><td class="num">12.8%</td></tr>
- <tr><td class="num">9</td><td><a href="/location/grande-prairie-county-no-1-municipal-district-md/#industry">Grande Prairie County No. 1</a></td><td>Alberta</td><td class="num">23,769</td><td class="num">1,665</td><td class="num">13,250</td><td class="num">12.6%</td></tr>
- <tr><td class="num">10</td><td><a href="/location/sylvan-lake-town-t/#industry">Sylvan Lake</a></td><td>Alberta</td><td class="num">15,995</td><td class="num">1,070</td><td class="num">8,835</td><td class="num">12.1%</td></tr>
+ <tr><td class="num">9</td><td><a href="/location/grande-prairie-county-no-1/#industry">Grande Prairie County No. 1</a></td><td>Alberta</td><td class="num">23,769</td><td class="num">1,665</td><td class="num">13,250</td><td class="num">12.6%</td></tr>
+ <tr><td class="num">10</td><td><a href="/location/sylvan-lake/#industry">Sylvan Lake</a></td><td>Alberta</td><td class="num">15,995</td><td class="num">1,070</td><td class="num">8,835</td><td class="num">12.1%</td></tr>
  </tbody>
  </table>
  </div>
 
- <p><a href="/location/yellowhead-county-municipal-district-md/#industry">Yellowhead County</a> (785 of 5,220) ranks just ahead of <a href="/location/timmins/#industry">Timmins</a> (3,145 of 21,010). Both round to 15.0%. Yellowhead County was 5th on the occupation ranking in the trades-towns post, at 29.4% (1,535 of 5,220).</p>
+ <p><a href="/location/yellowhead-county/#industry">Yellowhead County</a> (785 of 5,220) ranks just ahead of <a href="/location/timmins/#industry">Timmins</a> (3,145 of 21,010). Both round to 15.0%. Yellowhead County was 5th on the occupation ranking in the trades-towns post, at 29.4% (1,535 of 5,220).</p>
 
- <p>Bonnyville No. 87 is the municipal district. <a href="/location/bonnyville-town-t/#industry">Bonnyville</a>, the town, is a separate census subdivision of 6,404 residents. It falls below the 10,000 floor, so it is not in this ranking. <a href="/location/lloydminster-part/#industry">Lloydminster (Part)</a> is the Alberta census subdivision in this file, population 19,739. A Saskatchewan part is not a separate row here. <a href="/location/grande-prairie-county-no-1-municipal-district-md/#industry">Grande Prairie County No. 1</a>, population 23,769, is a different census subdivision from the city of Grande Prairie, population 64,141, which is 2nd on the 50,000-person list.</p>
+ <p>Bonnyville No. 87 is the municipal district. <a href="/location/bonnyville/#industry">Bonnyville</a>, the town, is a separate census subdivision of 6,404 residents. It falls below the 10,000 floor, so it is not in this ranking. <a href="/location/lloydminster-part/#industry">Lloydminster (Part)</a> is the Alberta census subdivision in this file, population 19,739. A Saskatchewan part is not a separate row here. <a href="/location/grande-prairie-county-no-1/#industry">Grande Prairie County No. 1</a>, population 23,769, is a different census subdivision from the city of Grande Prairie, population 64,141, which is 2nd on the 50,000-person list.</p>
 
- <p>Fourteen places in this band post a higher health-care share than Thunder Bay's 20.0%. <a href="/location/grand-falls-windsor-town-t/#industry">Grand Falls-Windsor</a>, at 13,853 residents, is first, at <strong>24.2%</strong> (1,520 of 6,270). The top 10 are below. Three are in Quebec, two in Newfoundland and Labrador, two in Ontario, and one each in Saskatchewan, New Brunswick, and Nova Scotia.</p>
+ <p>Fourteen places in this band post a higher health-care share than Thunder Bay's 20.0%. <a href="/location/grand-falls-windsor/#industry">Grand Falls-Windsor</a>, at 13,853 residents, is first, at <strong>24.2%</strong> (1,520 of 6,270). The top 10 are below. Three are in Quebec, two in Newfoundland and Labrador, two in Ontario, and one each in Saskatchewan, New Brunswick, and Nova Scotia.</p>
 
  <div class="table-wrap">
  <table>
@@ -4023,25 +4023,25 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td class="num">1</td><td><a href="/location/grand-falls-windsor-town-t/#industry">Grand Falls-Windsor</a></td><td>Newfoundland and Labrador</td><td class="num">13,853</td><td class="num">1,520</td><td class="num">6,270</td><td class="num">24.2%</td></tr>
- <tr><td class="num">2</td><td><a href="/location/saint-charles-borrom-e/#industry">Saint-Charles-Borromée</a></td><td>Quebec</td><td class="num">15,285</td><td class="num">1,380</td><td class="num">6,065</td><td class="num">22.8%</td></tr>
+ <tr><td class="num">1</td><td><a href="/location/grand-falls-windsor/#industry">Grand Falls-Windsor</a></td><td>Newfoundland and Labrador</td><td class="num">13,853</td><td class="num">1,520</td><td class="num">6,270</td><td class="num">24.2%</td></tr>
+ <tr><td class="num">2</td><td><a href="/location/saint-charles-borromee/#industry">Saint-Charles-Borromée</a></td><td>Quebec</td><td class="num">15,285</td><td class="num">1,380</td><td class="num">6,065</td><td class="num">22.8%</td></tr>
  <tr><td class="num">3</td><td><a href="/location/elliot-lake/#industry">Elliot Lake</a></td><td>Ontario</td><td class="num">11,372</td><td class="num">785</td><td class="num">3,540</td><td class="num">22.2%</td></tr>
  <tr><td class="num">4</td><td><a href="/location/north-battleford/#industry">North Battleford</a></td><td>Saskatchewan</td><td class="num">13,836</td><td class="num">1,510</td><td class="num">6,850</td><td class="num">22.0%</td></tr>
  <tr><td class="num">5</td><td><a href="/location/edmundston/#industry">Edmundston</a></td><td>New Brunswick</td><td class="num">16,437</td><td class="num">1,620</td><td class="num">7,410</td><td class="num">21.9%</td></tr>
  <tr><td class="num">6</td><td><a href="/location/kenora/#industry">Kenora</a></td><td>Ontario</td><td class="num">14,967</td><td class="num">1,630</td><td class="num">7,750</td><td class="num">21.0%</td></tr>
  <tr><td class="num">7</td><td><a href="/location/corner-brook/#industry">Corner Brook</a></td><td>Newfoundland and Labrador</td><td class="num">19,333</td><td class="num">1,860</td><td class="num">8,920</td><td class="num">20.9%</td></tr>
  <tr><td class="num">8</td><td><a href="/location/rimouski/#industry">Rimouski</a></td><td>Quebec</td><td class="num">48,935</td><td class="num">4,975</td><td class="num">23,870</td><td class="num">20.8%</td></tr>
- <tr><td class="num">9</td><td><a href="/location/yarmouth-municipal-district-md/#industry">Yarmouth</a></td><td>Nova Scotia</td><td class="num">10,067</td><td class="num">1,055</td><td class="num">5,085</td><td class="num">20.7%</td></tr>
+ <tr><td class="num">9</td><td><a href="/location/yarmouth-md/#industry">Yarmouth</a></td><td>Nova Scotia</td><td class="num">10,067</td><td class="num">1,055</td><td class="num">5,085</td><td class="num">20.7%</td></tr>
  <tr><td class="num">10</td><td><a href="/location/baie-comeau/#industry">Baie-Comeau</a></td><td>Quebec</td><td class="num">20,687</td><td class="num">2,105</td><td class="num">10,300</td><td class="num">20.4%</td></tr>
  </tbody>
  </table>
  </div>
 
- <p>Four more also exceed Thunder Bay. <a href="/location/selkirk/#industry">Selkirk</a> is 11th, at 20.3% (930 of 4,590). <a href="/location/portage-la-prairie/#industry">Portage la Prairie</a> is 12th, at 20.2% (1,305 of 6,445). <a href="/location/owen-sound/#industry">Owen Sound</a> is 13th, at 20.2% (1,980 of 9,790). <a href="/location/gander-town-t/#industry">Gander</a> is 14th, at 20.1% (1,195 of 5,940). Portage la Prairie ranks just ahead of Owen Sound. Both round to 20.2%.</p>
+ <p>Four more also exceed Thunder Bay. <a href="/location/selkirk/#industry">Selkirk</a> is 11th, at 20.3% (930 of 4,590). <a href="/location/portage-la-prairie/#industry">Portage la Prairie</a> is 12th, at 20.2% (1,305 of 6,445). <a href="/location/owen-sound/#industry">Owen Sound</a> is 13th, at 20.2% (1,980 of 9,790). <a href="/location/gander/#industry">Gander</a> is 14th, at 20.1% (1,195 of 5,940). Portage la Prairie ranks just ahead of Owen Sound. Both round to 20.2%.</p>
 
- <p><a href="/location/yarmouth-municipal-district-md/#industry">Yarmouth</a> in this table is the municipal district, population 10,067. <a href="/location/yarmouth-town-t/#industry">Yarmouth</a>, the town, is a separate census subdivision of 6,829 residents. It falls below the 10,000 floor, so it is not in this ranking.</p>
+ <p><a href="/location/yarmouth-md/#industry">Yarmouth</a> in this table is the municipal district, population 10,067. <a href="/location/yarmouth/#industry">Yarmouth</a>, the town, is a separate census subdivision of 6,829 residents. It falls below the 10,000 floor, so it is not in this ranking.</p>
 
- <p>Three places in this band exceed Gatineau's 26.2% on public administration. <a href="/location/petawawa-town-t/#industry">Petawawa</a>, at 18,160 residents, is first, at <strong>45.4%</strong> (4,305 of 9,475). <a href="/location/yellowknife/#industry">Yellowknife</a> is second, at 29.5%. <a href="/location/cantley-municipalit-m/#industry">Cantley</a> is third, at 28.8%. The top 10 are below.</p>
+ <p>Three places in this band exceed Gatineau's 26.2% on public administration. <a href="/location/petawawa/#industry">Petawawa</a>, at 18,160 residents, is first, at <strong>45.4%</strong> (4,305 of 9,475). <a href="/location/yellowknife/#industry">Yellowknife</a> is second, at 29.5%. <a href="/location/cantley/#industry">Cantley</a> is third, at 28.8%. The top 10 are below.</p>
 
  <div class="table-wrap">
  <table>
@@ -4057,21 +4057,21 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td class="num">1</td><td><a href="/location/petawawa-town-t/#industry">Petawawa</a></td><td>Ontario</td><td class="num">18,160</td><td class="num">4,305</td><td class="num">9,475</td><td class="num">45.4%</td></tr>
+ <tr><td class="num">1</td><td><a href="/location/petawawa/#industry">Petawawa</a></td><td>Ontario</td><td class="num">18,160</td><td class="num">4,305</td><td class="num">9,475</td><td class="num">45.4%</td></tr>
  <tr><td class="num">2</td><td><a href="/location/yellowknife/#industry">Yellowknife</a></td><td>Northwest Territories</td><td class="num">20,340</td><td class="num">3,675</td><td class="num">12,475</td><td class="num">29.5%</td></tr>
- <tr><td class="num">3</td><td><a href="/location/cantley-municipalit-m/#industry">Cantley</a></td><td>Quebec</td><td class="num">11,449</td><td class="num">1,910</td><td class="num">6,625</td><td class="num">28.8%</td></tr>
+ <tr><td class="num">3</td><td><a href="/location/cantley/#industry">Cantley</a></td><td>Quebec</td><td class="num">11,449</td><td class="num">1,910</td><td class="num">6,625</td><td class="num">28.8%</td></tr>
  <tr><td class="num">4</td><td><a href="/location/cold-lake/#industry">Cold Lake</a></td><td>Alberta</td><td class="num">15,661</td><td class="num">2,185</td><td class="num">8,740</td><td class="num">25.0%</td></tr>
  <tr><td class="num">5</td><td><a href="/location/whitehorse/#industry">Whitehorse</a></td><td>Yukon</td><td class="num">28,201</td><td class="num">4,110</td><td class="num">16,900</td><td class="num">24.3%</td></tr>
- <tr><td class="num">6</td><td><a href="/location/val-des-monts-municipalit-m/#industry">Val-des-Monts</a></td><td>Quebec</td><td class="num">13,328</td><td class="num">1,705</td><td class="num">7,470</td><td class="num">22.8%</td></tr>
- <tr><td class="num">7</td><td><a href="/location/russell-township-tp/#industry">Russell</a></td><td>Ontario</td><td class="num">19,598</td><td class="num">2,345</td><td class="num">11,065</td><td class="num">21.2%</td></tr>
+ <tr><td class="num">6</td><td><a href="/location/val-des-monts/#industry">Val-des-Monts</a></td><td>Quebec</td><td class="num">13,328</td><td class="num">1,705</td><td class="num">7,470</td><td class="num">22.8%</td></tr>
+ <tr><td class="num">7</td><td><a href="/location/russell/#industry">Russell</a></td><td>Ontario</td><td class="num">19,598</td><td class="num">2,345</td><td class="num">11,065</td><td class="num">21.2%</td></tr>
  <tr><td class="num">8</td><td><a href="/location/clarence-rockland/#industry">Clarence-Rockland</a></td><td>Ontario</td><td class="num">26,505</td><td class="num">2,850</td><td class="num">13,875</td><td class="num">20.5%</td></tr>
- <tr><td class="num">9</td><td><a href="/location/esquimalt-district-municipality-dm/#industry">Esquimalt</a></td><td>British Columbia</td><td class="num">17,533</td><td class="num">2,045</td><td class="num">9,980</td><td class="num">20.5%</td></tr>
+ <tr><td class="num">9</td><td><a href="/location/esquimalt/#industry">Esquimalt</a></td><td>British Columbia</td><td class="num">17,533</td><td class="num">2,045</td><td class="num">9,980</td><td class="num">20.5%</td></tr>
  <tr><td class="num">10</td><td><a href="/location/colwood/#industry">Colwood</a></td><td>British Columbia</td><td class="num">18,961</td><td class="num">2,030</td><td class="num">10,200</td><td class="num">19.9%</td></tr>
  </tbody>
  </table>
  </div>
 
- <p><a href="/location/clarence-rockland/#industry">Clarence-Rockland</a> (2,850 of 13,875) ranks just ahead of <a href="/location/esquimalt-district-municipality-dm/#industry">Esquimalt</a> (2,045 of 9,980). Both round to 20.5%. Esquimalt is the district municipality, population 17,533. <a href="/location/cold-lake/#industry">Cold Lake</a> is 8th on the smaller mining list, at 12.8% (1,120 of 8,740), and 4th here, at 25.0% (2,185 of 8,740). The two shares use the same labour-force total.</p>
+ <p><a href="/location/clarence-rockland/#industry">Clarence-Rockland</a> (2,850 of 13,875) ranks just ahead of <a href="/location/esquimalt/#industry">Esquimalt</a> (2,045 of 9,980). Both round to 20.5%. Esquimalt is the district municipality, population 17,533. <a href="/location/cold-lake/#industry">Cold Lake</a> is 8th on the smaller mining list, at 12.8% (1,120 of 8,740), and 4th here, at 25.0% (2,185 of 8,740). The two shares use the same labour-force total.</p>
 
  <p><a href="/location/iqaluit/#industry">Iqaluit</a>, at 7,429 residents, falls below the 10,000 floor. Its public-administration share is 43.5% (1,835 of 4,220). It is not in this ranking. The 45.4% in Petawawa is the whole public-administration sector. The file does not split defence employment out of that sector.</p>
 
@@ -4086,7 +4086,7 @@ const existingBlogPosts: BlogPost[] = [
 
  <p><strong>Where is public administration the largest share?</strong> Among places of 50,000 or more, Gatineau, at 26.2% (40,725 of 155,315), then Ottawa, at 21.1%. Among places of 10,000 to 49,999, Petawawa, at 45.4% (4,305 of 9,475). Iqaluit, below that floor, is 43.5% (1,835 of 4,220). The column is the whole sector.</p>
 
- <p><strong>What are the cutoff and the denominator?</strong> The headline list is 101 census subdivisions with 50,000 or more residents. The smaller list is 314 census subdivisions with 10,000 to 49,999 residents. The denominator is the published labour force aged 15 and over, the same total as the industry section on each location page. <a href="/location/oakville-town-t/#industry">Oakville</a> led the worked-at-home ranking and the bachelor's-degree ranking. On this map its mining share is 0.4% (465 of 113,190), its health-care share is 9.4% (10,655 of 113,190), and its public-administration share is 3.6% (4,035 of 113,190).</p>
+ <p><strong>What are the cutoff and the denominator?</strong> The headline list is 101 census subdivisions with 50,000 or more residents. The smaller list is 314 census subdivisions with 10,000 to 49,999 residents. The denominator is the published labour force aged 15 and over, the same total as the industry section on each location page. <a href="/location/oakville/#industry">Oakville</a> led the worked-at-home ranking and the bachelor's-degree ranking. On this map its mining share is 0.4% (465 of 113,190), its health-care share is 9.4% (10,655 of 113,190), and its public-administration share is 3.6% (4,035 of 113,190).</p>
 
  <h2>Compare a place yourself</h2>
  <p>Open any linked place for the full industry breakdown, or set two places side by side in the <a href="/compare/">comparison tool</a>. The education, commute, occupation, and industry sections use the same anchors on location pages and in that tool. The worked-at-home ranking is in <a href="/blog/canadas-top-work-from-home-cities/">Canada's top work-from-home cities</a>. The occupation ranking is in <a href="/blog/canadas-trades-heavy-towns/">Canada's trades-heavy towns</a>. The credential ranking is in <a href="/blog/canadas-bachelors-vs-trades-cities/">bachelor's vs trades</a>.</p>
@@ -4102,7 +4102,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "8 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-10-31.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-10-31.webp",
  chartType: 'bar',
  chartTitle: "Can speak both English and French, 2021 Census (percent)",
  chartData: [
@@ -4123,7 +4123,7 @@ const existingBlogPosts: BlogPost[] = [
  <p><strong>What's still to negotiate:</strong> connecting Canadian and EU instant payment systems, a working group on opening banking and insurance markets, expanding Canada's role in the Erasmus+ student exchange program, and joining the next Horizon Europe research program (Prime Minister of Canada).</p>
  <p><strong>The catch on 'associate member':</strong> the status doesn't currently exist in the EU. Sources told CBC News the term was removed from the draft joint statement, with one saying Germany called it a red line; the final text calls for "an ever-closer association of Canada to the EU, short of full membership itself." A Canadian official said there is no formal process: "It's a concept." Asked about cost, Carney said "we don't view this as paying for something, we view this as coming together." He wants to conclude negotiations in June, with Canada's cabinet and the European Commission meeting in March. EU members would have to vote, and Carney has said a new partnership will go to a vote in Parliament. Opposition Leader Pierre Poilievre called the summit "big talk" with a lack of concrete results (CBC News).</p>
  <p><strong>The trade stakes:</strong> the EU is Canada's second-largest trading partner for goods and services, about <strong>$178 billion</strong> in 2025, and Canadian businesses exported nearly <strong>$15 billion</strong> in digitally deliverable services to the EU in 2024 (Prime Minister of Canada).</p>
- <p><strong>By the numbers (2021 Census):</strong> in <a href="/location/montr-al/#languages">Montreal</a>, the summit's host city, <strong>58.5%</strong> of residents (1,018,100 of 1,741,260) could speak both English and French, compared with <strong>18.0%</strong> across <a href="/location/canada/#languages">Canada</a> (6,581,680 of 36,620,955).</p>
+ <p><strong>By the numbers (2021 Census):</strong> in <a href="/location/montreal/#languages">Montreal</a>, the summit's host city, <strong>58.5%</strong> of residents (1,018,100 of 1,741,260) could speak both English and French, compared with <strong>18.0%</strong> across <a href="/location/canada/#languages">Canada</a> (6,581,680 of 36,620,955).</p>
  <p><strong>Why it matters to you:</strong> the concrete wins are mostly for businesses and researchers for now. Watch March and June for what "associate member" would actually mean, and what it would cost.</p>
  <p>Sources: <a href="https://www.pm.gc.ca/en/news/news-releases/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater" target="_blank" rel="noopener">Prime Minister of Canada</a> · <a href="https://www.pm.gc.ca/en/news/statements/2026/10/30/joint-statement-canada-and-european-union-building-together-alliance" target="_blank" rel="noopener">Joint statement</a> · <a href="https://www.cbc.ca/news/politics/european-union-canada-associate-member-von-der-leyen-9.7401989" target="_blank" rel="noopener">CBC News</a></p>
 
@@ -4161,7 +4161,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "Education",
  readTime: "8 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadas-bachelors-vs-trades-cities.png",
+ heroImage: "/images/blog/canadas-bachelors-vs-trades-cities.webp",
  chartType: 'bar',
  chartTitle: "Bachelor's degree or higher, places of 50,000 or more (percent)",
  chartData: [
@@ -4177,13 +4177,13 @@ const existingBlogPosts: BlogPost[] = [
  excerpt: "Oakville led Canadian places of 50,000 or more: 47.9% of residents aged 15 and over held a bachelor's degree or higher. Saguenay led on apprenticeship or trades certificates, at 23.2%. In nine of those places, trades certificates outnumber degrees. Canada was 26.7% and 8.7%.",
  content: `
 
- <p>In the 2021 Census, <strong>47.9%</strong> of <a href="/location/oakville-town-t/#education">Oakville</a> residents aged 15 and over held a bachelor's degree or higher — the highest share among Canada's <strong>101</strong> census subdivisions with <strong>50,000</strong> or more residents. <a href="/location/vancouver/#education">Vancouver</a> was next, at 44.9%. Across <a href="/location/canada/#education">Canada</a>, the same share was <strong>26.7%</strong>.</p>
+ <p>In the 2021 Census, <strong>47.9%</strong> of <a href="/location/oakville/#education">Oakville</a> residents aged 15 and over held a bachelor's degree or higher — the highest share among Canada's <strong>101</strong> census subdivisions with <strong>50,000</strong> or more residents. <a href="/location/vancouver/#education">Vancouver</a> was next, at 44.9%. Across <a href="/location/canada/#education">Canada</a>, the same share was <strong>26.7%</strong>.</p>
 
  <p>The other ranking uses the apprenticeship or trades certificate, and the same population. <a href="/location/saguenay/#education">Saguenay</a> led those 101 places, at <strong>23.2%</strong>. Canada's share was <strong>8.7%</strong>. In nine of the 101, trades certificates outnumber bachelor's degrees. All nine are in Quebec. A separate list further down covers places of 10,000 to 49,999. <a href="/location/westmount/#education">Westmount</a>, at 19,658 residents, leads that smaller degree list, at 63.3%.</p>
 
  <p>Both percentages divide a published count by the population aged 15 and over. Bachelor's degree or higher is one highest credential. Apprenticeship or trades certificate is another. A person is in one group, not both. College, CEGEP or other non-university certificate is a third group, and it is not inside either share. For Canada, that college share was 18.8% (5,714,490 of 30,335,915). The education section on each location page uses these same counts and the same denominator.</p>
 
- <p>This is a different ranking from <a href="/blog/canadas-trades-heavy-towns/">Canada's trades-heavy towns</a>. That post counts people whose job was in trades, transport and equipment operators, as a share of the labour force. This post counts credentials, as a share of everyone aged 15 and over. <a href="/location/wood-buffalo-specialized-municipality-sm/#education">Wood Buffalo</a> led the occupation list, at 31.3% (13,345 of 42,655). On this credential list it is 13th, at 14.5% (8,025 of 55,245), and bachelor's degrees still outnumber trades certificates there (10,790 and 8,025).</p>
+ <p>This is a different ranking from <a href="/blog/canadas-trades-heavy-towns/">Canada's trades-heavy towns</a>. That post counts people whose job was in trades, transport and equipment operators, as a share of the labour force. This post counts credentials, as a share of everyone aged 15 and over. <a href="/location/wood-buffalo/#education">Wood Buffalo</a> led the occupation list, at 31.3% (13,345 of 42,655). On this credential list it is 13th, at 14.5% (8,025 of 55,245), and bachelor's degrees still outnumber trades certificates there (10,790 and 8,025).</p>
 
  <p>Statistics Canada randomly rounds census counts, so a set of categories can miss its published total by a few people. For Canada, the four published parts of postsecondary — trades certificate, college or CEGEP, university certificate below the bachelor level, and bachelor's or higher — add up to the postsecondary total of 17,339,045. This page does not adjust municipal rows for rounding, and it does not estimate any remainder.</p>
 
@@ -4208,17 +4208,17 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td class="num">1</td><td><a href="/location/oakville-town-t/#education">Oakville</a></td><td>Ontario</td><td class="num">213,759</td><td class="num">83,230</td><td class="num">4,910</td><td class="num">173,625</td><td class="num">47.9%</td><td class="num">2.8%</td></tr>
+ <tr><td class="num">1</td><td><a href="/location/oakville/#education">Oakville</a></td><td>Ontario</td><td class="num">213,759</td><td class="num">83,230</td><td class="num">4,910</td><td class="num">173,625</td><td class="num">47.9%</td><td class="num">2.8%</td></tr>
 <tr><td class="num">2</td><td><a href="/location/vancouver/#education">Vancouver</a></td><td>British Columbia</td><td class="num">662,248</td><td class="num">260,240</td><td class="num">24,410</td><td class="num">580,010</td><td class="num">44.9%</td><td class="num">4.2%</td></tr>
-<tr><td class="num">3</td><td><a href="/location/richmond-hill-town-t/#education">Richmond Hill</a></td><td>Ontario</td><td class="num">202,022</td><td class="num">76,510</td><td class="num">5,260</td><td class="num">170,980</td><td class="num">44.7%</td><td class="num">3.1%</td></tr>
-<tr><td class="num">4</td><td><a href="/location/north-vancouver-district-municipality-dm/#education">North Vancouver District</a></td><td>British Columbia</td><td class="num">88,168</td><td class="num">32,065</td><td class="num">3,850</td><td class="num">72,820</td><td class="num">44.0%</td><td class="num">5.3%</td></tr>
+<tr><td class="num">3</td><td><a href="/location/richmond-hill/#education">Richmond Hill</a></td><td>Ontario</td><td class="num">202,022</td><td class="num">76,510</td><td class="num">5,260</td><td class="num">170,980</td><td class="num">44.7%</td><td class="num">3.1%</td></tr>
+<tr><td class="num">4</td><td><a href="/location/north-vancouver-district/#education">North Vancouver District</a></td><td>British Columbia</td><td class="num">88,168</td><td class="num">32,065</td><td class="num">3,850</td><td class="num">72,820</td><td class="num">44.0%</td><td class="num">5.3%</td></tr>
 <tr><td class="num">5</td><td><a href="/location/waterloo/#education">Waterloo</a></td><td>Ontario</td><td class="num">121,436</td><td class="num">43,915</td><td class="num">3,185</td><td class="num">100,820</td><td class="num">43.6%</td><td class="num">3.2%</td></tr>
 <tr><td class="num">6</td><td><a href="/location/victoria/#education">Victoria</a></td><td>British Columbia</td><td class="num">91,867</td><td class="num">33,860</td><td class="num">4,320</td><td class="num">79,470</td><td class="num">42.6%</td><td class="num">5.4%</td></tr>
 <tr><td class="num">7</td><td><a href="/location/north-vancouver/#education">North Vancouver</a></td><td>British Columbia</td><td class="num">58,120</td><td class="num">21,280</td><td class="num">2,965</td><td class="num">50,205</td><td class="num">42.4%</td><td class="num">5.9%</td></tr>
 <tr><td class="num">8</td><td><a href="/location/ottawa/#education">Ottawa</a></td><td>Ontario</td><td class="num">1,017,449</td><td class="num">345,465</td><td class="num">29,735</td><td class="num">834,135</td><td class="num">41.4%</td><td class="num">3.6%</td></tr>
 <tr><td class="num">9</td><td><a href="/location/toronto/#education">Toronto</a></td><td>Ontario</td><td class="num">2,794,356</td><td class="num">976,620</td><td class="num">80,935</td><td class="num">2,377,950</td><td class="num">41.1%</td><td class="num">3.4%</td></tr>
-<tr><td class="num">10</td><td><a href="/location/aurora-town-t/#education">Aurora</a></td><td>Ontario</td><td class="num">62,057</td><td class="num">20,715</td><td class="num">1,785</td><td class="num">50,830</td><td class="num">40.8%</td><td class="num">3.5%</td></tr>
-<tr><td class="num">11</td><td><a href="/location/milton-town-t/#education">Milton</a></td><td>Ontario</td><td class="num">132,979</td><td class="num">40,300</td><td class="num">3,505</td><td class="num">99,460</td><td class="num">40.5%</td><td class="num">3.5%</td></tr>
+<tr><td class="num">10</td><td><a href="/location/aurora/#education">Aurora</a></td><td>Ontario</td><td class="num">62,057</td><td class="num">20,715</td><td class="num">1,785</td><td class="num">50,830</td><td class="num">40.8%</td><td class="num">3.5%</td></tr>
+<tr><td class="num">11</td><td><a href="/location/milton/#education">Milton</a></td><td>Ontario</td><td class="num">132,979</td><td class="num">40,300</td><td class="num">3,505</td><td class="num">99,460</td><td class="num">40.5%</td><td class="num">3.5%</td></tr>
 <tr><td class="num">12</td><td><a href="/location/markham/#education">Markham</a></td><td>Ontario</td><td class="num">338,503</td><td class="num">111,165</td><td class="num">7,030</td><td class="num">283,405</td><td class="num">39.2%</td><td class="num">2.5%</td></tr>
 <tr><td class="num">13</td><td><a href="/location/fredericton/#education">Fredericton</a></td><td>New Brunswick</td><td class="num">63,116</td><td class="num">20,220</td><td class="num">2,515</td><td class="num">52,730</td><td class="num">38.3%</td><td class="num">4.8%</td></tr>
 <tr><td class="num">14</td><td><a href="/location/burnaby/#education">Burnaby</a></td><td>British Columbia</td><td class="num">249,125</td><td class="num">81,580</td><td class="num">10,870</td><td class="num">213,475</td><td class="num">38.2%</td><td class="num">5.1%</td></tr>
@@ -4229,12 +4229,12 @@ const existingBlogPosts: BlogPost[] = [
 
  <p>Shares are shown to one decimal place, matching the location pages. <a href="/location/burnaby/#education">Burnaby</a> (81,580 of 213,475) ranks just ahead of <a href="/location/mississauga/#education">Mississauga</a> (230,635 of 603,595). Both round to 38.2%.</p>
 
- <p><a href="/location/north-vancouver-district-municipality-dm/#education">North Vancouver District</a> in this table is the district municipality, population 88,168. <a href="/location/north-vancouver/#education">North Vancouver</a> is the city, population 58,120, at 42.4% (21,280 of 50,205). <a href="/location/waterloo/#education">Waterloo</a> is the city of 121,436, not a regional total. <a href="/location/fredericton/#education">Fredericton</a> is the one Atlantic place in the top 15, at 38.3% (20,220 of 52,730). <a href="/location/new-brunswick/#education">New Brunswick</a> as a whole was 19.0% (122,865 of 648,245).</p>
+ <p><a href="/location/north-vancouver-district/#education">North Vancouver District</a> in this table is the district municipality, population 88,168. <a href="/location/north-vancouver/#education">North Vancouver</a> is the city, population 58,120, at 42.4% (21,280 of 50,205). <a href="/location/waterloo/#education">Waterloo</a> is the city of 121,436, not a regional total. <a href="/location/fredericton/#education">Fredericton</a> is the one Atlantic place in the top 15, at 38.3% (20,220 of 52,730). <a href="/location/new-brunswick/#education">New Brunswick</a> as a whole was 19.0% (122,865 of 648,245).</p>
 
  <h2>Apprenticeship or trades certificate</h2>
- <p>The same 101 places, ranked the other way. The top 12 are in Quebec, and 14 of the top 15 are. <a href="/location/wood-buffalo-specialized-municipality-sm/#education">Wood Buffalo</a> is the one place outside Quebec in that top 15.</p>
+ <p>The same 101 places, ranked the other way. The top 12 are in Quebec, and 14 of the top 15 are. <a href="/location/wood-buffalo/#education">Wood Buffalo</a> is the one place outside Quebec in that top 15.</p>
 
- <p><a href="/location/montr-al/#education">Montréal</a> does not lead the share. It has the largest trades-certificate count in the group of 101: <strong>135,320</strong> people. Its bachelor's count is larger still, at 522,915.</p>
+ <p><a href="/location/montreal/#education">Montréal</a> does not lead the share. It has the largest trades-certificate count in the group of 101: <strong>135,320</strong> people. Its bachelor's count is larger still, at 522,915.</p>
 
  <div class="table-wrap">
  <table>
@@ -4260,20 +4260,20 @@ const existingBlogPosts: BlogPost[] = [
 <tr><td class="num">6</td><td><a href="/location/saint-jean-sur-richelieu/#education">Saint-Jean-sur-Richelieu</a></td><td>Quebec</td><td class="num">97,873</td><td class="num">12,265</td><td class="num">14,835</td><td class="num">79,075</td><td class="num">15.5%</td><td class="num">18.8%</td></tr>
 <tr><td class="num">7</td><td><a href="/location/repentigny/#education">Repentigny</a></td><td>Quebec</td><td class="num">86,100</td><td class="num">12,230</td><td class="num">12,515</td><td class="num">69,450</td><td class="num">17.6%</td><td class="num">18.0%</td></tr>
 <tr><td class="num">8</td><td><a href="/location/saint-hyacinthe/#education">Saint-Hyacinthe</a></td><td>Quebec</td><td class="num">57,239</td><td class="num">6,540</td><td class="num">8,285</td><td class="num">46,350</td><td class="num">14.1%</td><td class="num">17.9%</td></tr>
-<tr><td class="num">9</td><td><a href="/location/trois-rivi-res/#education">Trois-Rivières</a></td><td>Quebec</td><td class="num">139,163</td><td class="num">22,550</td><td class="num">20,005</td><td class="num">114,125</td><td class="num">19.8%</td><td class="num">17.5%</td></tr>
+<tr><td class="num">9</td><td><a href="/location/trois-rivieres/#education">Trois-Rivières</a></td><td>Quebec</td><td class="num">139,163</td><td class="num">22,550</td><td class="num">20,005</td><td class="num">114,125</td><td class="num">19.8%</td><td class="num">17.5%</td></tr>
 <tr><td class="num">10</td><td><a href="/location/granby/#education">Granby</a></td><td>Quebec</td><td class="num">69,025</td><td class="num">7,405</td><td class="num">9,680</td><td class="num">56,025</td><td class="num">13.2%</td><td class="num">17.3%</td></tr>
-<tr><td class="num">11</td><td><a href="/location/l-vis/#education">Lévis</a></td><td>Quebec</td><td class="num">149,683</td><td class="num">29,765</td><td class="num">20,365</td><td class="num">121,095</td><td class="num">24.6%</td><td class="num">16.8%</td></tr>
+<tr><td class="num">11</td><td><a href="/location/levis/#education">Lévis</a></td><td>Quebec</td><td class="num">149,683</td><td class="num">29,765</td><td class="num">20,365</td><td class="num">121,095</td><td class="num">24.6%</td><td class="num">16.8%</td></tr>
 <tr><td class="num">12</td><td><a href="/location/sherbrooke/#education">Sherbrooke</a></td><td>Quebec</td><td class="num">172,950</td><td class="num">34,895</td><td class="num">23,115</td><td class="num">139,990</td><td class="num">24.9%</td><td class="num">16.5%</td></tr>
-<tr><td class="num">13</td><td><a href="/location/wood-buffalo-specialized-municipality-sm/#education">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">10,790</td><td class="num">8,025</td><td class="num">55,245</td><td class="num">19.5%</td><td class="num">14.5%</td></tr>
+<tr><td class="num">13</td><td><a href="/location/wood-buffalo/#education">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">10,790</td><td class="num">8,025</td><td class="num">55,245</td><td class="num">19.5%</td><td class="num">14.5%</td></tr>
 <tr><td class="num">14</td><td><a href="/location/blainville/#education">Blainville</a></td><td>Quebec</td><td class="num">59,819</td><td class="num">11,665</td><td class="num">6,900</td><td class="num">48,010</td><td class="num">24.3%</td><td class="num">14.4%</td></tr>
-<tr><td class="num">15</td><td><a href="/location/qu-bec/#education">Québec</a></td><td>Quebec</td><td class="num">549,459</td><td class="num">132,100</td><td class="num">64,890</td><td class="num">452,695</td><td class="num">29.2%</td><td class="num">14.3%</td></tr>
+<tr><td class="num">15</td><td><a href="/location/quebec-city/#education">Québec</a></td><td>Quebec</td><td class="num">549,459</td><td class="num">132,100</td><td class="num">64,890</td><td class="num">452,695</td><td class="num">29.2%</td><td class="num">14.3%</td></tr>
  </tbody>
  </table>
  </div>
 
- <p><a href="/location/qu-bec/#education">Québec</a> (64,890 of 452,695) ranks just ahead of <a href="/location/longueuil/#education">Longueuil</a> (29,680 of 207,820). Both round to 14.3%. Longueuil is 16th, just outside the table. Québec in that sentence is the city, not <a href="/location/quebec/#education">the province</a>.</p>
+ <p><a href="/location/quebec-city/#education">Québec</a> (64,890 of 452,695) ranks just ahead of <a href="/location/longueuil/#education">Longueuil</a> (29,680 of 207,820). Both round to 14.3%. Longueuil is 16th, just outside the table. Québec in that sentence is the city, not <a href="/location/quebec/#education">the province</a>.</p>
 
- <p>A high trades-certificate share is not the same fact as trades certificates outnumbering degrees. <a href="/location/trois-rivi-res/#education">Trois-Rivières</a> is 9th on this list, at 17.5% (20,005 of 114,125), and bachelor's degrees are still higher, at 19.8% (22,550 of 114,125). <a href="/location/wood-buffalo-specialized-municipality-sm/#education">Wood Buffalo</a>, 13th here, is the same kind of case: 10,790 bachelor's degrees and 8,025 trades certificates.</p>
+ <p>A high trades-certificate share is not the same fact as trades certificates outnumbering degrees. <a href="/location/trois-rivieres/#education">Trois-Rivières</a> is 9th on this list, at 17.5% (20,005 of 114,125), and bachelor's degrees are still higher, at 19.8% (22,550 of 114,125). <a href="/location/wood-buffalo/#education">Wood Buffalo</a>, 13th here, is the same kind of case: 10,790 bachelor's degrees and 8,025 trades certificates.</p>
 
  <p>College or CEGEP stays near the national share inside this top 10. It runs from 16.2% in <a href="/location/saint-hyacinthe/#education">Saint-Hyacinthe</a> (7,530 of 46,350) to 19.8% in <a href="/location/saguenay/#education">Saguenay</a> (23,725 of 119,590). Canada is 18.8%. Trades-certificate shares in the same ten places run from 17.3% to 23.2%, above Canada's 8.7%.</p>
 
@@ -4311,12 +4311,12 @@ const existingBlogPosts: BlogPost[] = [
 
  <p><a href="/location/mirabel/#education">Mirabel</a> is the widest gap, at 1.49 trades certificates for every bachelor's degree or higher (10,485 and 7,055). <a href="/location/repentigny/#education">Repentigny</a> is the narrowest. Trades certificates lead by 285 people (12,515 and 12,230), a ratio of 1.02.</p>
 
- <p>The other end of the same ratio is a degree-heavy suburb. In <a href="/location/oakville-town-t/#education">Oakville</a> there are 16.95 people with a bachelor's degree or higher for every trades certificate (83,230 and 4,910). <a href="/location/markham/#education">Markham</a> is next, at 15.81 (111,165 and 7,030). <a href="/location/richmond-hill-town-t/#education">Richmond Hill</a> is third, at 14.55 (76,510 and 5,260). Canada is 3.06 (8,086,245 and 2,641,555).</p>
+ <p>The other end of the same ratio is a degree-heavy suburb. In <a href="/location/oakville/#education">Oakville</a> there are 16.95 people with a bachelor's degree or higher for every trades certificate (83,230 and 4,910). <a href="/location/markham/#education">Markham</a> is next, at 15.81 (111,165 and 7,030). <a href="/location/richmond-hill/#education">Richmond Hill</a> is third, at 14.55 (76,510 and 5,260). Canada is 3.06 (8,086,245 and 2,641,555).</p>
 
- <p><a href="/location/markham/#education">Markham</a> has the lowest trades-certificate share in the group of 101, at 2.5%. <a href="/location/oakville-town-t/#education">Oakville</a> is second-lowest, at 2.8%, and first on the bachelor's share. Oakville also led the worked-at-home ranking in <a href="/blog/canadas-top-work-from-home-cities/">Canada's top work-from-home cities</a>, and it was last on the occupation list in the trades-towns post, at 9.0% (10,235 of 113,190). The three rankings use different census questions. Worked at home is a share of the employed labour force. The occupation share uses the labour force. This post uses the population aged 15 and over.</p>
+ <p><a href="/location/markham/#education">Markham</a> has the lowest trades-certificate share in the group of 101, at 2.5%. <a href="/location/oakville/#education">Oakville</a> is second-lowest, at 2.8%, and first on the bachelor's share. Oakville also led the worked-at-home ranking in <a href="/blog/canadas-top-work-from-home-cities/">Canada's top work-from-home cities</a>, and it was last on the occupation list in the trades-towns post, at 9.0% (10,235 of 113,190). The three rankings use different census questions. Worked at home is a share of the employed labour force. The occupation share uses the labour force. This post uses the population aged 15 and over.</p>
 
  <h2>Where the largest cities land</h2>
- <p>Five census subdivisions in the file have 1,000,000 residents or more. <a href="/location/ottawa/#education">Ottawa</a> is 8th on bachelor's degrees, at <strong>41.4%</strong> (345,465 of 834,135), and 94th on trades certificates, at 3.6% (29,735 of 834,135). <a href="/location/toronto/#education">Toronto</a> is 9th and 97th, at 41.1% and 3.4%. <a href="/location/montr-al/#education">Montréal</a> is 19th and 30th, at 36.0% (522,915 of 1,453,295) and 9.3% (135,320 of 1,453,295). <a href="/location/calgary/#education">Calgary</a> is 22nd and 64th, at 35.7% (377,450 of 1,056,230) and 5.9% (62,155 of 1,056,230). <a href="/location/edmonton/#education">Edmonton</a> is 34th and 42nd, at 29.7% (241,480 of 812,610) and 7.3% (59,580 of 812,610).</p>
+ <p>Five census subdivisions in the file have 1,000,000 residents or more. <a href="/location/ottawa/#education">Ottawa</a> is 8th on bachelor's degrees, at <strong>41.4%</strong> (345,465 of 834,135), and 94th on trades certificates, at 3.6% (29,735 of 834,135). <a href="/location/toronto/#education">Toronto</a> is 9th and 97th, at 41.1% and 3.4%. <a href="/location/montreal/#education">Montréal</a> is 19th and 30th, at 36.0% (522,915 of 1,453,295) and 9.3% (135,320 of 1,453,295). <a href="/location/calgary/#education">Calgary</a> is 22nd and 64th, at 35.7% (377,450 of 1,056,230) and 5.9% (62,155 of 1,056,230). <a href="/location/edmonton/#education">Edmonton</a> is 34th and 42nd, at 29.7% (241,480 of 812,610) and 7.3% (59,580 of 812,610).</p>
 
  <p><a href="/location/winnipeg/#education">Winnipeg</a>, at 749,607 residents, is 37th on bachelor's degrees, at 29.2% (178,745 of 612,550), and 68th on trades certificates, at 5.7% (34,885 of 612,550). <a href="/location/vancouver/#education">Vancouver</a> is already in the first table: 2nd on bachelor's degrees and 88th on trades certificates, at 4.2% (24,410 of 580,010).</p>
 
@@ -4342,7 +4342,7 @@ const existingBlogPosts: BlogPost[] = [
  <tr><td class="num">97</td><td><a href="/location/drummondville/#education">Drummondville</a></td><td>Quebec</td><td class="num">79,258</td><td class="num">8,710</td><td class="num">12,525</td><td class="num">64,035</td><td class="num">13.6%</td><td class="num">19.6%</td></tr>
 <tr><td class="num">98</td><td><a href="/location/kawartha-lakes/#education">Kawartha Lakes</a></td><td>Ontario</td><td class="num">79,247</td><td class="num">8,985</td><td class="num">5,420</td><td class="num">66,700</td><td class="num">13.5%</td><td class="num">8.1%</td></tr>
 <tr><td class="num">99</td><td><a href="/location/granby/#education">Granby</a></td><td>Quebec</td><td class="num">69,025</td><td class="num">7,405</td><td class="num">9,680</td><td class="num">56,025</td><td class="num">13.2%</td><td class="num">17.3%</td></tr>
-<tr><td class="num">100</td><td><a href="/location/chatham-kent-municipality-mu/#education">Chatham-Kent</a></td><td>Ontario</td><td class="num">103,988</td><td class="num">11,030</td><td class="num">5,500</td><td class="num">85,225</td><td class="num">12.9%</td><td class="num">6.5%</td></tr>
+<tr><td class="num">100</td><td><a href="/location/chatham-kent/#education">Chatham-Kent</a></td><td>Ontario</td><td class="num">103,988</td><td class="num">11,030</td><td class="num">5,500</td><td class="num">85,225</td><td class="num">12.9%</td><td class="num">6.5%</td></tr>
 <tr><td class="num">101</td><td><a href="/location/norfolk-county/#education">Norfolk County</a></td><td>Ontario</td><td class="num">67,490</td><td class="num">6,975</td><td class="num">4,405</td><td class="num">55,980</td><td class="num">12.5%</td><td class="num">7.9%</td></tr>
  </tbody>
  </table>
@@ -4352,14 +4352,14 @@ const existingBlogPosts: BlogPost[] = [
 
  <p>Those two places sat near the top of the occupation ranking. <a href="/location/kawartha-lakes/#education">Kawartha Lakes</a> was 2nd, at 24.7% of the labour force (9,030 of 36,500). <a href="/location/norfolk-county/#education">Norfolk County</a> was 3rd, at 24.3% (7,685 of 31,620). Their trades-certificate shares, 8.1% and 7.9%, sit near Canada's 8.7%. A job in the trades and a trades certificate as one's highest credential are different census facts.</p>
 
- <p>On the trades-certificate ranking, <a href="/location/markham/#education">Markham</a> is last, at 2.5% (7,030 of 283,405). Then <a href="/location/oakville-town-t/#education">Oakville</a> at 2.8%, <a href="/location/richmond-hill-town-t/#education">Richmond Hill</a> at 3.1% (5,260 of 170,980), <a href="/location/waterloo/#education">Waterloo</a> at 3.2% (3,185 of 100,820), and <a href="/location/toronto/#education">Toronto</a> at 3.4% (80,935 of 2,377,950). <a href="/location/milton-town-t/#education">Milton</a> (3,505 of 99,460) ranks just ahead of <a href="/location/aurora-town-t/#education">Aurora</a> (1,785 of 50,830). Both round to 3.5%. Toronto's trades-certificate count is still the second-largest in the group of 101, after Montréal.</p>
+ <p>On the trades-certificate ranking, <a href="/location/markham/#education">Markham</a> is last, at 2.5% (7,030 of 283,405). Then <a href="/location/oakville/#education">Oakville</a> at 2.8%, <a href="/location/richmond-hill/#education">Richmond Hill</a> at 3.1% (5,260 of 170,980), <a href="/location/waterloo/#education">Waterloo</a> at 3.2% (3,185 of 100,820), and <a href="/location/toronto/#education">Toronto</a> at 3.4% (80,935 of 2,377,950). <a href="/location/milton/#education">Milton</a> (3,505 of 99,460) ranks just ahead of <a href="/location/aurora/#education">Aurora</a> (1,785 of 50,830). Both round to 3.5%. Toronto's trades-certificate count is still the second-largest in the group of 101, after Montréal.</p>
 
  <h2>The national figure</h2>
  <p>For <a href="/location/canada/#education">Canada</a>, 8,086,245 people held a bachelor's degree or higher out of a population aged 15 and over of 30,335,915, which is <strong>26.7%</strong>. The trades-certificate count was 2,641,555, which is <strong>8.7%</strong>. The country's 2021 population was 36,991,981. That Canada figure is the country's published counts in the location file. It is not the sum of the municipal rows above.</p>
 
  <p>High school diploma or equivalency also rounds to 26.7%, from a larger count: 8,097,295 of 30,335,915. The two groups are different people. Postsecondary credentials, the wider group that contains both degrees and trades certificates, were 57.2% (17,339,045 of 30,335,915).</p>
 
- <p>Among the 101 places of 50,000 or more, the median bachelor's share was <strong>24.9%</strong>. <a href="/location/laval/#education">Laval</a> holds that middle place, 51st, at 24.9% (88,110 of 354,415). <a href="/location/sherbrooke/#education">Sherbrooke</a> ranks just ahead, 50th, and also rounds to 24.9% (34,895 of 139,990). The median trades-certificate share was <strong>6.7%</strong>. <a href="/location/halifax-regional-municipality-rgm/#education">Halifax</a> holds that middle place, at 6.7% (24,760 of 370,355). Halifax here is the regional municipality, population 439,819.</p>
+ <p>Among the 101 places of 50,000 or more, the median bachelor's share was <strong>24.9%</strong>. <a href="/location/laval/#education">Laval</a> holds that middle place, 51st, at 24.9% (88,110 of 354,415). <a href="/location/sherbrooke/#education">Sherbrooke</a> ranks just ahead, 50th, and also rounds to 24.9% (34,895 of 139,990). The median trades-certificate share was <strong>6.7%</strong>. <a href="/location/halifax/#education">Halifax</a> holds that middle place, at 6.7% (24,760 of 370,355). Halifax here is the regional municipality, population 439,819.</p>
 
  <p>On the one-decimal shares used in the tables, 41 places round above Canada's 26.7% on bachelor's degrees, <a href="/location/st-albert/#education">St. Albert</a> rounds to the same 26.7% (14,620 of 54,675), and 59 round lower. On trades certificates, 32 places round above Canada's 8.7%, three round to the same 8.7% — <a href="/location/kelowna/#education">Kelowna</a> (10,650 of 122,175), <a href="/location/port-coquitlam/#education">Port Coquitlam</a> (4,410 of 50,770), and <a href="/location/sarnia/#education">Sarnia</a> (5,240 of 60,375) — and 66 round lower.</p>
 
@@ -4388,12 +4388,12 @@ const existingBlogPosts: BlogPost[] = [
  <tbody>
  <tr><td class="num">1</td><td><a href="/location/westmount/#education">Westmount</a></td><td>Quebec</td><td class="num">19,658</td><td class="num">10,415</td><td class="num">345</td><td class="num">16,450</td><td class="num">63.3%</td><td class="num">2.1%</td></tr>
 <tr><td class="num">2</td><td><a href="/location/mont-royal/#education">Mont-Royal</a></td><td>Quebec</td><td class="num">20,953</td><td class="num">9,855</td><td class="num">450</td><td class="num">16,430</td><td class="num">60.0%</td><td class="num">2.7%</td></tr>
-<tr><td class="num">3</td><td><a href="/location/oak-bay-district-municipality-dm/#education">Oak Bay District</a></td><td>British Columbia</td><td class="num">17,990</td><td class="num">8,145</td><td class="num">585</td><td class="num">15,345</td><td class="num">53.1%</td><td class="num">3.8%</td></tr>
+<tr><td class="num">3</td><td><a href="/location/oak-bay/#education">Oak Bay District</a></td><td>British Columbia</td><td class="num">17,990</td><td class="num">8,145</td><td class="num">585</td><td class="num">15,345</td><td class="num">53.1%</td><td class="num">3.8%</td></tr>
 <tr><td class="num">4</td><td><a href="/location/saint-lambert/#education">Saint-Lambert</a></td><td>Quebec</td><td class="num">22,761</td><td class="num">9,530</td><td class="num">945</td><td class="num">18,380</td><td class="num">51.8%</td><td class="num">5.1%</td></tr>
 <tr><td class="num">5</td><td><a href="/location/beaconsfield/#education">Beaconsfield</a></td><td>Quebec</td><td class="num">19,277</td><td class="num">7,915</td><td class="num">525</td><td class="num">15,570</td><td class="num">50.8%</td><td class="num">3.4%</td></tr>
-<tr><td class="num">6</td><td><a href="/location/west-vancouver-district-municipality-dm/#education">West Vancouver District</a></td><td>British Columbia</td><td class="num">44,122</td><td class="num">18,635</td><td class="num">1,275</td><td class="num">37,225</td><td class="num">50.1%</td><td class="num">3.4%</td></tr>
+<tr><td class="num">6</td><td><a href="/location/west-vancouver/#education">West Vancouver District</a></td><td>British Columbia</td><td class="num">44,122</td><td class="num">18,635</td><td class="num">1,275</td><td class="num">37,225</td><td class="num">50.1%</td><td class="num">3.4%</td></tr>
 <tr><td class="num">7</td><td><a href="/location/kirkland/#education">Kirkland</a></td><td>Quebec</td><td class="num">19,413</td><td class="num">7,025</td><td class="num">780</td><td class="num">16,170</td><td class="num">43.4%</td><td class="num">4.8%</td></tr>
-<tr><td class="num">8</td><td><a href="/location/canmore-town-t/#education">Canmore</a></td><td>Alberta</td><td class="num">15,990</td><td class="num">5,745</td><td class="num">905</td><td class="num">13,485</td><td class="num">42.6%</td><td class="num">6.7%</td></tr>
+<tr><td class="num">8</td><td><a href="/location/canmore/#education">Canmore</a></td><td>Alberta</td><td class="num">15,990</td><td class="num">5,745</td><td class="num">905</td><td class="num">13,485</td><td class="num">42.6%</td><td class="num">6.7%</td></tr>
  </tbody>
  </table>
  </div>
@@ -4417,15 +4417,15 @@ const existingBlogPosts: BlogPost[] = [
  </thead>
  <tbody>
  <tr><td class="num">1</td><td><a href="/location/saint-lin-laurentides/#education">Saint-Lin--Laurentides</a></td><td>Quebec</td><td class="num">24,030</td><td class="num">905</td><td class="num">5,185</td><td class="num">18,245</td><td class="num">5.0%</td><td class="num">28.4%</td></tr>
-<tr><td class="num">2</td><td><a href="/location/sainte-sophie-municipalit-m/#education">Sainte-Sophie</a></td><td>Quebec</td><td class="num">18,080</td><td class="num">1,145</td><td class="num">3,980</td><td class="num">14,095</td><td class="num">8.1%</td><td class="num">28.2%</td></tr>
-<tr><td class="num">3</td><td><a href="/location/sainte-julienne-municipalit-m/#education">Sainte-Julienne</a></td><td>Quebec</td><td class="num">11,173</td><td class="num">665</td><td class="num">2,425</td><td class="num">8,840</td><td class="num">7.5%</td><td class="num">27.4%</td></tr>
+<tr><td class="num">2</td><td><a href="/location/sainte-sophie/#education">Sainte-Sophie</a></td><td>Quebec</td><td class="num">18,080</td><td class="num">1,145</td><td class="num">3,980</td><td class="num">14,095</td><td class="num">8.1%</td><td class="num">28.2%</td></tr>
+<tr><td class="num">3</td><td><a href="/location/sainte-julienne/#education">Sainte-Julienne</a></td><td>Quebec</td><td class="num">11,173</td><td class="num">665</td><td class="num">2,425</td><td class="num">8,840</td><td class="num">7.5%</td><td class="num">27.4%</td></tr>
 <tr><td class="num">4</td><td><a href="/location/saint-raymond/#education">Saint-Raymond</a></td><td>Quebec</td><td class="num">11,108</td><td class="num">910</td><td class="num">2,390</td><td class="num">9,010</td><td class="num">10.1%</td><td class="num">26.5%</td></tr>
 <tr><td class="num">5</td><td><a href="/location/saint-colomban/#education">Saint-Colomban</a></td><td>Quebec</td><td class="num">17,740</td><td class="num">1,800</td><td class="num">3,590</td><td class="num">13,650</td><td class="num">13.2%</td><td class="num">26.3%</td></tr>
-<tr><td class="num">6</td><td><a href="/location/saint-f-licien/#education">Saint-Félicien</a></td><td>Quebec</td><td class="num">10,089</td><td class="num">1,115</td><td class="num">2,110</td><td class="num">8,315</td><td class="num">13.4%</td><td class="num">25.4%</td></tr>
+<tr><td class="num">6</td><td><a href="/location/saint-felicien/#education">Saint-Félicien</a></td><td>Quebec</td><td class="num">10,089</td><td class="num">1,115</td><td class="num">2,110</td><td class="num">8,315</td><td class="num">13.4%</td><td class="num">25.4%</td></tr>
 <tr><td class="num">7</td><td><a href="/location/dolbeau-mistassini/#education">Dolbeau-Mistassini</a></td><td>Quebec</td><td class="num">13,718</td><td class="num">1,275</td><td class="num">2,735</td><td class="num">11,065</td><td class="num">11.5%</td><td class="num">24.7%</td></tr>
 <tr><td class="num">8</td><td><a href="/location/lavaltrie/#education">Lavaltrie</a></td><td>Quebec</td><td class="num">14,425</td><td class="num">1,040</td><td class="num">2,850</td><td class="num">11,575</td><td class="num">9.0%</td><td class="num">24.6%</td></tr>
 <tr><td class="num">9</td><td><a href="/location/beauharnois/#education">Beauharnois</a></td><td>Quebec</td><td class="num">13,638</td><td class="num">1,235</td><td class="num">2,780</td><td class="num">11,295</td><td class="num">10.9%</td><td class="num">24.6%</td></tr>
-<tr><td class="num">10</td><td><a href="/location/saint-hippolyte-municipalit-m/#education">Saint-Hippolyte</a></td><td>Quebec</td><td class="num">10,669</td><td class="num">1,405</td><td class="num">2,180</td><td class="num">8,880</td><td class="num">15.8%</td><td class="num">24.5%</td></tr>
+<tr><td class="num">10</td><td><a href="/location/saint-hippolyte/#education">Saint-Hippolyte</a></td><td>Quebec</td><td class="num">10,669</td><td class="num">1,405</td><td class="num">2,180</td><td class="num">8,880</td><td class="num">15.8%</td><td class="num">24.5%</td></tr>
  </tbody>
  </table>
  </div>
@@ -4435,7 +4435,7 @@ const existingBlogPosts: BlogPost[] = [
  <p>Random rounding moves a share more when the population aged 15 and over is small. Saint-Lin--Laurentides' denominator is 18,245 people. Saguenay's is 119,590, and Toronto's is 2,377,950. A few people rounded into or out of a count change the first decimal in the smaller place and do not change it in the larger one. The ranks above use the published counts as stored.</p>
 
  <h2>Movers, parents, and career changers</h2>
- <p>A mover comparing cities is looking at the credentials of people aged 15 and over who already live there. Hiring rules and job postings sit outside this census question. <a href="/location/oakville-town-t/#education">Oakville</a> and <a href="/location/saguenay/#education">Saguenay</a> answer different questions: 47.9% with a bachelor's degree or higher in Oakville, 23.2% with a trades certificate in Saguenay. <a href="/location/burlington/#education">Burlington</a>, next door to Oakville, is 35.6% (54,880 of 154,075) on bachelor's degrees and 4.3% (6,550 of 154,075) on trades certificates. The paired write-ups are <a href="/blog/oakville-vs-burlington-2021-census/">Oakville vs Burlington</a>, <a href="/blog/toronto-vs-vancouver-2021-census/">Toronto vs Vancouver</a>, <a href="/blog/montreal-vs-quebec-2021-census/">Montréal vs Québec</a>, and <a href="/blog/sherbrooke-vs-trois-rivieres-2021-census/">Sherbrooke vs Trois-Rivières</a>.</p>
+ <p>A mover comparing cities is looking at the credentials of people aged 15 and over who already live there. Hiring rules and job postings sit outside this census question. <a href="/location/oakville/#education">Oakville</a> and <a href="/location/saguenay/#education">Saguenay</a> answer different questions: 47.9% with a bachelor's degree or higher in Oakville, 23.2% with a trades certificate in Saguenay. <a href="/location/burlington/#education">Burlington</a>, next door to Oakville, is 35.6% (54,880 of 154,075) on bachelor's degrees and 4.3% (6,550 of 154,075) on trades certificates. The paired write-ups are <a href="/blog/oakville-vs-burlington-2021-census/">Oakville vs Burlington</a>, <a href="/blog/toronto-vs-vancouver-2021-census/">Toronto vs Vancouver</a>, <a href="/blog/montreal-vs-quebec-2021-census/">Montréal vs Québec</a>, and <a href="/blog/sherbrooke-vs-trois-rivieres-2021-census/">Sherbrooke vs Trois-Rivières</a>.</p>
 
  <p>A parent reading a "most educated" list is reading one credential. The census records the highest certificate, diploma, or degree of residents aged 15 and over. <a href="/location/norfolk-county/#education">Norfolk County</a> is last on bachelor's degrees, at 12.5%, with a college share of 25.5%, above the Canada figure. Its postsecondary share, 47.2%, remains below Canada's 57.2%.</p>
 
@@ -4456,7 +4456,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "8 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-10-30.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-10-30.webp",
  chartType: 'bar',
  chartTitle: "Population by Nov. 1 clock change, 2021 Census (millions; whole-province totals)",
  chartData: [
@@ -4516,7 +4516,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "Labour",
  readTime: "7 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadas-trades-heavy-towns.png",
+ heroImage: "/images/blog/canadas-trades-heavy-towns.webp",
  chartType: 'bar',
  chartTitle: "Trades, transport and equipment operators, places of 50,000 or more (percent)",
  chartData: [
@@ -4531,9 +4531,9 @@ const existingBlogPosts: BlogPost[] = [
  ],
  excerpt: "Wood Buffalo led Canadian places of 50,000 or more: 31.3% of the labour force was in trades, transport and equipment operators. Lac Ste. Anne County led places of 10,000 to 49,999, at 31.9%. The national share was 16.8%.",
  content: `
- <p>In the 2021 Census, <strong>31.3%</strong> of <a href="/location/wood-buffalo-specialized-municipality-sm/#occupation">Wood Buffalo</a>'s labour force was in trades, transport and equipment operators — the highest share among Canada's <strong>101</strong> census subdivisions with <strong>50,000</strong> or more residents. <a href="/location/kawartha-lakes/#occupation">Kawartha Lakes</a> was next, at 24.7%. Across <a href="/location/canada/#occupation">Canada</a>, the same share was <strong>16.8%</strong>. Two places of 10,000 to 49,999 rank higher than Wood Buffalo. That list is below.</p>
+ <p>In the 2021 Census, <strong>31.3%</strong> of <a href="/location/wood-buffalo/#occupation">Wood Buffalo</a>'s labour force was in trades, transport and equipment operators — the highest share among Canada's <strong>101</strong> census subdivisions with <strong>50,000</strong> or more residents. <a href="/location/kawartha-lakes/#occupation">Kawartha Lakes</a> was next, at 24.7%. Across <a href="/location/canada/#occupation">Canada</a>, the same share was <strong>16.8%</strong>. Two places of 10,000 to 49,999 rank higher than Wood Buffalo. That list is below.</p>
 
- <p>The percentage is the published count for trades, transport and equipment operators, divided by the published labour-force total. On this site that total is the labour force aged 15 and over. It is a wider base than the employed labour force used for place of work. It is the same calculation as the <a href="/location/wood-buffalo-specialized-municipality-sm/#occupation">occupation section</a> on each location page.</p>
+ <p>The percentage is the published count for trades, transport and equipment operators, divided by the published labour-force total. On this site that total is the labour force aged 15 and over. It is a wider base than the employed labour force used for place of work. It is the same calculation as the <a href="/location/wood-buffalo/#occupation">occupation section</a> on each location page.</p>
 
  <p>The occupation categories do not add up to that labour-force total. Statistics Canada randomly rounds census counts, and people with no classified occupation stay in the published total. This page does not estimate that remainder, and it does not adjust for rounding.</p>
 
@@ -4556,7 +4556,7 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td class="num">1</td><td><a href="/location/wood-buffalo-specialized-municipality-sm/#occupation">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">13,345</td><td class="num">42,655</td><td class="num">31.3%</td></tr>
+ <tr><td class="num">1</td><td><a href="/location/wood-buffalo/#occupation">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">13,345</td><td class="num">42,655</td><td class="num">31.3%</td></tr>
  <tr><td class="num">2</td><td><a href="/location/kawartha-lakes/#occupation">Kawartha Lakes</a></td><td>Ontario</td><td class="num">79,247</td><td class="num">9,030</td><td class="num">36,500</td><td class="num">24.7%</td></tr>
  <tr><td class="num">3</td><td><a href="/location/norfolk-county/#occupation">Norfolk County</a></td><td>Ontario</td><td class="num">67,490</td><td class="num">7,685</td><td class="num">31,620</td><td class="num">24.3%</td></tr>
  <tr><td class="num">4</td><td><a href="/location/maple-ridge/#occupation">Maple Ridge</a></td><td>British Columbia</td><td class="num">90,990</td><td class="num">11,575</td><td class="num">49,870</td><td class="num">23.2%</td></tr>
@@ -4566,7 +4566,7 @@ const existingBlogPosts: BlogPost[] = [
  <tr><td class="num">8</td><td><a href="/location/brampton/#occupation">Brampton</a></td><td>Ontario</td><td class="num">656,480</td><td class="num">80,200</td><td class="num">355,755</td><td class="num">22.5%</td></tr>
  <tr><td class="num">9</td><td><a href="/location/surrey/#occupation">Surrey</a></td><td>British Columbia</td><td class="num">568,322</td><td class="num">68,505</td><td class="num">308,190</td><td class="num">22.2%</td></tr>
  <tr><td class="num">10</td><td><a href="/location/chilliwack/#occupation">Chilliwack</a></td><td>British Columbia</td><td class="num">93,203</td><td class="num">10,310</td><td class="num">46,785</td><td class="num">22.0%</td></tr>
- <tr><td class="num">11</td><td><a href="/location/caledon-town-t/#occupation">Caledon</a></td><td>Ontario</td><td class="num">76,581</td><td class="num">9,380</td><td class="num">43,140</td><td class="num">21.7%</td></tr>
+ <tr><td class="num">11</td><td><a href="/location/caledon/#occupation">Caledon</a></td><td>Ontario</td><td class="num">76,581</td><td class="num">9,380</td><td class="num">43,140</td><td class="num">21.7%</td></tr>
  <tr><td class="num">12</td><td><a href="/location/delta/#occupation">Delta</a></td><td>British Columbia</td><td class="num">108,455</td><td class="num">12,560</td><td class="num">58,010</td><td class="num">21.7%</td></tr>
  <tr><td class="num">13</td><td><a href="/location/prince-george/#occupation">Prince George</a></td><td>British Columbia</td><td class="num">76,708</td><td class="num">8,745</td><td class="num">41,275</td><td class="num">21.2%</td></tr>
  <tr><td class="num">14</td><td><a href="/location/mirabel/#occupation">Mirabel</a></td><td>Quebec</td><td class="num">61,108</td><td class="num">7,460</td><td class="num">35,560</td><td class="num">21.0%</td></tr>
@@ -4578,7 +4578,7 @@ const existingBlogPosts: BlogPost[] = [
  <p>Shares are shown to one decimal place, matching the location pages. Two pairs round to the same tenth. Maple Ridge (11,575 of 49,870) ranks just ahead of Grande Prairie (8,505 of 36,645), and Caledon (9,380 of 43,140) just ahead of Delta (12,560 of 58,010), on the unrounded share.</p>
 
  <h2>Places of 10,000 to 49,999</h2>
- <p>Places under 50,000 residents post higher shares than that list. Dropping the floor to 10,000 residents, and stopping below 50,000, leaves <strong>314</strong> census subdivisions. <a href="/location/lac-ste-anne-county-municipal-district-md/#occupation">Lac Ste. Anne County</a>, at 10,832 residents, is first, at <strong>31.9%</strong>. <a href="/location/saint-lin-laurentides/#occupation">Saint-Lin--Laurentides</a> is second, at <strong>31.5%</strong>. Both are above Wood Buffalo's 31.3%. The top 20 are below. Seven are in Alberta, five in Quebec, three in Manitoba, two in British Columbia, two in Ontario, and one in Nova Scotia.</p>
+ <p>Places under 50,000 residents post higher shares than that list. Dropping the floor to 10,000 residents, and stopping below 50,000, leaves <strong>314</strong> census subdivisions. <a href="/location/lac-ste-anne-county/#occupation">Lac Ste. Anne County</a>, at 10,832 residents, is first, at <strong>31.9%</strong>. <a href="/location/saint-lin-laurentides/#occupation">Saint-Lin--Laurentides</a> is second, at <strong>31.5%</strong>. Both are above Wood Buffalo's 31.3%. The top 20 are below. Seven are in Alberta, five in Quebec, three in Manitoba, two in British Columbia, two in Ontario, and one in Nova Scotia.</p>
 
  <div class="table-wrap">
  <table>
@@ -4594,33 +4594,33 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td class="num">1</td><td><a href="/location/lac-ste-anne-county-municipal-district-md/#occupation">Lac Ste. Anne County</a></td><td>Alberta</td><td class="num">10,832</td><td class="num">1,775</td><td class="num">5,565</td><td class="num">31.9%</td></tr>
+ <tr><td class="num">1</td><td><a href="/location/lac-ste-anne-county/#occupation">Lac Ste. Anne County</a></td><td>Alberta</td><td class="num">10,832</td><td class="num">1,775</td><td class="num">5,565</td><td class="num">31.9%</td></tr>
  <tr><td class="num">2</td><td><a href="/location/saint-lin-laurentides/#occupation">Saint-Lin--Laurentides</a></td><td>Quebec</td><td class="num">24,030</td><td class="num">4,010</td><td class="num">12,715</td><td class="num">31.5%</td></tr>
- <tr><td class="num">3</td><td><a href="/location/hanover-rural-municipality-rm/#occupation">Hanover</a></td><td>Manitoba</td><td class="num">17,216</td><td class="num">2,650</td><td class="num">8,490</td><td class="num">31.2%</td></tr>
- <tr><td class="num">4</td><td><a href="/location/st-clements-rural-municipality-rm/#occupation">St. Clements</a></td><td>Manitoba</td><td class="num">11,586</td><td class="num">1,890</td><td class="num">6,315</td><td class="num">29.9%</td></tr>
- <tr><td class="num">5</td><td><a href="/location/yellowhead-county-municipal-district-md/#occupation">Yellowhead County</a></td><td>Alberta</td><td class="num">10,426</td><td class="num">1,535</td><td class="num">5,220</td><td class="num">29.4%</td></tr>
- <tr><td class="num">6</td><td><a href="/location/sainte-sophie-municipalit-m/#occupation">Sainte-Sophie</a></td><td>Quebec</td><td class="num">18,080</td><td class="num">2,950</td><td class="num">10,190</td><td class="num">28.9%</td></tr>
- <tr><td class="num">7</td><td><a href="/location/mackenzie-county-specialized-municipality-sm/#occupation">Mackenzie County</a></td><td>Alberta</td><td class="num">12,804</td><td class="num">1,475</td><td class="num">5,105</td><td class="num">28.9%</td></tr>
+ <tr><td class="num">3</td><td><a href="/location/hanover/#occupation">Hanover</a></td><td>Manitoba</td><td class="num">17,216</td><td class="num">2,650</td><td class="num">8,490</td><td class="num">31.2%</td></tr>
+ <tr><td class="num">4</td><td><a href="/location/st-clements/#occupation">St. Clements</a></td><td>Manitoba</td><td class="num">11,586</td><td class="num">1,890</td><td class="num">6,315</td><td class="num">29.9%</td></tr>
+ <tr><td class="num">5</td><td><a href="/location/yellowhead-county/#occupation">Yellowhead County</a></td><td>Alberta</td><td class="num">10,426</td><td class="num">1,535</td><td class="num">5,220</td><td class="num">29.4%</td></tr>
+ <tr><td class="num">6</td><td><a href="/location/sainte-sophie/#occupation">Sainte-Sophie</a></td><td>Quebec</td><td class="num">18,080</td><td class="num">2,950</td><td class="num">10,190</td><td class="num">28.9%</td></tr>
+ <tr><td class="num">7</td><td><a href="/location/mackenzie-county/#occupation">Mackenzie County</a></td><td>Alberta</td><td class="num">12,804</td><td class="num">1,475</td><td class="num">5,105</td><td class="num">28.9%</td></tr>
  <tr><td class="num">8</td><td><a href="/location/prince-rupert/#occupation">Prince Rupert</a></td><td>British Columbia</td><td class="num">12,300</td><td class="num">1,950</td><td class="num">6,780</td><td class="num">28.8%</td></tr>
  <tr><td class="num">9</td><td><a href="/location/lavaltrie/#occupation">Lavaltrie</a></td><td>Quebec</td><td class="num">14,425</td><td class="num">2,205</td><td class="num">7,680</td><td class="num">28.7%</td></tr>
- <tr><td class="num">10</td><td><a href="/location/sainte-julienne-municipalit-m/#occupation">Sainte-Julienne</a></td><td>Quebec</td><td class="num">11,173</td><td class="num">1,615</td><td class="num">5,665</td><td class="num">28.5%</td></tr>
- <tr><td class="num">11</td><td><a href="/location/mission-district-municipality-dm/#occupation">Mission</a></td><td>British Columbia</td><td class="num">41,519</td><td class="num">6,045</td><td class="num">21,345</td><td class="num">28.3%</td></tr>
- <tr><td class="num">12</td><td><a href="/location/parkland-county-municipal-district-md/#occupation">Parkland County</a></td><td>Alberta</td><td class="num">32,205</td><td class="num">4,785</td><td class="num">17,135</td><td class="num">27.9%</td></tr>
- <tr><td class="num">13</td><td><a href="/location/east-hants-municipal-district-md/#occupation">East Hants</a></td><td>Nova Scotia</td><td class="num">22,892</td><td class="num">3,380</td><td class="num">12,400</td><td class="num">27.3%</td></tr>
- <tr><td class="num">14</td><td><a href="/location/brock-township-tp/#occupation">Brock</a></td><td>Ontario</td><td class="num">12,567</td><td class="num">1,750</td><td class="num">6,490</td><td class="num">27.0%</td></tr>
+ <tr><td class="num">10</td><td><a href="/location/sainte-julienne/#occupation">Sainte-Julienne</a></td><td>Quebec</td><td class="num">11,173</td><td class="num">1,615</td><td class="num">5,665</td><td class="num">28.5%</td></tr>
+ <tr><td class="num">11</td><td><a href="/location/mission/#occupation">Mission</a></td><td>British Columbia</td><td class="num">41,519</td><td class="num">6,045</td><td class="num">21,345</td><td class="num">28.3%</td></tr>
+ <tr><td class="num">12</td><td><a href="/location/parkland-county/#occupation">Parkland County</a></td><td>Alberta</td><td class="num">32,205</td><td class="num">4,785</td><td class="num">17,135</td><td class="num">27.9%</td></tr>
+ <tr><td class="num">13</td><td><a href="/location/east-hants/#occupation">East Hants</a></td><td>Nova Scotia</td><td class="num">22,892</td><td class="num">3,380</td><td class="num">12,400</td><td class="num">27.3%</td></tr>
+ <tr><td class="num">14</td><td><a href="/location/brock/#occupation">Brock</a></td><td>Ontario</td><td class="num">12,567</td><td class="num">1,750</td><td class="num">6,490</td><td class="num">27.0%</td></tr>
  <tr><td class="num">15</td><td><a href="/location/leduc/#occupation">Leduc</a></td><td>Alberta</td><td class="num">34,094</td><td class="num">4,940</td><td class="num">18,355</td><td class="num">26.9%</td></tr>
- <tr><td class="num">16</td><td><a href="/location/tach-rural-municipality-rm/#occupation">Taché</a></td><td>Manitoba</td><td class="num">11,916</td><td class="num">1,765</td><td class="num">6,615</td><td class="num">26.7%</td></tr>
- <tr><td class="num">17</td><td><a href="/location/south-dundas-municipality-mu/#occupation">South Dundas</a></td><td>Ontario</td><td class="num">11,044</td><td class="num">1,370</td><td class="num">5,140</td><td class="num">26.7%</td></tr>
+ <tr><td class="num">16</td><td><a href="/location/tache/#occupation">Taché</a></td><td>Manitoba</td><td class="num">11,916</td><td class="num">1,765</td><td class="num">6,615</td><td class="num">26.7%</td></tr>
+ <tr><td class="num">17</td><td><a href="/location/south-dundas/#occupation">South Dundas</a></td><td>Ontario</td><td class="num">11,044</td><td class="num">1,370</td><td class="num">5,140</td><td class="num">26.7%</td></tr>
  <tr><td class="num">18</td><td><a href="/location/saint-colomban/#occupation">Saint-Colomban</a></td><td>Quebec</td><td class="num">17,740</td><td class="num">2,645</td><td class="num">10,055</td><td class="num">26.3%</td></tr>
  <tr><td class="num">19</td><td><a href="/location/spruce-grove/#occupation">Spruce Grove</a></td><td>Alberta</td><td class="num">37,645</td><td class="num">5,375</td><td class="num">20,595</td><td class="num">26.1%</td></tr>
- <tr><td class="num">20</td><td><a href="/location/bonnyville-no-87-municipal-district-md/#occupation">Bonnyville No. 87</a></td><td>Alberta</td><td class="num">12,897</td><td class="num">1,775</td><td class="num">6,815</td><td class="num">26.0%</td></tr>
+ <tr><td class="num">20</td><td><a href="/location/bonnyville-no-87/#occupation">Bonnyville No. 87</a></td><td>Alberta</td><td class="num">12,897</td><td class="num">1,775</td><td class="num">6,815</td><td class="num">26.0%</td></tr>
  </tbody>
  </table>
  </div>
 
  <p>Shares are again to one decimal place. Sainte-Sophie (2,950 of 10,190) ranks just ahead of Mackenzie County (1,475 of 5,105), and Taché (1,765 of 6,615) just ahead of South Dundas (1,370 of 5,140), on the unrounded share.</p>
 
- <p><a href="/location/hanover-rural-municipality-rm/#occupation">Hanover</a> in this table is the rural municipality in Manitoba, population 17,216. <a href="/location/hanover-town-t/#occupation">Hanover, Ontario</a>, is a separate census subdivision of 7,967 residents. It falls below the 10,000 floor, so it is not in this ranking.</p>
+ <p><a href="/location/hanover/#occupation">Hanover</a> in this table is the rural municipality in Manitoba, population 17,216. <a href="/location/hanover-on/#occupation">Hanover, Ontario</a>, is a separate census subdivision of 7,967 residents. It falls below the 10,000 floor, so it is not in this ranking.</p>
 
  <p>Random rounding moves a share more when the labour force is small. Lac Ste. Anne County's denominator is 5,565 people. Wood Buffalo's is 42,655, and Toronto's is 1,518,420. A few people rounded into or out of a count change the first decimal in the smaller place and do not change it in the larger one. The ranks above use the published counts as stored.</p>
 
@@ -4638,34 +4638,34 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td><a href="/location/lac-ste-anne-county-municipal-district-md/#occupation">Lac Ste. Anne County</a></td><td class="num">31.9%</td><td class="num">13.4%</td><td class="num">4.2%</td></tr>
+ <tr><td><a href="/location/lac-ste-anne-county/#occupation">Lac Ste. Anne County</a></td><td class="num">31.9%</td><td class="num">13.4%</td><td class="num">4.2%</td></tr>
  <tr><td><a href="/location/saint-lin-laurentides/#occupation">Saint-Lin--Laurentides</a></td><td class="num">31.5%</td><td class="num">1.9%</td><td class="num">6.4%</td></tr>
- <tr><td><a href="/location/hanover-rural-municipality-rm/#occupation">Hanover</a></td><td class="num">31.2%</td><td class="num">10.7%</td><td class="num">6.1%</td></tr>
- <tr><td><a href="/location/st-clements-rural-municipality-rm/#occupation">St. Clements</a></td><td class="num">29.9%</td><td class="num">4.0%</td><td class="num">3.2%</td></tr>
- <tr><td><a href="/location/yellowhead-county-municipal-district-md/#occupation">Yellowhead County</a></td><td class="num">29.4%</td><td class="num">16.5%</td><td class="num">7.3%</td></tr>
- <tr><td><a href="/location/sainte-sophie-municipalit-m/#occupation">Sainte-Sophie</a></td><td class="num">28.9%</td><td class="num">1.7%</td><td class="num">6.7%</td></tr>
- <tr><td><a href="/location/mackenzie-county-specialized-municipality-sm/#occupation">Mackenzie County</a></td><td class="num">28.9%</td><td class="num">15.9%</td><td class="num">6.7%</td></tr>
+ <tr><td><a href="/location/hanover/#occupation">Hanover</a></td><td class="num">31.2%</td><td class="num">10.7%</td><td class="num">6.1%</td></tr>
+ <tr><td><a href="/location/st-clements/#occupation">St. Clements</a></td><td class="num">29.9%</td><td class="num">4.0%</td><td class="num">3.2%</td></tr>
+ <tr><td><a href="/location/yellowhead-county/#occupation">Yellowhead County</a></td><td class="num">29.4%</td><td class="num">16.5%</td><td class="num">7.3%</td></tr>
+ <tr><td><a href="/location/sainte-sophie/#occupation">Sainte-Sophie</a></td><td class="num">28.9%</td><td class="num">1.7%</td><td class="num">6.7%</td></tr>
+ <tr><td><a href="/location/mackenzie-county/#occupation">Mackenzie County</a></td><td class="num">28.9%</td><td class="num">15.9%</td><td class="num">6.7%</td></tr>
  <tr><td><a href="/location/prince-rupert/#occupation">Prince Rupert</a></td><td class="num">28.8%</td><td class="num">4.0%</td><td class="num">3.5%</td></tr>
  <tr><td><a href="/location/lavaltrie/#occupation">Lavaltrie</a></td><td class="num">28.7%</td><td class="num">1.8%</td><td class="num">4.6%</td></tr>
- <tr><td><a href="/location/sainte-julienne-municipalit-m/#occupation">Sainte-Julienne</a></td><td class="num">28.5%</td><td class="num">2.1%</td><td class="num">5.3%</td></tr>
+ <tr><td><a href="/location/sainte-julienne/#occupation">Sainte-Julienne</a></td><td class="num">28.5%</td><td class="num">2.1%</td><td class="num">5.3%</td></tr>
  <tr><td><a href="/location/canada/#occupation">Canada</a></td><td class="num">16.8%</td><td class="num">2.8%</td><td class="num">4.4%</td></tr>
  </tbody>
  </table>
  </div>
 
- <p><a href="/location/yellowhead-county-municipal-district-md/#occupation">Yellowhead County</a> has the highest natural-resources share in that top 10, at <strong>16.5%</strong> (860 of 5,220), and the highest manufacturing share in the group, at <strong>7.3%</strong> (380 of 5,220). <a href="/location/mackenzie-county-specialized-municipality-sm/#occupation">Mackenzie County</a> is next on natural resources, at 15.9% (810 of 5,105). <a href="/location/lac-ste-anne-county-municipal-district-md/#occupation">Lac Ste. Anne County</a> is 13.4% (745 of 5,565). <a href="/location/hanover-rural-municipality-rm/#occupation">Hanover</a> is 10.7% (910 of 8,490).</p>
+ <p><a href="/location/yellowhead-county/#occupation">Yellowhead County</a> has the highest natural-resources share in that top 10, at <strong>16.5%</strong> (860 of 5,220), and the highest manufacturing share in the group, at <strong>7.3%</strong> (380 of 5,220). <a href="/location/mackenzie-county/#occupation">Mackenzie County</a> is next on natural resources, at 15.9% (810 of 5,105). <a href="/location/lac-ste-anne-county/#occupation">Lac Ste. Anne County</a> is 13.4% (745 of 5,565). <a href="/location/hanover/#occupation">Hanover</a> is 10.7% (910 of 8,490).</p>
 
- <p>The other end of the same top 10 is close to, or under, the Canada natural-resources share. <a href="/location/sainte-sophie-municipalit-m/#occupation">Sainte-Sophie</a> is 1.7% (175 of 10,190). <a href="/location/saint-lin-laurentides/#occupation">Saint-Lin--Laurentides</a>, second on trades, is 1.9% (240 of 12,715). <a href="/location/lavaltrie/#occupation">Lavaltrie</a> is 1.8% (140 of 7,680). Manufacturing in the top 10 runs from 3.2% in <a href="/location/st-clements-rural-municipality-rm/#occupation">St. Clements</a> (200 of 6,315) to Yellowhead County's 7.3%. Canada's manufacturing share is 4.4% (857,540 of 19,310,340). Canada's natural-resources share is 2.8% (541,235 of 19,310,340).</p>
+ <p>The other end of the same top 10 is close to, or under, the Canada natural-resources share. <a href="/location/sainte-sophie/#occupation">Sainte-Sophie</a> is 1.7% (175 of 10,190). <a href="/location/saint-lin-laurentides/#occupation">Saint-Lin--Laurentides</a>, second on trades, is 1.9% (240 of 12,715). <a href="/location/lavaltrie/#occupation">Lavaltrie</a> is 1.8% (140 of 7,680). Manufacturing in the top 10 runs from 3.2% in <a href="/location/st-clements/#occupation">St. Clements</a> (200 of 6,315) to Yellowhead County's 7.3%. Canada's manufacturing share is 4.4% (857,540 of 19,310,340). Canada's natural-resources share is 2.8% (541,235 of 19,310,340).</p>
 
- <p>Among the 15 larger places in the first table, <a href="/location/norfolk-county/#occupation">Norfolk County</a> has the highest manufacturing share, at <strong>10.5%</strong> (3,325 of 31,620), and the highest natural-resources share, at <strong>7.2%</strong> (2,275 of 31,620). <a href="/location/wood-buffalo-specialized-municipality-sm/#occupation">Wood Buffalo</a>, the trades leader in that list, is 4.0% natural resources (1,690 of 42,655) and 6.1% manufacturing (2,595 of 42,655). The three groups do not add up to the labour-force total.</p>
+ <p>Among the 15 larger places in the first table, <a href="/location/norfolk-county/#occupation">Norfolk County</a> has the highest manufacturing share, at <strong>10.5%</strong> (3,325 of 31,620), and the highest natural-resources share, at <strong>7.2%</strong> (2,275 of 31,620). <a href="/location/wood-buffalo/#occupation">Wood Buffalo</a>, the trades leader in that list, is 4.0% natural resources (1,690 of 42,655) and 6.1% manufacturing (2,595 of 42,655). The three groups do not add up to the labour-force total.</p>
 
  <h2>Where the largest cities land</h2>
- <p>Five census subdivisions in the file have 1,000,000 residents or more. <a href="/location/edmonton/#occupation">Edmonton</a> is the only one above the Canada share: 32nd at <strong>18.5%</strong> (102,620 of 554,040). <a href="/location/calgary/#occupation">Calgary</a> is 59th at <strong>15.8%</strong> (115,655 of 730,050). <a href="/location/toronto/#occupation">Toronto</a> is 89th at <strong>11.6%</strong> (175,505 of 1,518,420) and has the largest trades count in the group of 101. <a href="/location/montr-al/#occupation">Montréal</a> is 93rd at <strong>10.3%</strong> (98,535 of 959,130). <a href="/location/ottawa/#occupation">Ottawa</a> is 99th at <strong>10.0%</strong> (54,825 of 549,985).</p>
+ <p>Five census subdivisions in the file have 1,000,000 residents or more. <a href="/location/edmonton/#occupation">Edmonton</a> is the only one above the Canada share: 32nd at <strong>18.5%</strong> (102,620 of 554,040). <a href="/location/calgary/#occupation">Calgary</a> is 59th at <strong>15.8%</strong> (115,655 of 730,050). <a href="/location/toronto/#occupation">Toronto</a> is 89th at <strong>11.6%</strong> (175,505 of 1,518,420) and has the largest trades count in the group of 101. <a href="/location/montreal/#occupation">Montréal</a> is 93rd at <strong>10.3%</strong> (98,535 of 959,130). <a href="/location/ottawa/#occupation">Ottawa</a> is 99th at <strong>10.0%</strong> (54,825 of 549,985).</p>
 
  <p><a href="/location/winnipeg/#occupation">Winnipeg</a>, at 749,607 residents, ranked 57th at <strong>16.0%</strong> (64,295 of 402,365). <a href="/location/vancouver/#occupation">Vancouver</a> ranked 96th at <strong>10.1%</strong> (39,750 of 394,670).</p>
 
  <h2>The low end of the 50,000-person list</h2>
- <p><a href="/location/oakville-town-t/#occupation">Oakville</a> is last among the 101 places, at <strong>9.0%</strong>. The five lowest:</p>
+ <p><a href="/location/oakville/#occupation">Oakville</a> is last among the 101 places, at <strong>9.0%</strong>. The five lowest:</p>
 
  <div class="table-wrap">
  <table>
@@ -4685,7 +4685,7 @@ const existingBlogPosts: BlogPost[] = [
  <tr><td class="num">98</td><td><a href="/location/markham/#occupation">Markham</a></td><td>Ontario</td><td class="num">338,503</td><td class="num">17,160</td><td class="num">170,540</td><td class="num">10.1%</td></tr>
  <tr><td class="num">99</td><td><a href="/location/ottawa/#occupation">Ottawa</a></td><td>Ontario</td><td class="num">1,017,449</td><td class="num">54,825</td><td class="num">549,985</td><td class="num">10.0%</td></tr>
  <tr><td class="num">100</td><td><a href="/location/fredericton/#occupation">Fredericton</a></td><td>New Brunswick</td><td class="num">63,116</td><td class="num">3,475</td><td class="num">34,905</td><td class="num">10.0%</td></tr>
- <tr><td class="num">101</td><td><a href="/location/oakville-town-t/#occupation">Oakville</a></td><td>Ontario</td><td class="num">213,759</td><td class="num">10,235</td><td class="num">113,190</td><td class="num">9.0%</td></tr>
+ <tr><td class="num">101</td><td><a href="/location/oakville/#occupation">Oakville</a></td><td>Ontario</td><td class="num">213,759</td><td class="num">10,235</td><td class="num">113,190</td><td class="num">9.0%</td></tr>
  </tbody>
  </table>
  </div>
@@ -4715,7 +4715,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "News",
  readTime: "8 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadian-news-roundup-2026-10-29.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-10-29.webp",
  chartType: 'bar',
  chartTitle: "Winnipeg mayoral race, Oct. 28, 2026 — top four candidates by unofficial vote share (%)",
  chartData: [
@@ -4782,7 +4782,7 @@ const existingBlogPosts: BlogPost[] = [
  category: "Labour",
  readTime: "6 min read",
  author: "Andrew",
- heroImage: "/images/blog/canadas-top-work-from-home-cities.png",
+ heroImage: "/images/blog/canadas-top-work-from-home-cities.webp",
  chartType: 'bar',
  chartTitle: "Worked at home, places of 50,000 or more (percent)",
  chartData: [
@@ -4799,7 +4799,7 @@ const existingBlogPosts: BlogPost[] = [
  content: `
  <p>In the 2021 Census, <strong>44.9%</strong> of Oakville's employed labour force worked at home — the highest share among Canada's <strong>101</strong> census subdivisions with <strong>50,000</strong> or more residents. <a href="/location/ottawa/#commute">Ottawa</a> was next, at 43.7%. Across Canada, the same share was <strong>24.3%</strong>.</p>
 
- <p>The percentage is the published count of people who worked at home, divided by the published place-of-work total. On this site that total is the employed labour force aged 15 and over. It is the same calculation as the <a href="/location/oakville-town-t/#commute">commute section</a> on each location page: worked at home, usual place of work, no fixed workplace address, and worked outside Canada.</p>
+ <p>The percentage is the published count of people who worked at home, divided by the published place-of-work total. On this site that total is the employed labour force aged 15 and over. It is the same calculation as the <a href="/location/oakville/#commute">commute section</a> on each location page: worked at home, usual place of work, no fixed workplace address, and worked outside Canada.</p>
 
  <p>The census question refers to the reference week in <strong>May 2021</strong>, when COVID-19 restrictions were still widespread. These shares are higher than they would be in a more ordinary week after offices reopened. "Worked at home" also includes people whose job is based at home, not only employees who left an office temporarily. The file does not split those groups apart.</p>
 
@@ -4822,18 +4822,18 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td class="num">1</td><td><a href="/location/oakville-town-t/#commute">Oakville</a></td><td>Ontario</td><td class="num">213,759</td><td class="num">44,885</td><td class="num">99,945</td><td class="num">44.9%</td></tr>
+ <tr><td class="num">1</td><td><a href="/location/oakville/#commute">Oakville</a></td><td>Ontario</td><td class="num">213,759</td><td class="num">44,885</td><td class="num">99,945</td><td class="num">44.9%</td></tr>
  <tr><td class="num">2</td><td><a href="/location/ottawa/#commute">Ottawa</a></td><td>Ontario</td><td class="num">1,017,449</td><td class="num">215,705</td><td class="num">493,140</td><td class="num">43.7%</td></tr>
  <tr><td class="num">3</td><td><a href="/location/waterloo/#commute">Waterloo</a></td><td>Ontario</td><td class="num">121,436</td><td class="num">23,380</td><td class="num">58,050</td><td class="num">40.3%</td></tr>
- <tr><td class="num">4</td><td><a href="/location/richmond-hill-town-t/#commute">Richmond Hill</a></td><td>Ontario</td><td class="num">202,022</td><td class="num">37,055</td><td class="num">93,020</td><td class="num">39.8%</td></tr>
+ <tr><td class="num">4</td><td><a href="/location/richmond-hill/#commute">Richmond Hill</a></td><td>Ontario</td><td class="num">202,022</td><td class="num">37,055</td><td class="num">93,020</td><td class="num">39.8%</td></tr>
  <tr><td class="num">5</td><td><a href="/location/toronto/#commute">Toronto</a></td><td>Ontario</td><td class="num">2,794,356</td><td class="num">510,240</td><td class="num">1,308,110</td><td class="num">39.0%</td></tr>
- <tr><td class="num">6</td><td><a href="/location/aurora-town-t/#commute">Aurora</a></td><td>Ontario</td><td class="num">62,057</td><td class="num">11,720</td><td class="num">30,170</td><td class="num">38.8%</td></tr>
+ <tr><td class="num">6</td><td><a href="/location/aurora/#commute">Aurora</a></td><td>Ontario</td><td class="num">62,057</td><td class="num">11,720</td><td class="num">30,170</td><td class="num">38.8%</td></tr>
  <tr><td class="num">7</td><td><a href="/location/markham/#commute">Markham</a></td><td>Ontario</td><td class="num">338,503</td><td class="num">56,810</td><td class="num">147,070</td><td class="num">38.6%</td></tr>
- <tr><td class="num">8</td><td><a href="/location/milton-town-t/#commute">Milton</a></td><td>Ontario</td><td class="num">132,979</td><td class="num">23,160</td><td class="num">62,640</td><td class="num">37.0%</td></tr>
+ <tr><td class="num">8</td><td><a href="/location/milton/#commute">Milton</a></td><td>Ontario</td><td class="num">132,979</td><td class="num">23,160</td><td class="num">62,640</td><td class="num">37.0%</td></tr>
  <tr><td class="num">9</td><td><a href="/location/burlington/#commute">Burlington</a></td><td>Ontario</td><td class="num">186,948</td><td class="num">33,075</td><td class="num">89,495</td><td class="num">37.0%</td></tr>
  <tr><td class="num">10</td><td><a href="/location/pickering/#commute">Pickering</a></td><td>Ontario</td><td class="num">99,186</td><td class="num">16,745</td><td class="num">46,790</td><td class="num">35.8%</td></tr>
- <tr><td class="num">11</td><td><a href="/location/north-vancouver-district-municipality-dm/#commute">North Vancouver District</a></td><td>British Columbia</td><td class="num">88,168</td><td class="num">15,400</td><td class="num">44,490</td><td class="num">34.6%</td></tr>
- <tr><td class="num">12</td><td><a href="/location/whitby-town-t/#commute">Whitby</a></td><td>Ontario</td><td class="num">138,501</td><td class="num">22,440</td><td class="num">64,840</td><td class="num">34.6%</td></tr>
+ <tr><td class="num">11</td><td><a href="/location/north-vancouver-district/#commute">North Vancouver District</a></td><td>British Columbia</td><td class="num">88,168</td><td class="num">15,400</td><td class="num">44,490</td><td class="num">34.6%</td></tr>
+ <tr><td class="num">12</td><td><a href="/location/whitby/#commute">Whitby</a></td><td>Ontario</td><td class="num">138,501</td><td class="num">22,440</td><td class="num">64,840</td><td class="num">34.6%</td></tr>
  <tr><td class="num">13</td><td><a href="/location/vaughan/#commute">Vaughan</a></td><td>Ontario</td><td class="num">323,103</td><td class="num">53,225</td><td class="num">154,615</td><td class="num">34.4%</td></tr>
  <tr><td class="num">14</td><td><a href="/location/vancouver/#commute">Vancouver</a></td><td>British Columbia</td><td class="num">662,248</td><td class="num">123,110</td><td class="num">359,280</td><td class="num">34.3%</td></tr>
  <tr><td class="num">15</td><td><a href="/location/mississauga/#commute">Mississauga</a></td><td>Ontario</td><td class="num">717,961</td><td class="num">111,685</td><td class="num">331,995</td><td class="num">33.6%</td></tr>
@@ -4844,7 +4844,7 @@ const existingBlogPosts: BlogPost[] = [
  <p>Waterloo in this table is the city of 121,436, not a regional total. Shares are shown to one decimal place, matching the location pages. Two pairs round to the same tenth. Milton (23,160 of 62,640) ranks just ahead of Burlington (33,075 of 89,495), and North Vancouver District (15,400 of 44,490) just ahead of Whitby (22,440 of 64,840), on the unrounded share. North Vancouver District is the district municipality, not the <a href="/location/north-vancouver/#commute">City of North Vancouver</a>, which had 58,120 residents and a worked-at-home share of 30.6% (9,930 of 32,490).</p>
 
  <h2>Where the largest cities land</h2>
- <p>Outside this top 15, the next-largest cities sit much closer to the national figure, or below it. <a href="/location/montr-al/#commute">Montréal</a> ranked 21st at <strong>30.3%</strong> (260,415 of 859,920). <a href="/location/calgary/#commute">Calgary</a> ranked 25th at <strong>28.5%</strong> (182,015 of 638,645). <a href="/location/edmonton/#commute">Edmonton</a> ranked 50th at <strong>21.1%</strong> (102,215 of 483,855). <a href="/location/winnipeg/#commute">Winnipeg</a> ranked 63rd at <strong>18.8%</strong> (68,960 of 366,595).</p>
+ <p>Outside this top 15, the next-largest cities sit much closer to the national figure, or below it. <a href="/location/montreal/#commute">Montréal</a> ranked 21st at <strong>30.3%</strong> (260,415 of 859,920). <a href="/location/calgary/#commute">Calgary</a> ranked 25th at <strong>28.5%</strong> (182,015 of 638,645). <a href="/location/edmonton/#commute">Edmonton</a> ranked 50th at <strong>21.1%</strong> (102,215 of 483,855). <a href="/location/winnipeg/#commute">Winnipeg</a> ranked 63rd at <strong>18.8%</strong> (68,960 of 366,595).</p>
 
  <h2>The low end of the same list</h2>
  <p>The same 50,000-person cutoff produces a very different bottom. Brandon, Man., is last among the 101 places, at <strong>8.5%</strong>. The five lowest:</p>
@@ -4863,7 +4863,7 @@ const existingBlogPosts: BlogPost[] = [
  </tr>
  </thead>
  <tbody>
- <tr><td class="num">97</td><td><a href="/location/wood-buffalo-specialized-municipality-sm/#commute">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">4,595</td><td class="num">38,920</td><td class="num">11.8%</td></tr>
+ <tr><td class="num">97</td><td><a href="/location/wood-buffalo/#commute">Wood Buffalo</a></td><td>Alberta</td><td class="num">72,326</td><td class="num">4,595</td><td class="num">38,920</td><td class="num">11.8%</td></tr>
  <tr><td class="num">98</td><td><a href="/location/drummondville/#commute">Drummondville</a></td><td>Quebec</td><td class="num">79,258</td><td class="num">4,285</td><td class="num">37,540</td><td class="num">11.4%</td></tr>
  <tr><td class="num">99</td><td><a href="/location/medicine-hat/#commute">Medicine Hat</a></td><td>Alberta</td><td class="num">63,271</td><td class="num">2,785</td><td class="num">27,925</td><td class="num">10.0%</td></tr>
  <tr><td class="num">100</td><td><a href="/location/grande-prairie/#commute">Grande Prairie</a></td><td>Alberta</td><td class="num">64,141</td><td class="num">3,095</td><td class="num">32,300</td><td class="num">9.6%</td></tr>
@@ -4874,9 +4874,9 @@ const existingBlogPosts: BlogPost[] = [
 
  <h2>What the share is measuring</h2>
  <p>The census does not record a reason. Industry and education counts for the same places show why a high share, and a low one, can come from different kinds of work.</p>
- <p><a href="/location/oakville-town-t/#commute">Oakville</a> is a professional and highly educated suburb. <strong>47.9%</strong> of residents aged 15 and over held a bachelor's degree or higher (83,230 of 173,625), compared with <strong>26.7%</strong> in Canada (8,086,245 of 30,335,915). Professional, scientific and technical services were <strong>15.0%</strong> of Oakville's labour force (17,005 of 113,190), compared with <strong>8.1%</strong> nationally (1,571,160 of 19,310,340).</p>
+ <p><a href="/location/oakville/#commute">Oakville</a> is a professional and highly educated suburb. <strong>47.9%</strong> of residents aged 15 and over held a bachelor's degree or higher (83,230 of 173,625), compared with <strong>26.7%</strong> in Canada (8,086,245 of 30,335,915). Professional, scientific and technical services were <strong>15.0%</strong> of Oakville's labour force (17,005 of 113,190), compared with <strong>8.1%</strong> nationally (1,571,160 of 19,310,340).</p>
  <p><a href="/location/ottawa/#commute">Ottawa</a> combines that pattern with government employment. Public administration was <strong>21.1%</strong> of the city's labour force (116,235 of 549,985), compared with <strong>6.2%</strong> in Canada (1,188,915 of 19,310,340).</p>
- <p>At the other end, <a href="/location/wood-buffalo-specialized-municipality-sm/#commute">Wood Buffalo</a>'s labour force was concentrated in mining, quarrying, and oil and gas extraction: <strong>29.6%</strong> (12,625 of 42,655), compared with <strong>1.2%</strong> nationally (239,030 of 19,310,340). Those jobs are much more likely to have a worksite, or no fixed workplace, than a home office. Industry shares use the published labour-force total, a wider base than the place-of-work total behind the worked-at-home percentage. Education shares use the population aged 15 and over. Location pages use those same denominators.</p>
+ <p>At the other end, <a href="/location/wood-buffalo/#commute">Wood Buffalo</a>'s labour force was concentrated in mining, quarrying, and oil and gas extraction: <strong>29.6%</strong> (12,625 of 42,655), compared with <strong>1.2%</strong> nationally (239,030 of 19,310,340). Those jobs are much more likely to have a worksite, or no fixed workplace, than a home office. Industry shares use the published labour-force total, a wider base than the place-of-work total behind the worked-at-home percentage. Education shares use the population aged 15 and over. Location pages use those same denominators.</p>
 
  <h2>The national figure, and the group of 101</h2>
  <p>For <a href="/location/canada/">Canada</a>, 4,214,860 people worked at home out of an employed labour force of 17,321,700, which is <strong>24.3%</strong>. The country's 2021 population was 36,991,981.</p>
@@ -4903,16 +4903,16 @@ const existingBlogPosts: BlogPost[] = [
  <tr><td class="num">1</td><td><a href="/location/westmount/#commute">Westmount</a></td><td>Quebec</td><td class="num">19,658</td><td class="num">3,965</td><td class="num">8,680</td><td class="num">45.7%</td></tr>
  <tr><td class="num">2</td><td><a href="/location/beaconsfield/#commute">Beaconsfield</a></td><td>Quebec</td><td class="num">19,277</td><td class="num">3,930</td><td class="num">9,205</td><td class="num">42.7%</td></tr>
  <tr><td class="num">3</td><td><a href="/location/saint-lambert/#commute">Saint-Lambert</a></td><td>Quebec</td><td class="num">22,761</td><td class="num">4,500</td><td class="num">10,580</td><td class="num">42.5%</td></tr>
- <tr><td class="num">4</td><td><a href="/location/west-vancouver-district-municipality-dm/#commute">West Vancouver District</a></td><td>British Columbia</td><td class="num">44,122</td><td class="num">7,140</td><td class="num">17,640</td><td class="num">40.5%</td></tr>
+ <tr><td class="num">4</td><td><a href="/location/west-vancouver/#commute">West Vancouver District</a></td><td>British Columbia</td><td class="num">44,122</td><td class="num">7,140</td><td class="num">17,640</td><td class="num">40.5%</td></tr>
  <tr><td class="num">5</td><td><a href="/location/mont-royal/#commute">Mont-Royal</a></td><td>Quebec</td><td class="num">20,953</td><td class="num">3,690</td><td class="num">9,410</td><td class="num">39.2%</td></tr>
- <tr><td class="num">6</td><td><a href="/location/wellesley-township-tp/#commute">Wellesley</a></td><td>Ontario</td><td class="num">11,318</td><td class="num">2,240</td><td class="num">5,840</td><td class="num">38.4%</td></tr>
- <tr><td class="num">7</td><td><a href="/location/whitchurch-stouffville-town-t/#commute">Whitchurch-Stouffville</a></td><td>Ontario</td><td class="num">49,864</td><td class="num">8,980</td><td class="num">23,530</td><td class="num">38.2%</td></tr>
- <tr><td class="num">8</td><td><a href="/location/oak-bay-district-municipality-dm/#commute">Oak Bay District</a></td><td>British Columbia</td><td class="num">17,990</td><td class="num">2,855</td><td class="num">7,595</td><td class="num">37.6%</td></tr>
+ <tr><td class="num">6</td><td><a href="/location/wellesley/#commute">Wellesley</a></td><td>Ontario</td><td class="num">11,318</td><td class="num">2,240</td><td class="num">5,840</td><td class="num">38.4%</td></tr>
+ <tr><td class="num">7</td><td><a href="/location/whitchurch-stouffville/#commute">Whitchurch-Stouffville</a></td><td>Ontario</td><td class="num">49,864</td><td class="num">8,980</td><td class="num">23,530</td><td class="num">38.2%</td></tr>
+ <tr><td class="num">8</td><td><a href="/location/oak-bay/#commute">Oak Bay District</a></td><td>British Columbia</td><td class="num">17,990</td><td class="num">2,855</td><td class="num">7,595</td><td class="num">37.6%</td></tr>
  </tbody>
  </table>
  </div>
 
- <p><a href="/location/westmount/#commute">Westmount</a> looks like the Oakville pattern, in a smaller place: 63.3% of residents aged 15 and over held a bachelor's degree or higher (10,415 of 16,450), and professional, scientific and technical services were 19.5% of the labour force (1,835 of 9,405). <a href="/location/wellesley-township-tp/#commute">Wellesley</a>, a township of 11,318 in Ontario, is a different case. Agriculture, forestry, fishing and hunting was <strong>16.7%</strong> of its labour force (1,015 of 6,080), compared with <strong>2.3%</strong> in Canada (434,800 of 19,310,340). A high worked-at-home share there is consistent with jobs based on the farm, not only with remote office work.</p>
+ <p><a href="/location/westmount/#commute">Westmount</a> looks like the Oakville pattern, in a smaller place: 63.3% of residents aged 15 and over held a bachelor's degree or higher (10,415 of 16,450), and professional, scientific and technical services were 19.5% of the labour force (1,835 of 9,405). <a href="/location/wellesley/#commute">Wellesley</a>, a township of 11,318 in Ontario, is a different case. Agriculture, forestry, fishing and hunting was <strong>16.7%</strong> of its labour force (1,015 of 6,080), compared with <strong>2.3%</strong> in Canada (434,800 of 19,310,340). A high worked-at-home share there is consistent with jobs based on the farm, not only with remote office work.</p>
 
  <h2>Compare a place yourself</h2>
  <p>Open any linked place for the full commute breakdown, or set two places side by side in the <a href="/compare/">comparison tool</a>. The commute, education, occupation, and industry sections use the same anchors on location pages and in that tool.</p>
@@ -4927,7 +4927,7 @@ const existingBlogPosts: BlogPost[] = [
  date: "October 28, 2026",
  category: "News",
  readTime: "8 min read",
- heroImage: "/images/blog/canadian-news-roundup-2026-10-28.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-10-28.webp",
  chartType: 'bar',
  chartTitle: "Where the $40M ticket was sold — Grey County municipalities by population (2021 Census)",
  chartData: [
@@ -4956,8 +4956,8 @@ const existingBlogPosts: BlogPost[] = [
  <p><strong>About 50 claims:</strong> OLG issued a final urgent appeal on Tuesday, after earlier reminders on Oct. 5 and Oct. 22. An OLG spokesperson said it is doing due diligence on approximately 50 claims, plus any more that arrive before the deadline, so it may take time before OLG can say whether the prize is officially unclaimed (Owen Sound Sun Times). When a $70-million prize went unclaimed a few years ago, reviewing more than 1,100 claims took about two months, OLG told INSAUGA. After today, people can no longer validate the ticket or file a claim, even if they believe they lost it.</p>
  <p><strong>Where the money goes:</strong> if the ticket expires, the $40 million is returned to players through future bonus games or promotions. It would become Canada's second-largest unclaimed Lotto Max prize, behind a <strong>$70-million</strong> ticket from the June 28, 2022 draw that was sold in Scarborough (CKNX).</p>
  <p><strong>How to check:</strong> scan old tickets with the OLG app, an in-store self-checker or a retailer's terminal; start a claim on OLG.ca's Unclaimed Tickets page; or call OLG at 1-800-387-0098.</p>
- <p><strong>By the numbers (2021 Census):</strong> Grey County's nine municipalities had a combined <strong>100,905</strong> residents. The largest is <a href="/location/owen-sound/">Owen Sound</a> (21,612, median age 48.0), followed by <a href="/location/west-grey-municipality-mu/">West Grey</a> (13,131), <a href="/location/meaford-municipality-mu/">Meaford</a> (11,485), <a href="/location/georgian-bluffs-township-tp/">Georgian Bluffs</a> (11,100), <a href="/location/grey-highlands-municipality-mu/">Grey Highlands</a> (10,424), <a href="/location/the-blue-mountains-town-t/">The Blue Mountains</a> (9,390), <a href="/location/southgate-township-tp/">Southgate</a> (8,716), <a href="/location/hanover-town-t/">Hanover</a> (7,967) and <a href="/location/chatsworth-township-tp/">Chatsworth</a> (7,080).</p>
- <p><strong>Cottage country in the data:</strong> across those nine municipalities, <strong>7,874</strong> of 50,183 private dwellings (about <strong>15.7%</strong>) were not occupied by usual residents on Census day, a group that includes cottages and other seasonal homes. In <a href="/location/the-blue-mountains-town-t/">The Blue Mountains</a> it was about <strong>41%</strong> (3,048 of 7,396). The town's population grew 33.7% from 2016 to 2021, and its median age was 58.8. That fits OLG's point that the buyer may have been a visitor.</p>
+ <p><strong>By the numbers (2021 Census):</strong> Grey County's nine municipalities had a combined <strong>100,905</strong> residents. The largest is <a href="/location/owen-sound/">Owen Sound</a> (21,612, median age 48.0), followed by <a href="/location/west-grey/">West Grey</a> (13,131), <a href="/location/meaford/">Meaford</a> (11,485), <a href="/location/georgian-bluffs/">Georgian Bluffs</a> (11,100), <a href="/location/grey-highlands/">Grey Highlands</a> (10,424), <a href="/location/the-blue-mountains/">The Blue Mountains</a> (9,390), <a href="/location/southgate/">Southgate</a> (8,716), <a href="/location/hanover-on/">Hanover</a> (7,967) and <a href="/location/chatsworth/">Chatsworth</a> (7,080).</p>
+ <p><strong>Cottage country in the data:</strong> across those nine municipalities, <strong>7,874</strong> of 50,183 private dwellings (about <strong>15.7%</strong>) were not occupied by usual residents on Census day, a group that includes cottages and other seasonal homes. In <a href="/location/the-blue-mountains/">The Blue Mountains</a> it was about <strong>41%</strong> (3,048 of 7,396). The town's population grew 33.7% from 2016 to 2021, and its median age was 58.8. That fits OLG's point that the buyer may have been a visitor.</p>
  <p><strong>Why it matters to you:</strong> if you bought a Lotto Max ticket in Grey County around Oct. 28, 2025, or visited the area then, check pockets, glove boxes, bags and drawers today.</p>
  <p>Sources: <a href="https://www.newswire.ca/news-releases/time-is-running-out-to-check-your-lotto-max-tickets-40-million-prize-yet-to-be-claimed-872581053.html" target="_blank" rel="noopener">OLG (Oct. 22 release)</a> · <a href="https://globalnews.ca/news/12123023/lotto-max-october-28-winning-ticket/" target="_blank" rel="noopener">Global News</a> · <a href="https://www.ctvnews.ca/kitchener/article/unclaimed-40-million-lotto-max-ticket-in-grey-county-set-to-expire-wednesday/" target="_blank" rel="noopener">CTV News Kitchener</a> · <a href="https://www.owensoundsuntimes.com/news/40-million-lotto-max-ticket-sold-in-grey-county-still-unclaimed/" target="_blank" rel="noopener">Owen Sound Sun Times</a> · <a href="https://cknxnewstoday.ca/midwestern/news/2026/10/27/40m-grey-county-lotto-ticket-could-become-canadas-second-largest-unclaimed-prize" target="_blank" rel="noopener">CKNX</a> · <a href="https://www.insauga.com/someone-may-lose-out-on-40-million-this-week-in-canada/" target="_blank" rel="noopener">INSAUGA</a></p>
 
@@ -5003,7 +5003,7 @@ const existingBlogPosts: BlogPost[] = [
  date: "October 27, 2026",
  category: "News",
  readTime: "8 min read",
- heroImage: "/images/blog/canadian-news-roundup-2026-10-27.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-10-27.webp",
  chartType: 'bar',
  chartTitle: "No clock change this fall — population of provinces/territories on permanent time (2021 Census, thousands)",
  chartData: [
@@ -5075,7 +5075,7 @@ const existingBlogPosts: BlogPost[] = [
  date: "October 26, 2026",
  category: "News",
  readTime: "6 min read",
- heroImage: "/images/blog/canadian-news-roundup-2026-10-26.png",
+ heroImage: "/images/blog/canadian-news-roundup-2026-10-26.webp",
  chartType: 'bar',
  chartTitle: "Ontario mayoral races in the news — population (2021 Census, thousands)",
  chartData: [
@@ -5187,7 +5187,7 @@ const existingBlogPosts: BlogPost[] = [
  date: "September 25, 2025",
  category: "Urban Planning",
  readTime: "8 min read",
- heroImage: "/images/blog/urban-shift.png",
+ heroImage: "/images/blog/urban-shift.webp",
  chartType: 'bar',
  chartTitle: "Population Growth 2016-2021: Major Hubs vs. Secondary Cities",
  chartData: [
@@ -5223,7 +5223,7 @@ const existingBlogPosts: BlogPost[] = [
  date: "October 12, 2025",
  category: "Economy",
  readTime: "7 min read",
- heroImage: "/images/blog/income-disparity.png",
+ heroImage: "/images/blog/income-disparity.webp",
  chartType: 'area',
  chartTitle: "Median After-Tax Household Income by Selected Region",
  chartData: [
@@ -5257,7 +5257,7 @@ const existingBlogPosts: BlogPost[] = [
  date: "November 02, 2025",
  category: "Society",
  readTime: "6 min read",
- heroImage: "/images/blog/multicultural-languages.png",
+ heroImage: "/images/blog/multicultural-languages.webp",
  chartType: 'pie',
  chartTitle: "Top Mother Tongues in Canada (2021)",
  chartData: [

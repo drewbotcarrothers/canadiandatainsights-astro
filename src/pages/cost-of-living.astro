@@ -58,7 +58,7 @@ for (const loc of locations) {
   const cpi = links.get(String(loc.ALT_GEO_CODE))?.cpi;
   if (!cpi) continue;
   const list = profiles.get(cpi.geo) ?? [];
-  list.push({ name: displayName(loc.GEO_NAME), slug: generateSlug(loc.GEO_NAME) });
+  list.push({ name: displayName(loc.GEO_NAME), slug: generateSlug(loc.GEO_NAME, loc.PROVINCE) });
   profiles.set(cpi.geo, list);
 }
 for (const list of profiles.values()) {

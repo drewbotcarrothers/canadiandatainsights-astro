@@ -19,29 +19,65 @@ function isActive(href: string) {
 ---
 
 <header class="sticky top-0 z-40 border-b border-border/40 bg-surface/95 backdrop-blur">
-  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-    <a href="/" class="group flex min-w-0 items-center gap-2 no-underline sm:gap-2.5">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+    <a href="/" class="group flex min-w-0 shrink-0 items-center gap-2 no-underline sm:gap-2.5">
       <img
         src="/images/logo.png"
         alt=""
         width="128"
         height="128"
-        class="h-8 w-8 shrink-0 rounded-[18%] sm:h-10 sm:w-10"
+        class="h-8 w-8 shrink-0 rounded-[18%] sm:h-9 sm:w-9"
       />
       <span class="flex min-w-0 items-baseline gap-1">
-        <span class="font-heading text-lg font-bold tracking-tight text-primary sm:text-xl">
+        <span class="font-heading text-base font-bold tracking-tight text-primary sm:text-lg">
           Canadian
         </span>
-        <span class="font-heading text-lg font-bold tracking-tight text-on-surface sm:text-xl">
+        <span class="font-heading text-base font-bold tracking-tight text-on-surface sm:text-lg">
           Data
         </span>
-        <span class="font-heading text-lg font-bold tracking-tight text-tertiary sm:text-xl">
+        <span class="font-heading text-base font-bold tracking-tight text-tertiary sm:text-lg">
           Insights
         </span>
       </span>
     </a>
 
-    <nav class="hidden min-w-0 flex-1 flex-wrap items-center justify-end gap-1 md:flex" aria-label="Primary">
+    <!-- Global instant location search -->
+    <div class="relative hidden w-48 shrink-0 lg:block xl:w-56" data-location-search>
+      <div class="relative flex items-center">
+        <svg
+          class="pointer-events-none absolute left-2.5 h-4 w-4 text-on-surface-variant"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" stroke-linecap="round" />
+        </svg>
+        <input
+          type="search"
+          placeholder="Search cities..."
+          autocomplete="off"
+          spellcheck="false"
+          role="combobox"
+          aria-expanded="false"
+          aria-autocomplete="list"
+          aria-controls="header-search-results"
+          aria-label="Search Canadian cities and provinces"
+          data-search-input
+          class="w-full rounded-md border border-border/60 bg-surface-soft/70 py-1.5 pl-8 pr-2.5 font-sans text-sm text-on-surface placeholder:text-on-surface-variant/75 focus:border-primary focus:bg-surface focus:outline-none"
+        />
+      </div>
+      <ul
+        id="header-search-results"
+        role="listbox"
+        data-search-results
+        class="absolute left-0 right-0 z-50 mt-1.5 hidden max-h-80 overflow-y-auto rounded-lg border border-border bg-surface p-1 shadow-lg"
+      ></ul>
+    </div>
+
+    <nav class="hidden min-w-0 flex-1 flex-wrap items-center justify-end gap-0.5 md:flex" aria-label="Primary">
       {links.map((link) => (
         <a
           href={link.href}
@@ -67,10 +103,31 @@ function isActive(href: string) {
       </summary>
       <div
         id="mobile-nav-panel"
-        class="absolute right-0 z-50 mt-2 w-56 rounded-lg border border-border bg-surface p-2 shadow-lg"
+        class="absolute right-0 z-50 mt-2 w-64 rounded-lg border border-border bg-surface p-2 shadow-lg"
         role="navigation"
         aria-label="Mobile"
       >
+        <div class="relative mb-2 px-1 pt-1" data-location-search>
+          <input
+            type="search"
+            placeholder="Search 700+ Canadian places..."
+            autocomplete="off"
+            spellcheck="false"
+            role="combobox"
+            aria-expanded="false"
+            aria-autocomplete="list"
+            aria-controls="mobile-search-results"
+            aria-label="Search Canadian cities and provinces"
+            data-search-input
+            class="min-h-[40px] w-full rounded-md border border-border/60 bg-surface-soft px-3 py-1.5 font-sans text-sm text-on-surface placeholder:text-on-surface-variant/75 focus:border-primary focus:bg-surface focus:outline-none"
+          />
+          <ul
+            id="mobile-search-results"
+            role="listbox"
+            data-search-results
+            class="mt-1 hidden max-h-60 overflow-y-auto rounded-md border border-border bg-surface p-1 shadow-md"
+          ></ul>
+        </div>
         {links.map((link) => (
           <a
             href={link.href}
@@ -100,17 +157,160 @@ function isActive(href: string) {
 <script is:inline>
   (function () {
     var root = document.getElementById('mobile-nav');
-    if (!root) return;
-    root.querySelectorAll('[data-mobile-nav-link]').forEach(function (el) {
-      el.addEventListener('click', function () {
-        root.removeAttribute('open');
+    if (root) {
+      root.querySelectorAll('[data-mobile-nav-link]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          root.removeAttribute('open');
+        });
+      });
+      var closeBtn = root.querySelector('[data-mobile-nav-close]');
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          root.removeAttribute('open');
+        });
+      }
+    }
+
+    var cache = null;
+    var loadingPromise = null;
+
+    function norm(str) {
+      return (str || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function loadIndex() {
+      if (cache) return Promise.resolve(cache);
+      if (loadingPromise) return loadingPromise;
+      loadingPromise = fetch('/data/search-locations.json')
+        .then(function (r) {
+          return r.ok ? r.json() : [];
+        })
+        .then(function (rows) {
+          cache = rows.map(function (item) {
+            return {
+              n: item.n,
+              p: item.p,
+              s: item.s,
+              l: item.l,
+              k: norm(item.n),
+              kp: norm(item.n + ' ' + item.p),
+            };
+          });
+          return cache;
+        })
+        .catch(function () {
+          loadingPromise = null;
+          return [];
+        });
+      return loadingPromise;
+    }
+
+    document.querySelectorAll('[data-location-search]').forEach(function (box) {
+      var input = box.querySelector('[data-search-input]');
+      var list = box.querySelector('[data-search-results]');
+      if (!input || !list) return;
+      var activeIdx = -1;
+      var currentMatches = [];
+
+      function close() {
+        list.classList.add('hidden');
+        list.innerHTML = '';
+        input.setAttribute('aria-expanded', 'false');
+        activeIdx = -1;
+      }
+
+      function render(matches) {
+        currentMatches = matches;
+        activeIdx = -1;
+        if (!matches.length) {
+          list.innerHTML =
+            '<li class="px-3 py-2 text-xs text-on-surface-variant">No matching Canadian places</li>';
+          list.classList.remove('hidden');
+          input.setAttribute('aria-expanded', 'true');
+          return;
+        }
+        list.innerHTML = matches
+          .map(function (m, i) {
+            var sub = m.l ? m.l : m.p;
+            return (
+              '<li role="option" data-idx="' +
+              i +
+              '">' +
+              '<a href="/location/' +
+              m.s +
+              '/" class="flex items-center justify-between gap-2 rounded-md px-2.5 py-2 text-sm text-on-surface no-underline hover:bg-surface-soft">' +
+              '<span class="truncate font-medium text-primary">' +
+              m.n +
+              '</span>' +
+              (sub
+                ? '<span class="shrink-0 text-[11px] text-on-surface-variant">' + sub + '</span>'
+                : '') +
+              '</a></li>'
+            );
+          })
+          .join('');
+        list.classList.remove('hidden');
+        input.setAttribute('aria-expanded', 'true');
+      }
+
+      function highlight(nextIdx) {
+        var items = list.querySelectorAll('li[role="option"] a');
+        if (!items.length) return;
+        activeIdx = (nextIdx + items.length) % items.length;
+        items.forEach(function (a, i) {
+          if (i === activeIdx) a.classList.add('bg-primary/10');
+          else a.classList.remove('bg-primary/10');
+        });
+      }
+
+      input.addEventListener('focus', function () {
+        loadIndex();
+      });
+
+      input.addEventListener('input', function () {
+        var q = norm(input.value);
+        if (q.length < 1) {
+          close();
+          return;
+        }
+        loadIndex().then(function (rows) {
+          var prefix = [];
+          var contains = [];
+          for (var i = 0; i < rows.length; i++) {
+            var r = rows[i];
+            if (r.k.indexOf(q) === 0) prefix.push(r);
+            else if (r.kp.indexOf(q) !== -1) contains.push(r);
+            if (prefix.length >= 8) break;
+          }
+          render(prefix.concat(contains).slice(0, 8));
+        });
+      });
+
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          highlight(activeIdx + 1);
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          highlight(activeIdx - 1);
+        } else if (e.key === 'Enter' && currentMatches.length) {
+          e.preventDefault();
+          var target = currentMatches[activeIdx >= 0 ? activeIdx : 0];
+          if (target) window.location.href = '/location/' + target.s + '/';
+        } else if (e.key === 'Escape') {
+          close();
+        }
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!box.contains(e.target)) close();
       });
     });
-    var closeBtn = root.querySelector('[data-mobile-nav-close]');
-    if (closeBtn) {
-      closeBtn.addEventListener('click', function () {
-        root.removeAttribute('open');
-      });
-    }
   })();
 </script>

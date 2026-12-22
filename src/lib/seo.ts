@@ -65,6 +65,7 @@ export function locationJsonLd(opts: {
   slug: string;
   geoLevel: string;
   province?: string;
+  provinceSlug?: string;
   population?: number | null;
   medianIncome?: number | null;
   description: string;
@@ -151,10 +152,18 @@ export function locationJsonLd(opts: {
       : ['Population', 'Household income', 'Demographics'],
   };
 
-  const crumbs = breadcrumbJsonLd([
-    { name: 'Home', path: '/' },
-    { name: opts.name, path: `/location/${opts.slug}/` },
-  ]);
+  const crumbItems: { name: string; path: string }[] = [{ name: 'Home', path: '/' }];
+  if (
+    opts.province &&
+    opts.provinceSlug &&
+    opts.geoLevel !== 'Province' &&
+    opts.geoLevel !== 'Territory' &&
+    opts.geoLevel !== 'Country'
+  ) {
+    crumbItems.push({ name: opts.province, path: `/location/${opts.provinceSlug}/` });
+  }
+  crumbItems.push({ name: opts.name, path: `/location/${opts.slug}/` });
+  const crumbs = breadcrumbJsonLd(crumbItems);
 
   return [place, dataset, crumbs];
 }

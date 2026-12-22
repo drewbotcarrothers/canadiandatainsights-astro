@@ -1,46 +1,81 @@
 import type { APIRoute } from 'astro';
 import { getAllLocations, generateSlug } from '../lib/locations';
 import { blogPosts } from '../lib/blog-data';
-import { inflationPages } from '../lib/inflation';
+import { inflation, inflationPages } from '../lib/inflation';
+import { cpiRelease, housingRelease, jobsRelease } from '../lib/release';
+import { cpiExtract } from '../lib/geo-links';
+import { SITE_URL } from '../lib/seo';
 
-const staticPages = [
-  '/',
-  '/about/',
-  '/sources/',
-  '/privacy/',
-  '/terms/',
-  '/blog/',
-  '/compare/',
-  '/cost-of-living/',
-  '/data/',
-  '/data/cpi/',
-  '/data/jobs/',
-  '/data/housing-starts/',
-];
+/**
+ * Last structural/data update for 2021 Census location profiles and static pages.
+ * Bump only when location templates, snapshots, or census datasets actually change
+ * so Google does not ignore `<lastmod>` across the sitemap.
+ */
+const LOCATION_LASTMOD = '2026-12-22';
+const STATIC_LASTMOD = '2026-12-22';
+
+function toIsoDate(input: string | undefined, fallback: string): string {
+  if (!input) return fallback;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(input)) return input;
+  const parsed = Date.parse(input);
+  if (Number.isNaN(parsed)) return fallback;
+  return new Date(parsed).toISOString().slice(0, 10);
+}
+
+function maxIsoDate(dates: string[]): string {
+  return dates.filter(Boolean).sort().at(-1) ?? STATIC_LASTMOD;
+}
 
 export const GET: APIRoute = async () => {
-  const site = 'https://canadiandatainsights.com';
-  const lastmod = new Date().toISOString().slice(0, 10);
+  const cpiDate = toIsoDate(cpiRelease.releaseDate, STATIC_LASTMOD);
+  const jobsDate = toIsoDate(jobsRelease.releaseDate, STATIC_LASTMOD);
+  const housingDate = toIsoDate(housingRelease.releaseDate, STATIC_LASTMOD);
+  const dataHubDate = maxIsoDate([cpiDate, jobsDate, housingDate]);
+  const inflationDate = toIsoDate(inflation.releaseDate ?? inflation.retrieved, cpiDate);
+  const costOfLivingDate = toIsoDate(cpiExtract.retrieved, cpiDate);
+
+  const blogEntries = blogPosts.map((post) => ({
+    path: `/blog/${post.slug}/`,
+    lastmod: toIsoDate(post.date, STATIC_LASTMOD),
+  }));
+  const latestBlogDate = maxIsoDate(blogEntries.map((b) => b.lastmod));
+  const homeDate = maxIsoDate([latestBlogDate, dataHubDate, inflationDate, STATIC_LASTMOD]);
+
+  const staticEntries: { path: string; lastmod: string }[] = [
+    { path: '/', lastmod: homeDate },
+    { path: '/blog/', lastmod: latestBlogDate },
+    { path: '/compare/', lastmod: STATIC_LASTMOD },
+    { path: '/cost-of-living/', lastmod: costOfLivingDate },
+    { path: '/data/', lastmod: dataHubDate },
+    { path: '/data/cpi/', lastmod: cpiDate },
+    { path: '/data/jobs/', lastmod: jobsDate },
+    { path: '/data/housing-starts/', lastmod: housingDate },
+    { path: '/sources/', lastmod: STATIC_LASTMOD },
+    { path: '/about/', lastmod: STATIC_LASTMOD },
+    { path: '/privacy/', lastmod: STATIC_LASTMOD },
+    { path: '/terms/', lastmod: STATIC_LASTMOD },
+  ];
+
+  const inflationEntries = inflationPages.map((page) => ({
+    path: page.href,
+    lastmod: inflationDate,
+  }));
 
   const locations = await getAllLocations();
   const seen = new Set<string>();
-  const locationPaths: string[] = [];
+  const locationEntries: { path: string; lastmod: string }[] = [];
   for (const loc of locations) {
-    const path = `/location/${generateSlug(loc.GEO_NAME)}/`;
+    const path = `/location/${generateSlug(loc.GEO_NAME, loc.PROVINCE)}/`;
     if (seen.has(path)) continue;
     seen.add(path);
-    locationPaths.push(path);
+    locationEntries.push({ path, lastmod: LOCATION_LASTMOD });
   }
 
-  const blogPaths = blogPosts.map((post) => `/blog/${post.slug}/`);
-  const inflationPaths = inflationPages.map((page) => page.href);
-
-  const urls = [...staticPages, ...inflationPaths, ...blogPaths, ...locationPaths]
+  const urls = [...staticEntries, ...inflationEntries, ...blogEntries, ...locationEntries]
     .map(
-      (path) => `  <url>
-    <loc>${site}${path}</loc>
+      ({ path, lastmod }) => `  <url>
+    <loc>${SITE_URL}${path}</loc>
     <lastmod>${lastmod}</lastmod>
-    <changefreq>monthly</changefreq>
   </url>`
     )
     .join('\n');

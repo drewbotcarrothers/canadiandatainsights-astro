@@ -28,7 +28,7 @@ export const compareBlogPosts: BlogPost[] = [
  <p>Toronto and Montréal anchor Canada's two largest municipal populations — one in Ontario, one in Quebec — with very different income and growth profiles in 2021. Here is a clear head-to-head.</p>
 
  <h2>Population &amp; growth</h2>
- <p><a href="/location/toronto/"><strong>Toronto</strong></a> counted <strong>2,794,356</strong> residents in 2021, compared with <a href="/location/montr-al/"><strong>Montréal</strong></a> at <strong>1,762,949</strong>. Size, however, is not the same as momentum. Toronto's population rose <strong>2.3%</strong> from 2016 to 2021, while Montréal grew <strong>3.4%</strong> over the same period.</p>
+ <p><a href="/location/toronto/"><strong>Toronto</strong></a> counted <strong>2,794,356</strong> residents in 2021, compared with <a href="/location/montreal/"><strong>Montréal</strong></a> at <strong>1,762,949</strong>. Size, however, is not the same as momentum. Toronto's population rose <strong>2.3%</strong> from 2016 to 2021, while Montréal grew <strong>3.4%</strong> over the same period.</p>
 
  <p>In short: Toronto leads on municipal population; Montréal grew faster from 2016 to 2021.</p>
 
@@ -52,7 +52,7 @@ export const compareBlogPosts: BlogPost[] = [
  <p>Dig into every section (households, labour, languages, dwellings) on the location profiles, or build your own side-by-side:</p>
  <ul>
  <li><a href="/location/toronto/">Toronto demographic profile</a></li>
- <li><a href="/location/montr-al/">Montréal demographic profile</a></li>
+ <li><a href="/location/montreal/">Montréal demographic profile</a></li>
  <li><a href="/compare/">Location Comparison tool</a> — choose both places, then Toronto and Montréal</li>
  </ul>
  `,
@@ -385,7 +385,7 @@ export const compareBlogPosts: BlogPost[] = [
  <p>Halifax and Québec are major Atlantic and Quebec City hubs often compared for livability and public-sector employment. Municipal figures for 2021 puts population, growth, and income side by side. Here is a clear head-to-head.</p>
 
  <h2>Population &amp; growth</h2>
- <p><a href="/location/halifax-regional-municipality-rgm/"><strong>Halifax</strong></a> counted <strong>439,819</strong> residents in 2021, compared with <a href="/location/qu-bec/"><strong>Québec</strong></a> at <strong>549,459</strong>. Size, however, is not the same as momentum. Halifax's population rose <strong>9.1%</strong> from 2016 to 2021, while Québec grew <strong>3.3%</strong> over the same period.</p>
+ <p><a href="/location/halifax/"><strong>Halifax</strong></a> counted <strong>439,819</strong> residents in 2021, compared with <a href="/location/quebec-city/"><strong>Québec</strong></a> at <strong>549,459</strong>. Size, however, is not the same as momentum. Halifax's population rose <strong>9.1%</strong> from 2016 to 2021, while Québec grew <strong>3.3%</strong> over the same period.</p>
 
  <p>In short: Québec leads on municipal population; Halifax grew faster from 2016 to 2021.</p>
 
@@ -408,8 +408,8 @@ export const compareBlogPosts: BlogPost[] = [
  <h2>Explore the full datasets</h2>
  <p>Dig into every section (households, labour, languages, dwellings) on the location profiles, or build your own side-by-side:</p>
  <ul>
- <li><a href="/location/halifax-regional-municipality-rgm/">Halifax demographic profile</a></li>
- <li><a href="/location/qu-bec/">Québec demographic profile</a></li>
+ <li><a href="/location/halifax/">Halifax demographic profile</a></li>
+ <li><a href="/location/quebec-city/">Québec demographic profile</a></li>
  <li><a href="/compare/">Location Comparison tool</a> — choose both places, then Halifax and Québec</li>
  </ul>
  `,
@@ -691,7 +691,7 @@ export const compareBlogPosts: BlogPost[] = [
  <p>Montréal and Québec sit in Quebec and often compete for talent and investment. 2021 figures show how they stack up on size, momentum, and household income. Here is a clear head-to-head.</p>
 
  <h2>Population &amp; growth</h2>
- <p><a href="/location/montr-al/"><strong>Montréal</strong></a> counted <strong>1,762,949</strong> residents in 2021, compared with <a href="/location/qu-bec/"><strong>Québec</strong></a> at <strong>549,459</strong>. Size, however, is not the same as momentum. Montréal's population rose <strong>3.4%</strong> from 2016 to 2021, while Québec grew <strong>3.3%</strong> over the same period.</p>
+ <p><a href="/location/montreal/"><strong>Montréal</strong></a> counted <strong>1,762,949</strong> residents in 2021, compared with <a href="/location/quebec-city/"><strong>Québec</strong></a> at <strong>549,459</strong>. Size, however, is not the same as momentum. Montréal's population rose <strong>3.4%</strong> from 2016 to 2021, while Québec grew <strong>3.3%</strong> over the same period.</p>
 
  <p>In short: Montréal leads on municipal population; Montréal grew faster from 2016 to 2021.</p>
 
@@ -714,8 +714,8 @@ export const compareBlogPosts: BlogPost[] = [
  <h2>Explore the full datasets</h2>
  <p>Dig into every section (households, labour, languages, dwellings) on the location profiles, or build your own side-by-side:</p>
  <ul>
- <li><a href="/location/montr-al/">Montréal demographic profile</a></li>
- <li><a href="/location/qu-bec/">Québec demographic profile</a></li>
+ <li><a href="/location/montreal/">Montréal demographic profile</a></li>
+ <li><a href="/location/quebec-city/">Québec demographic profile</a></li>
  <li><a href="/compare/">Location Comparison tool</a> — choose both places, then Montréal and Québec</li>
  </ul>
  `,
@@ -1303,7 +1303,7 @@ export const compareBlogPosts: BlogPost[] = [
  <p>Sherbrooke and Trois-Rivières sit in Quebec outside Montréal and often compete for talent and investment. 2021 figures show how they stack up on size, momentum, and household income. Here is a clear head-to-head.</p>
 
  <h2>Population &amp; growth</h2>
- <p><a href="/location/sherbrooke/"><strong>Sherbrooke</strong></a> counted <strong>172,950</strong> residents in 2021, compared with <a href="/location/trois-rivi-res/"><strong>Trois-Rivières</strong></a> at <strong>139,163</strong>. Size, however, is not the same as momentum. Sherbrooke's population rose <strong>7.2%</strong> from 2016 to 2021, while Trois-Rivières grew <strong>3.5%</strong> over the same period.</p>
+ <p><a href="/location/sherbrooke/"><strong>Sherbrooke</strong></a> counted <strong>172,950</strong> residents in 2021, compared with <a href="/location/trois-rivieres/"><strong>Trois-Rivières</strong></a> at <strong>139,163</strong>. Size, however, is not the same as momentum. Sherbrooke's population rose <strong>7.2%</strong> from 2016 to 2021, while Trois-Rivières grew <strong>3.5%</strong> over the same period.</p>
 
  <p>In short: Sherbrooke leads on municipal population; Sherbrooke grew faster from 2016 to 2021.</p>
 
@@ -1327,7 +1327,7 @@ export const compareBlogPosts: BlogPost[] = [
  <p>Dig into every section (households, labour, languages, dwellings) on the location profiles, or build your own side-by-side:</p>
  <ul>
  <li><a href="/location/sherbrooke/">Sherbrooke demographic profile</a></li>
- <li><a href="/location/trois-rivi-res/">Trois-Rivières demographic profile</a></li>
+ <li><a href="/location/trois-rivieres/">Trois-Rivières demographic profile</a></li>
  <li><a href="/compare/">Location Comparison tool</a> — choose both places, then Sherbrooke and Trois-Rivières</li>
  </ul>
  `,
@@ -1354,7 +1354,7 @@ export const compareBlogPosts: BlogPost[] = [
  <p>Choosing between Oakville and Burlington in the western GTA / Halton corridor? These metrics — population, growth, median after-tax household income, and average age — offer a factual starting point. Here is a clear head-to-head.</p>
 
  <h2>Population &amp; growth</h2>
- <p><a href="/location/oakville-town-t/"><strong>Oakville</strong></a> counted <strong>213,759</strong> residents in 2021, compared with <a href="/location/burlington/"><strong>Burlington</strong></a> at <strong>186,948</strong>. Size, however, is not the same as momentum. Oakville's population rose <strong>10.3%</strong> from 2016 to 2021, while Burlington grew <strong>2%</strong> over the same period.</p>
+ <p><a href="/location/oakville/"><strong>Oakville</strong></a> counted <strong>213,759</strong> residents in 2021, compared with <a href="/location/burlington/"><strong>Burlington</strong></a> at <strong>186,948</strong>. Size, however, is not the same as momentum. Oakville's population rose <strong>10.3%</strong> from 2016 to 2021, while Burlington grew <strong>2%</strong> over the same period.</p>
 
  <p>In short: Oakville leads on municipal population; Oakville grew faster from 2016 to 2021.</p>
 
@@ -1377,7 +1377,7 @@ export const compareBlogPosts: BlogPost[] = [
  <h2>Explore the full datasets</h2>
  <p>Dig into every section (households, labour, languages, dwellings) on the location profiles, or build your own side-by-side:</p>
  <ul>
- <li><a href="/location/oakville-town-t/">Oakville demographic profile</a></li>
+ <li><a href="/location/oakville/">Oakville demographic profile</a></li>
  <li><a href="/location/burlington/">Burlington demographic profile</a></li>
  <li><a href="/compare/">Location Comparison tool</a> — choose both places, then Oakville and Burlington</li>
  </ul>

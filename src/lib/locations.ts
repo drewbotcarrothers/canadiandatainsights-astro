@@ -32,23 +32,72 @@ const DATA_PATH = path.join(process.cwd(), 'Data', 'locations.csv');
 let cachedLocations: LocationData[] | null = null;
 
 /**
- * Must match Next.js `generateSlug` exactly so URLs stay stable
- * (e.g. `/location/toronto/`).
+ * Exact overrides for the 19 same-name municipal collisions in Data/locations.csv
+ * so every location has a clean, unique, human-readable canonical URL.
  */
-export function generateSlug(name: string): string {
+const SLUG_OVERRIDES: Record<string, string> = {
+  'Québec, Ville (V)': 'quebec-city',
+  'Colchester, Subd. B, Subdivision of county municipality (SC)': 'colchester-subd-b',
+  'Colchester, Subd. C, Subdivision of county municipality (SC)': 'colchester-subd-c',
+  'Kenora, Unorganized, Unorganized (NO)': 'kenora-unorganized',
+  'Thunder Bay, Unorganized, Unorganized (NO)': 'thunder-bay-unorganized',
+  'Hamilton, Township (TP)': 'hamilton-township',
+  'Langley, District municipality (DM)': 'langley-district',
+  'North Vancouver, District municipality (DM)': 'north-vancouver-district',
+  'Portage la Prairie, Rural municipality (RM)': 'portage-la-prairie-rm',
+  'Moncton, Parish (P)': 'moncton-parish',
+  'Shediac, Parish (P)': 'shediac-parish',
+  'Taber, Municipal district (MD)': 'taber-md',
+  'Yarmouth, Municipal district (MD)': 'yarmouth-md',
+  'Cornwall, Town (T)': 'cornwall-pe',
+  'Hanover, Town (T)': 'hanover-on',
+  'Lincoln, Parish (P)': 'lincoln-nb',
+  'Stratford, Town (T)': 'stratford-pe',
+  'Windsor, Ville (V)': 'windsor-qc',
+  'Woodstock, Town (TV)': 'woodstock-nb',
+};
+
+/**
+ * Legacy slug generator (pre-normalization) kept so snapshot JSONs,
+ * video mappings, and 301 redirect rules stay 100% intact.
+ */
+export function generateLegacySlug(name: string): string {
   if (!name) return 'unknown';
 
   let targetName = name;
   if (name.includes(',')) {
     const parts = name.split(',');
     const suffix = parts[1].trim();
-    // Use short name for Cities/Villes, otherwise full name to prevent collisions.
     if (/^(City|Ville|Cité)/i.test(suffix)) {
       targetName = parts[0];
     }
   }
 
   return targetName
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '');
+}
+
+/**
+ * Clean canonical URL slug for a location (strips accents and StatCan CSD
+ * administrative suffixes like "Town (T)" or "Regional municipality (RGM)",
+ * with deterministic disambiguation for the 19 same-name collisions).
+ */
+export function generateSlug(name: string, province?: string): string {
+  if (!name) return 'unknown';
+
+  if (name === 'Cochrane, Town (T)' && province === 'Ontario') {
+    return 'cochrane-on';
+  }
+
+  const override = SLUG_OVERRIDES[name];
+  if (override) return override;
+
+  const baseName = name.includes(',') ? name.split(',')[0].trim() : name.trim();
+  return baseName
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/(^-|-$)/g, '');
@@ -86,7 +135,7 @@ export async function getAllLocations(): Promise<LocationData[]> {
 
 export async function getLocationBySlug(slug: string): Promise<LocationData | undefined> {
   const locations = await getAllLocations();
-  return locations.find((loc) => generateSlug(loc.GEO_NAME) === slug);
+  return locations.find((loc) => generateSlug(loc.GEO_NAME, loc.PROVINCE) === slug);
 }
 
 export async function getProvinces(): Promise<LocationData[]> {
@@ -107,9 +156,11 @@ export async function getTopCities(limit = 10): Promise<LocationData[]> {
 export async function getSearchIndex() {
   const locations = await getAllLocations();
   return locations.map((loc) => ({
-    name: loc.GEO_NAME,
+    name: displayName(loc.GEO_NAME),
+    province: (loc.PROVINCE as string) || '',
     level: loc.GEO_LEVEL,
-    slug: generateSlug(loc.GEO_NAME),
+    pop: loc.POP_2021 ?? 0,
+    slug: generateSlug(loc.GEO_NAME, loc.PROVINCE),
   }));
 }
 

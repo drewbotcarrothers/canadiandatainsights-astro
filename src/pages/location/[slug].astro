@@ -14,6 +14,7 @@ import {
   getAllLocations,
   getLocationBySlug,
   generateSlug,
+  generateLegacySlug,
   getLocationsByProvince,
   displayName as toDisplayName,
   type LocationData,
@@ -37,7 +38,7 @@ export async function getStaticPaths() {
   const seen = new Set<string>();
   const paths: { params: { slug: string } }[] = [];
   for (const loc of locations) {
-    const slug = generateSlug(loc.GEO_NAME);
+    const slug = generateSlug(loc.GEO_NAME, loc.PROVINCE);
     if (seen.has(slug)) continue;
     seen.add(slug);
     paths.push({ params: { slug } });
@@ -53,10 +54,14 @@ if (!location) {
 }
 
 const d = location as LocationData;
+const legacySlug = generateLegacySlug(d.GEO_NAME);
 const geoLink = linksFor(await getAllLocations()).get(String(d.ALT_GEO_CODE));
-const snapshot = getLocationSnapshot(slug!);
+const snapshot = getLocationSnapshot(slug!, legacySlug);
 const isProvince = d.GEO_LEVEL === 'Province' || d.GEO_LEVEL === 'Territory';
+const isCountry = d.GEO_LEVEL === 'Country' || d.GEO_NAME === 'Canada';
 const provinceKey = (d.PROVINCE as string) || d.GEO_NAME.split(',')[0];
+const provinceSlug =
+  !isProvince && !isCountry && d.PROVINCE ? generateSlug(String(d.PROVINCE)) : undefined;
 const provinceCities = isProvince ? await getLocationsByProvince(provinceKey) : [];
 const name = toDisplayName(d.GEO_NAME);
 
@@ -156,7 +161,7 @@ const maxDwelling = Math.max(...dwellingTypes.map((x) => x.value || 0), 1);
 const popFormatted = formatNumber(d.POP_2021);
 const topCities = provinceCities.slice(0, 3).map((city) => ({
   name: toDisplayName(city.GEO_NAME),
-  slug: generateSlug(city.GEO_NAME),
+  slug: generateSlug(city.GEO_NAME, city.PROVINCE),
   population: city.POP_2021,
   populationLabel: formatNumber(city.POP_2021),
 }));
@@ -186,6 +191,7 @@ const jsonLd = locationJsonLd({
   slug: slug!,
   geoLevel: String(d.GEO_LEVEL || ''),
   province: (d.PROVINCE as string) || undefined,
+  provinceSlug,
   population: d.POP_2021 ?? null,
   medianIncome: d.HH_INCOME_MEDIAN_AFTER_TAX ?? null,
   description,
@@ -194,7 +200,7 @@ const jsonLd = locationJsonLd({
     ? { about: snapshot.about, seeAndDo: snapshot.seeAndDo }
     : undefined,
 });
-const videoIds = videosForLocation(slug!);
+const videoIds = videosForLocation(slug!, legacySlug);
 const videoLd = videoObjectsJsonLd(videoIds, `https://canadiandatainsights.com/location/${slug}/`);
 ---
 
@@ -202,8 +208,24 @@ const videoLd = videoObjectsJsonLd(videoIds, `https://canadiandatainsights.com/l
   <!-- Hero -->
   <section class="bg-surface-soft py-8 sm:py-12 md:py-16">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <nav class="mb-6 flex items-center gap-2 font-sans text-[10px] uppercase tracking-widest text-on-surface-variant">
+      <nav
+        class="mb-6 flex flex-wrap items-center gap-2 font-sans text-[10px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
         <a href="/" class="no-underline transition-colors hover:text-primary">Canada</a>
+        {
+          provinceSlug && (
+            <>
+              <span class="opacity-30">/</span>
+              <a
+                href={`/location/${provinceSlug}/`}
+                class="no-underline transition-colors hover:text-primary"
+              >
+                {d.PROVINCE}
+              </a>
+            </>
+          )
+        }
         <span class="opacity-30">/</span>
         <span class="font-bold text-primary">{name}</span>
       </nav>
