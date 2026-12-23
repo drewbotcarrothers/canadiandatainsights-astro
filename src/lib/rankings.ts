@@ -1,5 +1,8 @@
 import { getAllLocations, generateSlug, displayName, type LocationData } from './locations';
 import housingRaw from '../data/statcan/housing.json';
+import cmhcRentsRaw from '../data/statcan/cmhc-rents.json';
+import crimeRaw from '../data/statcan/crime-severity-index.json';
+import popEstRaw from '../data/statcan/population-estimates.json';
 
 export interface RankingRow {
   rank: number;
@@ -19,10 +22,15 @@ export interface RankingDefinition {
   seoTitle: string;
   description: string;
   shortLabel: string;
-  category: 'Income & Jobs' | 'Population & Growth' | 'Housing & Rent' | 'Demographics';
+  category:
+    | 'Income & Jobs'
+    | 'Population & Growth'
+    | 'Housing & Rent'
+    | 'Safety & Crime'
+    | 'Demographics';
   metricLabel: string;
   secondaryHeader?: string;
-  unit: 'currency' | 'percent' | 'number' | 'age' | 'monthly_currency';
+  unit: 'currency' | 'percent' | 'number' | 'age' | 'monthly_currency' | 'index';
   sourceCitation: string;
   sourceTableId: string;
   sourceUrl: string;
@@ -55,6 +63,48 @@ const housingData = housingRaw as {
   retrieved: string;
   reference: string;
   geographies: HousingGeo[];
+};
+
+const cmhcRentsData = cmhcRentsRaw as {
+  retrieved: string;
+  referenceYear: string;
+  tableId: string;
+  sourceUrl: string;
+  geographies: {
+    geo: string;
+    bachelor: number | null;
+    oneBed: number | null;
+    twoBed: number | null;
+    threeBed: number | null;
+    twoBedYoyPct: number | null;
+  }[];
+};
+
+const crimeData = crimeRaw as {
+  retrieved: string;
+  referenceYear: string;
+  tableId: string;
+  sourceUrl: string;
+  geographies: {
+    geo: string;
+    csi: number;
+    violentCsi: number | null;
+    nonViolentCsi: number | null;
+    yoyPct: number | null;
+  }[];
+};
+
+const popEstData = popEstRaw as {
+  retrieved: string;
+  referenceYear: string;
+  tableId: string;
+  sourceUrl: string;
+  geographies: {
+    geo: string;
+    population: number;
+    previousPopulation: number | null;
+    yoyPct: number | null;
+  }[];
 };
 
 export const RANKING_DEFINITIONS: RankingDefinition[] = [
@@ -264,6 +314,101 @@ export const RANKING_DEFINITIONS: RankingDefinition[] = [
     supportsPopFilter: true,
     chartTitle: 'Most Bilingual Cities in Canada',
     chartSubtitle: '% of residents speaking both English & French (cities 50,000+ pop.)',
+  },
+  {
+    slug: '2026-average-rent-cities',
+    title: `Average Rent by City in Canada (${cmhcRentsData.referenceYear} CMHC)`,
+    seoTitle: `Average Rent in Canada by City (${cmhcRentsData.referenceYear}): 1-Bed & 2-Bed CMHC Ranking`,
+    description: `Official ${cmhcRentsData.referenceYear} CMHC and Statistics Canada ranking of average 2-bedroom and 1-bedroom apartment rents across 180+ Canadian cities and centres.`,
+    shortLabel: `${cmhcRentsData.referenceYear} CMHC rent`,
+    category: 'Housing & Rent',
+    metricLabel: 'Average 2-Bedroom Rent',
+    secondaryHeader: '1-Bed Avg / YoY',
+    unit: 'monthly_currency',
+    sourceCitation: `CMHC / Statistics Canada, Table ${cmhcRentsData.tableId} (${cmhcRentsData.referenceYear})`,
+    sourceTableId: cmhcRentsData.tableId,
+    sourceUrl: cmhcRentsData.sourceUrl,
+    methodologyNote:
+      'Average monthly rent for private row and apartment structures of 3+ units from the CMHC Rental Market Survey (Statistics Canada Table 34-10-0133-01), ranked from highest to lowest 2-bedroom average rent.',
+    supportsPopFilter: false,
+    chartTitle: `Highest Average 2-Bedroom Rent in Canada (${cmhcRentsData.referenceYear})`,
+    chartSubtitle: `CMHC Rental Market Survey average monthly 2-bed rent (Table ${cmhcRentsData.tableId})`,
+  },
+  {
+    slug: 'most-affordable-2026-rent-cities',
+    title: `Cheapest Cities to Rent in Canada (${cmhcRentsData.referenceYear} CMHC)`,
+    seoTitle: `Cheapest Cities to Rent in Canada (${cmhcRentsData.referenceYear}): Lowest CMHC 2-Bed Rent`,
+    description: `Where is rent cheapest in Canada in ${cmhcRentsData.referenceYear}? Official CMHC and Statistics Canada ranking of centres with the lowest average 2-bedroom apartment rents.`,
+    shortLabel: `Cheapest ${cmhcRentsData.referenceYear} rent`,
+    category: 'Housing & Rent',
+    metricLabel: 'Average 2-Bedroom Rent',
+    secondaryHeader: '1-Bed Avg / YoY',
+    unit: 'monthly_currency',
+    sourceCitation: `CMHC / Statistics Canada, Table ${cmhcRentsData.tableId} (${cmhcRentsData.referenceYear})`,
+    sourceTableId: cmhcRentsData.tableId,
+    sourceUrl: cmhcRentsData.sourceUrl,
+    methodologyNote:
+      'Ranked from lowest to highest average 2-bedroom rent across all Canadian urban centres (10,000+ population) in CMHC / Statistics Canada Table 34-10-0133-01.',
+    supportsPopFilter: false,
+    chartTitle: `Cheapest Cities for 2-Bedroom Rent in Canada (${cmhcRentsData.referenceYear})`,
+    chartSubtitle: `Lowest CMHC average monthly 2-bed rent (Table ${cmhcRentsData.tableId})`,
+  },
+  {
+    slug: 'safest-cities',
+    title: `Safest Cities in Canada (${crimeData.referenceYear} Crime Severity Index)`,
+    seoTitle: `Safest Cities in Canada (${crimeData.referenceYear}): Lowest Crime Severity Index`,
+    description: `Official ${crimeData.referenceYear} Statistics Canada Crime Severity Index ranking of Canada’s safest metropolitan areas, including Violent CSI and year-over-year change.`,
+    shortLabel: `Safest cities (${crimeData.referenceYear})`,
+    category: 'Safety & Crime',
+    metricLabel: 'Crime Severity Index (CSI)',
+    secondaryHeader: 'Violent CSI / YoY',
+    unit: 'index',
+    sourceCitation: `Statistics Canada, Table ${crimeData.tableId} (${crimeData.referenceYear})`,
+    sourceTableId: crimeData.tableId,
+    sourceUrl: crimeData.sourceUrl,
+    methodologyNote:
+      'Ranked from lowest to highest overall police-reported Crime Severity Index (CSI) across Canadian Census Metropolitan Areas (CMAs). Lower CSI indicates lower severity-weighted crime (base 2006 = 100).',
+    supportsPopFilter: false,
+    chartTitle: `Safest Metro Areas in Canada (${crimeData.referenceYear})`,
+    chartSubtitle: `Lowest Statistics Canada Crime Severity Index (Table ${crimeData.tableId})`,
+  },
+  {
+    slug: 'highest-crime-rate-cities',
+    title: `Highest Crime Severity Index Cities in Canada (${crimeData.referenceYear})`,
+    seoTitle: `Highest Crime Rate Cities in Canada (${crimeData.referenceYear}): StatCan CSI Ranking`,
+    description: `Official ${crimeData.referenceYear} Statistics Canada ranking of Canadian metropolitan areas by Crime Severity Index (CSI), Violent CSI, and annual percentage change.`,
+    shortLabel: `Crime Severity Index (${crimeData.referenceYear})`,
+    category: 'Safety & Crime',
+    metricLabel: 'Crime Severity Index (CSI)',
+    secondaryHeader: 'Violent CSI / YoY',
+    unit: 'index',
+    sourceCitation: `Statistics Canada, Table ${crimeData.tableId} (${crimeData.referenceYear})`,
+    sourceTableId: crimeData.tableId,
+    sourceUrl: crimeData.sourceUrl,
+    methodologyNote:
+      'Ranked from highest to lowest overall police-reported Crime Severity Index (CSI) across Canadian Census Metropolitan Areas (CMAs) in Statistics Canada Table 35-10-0026-01.',
+    supportsPopFilter: false,
+    chartTitle: `Highest Crime Severity Index in Canada (${crimeData.referenceYear})`,
+    chartSubtitle: `Police-reported Crime Severity Index by CMA (StatCan ${crimeData.tableId})`,
+  },
+  {
+    slug: '2025-metro-population-estimates',
+    title: `Largest & Fastest-Growing Metro Areas in Canada (${popEstData.referenceYear} Estimates)`,
+    seoTitle: `Canada Population by Metro Area (${popEstData.referenceYear}): Official StatCan Estimates`,
+    description: `Official ${popEstData.referenceYear} Statistics Canada July 1 population estimates and 1-year growth rates for every Canadian Census Metropolitan Area (CMA) and Agglomeration (CA).`,
+    shortLabel: `${popEstData.referenceYear} metro population`,
+    category: 'Population & Growth',
+    metricLabel: `${popEstData.referenceYear} Population Estimate`,
+    secondaryHeader: '1-Year Growth',
+    unit: 'number',
+    sourceCitation: `Statistics Canada, Table ${popEstData.tableId} (July 1, ${popEstData.referenceYear})`,
+    sourceTableId: popEstData.tableId,
+    sourceUrl: popEstData.sourceUrl,
+    methodologyNote:
+      'Annual July 1 demographic population estimates for Census Metropolitan Areas (CMAs) and Census Agglomerations (CAs) from Statistics Canada Table 17-10-0148-01 — more recent than the 2021 Census.',
+    supportsPopFilter: false,
+    chartTitle: `Largest Canadian Metro Areas (${popEstData.referenceYear} Estimates)`,
+    chartSubtitle: `July 1 population estimates by CMA (StatCan Table ${popEstData.tableId})`,
   },
 ];
 
@@ -503,6 +648,105 @@ export async function getRankingRows(slug: string): Promise<RankingRow[]> {
         formattedValue: fmtPercent(pct30),
         secondaryValue: g.medianShelter > 0 ? fmtMonthly(g.medianShelter) : '—',
       }));
+    }
+
+    case '2026-average-rent-cities':
+    case 'most-affordable-2026-rent-cities': {
+      const ascending = slug === 'most-affordable-2026-rent-cities';
+      const rows = cmhcRentsData.geographies
+        .filter((g) => g.twoBed != null && g.twoBed > 0 && !g.geo.includes(' part,'))
+        .sort((a, b) => (ascending ? a.twoBed! - b.twoBed! : b.twoBed! - a.twoBed!));
+
+      return rows.map((g, idx) => {
+        const parts = g.geo.split(',').map((s) => s.trim());
+        const province = parts.length > 1 ? parts[parts.length - 1] : '';
+        const cleanName = parts.slice(0, -1).join(', ') || g.geo;
+        const oneBedStr = g.oneBed != null ? fmtMonthly(g.oneBed) : '—';
+        const yoyStr = g.twoBedYoyPct != null ? ` (${fmtPercent(g.twoBedYoyPct, true)})` : '';
+        return {
+          rank: idx + 1,
+          name: cleanName,
+          province,
+          slug: findMatchingLocationSlug(
+            cleanName,
+            province.split('/')[0],
+            locationsByNameProv,
+            locationsByName
+          ),
+          population: null,
+          value: g.twoBed!,
+          formattedValue: fmtMonthly(g.twoBed!),
+          secondaryValue: `${oneBedStr}${yoyStr}`,
+        };
+      });
+    }
+
+    case 'safest-cities':
+    case 'highest-crime-rate-cities': {
+      const ascending = slug === 'safest-cities';
+      const rows = crimeData.geographies
+        .filter((g) => {
+          const stripped = g.geo.replace(/\s*\[[^\]]+\]\s*$/, '');
+          return stripped.includes(',') && !stripped.includes(' part');
+        })
+        .sort((a, b) => (ascending ? a.csi - b.csi : b.csi - a.csi));
+
+      return rows.map((g, idx) => {
+        const stripped = g.geo.replace(/\s*\[[^\]]+\]\s*$/, '');
+        const parts = stripped.split(',').map((s) => s.trim());
+        const province = parts.length > 1 ? parts[parts.length - 1] : '';
+        const cleanName = parts.slice(0, -1).join(', ') || stripped;
+        const vStr = g.violentCsi != null ? g.violentCsi.toFixed(1) : '—';
+        const yoyStr = g.yoyPct != null ? ` (${fmtPercent(g.yoyPct, true)})` : '';
+        return {
+          rank: idx + 1,
+          name: cleanName,
+          province,
+          slug: findMatchingLocationSlug(
+            cleanName,
+            province.split('/')[0],
+            locationsByNameProv,
+            locationsByName
+          ),
+          population: null,
+          value: g.csi,
+          formattedValue: g.csi.toFixed(1),
+          secondaryValue: `${vStr}${yoyStr}`,
+        };
+      });
+    }
+
+    case '2025-metro-population-estimates': {
+      const rows = popEstData.geographies
+        .filter(
+          (g) =>
+            (g.geo.includes('(CMA)') || g.geo.includes('(CA)')) &&
+            !g.geo.includes(' part,') &&
+            !g.geo.startsWith('All ') &&
+            !g.geo.startsWith('Area outside')
+        )
+        .sort((a, b) => b.population - a.population);
+
+      return rows.map((g, idx) => {
+        const m = g.geo.match(/^(.+?)\s*\((?:CMA|CA)\),\s*(.+)$/);
+        const cleanName = m ? m[1].trim() : g.geo;
+        const province = m ? m[2].trim() : '';
+        return {
+          rank: idx + 1,
+          name: cleanName,
+          province,
+          slug: findMatchingLocationSlug(
+            cleanName,
+            province.split('/')[0],
+            locationsByNameProv,
+            locationsByName
+          ),
+          population: g.population,
+          value: g.population,
+          formattedValue: Math.round(g.population).toLocaleString('en-CA'),
+          secondaryValue: g.yoyPct != null ? fmtPercent(g.yoyPct, true) : '—',
+        };
+      });
     }
 
     default:

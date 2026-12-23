@@ -4,7 +4,13 @@ import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
 import { RANKING_DEFINITIONS, getRankingRows } from '../../lib/rankings';
 import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
 
-const categories = ['Income & Jobs', 'Population & Growth', 'Housing & Rent', 'Demographics'] as const;
+const categories = [
+  'Housing & Rent',
+  'Safety & Crime',
+  'Population & Growth',
+  'Income & Jobs',
+  'Demographics',
+] as const;
 
 const previews = await Promise.all(
   RANKING_DEFINITIONS.map(async (def) => {

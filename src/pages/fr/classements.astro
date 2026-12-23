@@ -44,6 +44,26 @@ const FR_LABELS: Record<string, { title: string; metric: string }> = {
     title: 'Villes les plus bilingues au Canada (français et anglais)',
     metric: 'Part de la population bilingue',
   },
+  '2026-average-rent-cities': {
+    title: 'Loyers moyens au Canada par ville (SCHL 2026)',
+    metric: 'Loyer moyen 2 chambres (SCHL)',
+  },
+  'most-affordable-2026-rent-cities': {
+    title: 'Villes les moins chères pour louer au Canada (SCHL 2026)',
+    metric: 'Loyer moyen 2 chambres le plus bas',
+  },
+  'safest-cities': {
+    title: 'Villes les plus sécuritaires au Canada (Indice de gravité de la criminalité 2025)',
+    metric: 'Indice de gravité de la criminalité (IGC) le plus bas',
+  },
+  'highest-crime-rate-cities': {
+    title: 'Indice de gravité de la criminalité par ville au Canada (2025)',
+    metric: 'Indice de gravité de la criminalité (IGC)',
+  },
+  '2025-metro-population-estimates': {
+    title: 'Plus grandes régions métropolitaines du Canada (Estimations 2025)',
+    metric: 'Population métropolitaine estimée (1er juillet 2025)',
+  },
 };
 
 const cards = await Promise.all(

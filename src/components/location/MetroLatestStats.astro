@@ -1,0 +1,170 @@
+---
+import type { CityLiveStats } from '../../lib/city-live-stats';
+
+interface Props {
+  name: string;
+  stats: CityLiveStats;
+}
+
+const { name, stats } = Astro.props;
+const hasAny = Boolean(stats.rent || stats.crime || stats.population);
+
+function fmtMoney(n: number | null | undefined): string {
+  return n != null ? `$${Math.round(n).toLocaleString('en-CA')}` : '—';
+}
+
+function fmtSigned(n: number | null | undefined): string {
+  if (n == null) return '';
+  return `${n > 0 ? '+' : ''}${n.toFixed(1)}% YoY`;
+}
+---
+
+{
+  hasAny && (
+    <section class="border-y border-border/30 bg-background py-8 sm:py-10" aria-label="Latest annual updates">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-5 flex flex-wrap items-baseline justify-between gap-2">
+          <div>
+            <p class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+              Post-Census Annual Updates · Statistics Canada &amp; CMHC
+            </p>
+            <h2 class="font-heading text-2xl font-bold text-primary">
+              Latest {name} Rent, Safety &amp; Population Estimates
+            </h2>
+          </div>
+          <a
+            href="/rankings/"
+            class="font-sans text-xs font-semibold text-primary underline-offset-4 hover:underline"
+          >
+            See national city rankings →
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+          {
+            stats.rent && (
+              <div class="flex flex-col justify-between rounded-xl border border-border/40 bg-surface p-5 shadow-sm">
+                <div>
+                  <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-tertiary">
+                    {stats.rent.referenceYear} CMHC Average Rent
+                  </span>
+                  <div class="mt-2 flex items-baseline gap-2">
+                    <span class="font-heading text-3xl font-extrabold tabular-nums text-primary">
+                      {fmtMoney(stats.rent.twoBed ?? stats.rent.oneBed)}
+                    </span>
+                    <span class="font-sans text-xs text-on-surface-variant">
+                      /mo ({stats.rent.twoBed != null ? '2-bed' : '1-bed'})
+                    </span>
+                  </div>
+                  {stats.rent.twoBedYoyPct != null && (
+                    <p class="mt-1 font-sans text-xs font-semibold text-on-surface-variant">
+                      {fmtSigned(stats.rent.twoBedYoyPct)}
+                    </p>
+                  )}
+                  <dl class="mt-4 grid grid-cols-3 gap-2 border-t border-border/30 pt-3 font-sans text-xs">
+                    <div>
+                      <dt class="text-on-surface-variant">1-Bed</dt>
+                      <dd class="font-bold tabular-nums text-on-surface">{fmtMoney(stats.rent.oneBed)}</dd>
+                    </div>
+                    <div>
+                      <dt class="text-on-surface-variant">2-Bed</dt>
+                      <dd class="font-bold tabular-nums text-on-surface">{fmtMoney(stats.rent.twoBed)}</dd>
+                    </div>
+                    <div>
+                      <dt class="text-on-surface-variant">3-Bed</dt>
+                      <dd class="font-bold tabular-nums text-on-surface">{fmtMoney(stats.rent.threeBed)}</dd>
+                    </div>
+                  </dl>
+                </div>
+                <p class="mt-4 flex items-center justify-between gap-2 font-sans text-[11px] text-on-surface-variant">
+                  <span>Table {stats.rent.tableId} ({stats.rent.geoLabel})</span>
+                  <a href="/rankings/2026-average-rent-cities/" class="shrink-0 font-semibold text-primary hover:underline">
+                    Rankings →
+                  </a>
+                </p>
+              </div>
+            )
+          }
+
+          {
+            stats.crime && (
+              <div class="flex flex-col justify-between rounded-xl border border-border/40 bg-surface p-5 shadow-sm">
+                <div>
+                  <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-tertiary">
+                    {stats.crime.referenceYear} Crime Severity Index
+                  </span>
+                  <div class="mt-2 flex items-baseline gap-2">
+                    <span class="font-heading text-3xl font-extrabold tabular-nums text-primary">
+                      {stats.crime.csi.toFixed(1)}
+                    </span>
+                    <span class="font-sans text-xs text-on-surface-variant">CSI (2006 = 100)</span>
+                  </div>
+                  {stats.crime.yoyPct != null && (
+                    <p class="mt-1 font-sans text-xs font-semibold text-on-surface-variant">
+                      {fmtSigned(stats.crime.yoyPct)}
+                    </p>
+                  )}
+                  <dl class="mt-4 grid grid-cols-2 gap-2 border-t border-border/30 pt-3 font-sans text-xs">
+                    <div>
+                      <dt class="text-on-surface-variant">Violent CSI</dt>
+                      <dd class="font-bold tabular-nums text-on-surface">
+                        {stats.crime.violentCsi != null ? stats.crime.violentCsi.toFixed(1) : '—'}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="text-on-surface-variant">Non-Violent CSI</dt>
+                      <dd class="font-bold tabular-nums text-on-surface">
+                        {stats.crime.nonViolentCsi != null ? stats.crime.nonViolentCsi.toFixed(1) : '—'}
+                      </dd>
+                    </div>
+                  </dl>
+                </div>
+                <p class="mt-4 flex items-center justify-between gap-2 font-sans text-[11px] text-on-surface-variant">
+                  <span>Table {stats.crime.tableId} ({stats.crime.geoLabel})</span>
+                  <a href="/rankings/safest-cities/" class="shrink-0 font-semibold text-primary hover:underline">
+                    Rankings →
+                  </a>
+                </p>
+              </div>
+            )
+          }
+
+          {
+            stats.population && (
+              <div class="flex flex-col justify-between rounded-xl border border-border/40 bg-surface p-5 shadow-sm">
+                <div>
+                  <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-tertiary">
+                    {stats.population.referenceYear} Metro Population Estimate
+                  </span>
+                  <div class="mt-2 flex items-baseline gap-2">
+                    <span class="font-heading text-3xl font-extrabold tabular-nums text-primary">
+                      {Math.round(stats.population.population).toLocaleString('en-CA')}
+                    </span>
+                  </div>
+                  {stats.population.yoyPct != null && (
+                    <p class="mt-1 font-sans text-xs font-semibold text-on-surface-variant">
+                      {fmtSigned(stats.population.yoyPct)} (July 1 estimate)
+                    </p>
+                  )}
+                  <p class="mt-4 border-t border-border/30 pt-3 font-sans text-xs text-on-surface-variant">
+                    Published for {stats.population.geoLabel}. Metro (CMA/CA) boundaries are broader than
+                    municipal Census subdivision limits.
+                  </p>
+                </div>
+                <p class="mt-4 flex items-center justify-between gap-2 font-sans text-[11px] text-on-surface-variant">
+                  <span>Table {stats.population.tableId}</span>
+                  <a
+                    href="/rankings/2025-metro-population-estimates/"
+                    class="shrink-0 font-semibold text-primary hover:underline"
+                  >
+                    Rankings →
+                  </a>
+                </p>
+              </div>
+            )
+          }
+        </div>
+      </div>
+    </section>
+  )
+}
