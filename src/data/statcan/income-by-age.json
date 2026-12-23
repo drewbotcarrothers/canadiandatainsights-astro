@@ -1,0 +1,1934 @@
+{
+  "retrieved": "2026-12-23",
+  "referenceYear": "2024",
+  "tableId": "11-10-0239-01",
+  "title": "Income of individuals by age group, sex and income source, Canada, provinces and selected census metropolitan areas",
+  "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110023901",
+  "geographies": [
+    {
+      "geo": "Alberta",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 48100,
+          "totalAverage": 66100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 48400,
+          "employmentAverage": 64400
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 17300,
+          "totalAverage": 22100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 14600,
+          "employmentAverage": 20700
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 58700,
+          "totalAverage": 74600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 59000,
+          "employmentAverage": 73800
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 47500,
+          "totalAverage": 55700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 49000,
+          "employmentAverage": 55800
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 64000,
+          "totalAverage": 80400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 62800,
+          "employmentAverage": 79300
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 67900,
+          "totalAverage": 89900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 68600,
+          "employmentAverage": 88100
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 57500,
+          "totalAverage": 77500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 58500,
+          "employmentAverage": 76800
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 41800,
+          "totalAverage": 61800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 19300,
+          "employmentAverage": 43300
+        }
+      ]
+    },
+    {
+      "geo": "Atlantic provinces",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 43400,
+          "totalAverage": 54100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 42200,
+          "employmentAverage": 52700
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 17900,
+          "totalAverage": 22400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13800,
+          "employmentAverage": 19800
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 55100,
+          "totalAverage": 64700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 54000,
+          "employmentAverage": 63800
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 47500,
+          "totalAverage": 52800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 45200,
+          "employmentAverage": 51100
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 59800,
+          "totalAverage": 69100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 58400,
+          "employmentAverage": 67400
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 61100,
+          "totalAverage": 72700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 62200,
+          "employmentAverage": 73800
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 48300,
+          "totalAverage": 59300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 44100,
+          "employmentAverage": 56200
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 34300,
+          "totalAverage": 46600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 15100,
+          "employmentAverage": 30800
+        }
+      ]
+    },
+    {
+      "geo": "British Columbia",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 46800,
+          "totalAverage": 63300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 47400,
+          "employmentAverage": 61600
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 16700,
+          "totalAverage": 21700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 14600,
+          "employmentAverage": 20700
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 58400,
+          "totalAverage": 73200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 58700,
+          "employmentAverage": 72500
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 49700,
+          "totalAverage": 58800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 50200,
+          "employmentAverage": 59000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 63800,
+          "totalAverage": 78800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 63600,
+          "employmentAverage": 77900
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 65900,
+          "totalAverage": 85500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 66400,
+          "employmentAverage": 84500
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 55200,
+          "totalAverage": 73700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 52900,
+          "employmentAverage": 68400
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 39800,
+          "totalAverage": 56400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 17600,
+          "employmentAverage": 36700
+        }
+      ]
+    },
+    {
+      "geo": "Calgary, Alberta",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 48500,
+          "totalAverage": 69900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 50000,
+          "employmentAverage": 68600
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 15700,
+          "totalAverage": 20900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13400,
+          "employmentAverage": 19500
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 58600,
+          "totalAverage": 76900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 58800,
+          "employmentAverage": 76000
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 45900,
+          "totalAverage": 54000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 47500,
+          "employmentAverage": 55000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 65000,
+          "totalAverage": 85500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 62100,
+          "employmentAverage": 84200
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 67000,
+          "totalAverage": 94200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 66600,
+          "employmentAverage": 91100
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 57400,
+          "totalAverage": 83900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 58700,
+          "employmentAverage": 84300
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 40800,
+          "totalAverage": 67000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 21200,
+          "employmentAverage": 53600
+        }
+      ]
+    },
+    {
+      "geo": "Canada",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 46300,
+          "totalAverage": 61600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 46100,
+          "employmentAverage": 60100
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 15700,
+          "totalAverage": 20900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13400,
+          "employmentAverage": 19400
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 58500,
+          "totalAverage": 71900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 58600,
+          "employmentAverage": 71600
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 49600,
+          "totalAverage": 57200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 49400,
+          "employmentAverage": 56900
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 63800,
+          "totalAverage": 77200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 62800,
+          "employmentAverage": 76200
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 65800,
+          "totalAverage": 84100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 67500,
+          "employmentAverage": 84700
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 53300,
+          "totalAverage": 70200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 52700,
+          "employmentAverage": 68300
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 39200,
+          "totalAverage": 55200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13200,
+          "employmentAverage": 34000
+        }
+      ]
+    },
+    {
+      "geo": "Edmonton, Alberta",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 47300,
+          "totalAverage": 63100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 47700,
+          "employmentAverage": 61300
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 18000,
+          "totalAverage": 21800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 15300,
+          "employmentAverage": 20100
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 56700,
+          "totalAverage": 69700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 57500,
+          "employmentAverage": 69800
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 47200,
+          "totalAverage": 53000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 47200,
+          "employmentAverage": 51700
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 63000,
+          "totalAverage": 73800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 63000,
+          "employmentAverage": 74200
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 67200,
+          "totalAverage": 86100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 70800,
+          "employmentAverage": 88100
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 61500,
+          "totalAverage": 76700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 61900,
+          "employmentAverage": 75000
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 44400,
+          "totalAverage": 61400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 23200,
+          "employmentAverage": 41200
+        }
+      ]
+    },
+    {
+      "geo": "Manitoba",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 43300,
+          "totalAverage": 54000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 41800,
+          "employmentAverage": 52200
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 16500,
+          "totalAverage": 21000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 15200,
+          "employmentAverage": 20200
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 52400,
+          "totalAverage": 61700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 52300,
+          "employmentAverage": 61500
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 44300,
+          "totalAverage": 50000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 44500,
+          "employmentAverage": 49900
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 57700,
+          "totalAverage": 66400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 55900,
+          "employmentAverage": 65700
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 58800,
+          "totalAverage": 71800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 59600,
+          "employmentAverage": 71800
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 50600,
+          "totalAverage": 61600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 51500,
+          "employmentAverage": 61300
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 40400,
+          "totalAverage": 51900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 14900,
+          "employmentAverage": 29900
+        }
+      ]
+    },
+    {
+      "geo": "Montr\u00e9al, Quebec",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 46700,
+          "totalAverage": 60400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 46400,
+          "employmentAverage": 58700
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 14800,
+          "totalAverage": 19200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 12300,
+          "employmentAverage": 17300
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 59600,
+          "totalAverage": 72100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 57700,
+          "employmentAverage": 69600
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 49700,
+          "totalAverage": 55800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 48600,
+          "employmentAverage": 53900
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 64100,
+          "totalAverage": 76600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 60000,
+          "employmentAverage": 72400
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 71900,
+          "totalAverage": 86400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 69600,
+          "employmentAverage": 85100
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 52500,
+          "totalAverage": 69500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 52400,
+          "employmentAverage": 68400
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 36700,
+          "totalAverage": 50200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 14600,
+          "employmentAverage": 31400
+        }
+      ]
+    },
+    {
+      "geo": "New Brunswick",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 43000,
+          "totalAverage": 52200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 42500,
+          "employmentAverage": 51200
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 18300,
+          "totalAverage": 23200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 14300,
+          "employmentAverage": 20700
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 54500,
+          "totalAverage": 62700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 53000,
+          "employmentAverage": 61900
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 48100,
+          "totalAverage": 52100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 46100,
+          "employmentAverage": 50300
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 59000,
+          "totalAverage": 66700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 57000,
+          "employmentAverage": 65000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 58400,
+          "totalAverage": 69100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 58800,
+          "employmentAverage": 70500
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 47900,
+          "totalAverage": 56400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 44300,
+          "employmentAverage": 53100
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 32500,
+          "totalAverage": 44200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 15000,
+          "employmentAverage": 28300
+        }
+      ]
+    },
+    {
+      "geo": "Newfoundland and Labrador",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 42400,
+          "totalAverage": 56900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 41200,
+          "employmentAverage": 57300
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 15300,
+          "totalAverage": 20800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 11600,
+          "employmentAverage": 18200
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 55800,
+          "totalAverage": 69500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 55800,
+          "employmentAverage": 69500
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 44800,
+          "totalAverage": 54400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 42400,
+          "employmentAverage": 52800
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 60300,
+          "totalAverage": 74000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 60700,
+          "employmentAverage": 73400
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 63200,
+          "totalAverage": 78200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 66100,
+          "employmentAverage": 79700
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 48400,
+          "totalAverage": 63800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 42900,
+          "employmentAverage": 61300
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 33800,
+          "totalAverage": 47300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 18400,
+          "employmentAverage": 36900
+        }
+      ]
+    },
+    {
+      "geo": "Northwest Territories",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 72000,
+          "totalAverage": 83200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 71900,
+          "employmentAverage": 81500
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 23100,
+          "totalAverage": 30500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 19300,
+          "employmentAverage": 28000
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 86300,
+          "totalAverage": 95700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 84800,
+          "employmentAverage": 95000
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 72800,
+          "totalAverage": 74200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 71900,
+          "employmentAverage": 74700
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 105700,
+          "totalAverage": 106300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 100100,
+          "employmentAverage": 100600
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 100300,
+          "totalAverage": 111000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 108100,
+          "employmentAverage": 114300
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 80300,
+          "totalAverage": 96400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 80100,
+          "employmentAverage": 92100
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 55700,
+          "totalAverage": 69600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": null,
+          "employmentAverage": 41300
+        }
+      ]
+    },
+    {
+      "geo": "Nova Scotia",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 44400,
+          "totalAverage": 54400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 43000,
+          "employmentAverage": 52600
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 19000,
+          "totalAverage": 22700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 14100,
+          "employmentAverage": 20200
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 55900,
+          "totalAverage": 64500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 54400,
+          "employmentAverage": 63300
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 47800,
+          "totalAverage": 52900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 45300,
+          "employmentAverage": 51200
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 61000,
+          "totalAverage": 69200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 59700,
+          "employmentAverage": 67200
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 63500,
+          "totalAverage": 73600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 63100,
+          "employmentAverage": 74400
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 48400,
+          "totalAverage": 58900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 45000,
+          "employmentAverage": 56200
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 36100,
+          "totalAverage": 47600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13600,
+          "employmentAverage": 29500
+        }
+      ]
+    },
+    {
+      "geo": "Nunavut",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 43400,
+          "totalAverage": 65100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 48100,
+          "employmentAverage": 67000
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 11500,
+          "totalAverage": 21000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": null,
+          "employmentAverage": 18200
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 60800,
+          "totalAverage": 76800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 76800,
+          "employmentAverage": 82000
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 37900,
+          "totalAverage": 60000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 34000,
+          "employmentAverage": 59000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 84200,
+          "totalAverage": 88200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 103100,
+          "employmentAverage": 97800
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 79700,
+          "totalAverage": 89300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 90900,
+          "employmentAverage": 100600
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 53500,
+          "totalAverage": 75700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 56400,
+          "employmentAverage": 79800
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 51300,
+          "totalAverage": 72100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 45600,
+          "employmentAverage": 58200
+        }
+      ]
+    },
+    {
+      "geo": "Ontario",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 45700,
+          "totalAverage": 63200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 46100,
+          "employmentAverage": 62500
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 14900,
+          "totalAverage": 20400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13000,
+          "employmentAverage": 19400
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 57400,
+          "totalAverage": 72900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 59500,
+          "employmentAverage": 74500
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 49200,
+          "totalAverage": 58200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 49800,
+          "employmentAverage": 59000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 63100,
+          "totalAverage": 78600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 64700,
+          "employmentAverage": 80000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 64700,
+          "totalAverage": 86100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 69200,
+          "employmentAverage": 89700
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 53500,
+          "totalAverage": 72200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 55000,
+          "employmentAverage": 72500
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 41500,
+          "totalAverage": 59700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 10000,
+          "employmentAverage": 36100
+        }
+      ]
+    },
+    {
+      "geo": "Ottawa-Gatineau, Ontario/Quebec",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 55500,
+          "totalAverage": 68900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 53600,
+          "employmentAverage": 66900
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 16200,
+          "totalAverage": 21100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13900,
+          "employmentAverage": 19400
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 69900,
+          "totalAverage": 81000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 70800,
+          "employmentAverage": 80200
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 57100,
+          "totalAverage": 62800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 56600,
+          "employmentAverage": 62300
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 78500,
+          "totalAverage": 86100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 75900,
+          "employmentAverage": 83500
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 83100,
+          "totalAverage": 99900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 87500,
+          "employmentAverage": 101800
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 63500,
+          "totalAverage": 77900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 63600,
+          "employmentAverage": 79000
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 51800,
+          "totalAverage": 64400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13300,
+          "employmentAverage": 37800
+        }
+      ]
+    },
+    {
+      "geo": "Prairie provinces",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 47000,
+          "totalAverage": 62800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 46100,
+          "employmentAverage": 60600
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 16800,
+          "totalAverage": 21700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 14500,
+          "employmentAverage": 20400
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 57400,
+          "totalAverage": 71500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 57400,
+          "employmentAverage": 70500
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 47100,
+          "totalAverage": 54600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 47400,
+          "employmentAverage": 54400
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 62700,
+          "totalAverage": 76900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 61300,
+          "employmentAverage": 75700
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 65600,
+          "totalAverage": 85100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 66200,
+          "employmentAverage": 83400
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 55600,
+          "totalAverage": 72600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 56200,
+          "employmentAverage": 71600
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 41800,
+          "totalAverage": 58900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 16200,
+          "employmentAverage": 37600
+        }
+      ]
+    },
+    {
+      "geo": "Prince Edward Island",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 43100,
+          "totalAverage": 52400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 38000,
+          "employmentAverage": 47500
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 18200,
+          "totalAverage": 21500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13400,
+          "employmentAverage": 17700
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 52200,
+          "totalAverage": 60700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 50200,
+          "employmentAverage": 58600
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 48100,
+          "totalAverage": 51700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 47000,
+          "employmentAverage": 49800
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 54600,
+          "totalAverage": 66200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 50400,
+          "employmentAverage": 62200
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 57900,
+          "totalAverage": 66600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 59400,
+          "employmentAverage": 66600
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 49400,
+          "totalAverage": 60700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 41700,
+          "employmentAverage": 53000
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 38100,
+          "totalAverage": 49400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 17700,
+          "employmentAverage": 29500
+        }
+      ]
+    },
+    {
+      "geo": "Quebec",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 47300,
+          "totalAverage": 58700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 46500,
+          "employmentAverage": 56400
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 15200,
+          "totalAverage": 19900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 12300,
+          "employmentAverage": 17600
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 61600,
+          "totalAverage": 71500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 59000,
+          "employmentAverage": 68600
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 52700,
+          "totalAverage": 57700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 50400,
+          "employmentAverage": 55000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 66200,
+          "totalAverage": 75600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 61500,
+          "employmentAverage": 71300
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 69200,
+          "totalAverage": 82100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 68200,
+          "employmentAverage": 80800
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 52700,
+          "totalAverage": 66100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 49800,
+          "employmentAverage": 62800
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 36000,
+          "totalAverage": 47700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 12400,
+          "employmentAverage": 27200
+        }
+      ]
+    },
+    {
+      "geo": "Qu\u00e9bec, Quebec",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 52100,
+          "totalAverage": 61900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 51700,
+          "employmentAverage": 59100
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 15200,
+          "totalAverage": 18400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 11300,
+          "employmentAverage": 15800
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 68700,
+          "totalAverage": 76500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 65300,
+          "employmentAverage": 73400
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 57700,
+          "totalAverage": 60400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 54000,
+          "employmentAverage": 57100
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 77400,
+          "totalAverage": 83700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 71700,
+          "employmentAverage": 79900
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 75400,
+          "totalAverage": 86700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 73700,
+          "employmentAverage": 84700
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 60300,
+          "totalAverage": 70900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 54600,
+          "employmentAverage": 62900
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 39700,
+          "totalAverage": 49300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 10100,
+          "employmentAverage": 25600
+        }
+      ]
+    },
+    {
+      "geo": "Saskatchewan",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 47500,
+          "totalAverage": 60000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 42700,
+          "employmentAverage": 55100
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 15500,
+          "totalAverage": 21200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 13000,
+          "employmentAverage": 19400
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 58000,
+          "totalAverage": 69400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 56300,
+          "employmentAverage": 66900
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 47800,
+          "totalAverage": 56000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 46300,
+          "employmentAverage": 54200
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 62300,
+          "totalAverage": 73500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 60000,
+          "employmentAverage": 70900
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 65100,
+          "totalAverage": 79800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 65700,
+          "employmentAverage": 76600
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 55300,
+          "totalAverage": 66100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 52600,
+          "employmentAverage": 62300
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 44600,
+          "totalAverage": 56900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 12000,
+          "employmentAverage": 28200
+        }
+      ]
+    },
+    {
+      "geo": "Territories",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 63200,
+          "totalAverage": 73900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 63500,
+          "employmentAverage": 72700
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 19400,
+          "totalAverage": 28400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 16200,
+          "employmentAverage": 25400
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 76400,
+          "totalAverage": 83800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 77500,
+          "employmentAverage": 84800
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 57900,
+          "totalAverage": 66000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 60600,
+          "employmentAverage": 65600
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 86400,
+          "totalAverage": 90300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 86500,
+          "employmentAverage": 90200
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 91100,
+          "totalAverage": 101300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 98100,
+          "employmentAverage": 105900
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 76000,
+          "totalAverage": 87600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 73300,
+          "employmentAverage": 87300
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 54600,
+          "totalAverage": 66800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 24300,
+          "employmentAverage": 40100
+        }
+      ]
+    },
+    {
+      "geo": "Toronto, Ontario",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 44400,
+          "totalAverage": 66400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 48100,
+          "employmentAverage": 68000
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 14100,
+          "totalAverage": 19600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 12800,
+          "employmentAverage": 19200
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 56100,
+          "totalAverage": 75000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 59200,
+          "employmentAverage": 78200
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 49200,
+          "totalAverage": 60400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 51500,
+          "employmentAverage": 62600
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 60300,
+          "totalAverage": 80500,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 64200,
+          "employmentAverage": 84200
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 62100,
+          "totalAverage": 87900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 67100,
+          "employmentAverage": 92700
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 54600,
+          "totalAverage": 80400,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 57100,
+          "employmentAverage": 80400
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 37900,
+          "totalAverage": 63200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 18100,
+          "employmentAverage": 49600
+        }
+      ]
+    },
+    {
+      "geo": "Vancouver, British Columbia",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 46800,
+          "totalAverage": 65600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 48400,
+          "employmentAverage": 64900
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 15600,
+          "totalAverage": 20800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 14100,
+          "employmentAverage": 20300
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 58000,
+          "totalAverage": 75600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 58200,
+          "employmentAverage": 74900
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 49600,
+          "totalAverage": 59600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 50400,
+          "employmentAverage": 60200
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 63100,
+          "totalAverage": 82600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 62500,
+          "employmentAverage": 81300
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 66300,
+          "totalAverage": 89900,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 67400,
+          "employmentAverage": 89000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 56700,
+          "totalAverage": 79100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 55000,
+          "employmentAverage": 74700
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 37700,
+          "totalAverage": 57000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 23700,
+          "employmentAverage": 42400
+        }
+      ]
+    },
+    {
+      "geo": "Winnipeg, Manitoba",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 43700,
+          "totalAverage": 55000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 43200,
+          "employmentAverage": 53600
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 16100,
+          "totalAverage": 19800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 14300,
+          "employmentAverage": 19100
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 52900,
+          "totalAverage": 62600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 53200,
+          "employmentAverage": 62600
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 43600,
+          "totalAverage": 49000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 44600,
+          "employmentAverage": 49500
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 59200,
+          "totalAverage": 68700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 58500,
+          "employmentAverage": 67800
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 60400,
+          "totalAverage": 73600,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 60600,
+          "employmentAverage": 73600
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 51700,
+          "totalAverage": 63100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 52800,
+          "employmentAverage": 63300
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 41100,
+          "totalAverage": 53300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 16400,
+          "employmentAverage": 32000
+        }
+      ]
+    },
+    {
+      "geo": "Yukon",
+      "ageGroups": [
+        {
+          "ageGroup": "15 years and over",
+          "totalMedian": 64100,
+          "totalAverage": 71300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 60000,
+          "employmentAverage": 67900
+        },
+        {
+          "ageGroup": "15 to 24 years",
+          "totalMedian": 28800,
+          "totalAverage": 34700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 20400,
+          "employmentAverage": 30300
+        },
+        {
+          "ageGroup": "25 to 54 years",
+          "totalMedian": 70300,
+          "totalAverage": 77200,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 71800,
+          "employmentAverage": 76100
+        },
+        {
+          "ageGroup": "25 to 34 years",
+          "totalMedian": 56700,
+          "totalAverage": 62700,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 50100,
+          "employmentAverage": 61200
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "totalMedian": 71200,
+          "totalAverage": 78800,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 71200,
+          "employmentAverage": 77500
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "totalMedian": 94000,
+          "totalAverage": 98100,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 93300,
+          "employmentAverage": 98300
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "totalMedian": 79400,
+          "totalAverage": 88000,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 76000,
+          "employmentAverage": 87700
+        },
+        {
+          "ageGroup": "65 years and over",
+          "totalMedian": 54600,
+          "totalAverage": 63300,
+          "afterTaxMedian": null,
+          "afterTaxAverage": null,
+          "employmentMedian": 23600,
+          "employmentAverage": 29900
+        }
+      ]
+    }
+  ]
+}
