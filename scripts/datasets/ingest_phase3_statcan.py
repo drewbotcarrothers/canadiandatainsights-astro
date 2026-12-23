@@ -87,17 +87,21 @@ def ingest_population():
     meta = TABLES["population"]
     latest_by_geo: dict[str, dict[str, float]] = {}
     for row in download_csv_rows(meta["url"], meta["pid"]):
-        if row.get("Gender") not in (None, "", "Total - gender") and row.get("Sex") not in (None, "", "Both sexes"):
+        gender = (row.get("Gender") or row.get("Sex") or "").strip().lower()
+        if gender and gender not in ("total - gender", "both sexes", "total"):
             continue
-        age = row.get("Age group", "")
-        if age and age not in ("All ages", "Total"):
+        age = (row.get("Age group") or "").strip().lower()
+        if age and age not in ("all ages", "total"):
             continue
         val = parse_float(row.get("VALUE"))
         if val is None:
             continue
         geo = row["GEO"].strip()
         ref = row["REF_DATE"].strip()[:4]
-        latest_by_geo.setdefault(geo, {})[ref] = val
+        # Keep the largest value if multiple total rows exist, or exact Total - gender
+        prev_val = latest_by_geo.setdefault(geo, {}).get(ref)
+        if prev_val is None or val > prev_val:
+            latest_by_geo[geo][ref] = val
 
     all_years = sorted({y for yrs in latest_by_geo.values() for y in yrs})
     latest_year = all_years[-1] if all_years else ""
