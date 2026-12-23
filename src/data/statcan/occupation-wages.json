@@ -1,9 +1,3168 @@
 {
   "retrieved": "2026-12-23",
-  "referenceYear": "",
-  "previousYear": "",
+  "referenceYear": "2025",
+  "previousYear": "2024",
   "tableId": "14-10-0417-01",
   "title": "Employee wages by occupation, annual",
   "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410041701",
-  "occupations": []
+  "occupations": [
+    {
+      "slug": "legislative-and-senior-management-occupations",
+      "name": "Legislative and senior management occupations",
+      "noc": "0",
+      "canada": {
+        "medianHourly": 81.54,
+        "avgHourly": 86.95,
+        "medianWeekly": 3076.8,
+        "avgWeekly": 3311.04,
+        "yoyMedianPct": 1.9
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 87.91,
+          "avgHourly": 99.86
+        },
+        "British Columbia": {
+          "medianHourly": 88.0,
+          "avgHourly": 92.13
+        },
+        "Manitoba": {
+          "medianHourly": 102.09,
+          "avgHourly": 92.85
+        },
+        "New Brunswick": {
+          "medianHourly": 58.28,
+          "avgHourly": 69.23
+        },
+        "Nova Scotia": {
+          "medianHourly": 58.46,
+          "avgHourly": 62.91
+        },
+        "Ontario": {
+          "medianHourly": 96.15,
+          "avgHourly": 102.11
+        },
+        "Quebec": {
+          "medianHourly": 56.73,
+          "avgHourly": 66.24
+        },
+        "Saskatchewan": {
+          "medianHourly": 72.12,
+          "avgHourly": 78.32
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-law",
+      "name": "Professional occupations in law",
+      "noc": "411",
+      "canada": {
+        "medianHourly": 62.92,
+        "avgHourly": 71.25,
+        "medianWeekly": 2461.55,
+        "avgWeekly": 2829.0,
+        "yoyMedianPct": -0.4
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 65.99,
+          "avgHourly": 71.94
+        },
+        "British Columbia": {
+          "medianHourly": 70.19,
+          "avgHourly": 76.91
+        },
+        "Manitoba": {
+          "medianHourly": 52.0,
+          "avgHourly": 55.43
+        },
+        "New Brunswick": {
+          "medianHourly": 56.47,
+          "avgHourly": 59.18
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 65.93,
+          "avgHourly": 68.09
+        },
+        "Nova Scotia": {
+          "medianHourly": 74.36,
+          "avgHourly": 76.57
+        },
+        "Ontario": {
+          "medianHourly": 66.15,
+          "avgHourly": 75.83
+        },
+        "Quebec": {
+          "medianHourly": 55.67,
+          "avgHourly": 60.51
+        },
+        "Saskatchewan": {
+          "medianHourly": 61.78,
+          "avgHourly": 60.07
+        }
+      }
+    },
+    {
+      "slug": "specialized-middle-management-occupations",
+      "name": "Specialized middle management occupations",
+      "noc": "10, 20, 30, 40, 50",
+      "canada": {
+        "medianHourly": 60.1,
+        "avgHourly": 64.13,
+        "medianWeekly": 2307.6,
+        "avgWeekly": 2462.14,
+        "yoyMedianPct": 1.3
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 57.69,
+          "avgHourly": 61.57
+        },
+        "British Columbia": {
+          "medianHourly": 60.0,
+          "avgHourly": 63.96
+        },
+        "Manitoba": {
+          "medianHourly": 51.74,
+          "avgHourly": 54.03
+        },
+        "New Brunswick": {
+          "medianHourly": 52.0,
+          "avgHourly": 54.73
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 57.04,
+          "avgHourly": 59.27
+        },
+        "Nova Scotia": {
+          "medianHourly": 54.81,
+          "avgHourly": 57.07
+        },
+        "Ontario": {
+          "medianHourly": 63.59,
+          "avgHourly": 67.46
+        },
+        "Prince Edward Island": {
+          "medianHourly": 50.0,
+          "avgHourly": 50.25
+        },
+        "Quebec": {
+          "medianHourly": 58.0,
+          "avgHourly": 62.29
+        },
+        "Saskatchewan": {
+          "medianHourly": 55.33,
+          "avgHourly": 56.16
+        }
+      }
+    },
+    {
+      "slug": "management-occupations",
+      "name": "Management occupations",
+      "noc": "00, 10, 20, 30, 40, 50, 60, 70, 80, 90",
+      "canada": {
+        "medianHourly": 56.25,
+        "avgHourly": 60.11,
+        "medianWeekly": 2187.5,
+        "avgWeekly": 2345.19,
+        "yoyMedianPct": 0.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 55.64,
+          "avgHourly": 60.68
+        },
+        "British Columbia": {
+          "medianHourly": 56.25,
+          "avgHourly": 60.09
+        },
+        "Manitoba": {
+          "medianHourly": 47.1,
+          "avgHourly": 49.94
+        },
+        "New Brunswick": {
+          "medianHourly": 46.15,
+          "avgHourly": 49.81
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 53.0,
+          "avgHourly": 54.76
+        },
+        "Nova Scotia": {
+          "medianHourly": 50.96,
+          "avgHourly": 52.79
+        },
+        "Ontario": {
+          "medianHourly": 59.34,
+          "avgHourly": 63.66
+        },
+        "Prince Edward Island": {
+          "medianHourly": 43.59,
+          "avgHourly": 46.42
+        },
+        "Quebec": {
+          "medianHourly": 53.85,
+          "avgHourly": 56.94
+        },
+        "Saskatchewan": {
+          "medianHourly": 52.88,
+          "avgHourly": 53.64
+        }
+      }
+    },
+    {
+      "slug": "middle-management-occupations-in-trades-transportation-production-and-utilities",
+      "name": "Middle management occupations in trades, transportation, production and utilities",
+      "noc": "70, 80, 90",
+      "canada": {
+        "medianHourly": 52.2,
+        "avgHourly": 57.75,
+        "medianWeekly": 2115.2,
+        "avgWeekly": 2329.04,
+        "yoyMedianPct": -0.5
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 57.69,
+          "avgHourly": 65.56
+        },
+        "British Columbia": {
+          "medianHourly": 52.88,
+          "avgHourly": 58.48
+        },
+        "Manitoba": {
+          "medianHourly": 45.0,
+          "avgHourly": 47.74
+        },
+        "New Brunswick": {
+          "medianHourly": 41.43,
+          "avgHourly": 47.34
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 53.85,
+          "avgHourly": 56.54
+        },
+        "Nova Scotia": {
+          "medianHourly": 43.27,
+          "avgHourly": 48.57
+        },
+        "Ontario": {
+          "medianHourly": 52.45,
+          "avgHourly": 58.48
+        },
+        "Prince Edward Island": {
+          "medianHourly": 40.0,
+          "avgHourly": 43.97
+        },
+        "Quebec": {
+          "medianHourly": 49.04,
+          "avgHourly": 52.92
+        },
+        "Saskatchewan": {
+          "medianHourly": 56.01,
+          "avgHourly": 57.69
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-engineering",
+      "name": "Professional occupations in engineering",
+      "noc": "213",
+      "canada": {
+        "medianHourly": 52.0,
+        "avgHourly": 56.14,
+        "medianWeekly": 2000.0,
+        "avgWeekly": 2162.85,
+        "yoyMedianPct": 3.0
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 56.41,
+          "avgHourly": 62.86
+        },
+        "British Columbia": {
+          "medianHourly": 52.31,
+          "avgHourly": 57.5
+        },
+        "Manitoba": {
+          "medianHourly": 48.08,
+          "avgHourly": 49.32
+        },
+        "New Brunswick": {
+          "medianHourly": 45.19,
+          "avgHourly": 49.18
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 53.0,
+          "avgHourly": 56.47
+        },
+        "Nova Scotia": {
+          "medianHourly": 48.08,
+          "avgHourly": 49.88
+        },
+        "Ontario": {
+          "medianHourly": 50.75,
+          "avgHourly": 55.53
+        },
+        "Prince Edward Island": {
+          "medianHourly": 37.14,
+          "avgHourly": 43.29
+        },
+        "Quebec": {
+          "medianHourly": 51.54,
+          "avgHourly": 54.45
+        },
+        "Saskatchewan": {
+          "medianHourly": 53.8,
+          "avgHourly": 53.34
+        }
+      }
+    },
+    {
+      "slug": "health-treating-and-consultation-services-professionals",
+      "name": "Health treating and consultation services professionals",
+      "noc": "311",
+      "canada": {
+        "medianHourly": 51.73,
+        "avgHourly": 57.66,
+        "medianWeekly": 1804.48,
+        "avgWeekly": 2141.59,
+        "yoyMedianPct": 3.2
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 51.27,
+          "avgHourly": 62.66
+        },
+        "British Columbia": {
+          "medianHourly": 54.8,
+          "avgHourly": 61.25
+        },
+        "Manitoba": {
+          "medianHourly": 50.0,
+          "avgHourly": 50.49
+        },
+        "New Brunswick": {
+          "medianHourly": 54.36,
+          "avgHourly": 60.95
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 54.0,
+          "avgHourly": 57.41
+        },
+        "Nova Scotia": {
+          "medianHourly": 53.0,
+          "avgHourly": 55.99
+        },
+        "Ontario": {
+          "medianHourly": 49.45,
+          "avgHourly": 57.05
+        },
+        "Prince Edward Island": {
+          "medianHourly": 50.0,
+          "avgHourly": 56.34
+        },
+        "Quebec": {
+          "medianHourly": 54.91,
+          "avgHourly": 55.39
+        },
+        "Saskatchewan": {
+          "medianHourly": 55.0,
+          "avgHourly": 53.78
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-applied-sciences-except-engineering",
+      "name": "Professional occupations in applied sciences (except engineering)",
+      "noc": "212",
+      "canada": {
+        "medianHourly": 50.29,
+        "avgHourly": 54.23,
+        "medianWeekly": 1923.2,
+        "avgWeekly": 2077.35,
+        "yoyMedianPct": 4.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 48.53,
+          "avgHourly": 53.2
+        },
+        "British Columbia": {
+          "medianHourly": 52.88,
+          "avgHourly": 56.7
+        },
+        "Manitoba": {
+          "medianHourly": 44.1,
+          "avgHourly": 44.75
+        },
+        "New Brunswick": {
+          "medianHourly": 43.27,
+          "avgHourly": 45.89
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 44.23,
+          "avgHourly": 46.39
+        },
+        "Nova Scotia": {
+          "medianHourly": 45.81,
+          "avgHourly": 48.44
+        },
+        "Ontario": {
+          "medianHourly": 51.37,
+          "avgHourly": 55.74
+        },
+        "Prince Edward Island": {
+          "medianHourly": 43.12,
+          "avgHourly": 44.1
+        },
+        "Quebec": {
+          "medianHourly": 49.45,
+          "avgHourly": 51.48
+        },
+        "Saskatchewan": {
+          "medianHourly": 46.15,
+          "avgHourly": 48.09
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-natural-and-applied-sciences",
+      "name": "Professional occupations in natural and applied sciences",
+      "noc": "21",
+      "canada": {
+        "medianHourly": 50.19,
+        "avgHourly": 54.36,
+        "medianWeekly": 1923.2,
+        "avgWeekly": 2081.67,
+        "yoyMedianPct": 4.4
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 51.92,
+          "avgHourly": 56.78
+        },
+        "British Columbia": {
+          "medianHourly": 52.0,
+          "avgHourly": 56.2
+        },
+        "Manitoba": {
+          "medianHourly": 45.0,
+          "avgHourly": 46.05
+        },
+        "New Brunswick": {
+          "medianHourly": 44.59,
+          "avgHourly": 46.5
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 49.04,
+          "avgHourly": 51.77
+        },
+        "Nova Scotia": {
+          "medianHourly": 45.6,
+          "avgHourly": 47.98
+        },
+        "Ontario": {
+          "medianHourly": 51.28,
+          "avgHourly": 55.47
+        },
+        "Prince Edward Island": {
+          "medianHourly": 41.33,
+          "avgHourly": 43.49
+        },
+        "Quebec": {
+          "medianHourly": 49.45,
+          "avgHourly": 51.73
+        },
+        "Saskatchewan": {
+          "medianHourly": 48.08,
+          "avgHourly": 50.61
+        }
+      }
+    },
+    {
+      "slug": "occupations-in-front-line-public-protection-services",
+      "name": "Occupations in front-line public protection services",
+      "noc": "421",
+      "canada": {
+        "medianHourly": 50.08,
+        "avgHourly": 50.13,
+        "medianWeekly": 2115.45,
+        "avgWeekly": 2069.62,
+        "yoyMedianPct": 2.2
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 52.88,
+          "avgHourly": 53.06
+        },
+        "British Columbia": {
+          "medianHourly": 55.0,
+          "avgHourly": 55.99
+        },
+        "Manitoba": {
+          "medianHourly": 48.5,
+          "avgHourly": 49.7
+        },
+        "New Brunswick": {
+          "medianHourly": 45.19,
+          "avgHourly": 46.18
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 46.79,
+          "avgHourly": 46.51
+        },
+        "Nova Scotia": {
+          "medianHourly": 48.21,
+          "avgHourly": 49.18
+        },
+        "Ontario": {
+          "medianHourly": 50.96,
+          "avgHourly": 50.89
+        },
+        "Prince Edward Island": {
+          "medianHourly": 46.88,
+          "avgHourly": 47.48
+        },
+        "Quebec": {
+          "medianHourly": 44.36,
+          "avgHourly": 44.03
+        },
+        "Saskatchewan": {
+          "medianHourly": 53.85,
+          "avgHourly": 51.43
+        }
+      }
+    },
+    {
+      "slug": "therapy-and-assessment-professionals",
+      "name": "Therapy and assessment professionals",
+      "noc": "312",
+      "canada": {
+        "medianHourly": 50.0,
+        "avgHourly": 48.85,
+        "medianWeekly": 1614.38,
+        "avgWeekly": 1634.77,
+        "yoyMedianPct": 4.0
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 51.0,
+          "avgHourly": 55.56
+        },
+        "British Columbia": {
+          "medianHourly": 52.0,
+          "avgHourly": 54.94
+        },
+        "Manitoba": {
+          "medianHourly": 45.0,
+          "avgHourly": 46.7
+        },
+        "New Brunswick": {
+          "medianHourly": 47.42,
+          "avgHourly": 49.2
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 52.5,
+          "avgHourly": 50.77
+        },
+        "Nova Scotia": {
+          "medianHourly": 47.35,
+          "avgHourly": 50.23
+        },
+        "Ontario": {
+          "medianHourly": 51.1,
+          "avgHourly": 47.36
+        },
+        "Prince Edward Island": {
+          "medianHourly": 51.01,
+          "avgHourly": 47.25
+        },
+        "Quebec": {
+          "medianHourly": 45.0,
+          "avgHourly": 45.72
+        },
+        "Saskatchewan": {
+          "medianHourly": 43.27,
+          "avgHourly": 45.01
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-health",
+      "name": "Professional occupations in health",
+      "noc": "31",
+      "canada": {
+        "medianHourly": 47.8,
+        "avgHourly": 48.67,
+        "medianWeekly": 1644.1,
+        "avgWeekly": 1720.92,
+        "yoyMedianPct": 3.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 50.0,
+          "avgHourly": 51.27
+        },
+        "British Columbia": {
+          "medianHourly": 52.88,
+          "avgHourly": 53.63
+        },
+        "Manitoba": {
+          "medianHourly": 46.5,
+          "avgHourly": 47.38
+        },
+        "New Brunswick": {
+          "medianHourly": 46.0,
+          "avgHourly": 48.7
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 50.0,
+          "avgHourly": 49.69
+        },
+        "Nova Scotia": {
+          "medianHourly": 48.5,
+          "avgHourly": 48.0
+        },
+        "Ontario": {
+          "medianHourly": 45.99,
+          "avgHourly": 48.09
+        },
+        "Prince Edward Island": {
+          "medianHourly": 48.0,
+          "avgHourly": 47.78
+        },
+        "Quebec": {
+          "medianHourly": 44.0,
+          "avgHourly": 45.05
+        },
+        "Saskatchewan": {
+          "medianHourly": 50.0,
+          "avgHourly": 47.77
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-education-services",
+      "name": "Professional occupations in education services",
+      "noc": "412",
+      "canada": {
+        "medianHourly": 46.63,
+        "avgHourly": 47.58,
+        "medianWeekly": 1634.5,
+        "avgWeekly": 1566.63,
+        "yoyMedianPct": 4.3
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 44.1,
+          "avgHourly": 45.4
+        },
+        "British Columbia": {
+          "medianHourly": 46.15,
+          "avgHourly": 48.71
+        },
+        "Manitoba": {
+          "medianHourly": 43.27,
+          "avgHourly": 43.21
+        },
+        "New Brunswick": {
+          "medianHourly": 38.46,
+          "avgHourly": 38.72
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 48.08,
+          "avgHourly": 48.03
+        },
+        "Nova Scotia": {
+          "medianHourly": 43.27,
+          "avgHourly": 42.42
+        },
+        "Ontario": {
+          "medianHourly": 48.08,
+          "avgHourly": 48.87
+        },
+        "Prince Edward Island": {
+          "medianHourly": 42.0,
+          "avgHourly": 42.7
+        },
+        "Quebec": {
+          "medianHourly": 48.08,
+          "avgHourly": 48.4
+        },
+        "Saskatchewan": {
+          "medianHourly": 43.27,
+          "avgHourly": 43.16
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-law-education-social-community-and-government-services",
+      "name": "Professional occupations in law, education, social, community and government services",
+      "noc": "41",
+      "canada": {
+        "medianHourly": 46.15,
+        "avgHourly": 48.53,
+        "medianWeekly": 1634.8,
+        "avgWeekly": 1674.0,
+        "yoyMedianPct": 5.0
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 45.0,
+          "avgHourly": 48.14
+        },
+        "British Columbia": {
+          "medianHourly": 45.67,
+          "avgHourly": 49.62
+        },
+        "Manitoba": {
+          "medianHourly": 41.76,
+          "avgHourly": 42.82
+        },
+        "New Brunswick": {
+          "medianHourly": 40.87,
+          "avgHourly": 40.82
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 45.0,
+          "avgHourly": 46.5
+        },
+        "Nova Scotia": {
+          "medianHourly": 43.0,
+          "avgHourly": 43.29
+        },
+        "Ontario": {
+          "medianHourly": 48.08,
+          "avgHourly": 50.39
+        },
+        "Prince Edward Island": {
+          "medianHourly": 40.87,
+          "avgHourly": 41.42
+        },
+        "Quebec": {
+          "medianHourly": 47.34,
+          "avgHourly": 48.14
+        },
+        "Saskatchewan": {
+          "medianHourly": 42.74,
+          "avgHourly": 42.75
+        }
+      }
+    },
+    {
+      "slug": "nursing-and-allied-health-professionals",
+      "name": "Nursing and allied health professionals",
+      "noc": "313",
+      "canada": {
+        "medianHourly": 46.0,
+        "avgHourly": 46.0,
+        "medianWeekly": 1612.2,
+        "avgWeekly": 1608.01,
+        "yoyMedianPct": 2.2
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 50.0,
+          "avgHourly": 47.91
+        },
+        "British Columbia": {
+          "medianHourly": 53.85,
+          "avgHourly": 51.41
+        },
+        "Manitoba": {
+          "medianHourly": 46.77,
+          "avgHourly": 46.78
+        },
+        "New Brunswick": {
+          "medianHourly": 45.67,
+          "avgHourly": 44.03
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 49.0,
+          "avgHourly": 46.91
+        },
+        "Nova Scotia": {
+          "medianHourly": 47.5,
+          "avgHourly": 45.2
+        },
+        "Ontario": {
+          "medianHourly": 44.2,
+          "avgHourly": 45.29
+        },
+        "Prince Edward Island": {
+          "medianHourly": 45.96,
+          "avgHourly": 45.16
+        },
+        "Quebec": {
+          "medianHourly": 42.0,
+          "avgHourly": 41.94
+        },
+        "Saskatchewan": {
+          "medianHourly": 49.0,
+          "avgHourly": 46.37
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-government-services",
+      "name": "Professional occupations in government services",
+      "noc": "414",
+      "canada": {
+        "medianHourly": 45.67,
+        "avgHourly": 48.2,
+        "medianWeekly": 1700.0,
+        "avgWeekly": 1772.62,
+        "yoyMedianPct": 5.2
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 45.12,
+          "avgHourly": 47.29
+        },
+        "British Columbia": {
+          "medianHourly": 42.42,
+          "avgHourly": 45.78
+        },
+        "Manitoba": {
+          "medianHourly": 41.54,
+          "avgHourly": 42.88
+        },
+        "New Brunswick": {
+          "medianHourly": 42.79,
+          "avgHourly": 43.13
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 44.7,
+          "avgHourly": 45.04
+        },
+        "Nova Scotia": {
+          "medianHourly": 43.8,
+          "avgHourly": 45.3
+        },
+        "Ontario": {
+          "medianHourly": 48.34,
+          "avgHourly": 51.38
+        },
+        "Prince Edward Island": {
+          "medianHourly": 41.12,
+          "avgHourly": 42.03
+        },
+        "Quebec": {
+          "medianHourly": 45.98,
+          "avgHourly": 46.44
+        },
+        "Saskatchewan": {
+          "medianHourly": 41.0,
+          "avgHourly": 41.55
+        }
+      }
+    },
+    {
+      "slug": "natural-and-applied-sciences-and-related-occupations-except-management",
+      "name": "Natural and applied sciences and related occupations, except management",
+      "noc": "21-22",
+      "canada": {
+        "medianHourly": 45.66,
+        "avgHourly": 49.08,
+        "medianWeekly": 1733.2,
+        "avgWeekly": 1879.55,
+        "yoyMedianPct": 5.8
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 48.0,
+          "avgHourly": 51.66
+        },
+        "British Columbia": {
+          "medianHourly": 45.67,
+          "avgHourly": 50.62
+        },
+        "Manitoba": {
+          "medianHourly": 39.23,
+          "avgHourly": 41.43
+        },
+        "New Brunswick": {
+          "medianHourly": 37.5,
+          "avgHourly": 40.71
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 42.0,
+          "avgHourly": 45.28
+        },
+        "Nova Scotia": {
+          "medianHourly": 41.27,
+          "avgHourly": 44.17
+        },
+        "Ontario": {
+          "medianHourly": 46.78,
+          "avgHourly": 50.5
+        },
+        "Prince Edward Island": {
+          "medianHourly": 36.06,
+          "avgHourly": 38.34
+        },
+        "Quebec": {
+          "medianHourly": 43.75,
+          "avgHourly": 46.34
+        },
+        "Saskatchewan": {
+          "medianHourly": 44.71,
+          "avgHourly": 46.36
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-natural-sciences",
+      "name": "Professional occupations in natural sciences",
+      "noc": "211",
+      "canada": {
+        "medianHourly": 44.87,
+        "avgHourly": 50.16,
+        "medianWeekly": 1680.0,
+        "avgWeekly": 1879.59,
+        "yoyMedianPct": 6.8
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 52.88,
+          "avgHourly": 58.31
+        },
+        "British Columbia": {
+          "medianHourly": 44.87,
+          "avgHourly": 46.35
+        },
+        "Manitoba": {
+          "medianHourly": 42.7,
+          "avgHourly": 44.98
+        },
+        "New Brunswick": {
+          "medianHourly": 46.15,
+          "avgHourly": 42.41
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 50.77,
+          "avgHourly": 53.76
+        },
+        "Nova Scotia": {
+          "medianHourly": 40.87,
+          "avgHourly": 41.32
+        },
+        "Ontario": {
+          "medianHourly": 43.08,
+          "avgHourly": 52.09
+        },
+        "Prince Edward Island": {
+          "medianHourly": 34.93,
+          "avgHourly": 38.23
+        },
+        "Quebec": {
+          "medianHourly": 43.08,
+          "avgHourly": 44.73
+        },
+        "Saskatchewan": {
+          "medianHourly": 45.67,
+          "avgHourly": 53.01
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-finance",
+      "name": "Professional occupations in finance",
+      "noc": "111",
+      "canada": {
+        "medianHourly": 42.79,
+        "avgHourly": 48.03,
+        "medianWeekly": 1615.5,
+        "avgWeekly": 1829.35,
+        "yoyMedianPct": 4.7
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 43.46,
+          "avgHourly": 49.4
+        },
+        "British Columbia": {
+          "medianHourly": 43.27,
+          "avgHourly": 50.84
+        },
+        "Manitoba": {
+          "medianHourly": 36.65,
+          "avgHourly": 40.87
+        },
+        "New Brunswick": {
+          "medianHourly": 35.9,
+          "avgHourly": 40.58
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 43.84,
+          "avgHourly": 46.6
+        },
+        "Nova Scotia": {
+          "medianHourly": 36.32,
+          "avgHourly": 41.3
+        },
+        "Ontario": {
+          "medianHourly": 43.27,
+          "avgHourly": 48.4
+        },
+        "Prince Edward Island": {
+          "medianHourly": 42.67,
+          "avgHourly": 46.94
+        },
+        "Quebec": {
+          "medianHourly": 42.86,
+          "avgHourly": 46.88
+        },
+        "Saskatchewan": {
+          "medianHourly": 41.03,
+          "avgHourly": 47.64
+        }
+      }
+    },
+    {
+      "slug": "supervisors-and-occupations-in-natural-resources-agriculture-and-related-production",
+      "name": "Supervisors and occupations in natural resources, agriculture and related production",
+      "noc": "82-83",
+      "canada": {
+        "medianHourly": 42.0,
+        "avgHourly": 44.47,
+        "medianWeekly": 1923.0,
+        "avgWeekly": 2144.84,
+        "yoyMedianPct": 5.0
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 47.38,
+          "avgHourly": 51.18
+        },
+        "British Columbia": {
+          "medianHourly": 45.0,
+          "avgHourly": 45.23
+        },
+        "Manitoba": {
+          "medianHourly": 40.0,
+          "avgHourly": 39.65
+        },
+        "New Brunswick": {
+          "medianHourly": 28.57,
+          "avgHourly": 31.85
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 46.15,
+          "avgHourly": 46.46
+        },
+        "Nova Scotia": {
+          "medianHourly": 27.35,
+          "avgHourly": 29.79
+        },
+        "Ontario": {
+          "medianHourly": 38.46,
+          "avgHourly": 41.16
+        },
+        "Prince Edward Island": {
+          "medianHourly": 24.04,
+          "avgHourly": 28.76
+        },
+        "Quebec": {
+          "medianHourly": 38.0,
+          "avgHourly": 40.17
+        },
+        "Saskatchewan": {
+          "medianHourly": 48.0,
+          "avgHourly": 47.93
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-finance-and-business",
+      "name": "Professional occupations in finance and business",
+      "noc": "11",
+      "canada": {
+        "medianHourly": 41.83,
+        "avgHourly": 46.18,
+        "medianWeekly": 1576.88,
+        "avgWeekly": 1738.57,
+        "yoyMedianPct": 4.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 43.59,
+          "avgHourly": 47.87
+        },
+        "British Columbia": {
+          "medianHourly": 41.03,
+          "avgHourly": 46.73
+        },
+        "Manitoba": {
+          "medianHourly": 35.48,
+          "avgHourly": 39.63
+        },
+        "New Brunswick": {
+          "medianHourly": 36.92,
+          "avgHourly": 38.53
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 42.45,
+          "avgHourly": 45.69
+        },
+        "Nova Scotia": {
+          "medianHourly": 37.26,
+          "avgHourly": 41.14
+        },
+        "Ontario": {
+          "medianHourly": 43.08,
+          "avgHourly": 47.26
+        },
+        "Prince Edward Island": {
+          "medianHourly": 37.5,
+          "avgHourly": 40.99
+        },
+        "Quebec": {
+          "medianHourly": 41.33,
+          "avgHourly": 44.74
+        },
+        "Saskatchewan": {
+          "medianHourly": 40.25,
+          "avgHourly": 45.4
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-business",
+      "name": "Professional occupations in business",
+      "noc": "112",
+      "canada": {
+        "medianHourly": 41.03,
+        "avgHourly": 44.18,
+        "medianWeekly": 1538.63,
+        "avgWeekly": 1640.37,
+        "yoyMedianPct": 4.1
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 44.23,
+          "avgHourly": 46.21
+        },
+        "British Columbia": {
+          "medianHourly": 39.7,
+          "avgHourly": 42.26
+        },
+        "Manitoba": {
+          "medianHourly": 33.46,
+          "avgHourly": 38.27
+        },
+        "New Brunswick": {
+          "medianHourly": 37.5,
+          "avgHourly": 37.09
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 40.38,
+          "avgHourly": 44.96
+        },
+        "Nova Scotia": {
+          "medianHourly": 39.56,
+          "avgHourly": 40.94
+        },
+        "Ontario": {
+          "medianHourly": 42.09,
+          "avgHourly": 45.93
+        },
+        "Prince Edward Island": {
+          "medianHourly": 35.1,
+          "avgHourly": 37.71
+        },
+        "Quebec": {
+          "medianHourly": 41.0,
+          "avgHourly": 42.69
+        },
+        "Saskatchewan": {
+          "medianHourly": 39.66,
+          "avgHourly": 43.23
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-social-and-community-services",
+      "name": "Professional occupations in social and community services",
+      "noc": "413",
+      "canada": {
+        "medianHourly": 40.0,
+        "avgHourly": 41.5,
+        "medianWeekly": 1409.1,
+        "avgWeekly": 1439.75,
+        "yoyMedianPct": 7.9
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 43.27,
+          "avgHourly": 43.87
+        },
+        "British Columbia": {
+          "medianHourly": 43.27,
+          "avgHourly": 45.01
+        },
+        "Manitoba": {
+          "medianHourly": 36.86,
+          "avgHourly": 38.52
+        },
+        "New Brunswick": {
+          "medianHourly": 37.89,
+          "avgHourly": 38.56
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 39.93,
+          "avgHourly": 38.81
+        },
+        "Nova Scotia": {
+          "medianHourly": 35.34,
+          "avgHourly": 37.31
+        },
+        "Ontario": {
+          "medianHourly": 36.06,
+          "avgHourly": 40.28
+        },
+        "Prince Edward Island": {
+          "medianHourly": 36.41,
+          "avgHourly": 36.81
+        },
+        "Quebec": {
+          "medianHourly": 42.55,
+          "avgHourly": 42.77
+        },
+        "Saskatchewan": {
+          "medianHourly": 38.14,
+          "avgHourly": 38.48
+        }
+      }
+    },
+    {
+      "slug": "professional-occupations-in-art-and-culture",
+      "name": "Professional occupations in art and culture",
+      "noc": "51",
+      "canada": {
+        "medianHourly": 39.11,
+        "avgHourly": 41.97,
+        "medianWeekly": 1442.4,
+        "avgWeekly": 1510.02,
+        "yoyMedianPct": 1.7
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 35.77,
+          "avgHourly": 38.14
+        },
+        "British Columbia": {
+          "medianHourly": 42.04,
+          "avgHourly": 43.01
+        },
+        "Manitoba": {
+          "medianHourly": 28.31,
+          "avgHourly": 29.4
+        },
+        "New Brunswick": {
+          "medianHourly": 36.92,
+          "avgHourly": 39.96
+        },
+        "Nova Scotia": {
+          "medianHourly": 35.06,
+          "avgHourly": 35.0
+        },
+        "Ontario": {
+          "medianHourly": 39.9,
+          "avgHourly": 42.98
+        },
+        "Quebec": {
+          "medianHourly": 40.0,
+          "avgHourly": 42.96
+        },
+        "Saskatchewan": {
+          "medianHourly": 34.69,
+          "avgHourly": 37.91
+        }
+      }
+    },
+    {
+      "slug": "middle-management-occupations-in-retail-and-wholesale-trade-and-customer-services",
+      "name": "Middle management occupations in retail and wholesale trade and customer services",
+      "noc": "60",
+      "canada": {
+        "medianHourly": 39.05,
+        "avgHourly": 46.14,
+        "medianWeekly": 1600.0,
+        "avgWeekly": 1849.99,
+        "yoyMedianPct": -9.8
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 38.94,
+          "avgHourly": 48.67
+        },
+        "British Columbia": {
+          "medianHourly": 41.35,
+          "avgHourly": 46.34
+        },
+        "Manitoba": {
+          "medianHourly": 31.25,
+          "avgHourly": 39.17
+        },
+        "New Brunswick": {
+          "medianHourly": 31.25,
+          "avgHourly": 35.67
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 30.0,
+          "avgHourly": 39.18
+        },
+        "Nova Scotia": {
+          "medianHourly": 32.82,
+          "avgHourly": 42.45
+        },
+        "Ontario": {
+          "medianHourly": 43.27,
+          "avgHourly": 49.22
+        },
+        "Prince Edward Island": {
+          "medianHourly": 30.53,
+          "avgHourly": 34.13
+        },
+        "Quebec": {
+          "medianHourly": 35.0,
+          "avgHourly": 43.16
+        },
+        "Saskatchewan": {
+          "medianHourly": 38.46,
+          "avgHourly": 39.49
+        }
+      }
+    },
+    {
+      "slug": "supervisors-central-control-and-process-operators-in-processing-manufacturing-and-utilities-and-aircraft-assemblers-and-inspectors",
+      "name": "Supervisors, central control and process operators in processing, manufacturing and utilities and aircraft assemblers and inspectors",
+      "noc": "92-93",
+      "canada": {
+        "medianHourly": 39.0,
+        "avgHourly": 42.44,
+        "medianWeekly": 1580.4,
+        "avgWeekly": 1738.52,
+        "yoyMedianPct": 7.2
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 50.0,
+          "avgHourly": 53.78
+        },
+        "British Columbia": {
+          "medianHourly": 42.75,
+          "avgHourly": 45.49
+        },
+        "Manitoba": {
+          "medianHourly": 35.69,
+          "avgHourly": 36.43
+        },
+        "New Brunswick": {
+          "medianHourly": 38.22,
+          "avgHourly": 41.76
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 40.07,
+          "avgHourly": 40.29
+        },
+        "Nova Scotia": {
+          "medianHourly": 35.28,
+          "avgHourly": 37.78
+        },
+        "Ontario": {
+          "medianHourly": 37.73,
+          "avgHourly": 40.5
+        },
+        "Prince Edward Island": {
+          "medianHourly": 31.0,
+          "avgHourly": 31.47
+        },
+        "Quebec": {
+          "medianHourly": 35.58,
+          "avgHourly": 38.66
+        },
+        "Saskatchewan": {
+          "medianHourly": 42.42,
+          "avgHourly": 45.0
+        }
+      }
+    },
+    {
+      "slug": "occupations-in-education-law-and-social-community-and-government-services-except-management",
+      "name": "Occupations in education, law and social, community and government services, except management",
+      "noc": "41-45",
+      "canada": {
+        "medianHourly": 38.0,
+        "avgHourly": 41.6,
+        "medianWeekly": 1346.0,
+        "avgWeekly": 1438.09,
+        "yoyMedianPct": 5.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 38.21,
+          "avgHourly": 40.86
+        },
+        "British Columbia": {
+          "medianHourly": 37.26,
+          "avgHourly": 42.74
+        },
+        "Manitoba": {
+          "medianHourly": 32.05,
+          "avgHourly": 35.79
+        },
+        "New Brunswick": {
+          "medianHourly": 33.65,
+          "avgHourly": 36.12
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 34.62,
+          "avgHourly": 36.99
+        },
+        "Nova Scotia": {
+          "medianHourly": 33.27,
+          "avgHourly": 37.11
+        },
+        "Ontario": {
+          "medianHourly": 39.0,
+          "avgHourly": 43.55
+        },
+        "Prince Edward Island": {
+          "medianHourly": 33.69,
+          "avgHourly": 35.87
+        },
+        "Quebec": {
+          "medianHourly": 38.82,
+          "avgHourly": 41.25
+        },
+        "Saskatchewan": {
+          "medianHourly": 34.62,
+          "avgHourly": 37.04
+        }
+      }
+    },
+    {
+      "slug": "technical-trades-and-transportation-officers-and-controllers",
+      "name": "Technical trades and transportation officers and controllers",
+      "noc": "72",
+      "canada": {
+        "medianHourly": 37.0,
+        "avgHourly": 38.48,
+        "medianWeekly": 1480.0,
+        "avgWeekly": 1557.41,
+        "yoyMedianPct": 5.7
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 40.0,
+          "avgHourly": 41.86
+        },
+        "British Columbia": {
+          "medianHourly": 40.0,
+          "avgHourly": 40.96
+        },
+        "Manitoba": {
+          "medianHourly": 35.0,
+          "avgHourly": 36.8
+        },
+        "New Brunswick": {
+          "medianHourly": 30.0,
+          "avgHourly": 32.99
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 37.94,
+          "avgHourly": 39.64
+        },
+        "Nova Scotia": {
+          "medianHourly": 30.0,
+          "avgHourly": 32.95
+        },
+        "Ontario": {
+          "medianHourly": 36.06,
+          "avgHourly": 38.35
+        },
+        "Prince Edward Island": {
+          "medianHourly": 30.0,
+          "avgHourly": 30.4
+        },
+        "Quebec": {
+          "medianHourly": 35.0,
+          "avgHourly": 36.48
+        },
+        "Saskatchewan": {
+          "medianHourly": 37.5,
+          "avgHourly": 37.94
+        }
+      }
+    },
+    {
+      "slug": "technical-occupations-related-to-natural-and-applied-sciences",
+      "name": "Technical occupations related to natural and applied sciences",
+      "noc": "22",
+      "canada": {
+        "medianHourly": 36.92,
+        "avgHourly": 39.46,
+        "medianWeekly": 1425.0,
+        "avgWeekly": 1510.83,
+        "yoyMedianPct": 6.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 40.38,
+          "avgHourly": 43.73
+        },
+        "British Columbia": {
+          "medianHourly": 37.0,
+          "avgHourly": 38.83
+        },
+        "Manitoba": {
+          "medianHourly": 34.74,
+          "avgHourly": 36.35
+        },
+        "New Brunswick": {
+          "medianHourly": 31.25,
+          "avgHourly": 34.39
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 37.0,
+          "avgHourly": 38.89
+        },
+        "Nova Scotia": {
+          "medianHourly": 36.06,
+          "avgHourly": 36.92
+        },
+        "Ontario": {
+          "medianHourly": 36.92,
+          "avgHourly": 39.75
+        },
+        "Prince Edward Island": {
+          "medianHourly": 30.0,
+          "avgHourly": 31.72
+        },
+        "Quebec": {
+          "medianHourly": 36.0,
+          "avgHourly": 37.87
+        },
+        "Saskatchewan": {
+          "medianHourly": 38.77,
+          "avgHourly": 41.9
+        }
+      }
+    },
+    {
+      "slug": "health-occupations-except-management",
+      "name": "Health occupations, except management",
+      "noc": "31-33",
+      "canada": {
+        "medianHourly": 35.0,
+        "avgHourly": 38.24,
+        "medianWeekly": 1200.0,
+        "avgWeekly": 1330.83,
+        "yoyMedianPct": 4.5
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 36.28,
+          "avgHourly": 40.66
+        },
+        "British Columbia": {
+          "medianHourly": 40.0,
+          "avgHourly": 42.47
+        },
+        "Manitoba": {
+          "medianHourly": 34.51,
+          "avgHourly": 36.44
+        },
+        "New Brunswick": {
+          "medianHourly": 33.75,
+          "avgHourly": 36.98
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 33.26,
+          "avgHourly": 37.59
+        },
+        "Nova Scotia": {
+          "medianHourly": 35.18,
+          "avgHourly": 37.32
+        },
+        "Ontario": {
+          "medianHourly": 35.9,
+          "avgHourly": 38.64
+        },
+        "Prince Edward Island": {
+          "medianHourly": 38.59,
+          "avgHourly": 38.13
+        },
+        "Quebec": {
+          "medianHourly": 30.0,
+          "avgHourly": 34.54
+        },
+        "Saskatchewan": {
+          "medianHourly": 38.0,
+          "avgHourly": 37.08
+        }
+      }
+    },
+    {
+      "slug": "technical-occupations-in-health",
+      "name": "Technical occupations in health",
+      "noc": "32",
+      "canada": {
+        "medianHourly": 35.0,
+        "avgHourly": 36.43,
+        "medianWeekly": 1224.0,
+        "avgWeekly": 1266.71,
+        "yoyMedianPct": 4.5
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 35.87,
+          "avgHourly": 39.63
+        },
+        "British Columbia": {
+          "medianHourly": 37.73,
+          "avgHourly": 39.33
+        },
+        "Manitoba": {
+          "medianHourly": 35.5,
+          "avgHourly": 36.85
+        },
+        "New Brunswick": {
+          "medianHourly": 33.17,
+          "avgHourly": 33.66
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 32.64,
+          "avgHourly": 34.36
+        },
+        "Nova Scotia": {
+          "medianHourly": 32.0,
+          "avgHourly": 32.96
+        },
+        "Ontario": {
+          "medianHourly": 38.0,
+          "avgHourly": 38.32
+        },
+        "Prince Edward Island": {
+          "medianHourly": 38.0,
+          "avgHourly": 37.25
+        },
+        "Quebec": {
+          "medianHourly": 30.0,
+          "avgHourly": 31.66
+        },
+        "Saskatchewan": {
+          "medianHourly": 38.0,
+          "avgHourly": 37.44
+        }
+      }
+    },
+    {
+      "slug": "administrative-and-financial-supervisors-and-specialized-administrative-occupations",
+      "name": "Administrative and financial supervisors and specialized administrative occupations",
+      "noc": "12",
+      "canada": {
+        "medianHourly": 34.13,
+        "avgHourly": 37.03,
+        "medianWeekly": 1276.5,
+        "avgWeekly": 1348.73,
+        "yoyMedianPct": 3.9
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 34.0,
+          "avgHourly": 36.88
+        },
+        "British Columbia": {
+          "medianHourly": 35.0,
+          "avgHourly": 37.46
+        },
+        "Manitoba": {
+          "medianHourly": 32.97,
+          "avgHourly": 34.38
+        },
+        "New Brunswick": {
+          "medianHourly": 30.98,
+          "avgHourly": 31.82
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 33.33,
+          "avgHourly": 34.78
+        },
+        "Nova Scotia": {
+          "medianHourly": 32.84,
+          "avgHourly": 34.63
+        },
+        "Ontario": {
+          "medianHourly": 35.38,
+          "avgHourly": 38.68
+        },
+        "Prince Edward Island": {
+          "medianHourly": 32.31,
+          "avgHourly": 33.44
+        },
+        "Quebec": {
+          "medianHourly": 33.89,
+          "avgHourly": 35.96
+        },
+        "Saskatchewan": {
+          "medianHourly": 31.41,
+          "avgHourly": 34.24
+        }
+      }
+    },
+    {
+      "slug": "technical-occupations-in-art-culture-and-sport",
+      "name": "Technical occupations in art, culture and sport",
+      "noc": "52",
+      "canada": {
+        "medianHourly": 33.0,
+        "avgHourly": 36.24,
+        "medianWeekly": 1250.1,
+        "avgWeekly": 1344.44,
+        "yoyMedianPct": 5.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 28.0,
+          "avgHourly": 32.74
+        },
+        "British Columbia": {
+          "medianHourly": 38.46,
+          "avgHourly": 44.31
+        },
+        "Manitoba": {
+          "medianHourly": 25.0,
+          "avgHourly": 26.53
+        },
+        "New Brunswick": {
+          "medianHourly": 25.69,
+          "avgHourly": 28.87
+        },
+        "Nova Scotia": {
+          "medianHourly": 36.34,
+          "avgHourly": 38.4
+        },
+        "Ontario": {
+          "medianHourly": 32.69,
+          "avgHourly": 35.14
+        },
+        "Prince Edward Island": {
+          "medianHourly": 29.0,
+          "avgHourly": 32.63
+        },
+        "Quebec": {
+          "medianHourly": 32.0,
+          "avgHourly": 34.64
+        },
+        "Saskatchewan": {
+          "medianHourly": 25.0,
+          "avgHourly": 28.86
+        }
+      }
+    },
+    {
+      "slug": "business-finance-and-administration-occupations-except-management",
+      "name": "Business, finance and administration occupations, except management",
+      "noc": "11-14",
+      "canada": {
+        "medianHourly": 31.25,
+        "avgHourly": 35.6,
+        "medianWeekly": 1157.63,
+        "avgWeekly": 1289.9,
+        "yoyMedianPct": 4.2
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 31.25,
+          "avgHourly": 35.56
+        },
+        "British Columbia": {
+          "medianHourly": 32.0,
+          "avgHourly": 36.39
+        },
+        "Manitoba": {
+          "medianHourly": 27.5,
+          "avgHourly": 31.03
+        },
+        "New Brunswick": {
+          "medianHourly": 28.21,
+          "avgHourly": 30.68
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 29.0,
+          "avgHourly": 32.2
+        },
+        "Nova Scotia": {
+          "medianHourly": 29.02,
+          "avgHourly": 32.57
+        },
+        "Ontario": {
+          "medianHourly": 32.0,
+          "avgHourly": 37.05
+        },
+        "Prince Edward Island": {
+          "medianHourly": 30.0,
+          "avgHourly": 31.78
+        },
+        "Quebec": {
+          "medianHourly": 31.0,
+          "avgHourly": 34.57
+        },
+        "Saskatchewan": {
+          "medianHourly": 28.21,
+          "avgHourly": 32.48
+        }
+      }
+    },
+    {
+      "slug": "total-employees-all-occupations",
+      "name": "Total employees, all occupations",
+      "noc": "00-95",
+      "canada": {
+        "medianHourly": 30.77,
+        "avgHourly": 36.4,
+        "medianWeekly": 1160.0,
+        "avgWeekly": 1329.77,
+        "yoyMedianPct": 2.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 32.0,
+          "avgHourly": 37.35
+        },
+        "British Columbia": {
+          "medianHourly": 32.49,
+          "avgHourly": 37.95
+        },
+        "Manitoba": {
+          "medianHourly": 26.75,
+          "avgHourly": 31.63
+        },
+        "New Brunswick": {
+          "medianHourly": 27.0,
+          "avgHourly": 31.27
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 28.0,
+          "avgHourly": 33.42
+        },
+        "Nova Scotia": {
+          "medianHourly": 27.37,
+          "avgHourly": 32.39
+        },
+        "Ontario": {
+          "medianHourly": 31.25,
+          "avgHourly": 37.72
+        },
+        "Prince Edward Island": {
+          "medianHourly": 26.63,
+          "avgHourly": 30.11
+        },
+        "Quebec": {
+          "medianHourly": 30.0,
+          "avgHourly": 35.05
+        },
+        "Saskatchewan": {
+          "medianHourly": 28.85,
+          "avgHourly": 33.39
+        }
+      }
+    },
+    {
+      "slug": "trades-transport-and-equipment-operators-and-related-occupations-except-management",
+      "name": "Trades, transport and equipment operators and related occupations, except management",
+      "noc": "72-75",
+      "canada": {
+        "medianHourly": 30.75,
+        "avgHourly": 33.46,
+        "medianWeekly": 1242.0,
+        "avgWeekly": 1337.72,
+        "yoyMedianPct": 2.5
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 33.84,
+          "avgHourly": 35.86
+        },
+        "British Columbia": {
+          "medianHourly": 35.0,
+          "avgHourly": 36.31
+        },
+        "Manitoba": {
+          "medianHourly": 28.0,
+          "avgHourly": 31.12
+        },
+        "New Brunswick": {
+          "medianHourly": 26.5,
+          "avgHourly": 29.49
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 30.0,
+          "avgHourly": 33.95
+        },
+        "Nova Scotia": {
+          "medianHourly": 27.0,
+          "avgHourly": 29.35
+        },
+        "Ontario": {
+          "medianHourly": 30.0,
+          "avgHourly": 32.85
+        },
+        "Prince Edward Island": {
+          "medianHourly": 26.49,
+          "avgHourly": 27.42
+        },
+        "Quebec": {
+          "medianHourly": 30.57,
+          "avgHourly": 32.58
+        },
+        "Saskatchewan": {
+          "medianHourly": 30.0,
+          "avgHourly": 32.78
+        }
+      }
+    },
+    {
+      "slug": "assisting-occupations-in-education-and-in-legal-and-public-protection",
+      "name": "Assisting occupations in education and in legal and public protection",
+      "noc": "43",
+      "canada": {
+        "medianHourly": 29.74,
+        "avgHourly": 31.4,
+        "medianWeekly": 961.45,
+        "avgWeekly": 1010.68,
+        "yoyMedianPct": 8.1
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 26.0,
+          "avgHourly": 28.34
+        },
+        "British Columbia": {
+          "medianHourly": 32.43,
+          "avgHourly": 33.74
+        },
+        "Manitoba": {
+          "medianHourly": 25.0,
+          "avgHourly": 27.74
+        },
+        "New Brunswick": {
+          "medianHourly": 32.45,
+          "avgHourly": 33.9
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 27.65,
+          "avgHourly": 29.51
+        },
+        "Nova Scotia": {
+          "medianHourly": 26.8,
+          "avgHourly": 28.56
+        },
+        "Ontario": {
+          "medianHourly": 30.05,
+          "avgHourly": 31.65
+        },
+        "Prince Edward Island": {
+          "medianHourly": 28.0,
+          "avgHourly": 28.64
+        },
+        "Quebec": {
+          "medianHourly": 28.0,
+          "avgHourly": 33.88
+        },
+        "Saskatchewan": {
+          "medianHourly": 25.67,
+          "avgHourly": 28.92
+        }
+      }
+    },
+    {
+      "slug": "administrative-occupations-and-transportation-logistics-occupations",
+      "name": "Administrative occupations and transportation logistics occupations",
+      "noc": "13",
+      "canada": {
+        "medianHourly": 29.33,
+        "avgHourly": 31.72,
+        "medianWeekly": 1076.8,
+        "avgWeekly": 1113.03,
+        "yoyMedianPct": 4.7
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 31.0,
+          "avgHourly": 32.63
+        },
+        "British Columbia": {
+          "medianHourly": 30.77,
+          "avgHourly": 33.07
+        },
+        "Manitoba": {
+          "medianHourly": 27.0,
+          "avgHourly": 29.28
+        },
+        "New Brunswick": {
+          "medianHourly": 28.85,
+          "avgHourly": 29.84
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 27.7,
+          "avgHourly": 29.22
+        },
+        "Nova Scotia": {
+          "medianHourly": 28.0,
+          "avgHourly": 29.89
+        },
+        "Ontario": {
+          "medianHourly": 30.29,
+          "avgHourly": 33.09
+        },
+        "Prince Edward Island": {
+          "medianHourly": 30.3,
+          "avgHourly": 30.59
+        },
+        "Quebec": {
+          "medianHourly": 27.95,
+          "avgHourly": 29.94
+        },
+        "Saskatchewan": {
+          "medianHourly": 27.44,
+          "avgHourly": 30.1
+        }
+      }
+    },
+    {
+      "slug": "mail-and-message-distribution-other-transport-equipment-operators-and-related-maintenance-workers",
+      "name": "Mail and message distribution, other transport equipment operators and related maintenance workers",
+      "noc": "74",
+      "canada": {
+        "medianHourly": 29.33,
+        "avgHourly": 29.59,
+        "medianWeekly": 1153.8,
+        "avgWeekly": 1122.49,
+        "yoyMedianPct": 4.7
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 31.25,
+          "avgHourly": 32.02
+        },
+        "British Columbia": {
+          "medianHourly": 29.5,
+          "avgHourly": 30.86
+        },
+        "Manitoba": {
+          "medianHourly": 26.0,
+          "avgHourly": 27.23
+        },
+        "New Brunswick": {
+          "medianHourly": 28.0,
+          "avgHourly": 27.81
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 27.75,
+          "avgHourly": 28.48
+        },
+        "Nova Scotia": {
+          "medianHourly": 25.0,
+          "avgHourly": 27.39
+        },
+        "Ontario": {
+          "medianHourly": 29.36,
+          "avgHourly": 28.91
+        },
+        "Prince Edward Island": {
+          "medianHourly": 27.0,
+          "avgHourly": 28.42
+        },
+        "Quebec": {
+          "medianHourly": 28.0,
+          "avgHourly": 29.43
+        },
+        "Saskatchewan": {
+          "medianHourly": 28.0,
+          "avgHourly": 27.92
+        }
+      }
+    },
+    {
+      "slug": "general-trades",
+      "name": "General trades",
+      "noc": "73",
+      "canada": {
+        "medianHourly": 29.0,
+        "avgHourly": 30.68,
+        "medianWeekly": 1200.0,
+        "avgWeekly": 1248.78,
+        "yoyMedianPct": 3.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 31.0,
+          "avgHourly": 32.01
+        },
+        "British Columbia": {
+          "medianHourly": 32.26,
+          "avgHourly": 33.49
+        },
+        "Manitoba": {
+          "medianHourly": 25.64,
+          "avgHourly": 27.47
+        },
+        "New Brunswick": {
+          "medianHourly": 25.0,
+          "avgHourly": 27.04
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 25.0,
+          "avgHourly": 27.46
+        },
+        "Nova Scotia": {
+          "medianHourly": 26.0,
+          "avgHourly": 26.98
+        },
+        "Ontario": {
+          "medianHourly": 29.0,
+          "avgHourly": 30.36
+        },
+        "Prince Edward Island": {
+          "medianHourly": 24.75,
+          "avgHourly": 24.81
+        },
+        "Quebec": {
+          "medianHourly": 29.0,
+          "avgHourly": 30.65
+        },
+        "Saskatchewan": {
+          "medianHourly": 28.0,
+          "avgHourly": 29.81
+        }
+      }
+    },
+    {
+      "slug": "front-line-public-protection-services-and-paraprofessional-occupations-in-legal-social-community-education-services",
+      "name": "Front-line public protection services and paraprofessional occupations in legal, social, community, education services",
+      "noc": "42",
+      "canada": {
+        "medianHourly": 28.08,
+        "avgHourly": 32.5,
+        "medianWeekly": 1020.95,
+        "avgWeekly": 1183.94,
+        "yoyMedianPct": 2.9
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 26.0,
+          "avgHourly": 33.0
+        },
+        "British Columbia": {
+          "medianHourly": 29.6,
+          "avgHourly": 34.72
+        },
+        "Manitoba": {
+          "medianHourly": 23.0,
+          "avgHourly": 29.17
+        },
+        "New Brunswick": {
+          "medianHourly": 25.48,
+          "avgHourly": 29.94
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 26.0,
+          "avgHourly": 29.77
+        },
+        "Nova Scotia": {
+          "medianHourly": 27.79,
+          "avgHourly": 30.77
+        },
+        "Ontario": {
+          "medianHourly": 28.85,
+          "avgHourly": 33.63
+        },
+        "Prince Edward Island": {
+          "medianHourly": 29.33,
+          "avgHourly": 30.15
+        },
+        "Quebec": {
+          "medianHourly": 28.85,
+          "avgHourly": 30.92
+        },
+        "Saskatchewan": {
+          "medianHourly": 25.0,
+          "avgHourly": 30.68
+        }
+      }
+    },
+    {
+      "slug": "occupations-in-art-culture-recreation-and-sport-except-management",
+      "name": "Occupations in art, culture, recreation and sport, except management",
+      "noc": "51-55",
+      "canada": {
+        "medianHourly": 27.43,
+        "avgHourly": 31.39,
+        "medianWeekly": 865.44,
+        "avgWeekly": 972.98,
+        "yoyMedianPct": 3.7
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 25.0,
+          "avgHourly": 28.72
+        },
+        "British Columbia": {
+          "medianHourly": 31.7,
+          "avgHourly": 36.52
+        },
+        "Manitoba": {
+          "medianHourly": 22.0,
+          "avgHourly": 25.05
+        },
+        "New Brunswick": {
+          "medianHourly": 24.04,
+          "avgHourly": 27.46
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 18.22,
+          "avgHourly": 22.3
+        },
+        "Nova Scotia": {
+          "medianHourly": 25.35,
+          "avgHourly": 29.76
+        },
+        "Ontario": {
+          "medianHourly": 25.0,
+          "avgHourly": 31.06
+        },
+        "Prince Edward Island": {
+          "medianHourly": 22.5,
+          "avgHourly": 26.01
+        },
+        "Quebec": {
+          "medianHourly": 28.35,
+          "avgHourly": 31.55
+        },
+        "Saskatchewan": {
+          "medianHourly": 21.25,
+          "avgHourly": 24.91
+        }
+      }
+    },
+    {
+      "slug": "natural-resources-agriculture-and-related-production-occupations-except-management",
+      "name": "Natural resources, agriculture and related production occupations, except management",
+      "noc": "82-85",
+      "canada": {
+        "medianHourly": 26.82,
+        "avgHourly": 31.96,
+        "medianWeekly": 1125.0,
+        "avgWeekly": 1405.67,
+        "yoyMedianPct": 3.3
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 33.0,
+          "avgHourly": 38.21
+        },
+        "British Columbia": {
+          "medianHourly": 32.0,
+          "avgHourly": 34.91
+        },
+        "Manitoba": {
+          "medianHourly": 23.5,
+          "avgHourly": 27.78
+        },
+        "New Brunswick": {
+          "medianHourly": 22.6,
+          "avgHourly": 25.14
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 40.0,
+          "avgHourly": 40.01
+        },
+        "Nova Scotia": {
+          "medianHourly": 21.5,
+          "avgHourly": 25.05
+        },
+        "Ontario": {
+          "medianHourly": 24.79,
+          "avgHourly": 27.94
+        },
+        "Prince Edward Island": {
+          "medianHourly": 20.0,
+          "avgHourly": 23.31
+        },
+        "Quebec": {
+          "medianHourly": 25.0,
+          "avgHourly": 29.92
+        },
+        "Saskatchewan": {
+          "medianHourly": 30.0,
+          "avgHourly": 34.59
+        }
+      }
+    },
+    {
+      "slug": "occupations-in-art-culture-and-sport",
+      "name": "Occupations in art, culture and sport",
+      "noc": "53",
+      "canada": {
+        "medianHourly": 26.5,
+        "avgHourly": 27.97,
+        "medianWeekly": 673.0,
+        "avgWeekly": 784.2,
+        "yoyMedianPct": 20.5
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 22.0,
+          "avgHourly": 24.71
+        },
+        "British Columbia": {
+          "medianHourly": 31.64,
+          "avgHourly": 31.71
+        },
+        "Manitoba": {
+          "medianHourly": 22.0,
+          "avgHourly": 25.96
+        },
+        "New Brunswick": {
+          "medianHourly": 19.0,
+          "avgHourly": 21.99
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 18.15,
+          "avgHourly": 23.94
+        },
+        "Nova Scotia": {
+          "medianHourly": 29.94,
+          "avgHourly": 28.6
+        },
+        "Ontario": {
+          "medianHourly": 25.0,
+          "avgHourly": 27.99
+        },
+        "Quebec": {
+          "medianHourly": 27.43,
+          "avgHourly": 28.94
+        },
+        "Saskatchewan": {
+          "medianHourly": 20.0,
+          "avgHourly": 22.59
+        }
+      }
+    },
+    {
+      "slug": "occupations-in-manufacturing-and-utilities-except-management",
+      "name": "Occupations in manufacturing and utilities, except management",
+      "noc": "92-95",
+      "canada": {
+        "medianHourly": 26.0,
+        "avgHourly": 29.64,
+        "medianWeekly": 1040.0,
+        "avgWeekly": 1177.05,
+        "yoyMedianPct": 4.0
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 29.0,
+          "avgHourly": 35.75
+        },
+        "British Columbia": {
+          "medianHourly": 28.0,
+          "avgHourly": 31.71
+        },
+        "Manitoba": {
+          "medianHourly": 23.0,
+          "avgHourly": 26.16
+        },
+        "New Brunswick": {
+          "medianHourly": 22.75,
+          "avgHourly": 26.72
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 22.0,
+          "avgHourly": 27.72
+        },
+        "Nova Scotia": {
+          "medianHourly": 25.0,
+          "avgHourly": 27.0
+        },
+        "Ontario": {
+          "medianHourly": 25.0,
+          "avgHourly": 28.39
+        },
+        "Prince Edward Island": {
+          "medianHourly": 21.75,
+          "avgHourly": 22.89
+        },
+        "Quebec": {
+          "medianHourly": 26.75,
+          "avgHourly": 29.54
+        },
+        "Saskatchewan": {
+          "medianHourly": 31.46,
+          "avgHourly": 34.31
+        }
+      }
+    },
+    {
+      "slug": "paraprofessional-occupations-in-legal-social-community-and-education-services",
+      "name": "Paraprofessional occupations in legal, social, community and education services",
+      "noc": "422",
+      "canada": {
+        "medianHourly": 26.0,
+        "avgHourly": 27.41,
+        "medianWeekly": 923.1,
+        "avgWeekly": 928.53,
+        "yoyMedianPct": 4.0
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 22.5,
+          "avgHourly": 25.51
+        },
+        "British Columbia": {
+          "medianHourly": 27.0,
+          "avgHourly": 28.56
+        },
+        "Manitoba": {
+          "medianHourly": 21.0,
+          "avgHourly": 23.21
+        },
+        "New Brunswick": {
+          "medianHourly": 23.99,
+          "avgHourly": 24.35
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 24.0,
+          "avgHourly": 24.77
+        },
+        "Nova Scotia": {
+          "medianHourly": 26.8,
+          "avgHourly": 26.25
+        },
+        "Ontario": {
+          "medianHourly": 26.0,
+          "avgHourly": 28.32
+        },
+        "Prince Edward Island": {
+          "medianHourly": 29.0,
+          "avgHourly": 27.74
+        },
+        "Quebec": {
+          "medianHourly": 27.01,
+          "avgHourly": 27.88
+        },
+        "Saskatchewan": {
+          "medianHourly": 23.0,
+          "avgHourly": 24.22
+        }
+      }
+    },
+    {
+      "slug": "administrative-and-financial-support-and-supply-chain-logistics-occupations",
+      "name": "Administrative and financial support and supply chain logistics occupations",
+      "noc": "14",
+      "canada": {
+        "medianHourly": 25.0,
+        "avgHourly": 26.7,
+        "medianWeekly": 923.2,
+        "avgWeekly": 925.13,
+        "yoyMedianPct": 4.0
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 26.0,
+          "avgHourly": 27.69
+        },
+        "British Columbia": {
+          "medianHourly": 26.75,
+          "avgHourly": 27.77
+        },
+        "Manitoba": {
+          "medianHourly": 23.0,
+          "avgHourly": 24.44
+        },
+        "New Brunswick": {
+          "medianHourly": 24.04,
+          "avgHourly": 25.15
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 24.25,
+          "avgHourly": 25.49
+        },
+        "Nova Scotia": {
+          "medianHourly": 24.65,
+          "avgHourly": 25.23
+        },
+        "Ontario": {
+          "medianHourly": 25.0,
+          "avgHourly": 26.72
+        },
+        "Prince Edward Island": {
+          "medianHourly": 25.0,
+          "avgHourly": 25.15
+        },
+        "Quebec": {
+          "medianHourly": 25.02,
+          "avgHourly": 26.21
+        },
+        "Saskatchewan": {
+          "medianHourly": 24.0,
+          "avgHourly": 25.95
+        }
+      }
+    },
+    {
+      "slug": "assisting-occupations-in-support-of-health-services",
+      "name": "Assisting occupations in support of health services",
+      "noc": "33",
+      "canada": {
+        "medianHourly": 25.0,
+        "avgHourly": 25.78,
+        "medianWeekly": 875.0,
+        "avgWeekly": 862.89,
+        "yoyMedianPct": 0.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 24.01,
+          "avgHourly": 25.3
+        },
+        "British Columbia": {
+          "medianHourly": 29.0,
+          "avgHourly": 29.41
+        },
+        "Manitoba": {
+          "medianHourly": 22.5,
+          "avgHourly": 23.54
+        },
+        "New Brunswick": {
+          "medianHourly": 22.5,
+          "avgHourly": 23.7
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 20.94,
+          "avgHourly": 22.94
+        },
+        "Nova Scotia": {
+          "medianHourly": 24.0,
+          "avgHourly": 23.95
+        },
+        "Ontario": {
+          "medianHourly": 25.0,
+          "avgHourly": 25.75
+        },
+        "Prince Edward Island": {
+          "medianHourly": 23.5,
+          "avgHourly": 24.36
+        },
+        "Quebec": {
+          "medianHourly": 26.0,
+          "avgHourly": 25.42
+        },
+        "Saskatchewan": {
+          "medianHourly": 24.0,
+          "avgHourly": 23.92
+        }
+      }
+    },
+    {
+      "slug": "machine-operators-assemblers-and-inspectors-in-processing-manufacturing-and-printing",
+      "name": "Machine operators, assemblers and inspectors in processing, manufacturing and printing",
+      "noc": "94",
+      "canada": {
+        "medianHourly": 25.0,
+        "avgHourly": 26.72,
+        "medianWeekly": 1000.0,
+        "avgWeekly": 1050.92,
+        "yoyMedianPct": 2.2
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 26.0,
+          "avgHourly": 27.54
+        },
+        "British Columbia": {
+          "medianHourly": 27.0,
+          "avgHourly": 28.96
+        },
+        "Manitoba": {
+          "medianHourly": 22.0,
+          "avgHourly": 23.43
+        },
+        "New Brunswick": {
+          "medianHourly": 22.0,
+          "avgHourly": 23.01
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 20.57,
+          "avgHourly": 23.14
+        },
+        "Nova Scotia": {
+          "medianHourly": 24.0,
+          "avgHourly": 24.69
+        },
+        "Ontario": {
+          "medianHourly": 24.25,
+          "avgHourly": 26.18
+        },
+        "Prince Edward Island": {
+          "medianHourly": 21.75,
+          "avgHourly": 21.76
+        },
+        "Quebec": {
+          "medianHourly": 26.0,
+          "avgHourly": 28.0
+        },
+        "Saskatchewan": {
+          "medianHourly": 25.0,
+          "avgHourly": 26.69
+        }
+      }
+    },
+    {
+      "slug": "retail-sales-and-service-supervisors-and-specialized-occupations-in-sales-and-services",
+      "name": "Retail sales and service supervisors and specialized occupations in sales and services",
+      "noc": "62",
+      "canada": {
+        "medianHourly": 25.0,
+        "avgHourly": 29.66,
+        "medianWeekly": 964.8,
+        "avgWeekly": 1132.33,
+        "yoyMedianPct": 2.5
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 26.2,
+          "avgHourly": 30.67
+        },
+        "British Columbia": {
+          "medianHourly": 26.0,
+          "avgHourly": 30.46
+        },
+        "Manitoba": {
+          "medianHourly": 23.0,
+          "avgHourly": 26.79
+        },
+        "New Brunswick": {
+          "medianHourly": 22.95,
+          "avgHourly": 25.18
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 21.0,
+          "avgHourly": 24.71
+        },
+        "Nova Scotia": {
+          "medianHourly": 21.63,
+          "avgHourly": 23.91
+        },
+        "Ontario": {
+          "medianHourly": 25.0,
+          "avgHourly": 30.96
+        },
+        "Prince Edward Island": {
+          "medianHourly": 20.1,
+          "avgHourly": 22.85
+        },
+        "Quebec": {
+          "medianHourly": 25.0,
+          "avgHourly": 28.52
+        },
+        "Saskatchewan": {
+          "medianHourly": 23.52,
+          "avgHourly": 27.14
+        }
+      }
+    },
+    {
+      "slug": "helpers-and-labourers-and-other-transport-drivers-operators-and-labourers",
+      "name": "Helpers and labourers and other transport drivers, operators and labourers",
+      "noc": "75",
+      "canada": {
+        "medianHourly": 24.0,
+        "avgHourly": 25.55,
+        "medianWeekly": 920.0,
+        "avgWeekly": 959.57,
+        "yoyMedianPct": 4.3
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 24.0,
+          "avgHourly": 24.97
+        },
+        "British Columbia": {
+          "medianHourly": 24.04,
+          "avgHourly": 28.57
+        },
+        "Manitoba": {
+          "medianHourly": 22.0,
+          "avgHourly": 23.02
+        },
+        "New Brunswick": {
+          "medianHourly": 21.35,
+          "avgHourly": 22.65
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 21.0,
+          "avgHourly": 23.06
+        },
+        "Nova Scotia": {
+          "medianHourly": 22.0,
+          "avgHourly": 23.32
+        },
+        "Ontario": {
+          "medianHourly": 23.81,
+          "avgHourly": 25.11
+        },
+        "Prince Edward Island": {
+          "medianHourly": 22.88,
+          "avgHourly": 22.99
+        },
+        "Quebec": {
+          "medianHourly": 24.0,
+          "avgHourly": 25.97
+        },
+        "Saskatchewan": {
+          "medianHourly": 22.5,
+          "avgHourly": 23.24
+        }
+      }
+    },
+    {
+      "slug": "workers-and-labourers-in-natural-resources-agriculture-and-related-production",
+      "name": "Workers and labourers in natural resources, agriculture and related production",
+      "noc": "84-85",
+      "canada": {
+        "medianHourly": 23.0,
+        "avgHourly": 24.46,
+        "medianWeekly": 920.0,
+        "avgWeekly": 962.59,
+        "yoyMedianPct": 4.5
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 23.0,
+          "avgHourly": 25.5
+        },
+        "British Columbia": {
+          "medianHourly": 26.0,
+          "avgHourly": 27.6
+        },
+        "Manitoba": {
+          "medianHourly": 20.61,
+          "avgHourly": 22.97
+        },
+        "New Brunswick": {
+          "medianHourly": 20.0,
+          "avgHourly": 22.66
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 25.0,
+          "avgHourly": 29.21
+        },
+        "Nova Scotia": {
+          "medianHourly": 20.0,
+          "avgHourly": 22.37
+        },
+        "Ontario": {
+          "medianHourly": 22.0,
+          "avgHourly": 23.23
+        },
+        "Prince Edward Island": {
+          "medianHourly": 20.0,
+          "avgHourly": 21.39
+        },
+        "Quebec": {
+          "medianHourly": 22.25,
+          "avgHourly": 23.74
+        },
+        "Saskatchewan": {
+          "medianHourly": 25.0,
+          "avgHourly": 26.25
+        }
+      }
+    },
+    {
+      "slug": "occupations-in-sales-and-services",
+      "name": "Occupations in sales and services",
+      "noc": "63",
+      "canada": {
+        "medianHourly": 22.0,
+        "avgHourly": 26.25,
+        "medianWeekly": 800.0,
+        "avgWeekly": 910.41,
+        "yoyMedianPct": 3.3
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 20.0,
+          "avgHourly": 27.02
+        },
+        "British Columbia": {
+          "medianHourly": 24.0,
+          "avgHourly": 28.74
+        },
+        "Manitoba": {
+          "medianHourly": 19.5,
+          "avgHourly": 23.62
+        },
+        "New Brunswick": {
+          "medianHourly": 20.0,
+          "avgHourly": 23.24
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 21.0,
+          "avgHourly": 24.73
+        },
+        "Nova Scotia": {
+          "medianHourly": 20.0,
+          "avgHourly": 22.93
+        },
+        "Ontario": {
+          "medianHourly": 22.09,
+          "avgHourly": 26.96
+        },
+        "Prince Edward Island": {
+          "medianHourly": 19.0,
+          "avgHourly": 22.1
+        },
+        "Quebec": {
+          "medianHourly": 22.0,
+          "avgHourly": 24.7
+        },
+        "Saskatchewan": {
+          "medianHourly": 20.0,
+          "avgHourly": 23.27
+        }
+      }
+    },
+    {
+      "slug": "labourers-in-processing-manufacturing-and-utilities",
+      "name": "Labourers in processing, manufacturing and utilities",
+      "noc": "95",
+      "canada": {
+        "medianHourly": 21.32,
+        "avgHourly": 22.78,
+        "medianWeekly": 833.76,
+        "avgWeekly": 870.07,
+        "yoyMedianPct": 1.5
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 21.0,
+          "avgHourly": 22.54
+        },
+        "British Columbia": {
+          "medianHourly": 22.5,
+          "avgHourly": 25.18
+        },
+        "Manitoba": {
+          "medianHourly": 19.75,
+          "avgHourly": 20.52
+        },
+        "New Brunswick": {
+          "medianHourly": 20.0,
+          "avgHourly": 20.89
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 19.06,
+          "avgHourly": 19.99
+        },
+        "Nova Scotia": {
+          "medianHourly": 20.0,
+          "avgHourly": 20.12
+        },
+        "Ontario": {
+          "medianHourly": 20.98,
+          "avgHourly": 22.14
+        },
+        "Prince Edward Island": {
+          "medianHourly": 17.2,
+          "avgHourly": 19.17
+        },
+        "Quebec": {
+          "medianHourly": 23.0,
+          "avgHourly": 23.72
+        },
+        "Saskatchewan": {
+          "medianHourly": 22.15,
+          "avgHourly": 22.86
+        }
+      }
+    },
+    {
+      "slug": "care-providers-and-public-protection-support-occupations-and-student-monitors-crossing-guards-and-related-occupations",
+      "name": "Care providers and public protection support occupations and student monitors, crossing guards and related occupations",
+      "noc": "44-45",
+      "canada": {
+        "medianHourly": 21.0,
+        "avgHourly": 21.65,
+        "medianWeekly": 570.5,
+        "avgWeekly": 579.96,
+        "yoyMedianPct": 3.7
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 20.3,
+          "avgHourly": 20.89
+        },
+        "British Columbia": {
+          "medianHourly": 25.0,
+          "avgHourly": 24.82
+        },
+        "Manitoba": {
+          "medianHourly": 18.16,
+          "avgHourly": 18.61
+        },
+        "New Brunswick": {
+          "medianHourly": 20.4,
+          "avgHourly": 20.87
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 18.75,
+          "avgHourly": 19.05
+        },
+        "Nova Scotia": {
+          "medianHourly": 20.0,
+          "avgHourly": 20.71
+        },
+        "Ontario": {
+          "medianHourly": 20.25,
+          "avgHourly": 21.48
+        },
+        "Prince Edward Island": {
+          "medianHourly": 23.0,
+          "avgHourly": 21.46
+        },
+        "Quebec": {
+          "medianHourly": 22.0,
+          "avgHourly": 22.38
+        },
+        "Saskatchewan": {
+          "medianHourly": 20.0,
+          "avgHourly": 21.19
+        }
+      }
+    },
+    {
+      "slug": "sales-and-service-representatives-and-other-customer-and-personal-services-occupations",
+      "name": "Sales and service representatives and other customer and personal services occupations",
+      "noc": "64",
+      "canada": {
+        "medianHourly": 21.0,
+        "avgHourly": 25.25,
+        "medianWeekly": 740.0,
+        "avgWeekly": 833.5,
+        "yoyMedianPct": 5.0
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 21.0,
+          "avgHourly": 26.23
+        },
+        "British Columbia": {
+          "medianHourly": 22.0,
+          "avgHourly": 26.06
+        },
+        "Manitoba": {
+          "medianHourly": 19.5,
+          "avgHourly": 22.76
+        },
+        "New Brunswick": {
+          "medianHourly": 20.0,
+          "avgHourly": 22.79
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 19.0,
+          "avgHourly": 21.64
+        },
+        "Nova Scotia": {
+          "medianHourly": 19.0,
+          "avgHourly": 21.42
+        },
+        "Ontario": {
+          "medianHourly": 20.5,
+          "avgHourly": 25.65
+        },
+        "Prince Edward Island": {
+          "medianHourly": 18.84,
+          "avgHourly": 21.41
+        },
+        "Quebec": {
+          "medianHourly": 21.79,
+          "avgHourly": 25.02
+        },
+        "Saskatchewan": {
+          "medianHourly": 20.0,
+          "avgHourly": 23.58
+        }
+      }
+    },
+    {
+      "slug": "sales-and-service-occupations-except-management",
+      "name": "Sales and service occupations, except management",
+      "noc": "62-65",
+      "canada": {
+        "medianHourly": 20.0,
+        "avgHourly": 23.7,
+        "medianWeekly": 680.0,
+        "avgWeekly": 760.29,
+        "yoyMedianPct": 3.9
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 19.0,
+          "avgHourly": 23.95
+        },
+        "British Columbia": {
+          "medianHourly": 21.0,
+          "avgHourly": 25.11
+        },
+        "Manitoba": {
+          "medianHourly": 18.0,
+          "avgHourly": 21.61
+        },
+        "New Brunswick": {
+          "medianHourly": 18.25,
+          "avgHourly": 21.25
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 18.0,
+          "avgHourly": 20.9
+        },
+        "Nova Scotia": {
+          "medianHourly": 18.36,
+          "avgHourly": 20.72
+        },
+        "Ontario": {
+          "medianHourly": 20.0,
+          "avgHourly": 24.3
+        },
+        "Prince Edward Island": {
+          "medianHourly": 18.0,
+          "avgHourly": 20.29
+        },
+        "Quebec": {
+          "medianHourly": 20.0,
+          "avgHourly": 23.06
+        },
+        "Saskatchewan": {
+          "medianHourly": 18.0,
+          "avgHourly": 21.79
+        }
+      }
+    },
+    {
+      "slug": "support-occupations-in-art-culture-and-sport",
+      "name": "Support occupations in art, culture and sport",
+      "noc": "54-55",
+      "canada": {
+        "medianHourly": 20.0,
+        "avgHourly": 22.54,
+        "medianWeekly": 300.0,
+        "avgWeekly": 434.21,
+        "yoyMedianPct": 2.6
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 19.5,
+          "avgHourly": 23.12
+        },
+        "British Columbia": {
+          "medianHourly": 25.64,
+          "avgHourly": 26.29
+        },
+        "Manitoba": {
+          "medianHourly": 21.0,
+          "avgHourly": 21.92
+        },
+        "New Brunswick": {
+          "medianHourly": 18.0,
+          "avgHourly": 19.7
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 17.5,
+          "avgHourly": 18.65
+        },
+        "Nova Scotia": {
+          "medianHourly": 18.0,
+          "avgHourly": 19.43
+        },
+        "Ontario": {
+          "medianHourly": 20.0,
+          "avgHourly": 22.23
+        },
+        "Prince Edward Island": {
+          "medianHourly": 20.0,
+          "avgHourly": 21.17
+        },
+        "Quebec": {
+          "medianHourly": 20.0,
+          "avgHourly": 21.51
+        },
+        "Saskatchewan": {
+          "medianHourly": 19.0,
+          "avgHourly": 20.12
+        }
+      }
+    },
+    {
+      "slug": "sales-and-service-support-occupations",
+      "name": "Sales and service support occupations",
+      "noc": "65",
+      "canada": {
+        "medianHourly": 18.0,
+        "avgHourly": 19.5,
+        "medianWeekly": 480.0,
+        "avgWeekly": 519.13,
+        "yoyMedianPct": 3.7
+      },
+      "provinces": {
+        "Alberta": {
+          "medianHourly": 17.0,
+          "avgHourly": 18.73
+        },
+        "British Columbia": {
+          "medianHourly": 19.0,
+          "avgHourly": 21.09
+        },
+        "Manitoba": {
+          "medianHourly": 16.75,
+          "avgHourly": 18.48
+        },
+        "New Brunswick": {
+          "medianHourly": 16.67,
+          "avgHourly": 18.2
+        },
+        "Newfoundland and Labrador": {
+          "medianHourly": 17.0,
+          "avgHourly": 18.6
+        },
+        "Nova Scotia": {
+          "medianHourly": 17.0,
+          "avgHourly": 18.18
+        },
+        "Ontario": {
+          "medianHourly": 18.0,
+          "avgHourly": 19.68
+        },
+        "Prince Edward Island": {
+          "medianHourly": 17.0,
+          "avgHourly": 18.41
+        },
+        "Quebec": {
+          "medianHourly": 17.87,
+          "avgHourly": 19.39
+        },
+        "Saskatchewan": {
+          "medianHourly": 16.25,
+          "avgHourly": 18.06
+        }
+      }
+    }
+  ]
 }

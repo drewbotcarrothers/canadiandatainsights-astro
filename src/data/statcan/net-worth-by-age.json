@@ -4,5 +4,1717 @@
   "tableId": "11-10-0016-01",
   "title": "Assets and debts held by economic family type, by age group, Canada, provinces and selected census metropolitan areas, Survey of Financial Security",
   "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110001601",
-  "geographies": []
+  "geographies": [
+    {
+      "geo": "Alberta",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 457100,
+          "netWorthAverage": 942800,
+          "assetsMedian": 656900,
+          "debtMedian": 167000,
+          "homeMedian": 400000,
+          "mortgageMedian": 214000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 69000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 380600,
+          "netWorthAverage": 858500,
+          "assetsMedian": 649000,
+          "debtMedian": 184000,
+          "homeMedian": 415000,
+          "mortgageMedian": 223000,
+          "tfsaMedian": 15000,
+          "rrspMedian": 57000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 154600,
+          "netWorthAverage": 465000,
+          "assetsMedian": 381500,
+          "debtMedian": 140000,
+          "homeMedian": 350000,
+          "mortgageMedian": 197900,
+          "tfsaMedian": 8000,
+          "rrspMedian": 21000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 300500,
+          "netWorthAverage": 650700,
+          "assetsMedian": 580500,
+          "debtMedian": 228500,
+          "homeMedian": 400000,
+          "mortgageMedian": 238000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 33000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 682600,
+          "netWorthAverage": 1006300,
+          "assetsMedian": 893000,
+          "debtMedian": 242000,
+          "homeMedian": 440000,
+          "mortgageMedian": 240000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 80000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 920500,
+          "netWorthAverage": 1434700,
+          "assetsMedian": 1051600,
+          "debtMedian": 101500,
+          "homeMedian": 425000,
+          "mortgageMedian": 180000,
+          "tfsaMedian": 27000,
+          "rrspMedian": 135000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 738900,
+          "netWorthAverage": 1228700,
+          "assetsMedian": 783700,
+          "debtMedian": 60000,
+          "homeMedian": 350000,
+          "mortgageMedian": 98000,
+          "tfsaMedian": 55000,
+          "rrspMedian": 120000
+        }
+      ]
+    },
+    {
+      "geo": "Atlantic",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 329500,
+          "netWorthAverage": 621800,
+          "assetsMedian": 422000,
+          "debtMedian": 59600,
+          "homeMedian": 275000,
+          "mortgageMedian": 115000,
+          "tfsaMedian": 15000,
+          "rrspMedian": 52000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 283000,
+          "netWorthAverage": 590800,
+          "assetsMedian": 405800,
+          "debtMedian": 83000,
+          "homeMedian": 300000,
+          "mortgageMedian": 120000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 41300
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 107700,
+          "netWorthAverage": 262400,
+          "assetsMedian": 194200,
+          "debtMedian": 63600,
+          "homeMedian": 280000,
+          "mortgageMedian": 140000,
+          "tfsaMedian": 4500,
+          "rrspMedian": 12000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 234900,
+          "netWorthAverage": 479000,
+          "assetsMedian": 358800,
+          "debtMedian": 110000,
+          "homeMedian": 320000,
+          "mortgageMedian": 136300,
+          "tfsaMedian": 9700,
+          "rrspMedian": 30000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 458500,
+          "netWorthAverage": 797600,
+          "assetsMedian": 608300,
+          "debtMedian": 135000,
+          "homeMedian": 300000,
+          "mortgageMedian": 119200,
+          "tfsaMedian": 5000,
+          "rrspMedian": 50000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 531000,
+          "netWorthAverage": 816900,
+          "assetsMedian": 610200,
+          "debtMedian": 60000,
+          "homeMedian": 300000,
+          "mortgageMedian": 93000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 97000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 419000,
+          "netWorthAverage": 687300,
+          "assetsMedian": 442200,
+          "debtMedian": 23000,
+          "homeMedian": 225000,
+          "mortgageMedian": 67500,
+          "tfsaMedian": 40000,
+          "rrspMedian": 84500
+        }
+      ]
+    },
+    {
+      "geo": "British Columbia",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 773500,
+          "netWorthAverage": 1265400,
+          "assetsMedian": 970300,
+          "debtMedian": 100000,
+          "homeMedian": 800000,
+          "mortgageMedian": 254000,
+          "tfsaMedian": 30000,
+          "rrspMedian": 70300
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 636000,
+          "netWorthAverage": 1163000,
+          "assetsMedian": 867500,
+          "debtMedian": 142000,
+          "homeMedian": 840000,
+          "mortgageMedian": 276000,
+          "tfsaMedian": 24000,
+          "rrspMedian": 50000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 204000,
+          "netWorthAverage": 640600,
+          "assetsMedian": 256600,
+          "debtMedian": 47000,
+          "homeMedian": 670000,
+          "mortgageMedian": 303000,
+          "tfsaMedian": 14000,
+          "rrspMedian": 20000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 604300,
+          "netWorthAverage": 1028900,
+          "assetsMedian": 925600,
+          "debtMedian": 220000,
+          "homeMedian": 790000,
+          "mortgageMedian": 305000,
+          "tfsaMedian": 24000,
+          "rrspMedian": 48000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 920000,
+          "netWorthAverage": 1454700,
+          "assetsMedian": 1193300,
+          "debtMedian": 173000,
+          "homeMedian": 950000,
+          "mortgageMedian": 290000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 50000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 1141000,
+          "netWorthAverage": 1633300,
+          "assetsMedian": 1277000,
+          "debtMedian": 100000,
+          "homeMedian": 850000,
+          "mortgageMedian": 200200,
+          "tfsaMedian": 50000,
+          "rrspMedian": 130000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 1145600,
+          "netWorthAverage": 1519400,
+          "assetsMedian": 1218000,
+          "debtMedian": 30000,
+          "homeMedian": 800000,
+          "mortgageMedian": 150000,
+          "tfsaMedian": 60000,
+          "rrspMedian": 145000
+        }
+      ]
+    },
+    {
+      "geo": "Calgary, Alberta",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 528400,
+          "netWorthAverage": 1132100,
+          "assetsMedian": 756000,
+          "debtMedian": 165000,
+          "homeMedian": 500000,
+          "mortgageMedian": 279300,
+          "tfsaMedian": 20000,
+          "rrspMedian": 84000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 466000,
+          "netWorthAverage": 1058600,
+          "assetsMedian": 752700,
+          "debtMedian": 173000,
+          "homeMedian": 512000,
+          "mortgageMedian": 280000,
+          "tfsaMedian": 18000,
+          "rrspMedian": 60000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 104300,
+          "netWorthAverage": 545800,
+          "assetsMedian": 381500,
+          "debtMedian": 160000,
+          "homeMedian": null,
+          "mortgageMedian": null,
+          "tfsaMedian": 5500,
+          "rrspMedian": 15000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 490600,
+          "netWorthAverage": 825800,
+          "assetsMedian": 550000,
+          "debtMedian": 200000,
+          "homeMedian": 500000,
+          "mortgageMedian": 280000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 50000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 759500,
+          "netWorthAverage": 1214700,
+          "assetsMedian": 1008400,
+          "debtMedian": 295000,
+          "homeMedian": 600000,
+          "mortgageMedian": 300000,
+          "tfsaMedian": 26000,
+          "rrspMedian": 107500
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 1216400,
+          "netWorthAverage": 1876000,
+          "assetsMedian": 1216400,
+          "debtMedian": 110000,
+          "homeMedian": 500000,
+          "mortgageMedian": 226000,
+          "tfsaMedian": 24000,
+          "rrspMedian": 175000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 891700,
+          "netWorthAverage": 1464600,
+          "assetsMedian": 953900,
+          "debtMedian": 39300,
+          "homeMedian": 500000,
+          "mortgageMedian": null,
+          "tfsaMedian": 68000,
+          "rrspMedian": 169600
+        }
+      ]
+    },
+    {
+      "geo": "Canada",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 519700,
+          "netWorthAverage": 995900,
+          "assetsMedian": 680200,
+          "debtMedian": 100000,
+          "homeMedian": 500000,
+          "mortgageMedian": 200000,
+          "tfsaMedian": 24000,
+          "rrspMedian": 60000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 444600,
+          "netWorthAverage": 915200,
+          "assetsMedian": 645800,
+          "debtMedian": 133300,
+          "homeMedian": 518000,
+          "mortgageMedian": 206000,
+          "tfsaMedian": 16000,
+          "rrspMedian": 50000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 159100,
+          "netWorthAverage": 459800,
+          "assetsMedian": 245200,
+          "debtMedian": 80000,
+          "homeMedian": 460000,
+          "mortgageMedian": 225000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 15000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 409300,
+          "netWorthAverage": 753500,
+          "assetsMedian": 645000,
+          "debtMedian": 190000,
+          "homeMedian": 550000,
+          "mortgageMedian": 231000,
+          "tfsaMedian": 12000,
+          "rrspMedian": 33000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 675800,
+          "netWorthAverage": 1150800,
+          "assetsMedian": 895200,
+          "debtMedian": 160800,
+          "homeMedian": 550000,
+          "mortgageMedian": 200000,
+          "tfsaMedian": 15000,
+          "rrspMedian": 72600
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 873400,
+          "netWorthAverage": 1347300,
+          "assetsMedian": 1015000,
+          "debtMedian": 88000,
+          "homeMedian": 550000,
+          "mortgageMedian": 160000,
+          "tfsaMedian": 39100,
+          "rrspMedian": 120000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 738900,
+          "netWorthAverage": 1204500,
+          "assetsMedian": 767300,
+          "debtMedian": 28000,
+          "homeMedian": 500000,
+          "mortgageMedian": 100000,
+          "tfsaMedian": 52100,
+          "rrspMedian": 102200
+        }
+      ]
+    },
+    {
+      "geo": "Edmonton, Alberta",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 430700,
+          "netWorthAverage": 871800,
+          "assetsMedian": 656900,
+          "debtMedian": 199300,
+          "homeMedian": 400000,
+          "mortgageMedian": 200000,
+          "tfsaMedian": 20700,
+          "rrspMedian": 69000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 380200,
+          "netWorthAverage": 729400,
+          "assetsMedian": 633000,
+          "debtMedian": 215000,
+          "homeMedian": 400000,
+          "mortgageMedian": 201200,
+          "tfsaMedian": 15000,
+          "rrspMedian": 40000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 121500,
+          "netWorthAverage": 285500,
+          "assetsMedian": 202600,
+          "debtMedian": 135000,
+          "homeMedian": 350000,
+          "mortgageMedian": null,
+          "tfsaMedian": null,
+          "rrspMedian": 16000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 365500,
+          "netWorthAverage": 584000,
+          "assetsMedian": 656900,
+          "debtMedian": 273000,
+          "homeMedian": 400000,
+          "mortgageMedian": 227500,
+          "tfsaMedian": 7000,
+          "rrspMedian": 28000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 507100,
+          "netWorthAverage": 903400,
+          "assetsMedian": 751300,
+          "debtMedian": 250000,
+          "homeMedian": 420000,
+          "mortgageMedian": 214400,
+          "tfsaMedian": 13200,
+          "rrspMedian": 69000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 920500,
+          "netWorthAverage": 1336800,
+          "assetsMedian": 920500,
+          "debtMedian": 101500,
+          "homeMedian": 400000,
+          "mortgageMedian": null,
+          "tfsaMedian": 35900,
+          "rrspMedian": 170000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 834100,
+          "netWorthAverage": 1384400,
+          "assetsMedian": 845000,
+          "debtMedian": 87000,
+          "homeMedian": 350000,
+          "mortgageMedian": null,
+          "tfsaMedian": 56000,
+          "rrspMedian": 150000
+        }
+      ]
+    },
+    {
+      "geo": "Manitoba",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 386300,
+          "netWorthAverage": 746400,
+          "assetsMedian": 515600,
+          "debtMedian": 128000,
+          "homeMedian": 315000,
+          "mortgageMedian": 168000,
+          "tfsaMedian": 17000,
+          "rrspMedian": 55000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 304300,
+          "netWorthAverage": 668900,
+          "assetsMedian": 467400,
+          "debtMedian": 141600,
+          "homeMedian": 325000,
+          "mortgageMedian": 170000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 45000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 133800,
+          "netWorthAverage": 316500,
+          "assetsMedian": 257200,
+          "debtMedian": 168300,
+          "homeMedian": 314000,
+          "mortgageMedian": 190000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 26000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 272400,
+          "netWorthAverage": 562900,
+          "assetsMedian": 389800,
+          "debtMedian": 137000,
+          "homeMedian": 330000,
+          "mortgageMedian": 168000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 23400
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 410400,
+          "netWorthAverage": 798700,
+          "assetsMedian": 606800,
+          "debtMedian": 168000,
+          "homeMedian": 320000,
+          "mortgageMedian": 155000,
+          "tfsaMedian": 5000,
+          "rrspMedian": 70000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 768800,
+          "netWorthAverage": 1111100,
+          "assetsMedian": 867400,
+          "debtMedian": 114800,
+          "homeMedian": 345000,
+          "mortgageMedian": 140000,
+          "tfsaMedian": 33000,
+          "rrspMedian": 160000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 605300,
+          "netWorthAverage": 952400,
+          "assetsMedian": 611300,
+          "debtMedian": 40000,
+          "homeMedian": 275000,
+          "mortgageMedian": 130000,
+          "tfsaMedian": 63000,
+          "rrspMedian": 104800
+        }
+      ]
+    },
+    {
+      "geo": "Montr\u00e9al, Quebec",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 368800,
+          "netWorthAverage": 768200,
+          "assetsMedian": 506900,
+          "debtMedian": 72000,
+          "homeMedian": 485000,
+          "mortgageMedian": 180000,
+          "tfsaMedian": 25000,
+          "rrspMedian": 55000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 333500,
+          "netWorthAverage": 710300,
+          "assetsMedian": 472000,
+          "debtMedian": 100000,
+          "homeMedian": 475000,
+          "mortgageMedian": 189000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 40000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 159600,
+          "netWorthAverage": 286200,
+          "assetsMedian": 169500,
+          "debtMedian": 34000,
+          "homeMedian": 450000,
+          "mortgageMedian": 180000,
+          "tfsaMedian": 15000,
+          "rrspMedian": 11000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 234500,
+          "netWorthAverage": 516300,
+          "assetsMedian": 377500,
+          "debtMedian": 148500,
+          "homeMedian": 500000,
+          "mortgageMedian": 240000,
+          "tfsaMedian": 9000,
+          "rrspMedian": 20000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 471600,
+          "netWorthAverage": 893300,
+          "assetsMedian": 717300,
+          "debtMedian": 127000,
+          "homeMedian": 580000,
+          "mortgageMedian": 185000,
+          "tfsaMedian": 15000,
+          "rrspMedian": 75000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 740500,
+          "netWorthAverage": 1242300,
+          "assetsMedian": 841500,
+          "debtMedian": 80000,
+          "homeMedian": 475000,
+          "mortgageMedian": 150000,
+          "tfsaMedian": 60000,
+          "rrspMedian": 100000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 622400,
+          "netWorthAverage": 938000,
+          "assetsMedian": 655300,
+          "debtMedian": 28500,
+          "homeMedian": 500000,
+          "mortgageMedian": 90000,
+          "tfsaMedian": 46500,
+          "rrspMedian": 100000
+        }
+      ]
+    },
+    {
+      "geo": "New Brunswick",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 286200,
+          "netWorthAverage": 506400,
+          "assetsMedian": 362200,
+          "debtMedian": 63600,
+          "homeMedian": 240000,
+          "mortgageMedian": 105000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 45000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 232000,
+          "netWorthAverage": 470300,
+          "assetsMedian": 338000,
+          "debtMedian": 77000,
+          "homeMedian": 250000,
+          "mortgageMedian": 113600,
+          "tfsaMedian": 9700,
+          "rrspMedian": 35000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 81500,
+          "netWorthAverage": 185300,
+          "assetsMedian": 151000,
+          "debtMedian": 51000,
+          "homeMedian": null,
+          "mortgageMedian": null,
+          "tfsaMedian": null,
+          "rrspMedian": null
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 160500,
+          "netWorthAverage": 415800,
+          "assetsMedian": 232000,
+          "debtMedian": 102000,
+          "homeMedian": 247900,
+          "mortgageMedian": 119100,
+          "tfsaMedian": null,
+          "rrspMedian": 25000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 345100,
+          "netWorthAverage": 579800,
+          "assetsMedian": 482400,
+          "debtMedian": 139000,
+          "homeMedian": 250000,
+          "mortgageMedian": 100000,
+          "tfsaMedian": 3000,
+          "rrspMedian": 41200
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 447500,
+          "netWorthAverage": 681200,
+          "assetsMedian": 544000,
+          "debtMedian": 60000,
+          "homeMedian": 260000,
+          "mortgageMedian": 90000,
+          "tfsaMedian": 18400,
+          "rrspMedian": 105000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 412700,
+          "netWorthAverage": 586200,
+          "assetsMedian": 419000,
+          "debtMedian": 26200,
+          "homeMedian": 200000,
+          "mortgageMedian": 68200,
+          "tfsaMedian": 25000,
+          "rrspMedian": 57100
+        }
+      ]
+    },
+    {
+      "geo": "Newfoundland and Labrador",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 333500,
+          "netWorthAverage": 664800,
+          "assetsMedian": 426800,
+          "debtMedian": 60000,
+          "homeMedian": 260000,
+          "mortgageMedian": 130000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 73000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 273600,
+          "netWorthAverage": 636800,
+          "assetsMedian": 429100,
+          "debtMedian": 101000,
+          "homeMedian": 285000,
+          "mortgageMedian": 142000,
+          "tfsaMedian": 8000,
+          "rrspMedian": 65000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 87000,
+          "netWorthAverage": 383800,
+          "assetsMedian": 219000,
+          "debtMedian": 80000,
+          "homeMedian": 275000,
+          "mortgageMedian": null,
+          "tfsaMedian": null,
+          "rrspMedian": null
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 235000,
+          "netWorthAverage": 504600,
+          "assetsMedian": 462800,
+          "debtMedian": 121300,
+          "homeMedian": 350000,
+          "mortgageMedian": 174900,
+          "tfsaMedian": null,
+          "rrspMedian": 65000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 675800,
+          "netWorthAverage": 984200,
+          "assetsMedian": 756000,
+          "debtMedian": 168300,
+          "homeMedian": 329900,
+          "mortgageMedian": 142000,
+          "tfsaMedian": null,
+          "rrspMedian": 52000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 249800,
+          "netWorthAverage": 632600,
+          "assetsMedian": 337200,
+          "debtMedian": 61500,
+          "homeMedian": 200000,
+          "mortgageMedian": 100000,
+          "tfsaMedian": 11000,
+          "rrspMedian": 105900
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 401100,
+          "netWorthAverage": 720000,
+          "assetsMedian": 423500,
+          "debtMedian": 22500,
+          "homeMedian": 225000,
+          "mortgageMedian": 85000,
+          "tfsaMedian": 54100,
+          "rrspMedian": 90000
+        }
+      ]
+    },
+    {
+      "geo": "Nova Scotia",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 354600,
+          "netWorthAverage": 681700,
+          "assetsMedian": 474500,
+          "debtMedian": 50000,
+          "homeMedian": 300000,
+          "mortgageMedian": 103000,
+          "tfsaMedian": 19300,
+          "rrspMedian": 53400
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 329300,
+          "netWorthAverage": 657200,
+          "assetsMedian": 471000,
+          "debtMedian": 70900,
+          "homeMedian": 350000,
+          "mortgageMedian": 125000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 37000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 123900,
+          "netWorthAverage": 262500,
+          "assetsMedian": 220100,
+          "debtMedian": 70900,
+          "homeMedian": 325000,
+          "mortgageMedian": 166200,
+          "tfsaMedian": 3100,
+          "rrspMedian": 7800
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 278000,
+          "netWorthAverage": 503800,
+          "assetsMedian": 415300,
+          "debtMedian": 96000,
+          "homeMedian": 350000,
+          "mortgageMedian": 127200,
+          "tfsaMedian": 10000,
+          "rrspMedian": 29000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 544600,
+          "netWorthAverage": 902000,
+          "assetsMedian": 710200,
+          "debtMedian": 91600,
+          "homeMedian": 350000,
+          "mortgageMedian": 145000,
+          "tfsaMedian": 5000,
+          "rrspMedian": 79700
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 803400,
+          "netWorthAverage": 988700,
+          "assetsMedian": 830100,
+          "debtMedian": 45000,
+          "homeMedian": 350000,
+          "mortgageMedian": 81800,
+          "tfsaMedian": 23000,
+          "rrspMedian": 95000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 456000,
+          "netWorthAverage": 731700,
+          "assetsMedian": 474600,
+          "debtMedian": 20000,
+          "homeMedian": 250000,
+          "mortgageMedian": 54000,
+          "tfsaMedian": 58000,
+          "rrspMedian": 94300
+        }
+      ]
+    },
+    {
+      "geo": "Ontario",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 665600,
+          "netWorthAverage": 1165400,
+          "assetsMedian": 882200,
+          "debtMedian": 110000,
+          "homeMedian": 750000,
+          "mortgageMedian": 250000,
+          "tfsaMedian": 25000,
+          "rrspMedian": 70000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 543400,
+          "netWorthAverage": 1036900,
+          "assetsMedian": 813800,
+          "debtMedian": 150000,
+          "homeMedian": 800000,
+          "mortgageMedian": 274000,
+          "tfsaMedian": 15000,
+          "rrspMedian": 55000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 169700,
+          "netWorthAverage": 532500,
+          "assetsMedian": 241000,
+          "debtMedian": 80600,
+          "homeMedian": 700000,
+          "mortgageMedian": 324300,
+          "tfsaMedian": 10000,
+          "rrspMedian": 19000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 547600,
+          "netWorthAverage": 880600,
+          "assetsMedian": 917500,
+          "debtMedian": 222500,
+          "homeMedian": 800000,
+          "mortgageMedian": 297000,
+          "tfsaMedian": 10800,
+          "rrspMedian": 38000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 789900,
+          "netWorthAverage": 1318300,
+          "assetsMedian": 1058300,
+          "debtMedian": 200000,
+          "homeMedian": 800000,
+          "mortgageMedian": 250000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 85000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 1033000,
+          "netWorthAverage": 1468100,
+          "assetsMedian": 1229300,
+          "debtMedian": 100000,
+          "homeMedian": 800000,
+          "mortgageMedian": 200000,
+          "tfsaMedian": 35000,
+          "rrspMedian": 140000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 1025000,
+          "netWorthAverage": 1510100,
+          "assetsMedian": 1057000,
+          "debtMedian": 26000,
+          "homeMedian": 675000,
+          "mortgageMedian": 120000,
+          "tfsaMedian": 65000,
+          "rrspMedian": 130000
+        }
+      ]
+    },
+    {
+      "geo": "Ottawa-Gatineau, Ontario/Quebec",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 668100,
+          "netWorthAverage": 1080100,
+          "assetsMedian": 843000,
+          "debtMedian": 90000,
+          "homeMedian": 600000,
+          "mortgageMedian": 215000,
+          "tfsaMedian": 30000,
+          "rrspMedian": 70000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 515000,
+          "netWorthAverage": 954100,
+          "assetsMedian": 722000,
+          "debtMedian": 140000,
+          "homeMedian": 630000,
+          "mortgageMedian": 225000,
+          "tfsaMedian": 13000,
+          "rrspMedian": 62300
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 84000,
+          "netWorthAverage": 279300,
+          "assetsMedian": 123500,
+          "debtMedian": 56000,
+          "homeMedian": null,
+          "mortgageMedian": null,
+          "tfsaMedian": 10000,
+          "rrspMedian": 14000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 646600,
+          "netWorthAverage": 768800,
+          "assetsMedian": 993900,
+          "debtMedian": 247500,
+          "homeMedian": 690000,
+          "mortgageMedian": 265000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 34200
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 864500,
+          "netWorthAverage": 1323800,
+          "assetsMedian": 1060800,
+          "debtMedian": 163000,
+          "homeMedian": 650000,
+          "mortgageMedian": 192600,
+          "tfsaMedian": 35000,
+          "rrspMedian": 140000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 1178500,
+          "netWorthAverage": 1717600,
+          "assetsMedian": 1351300,
+          "debtMedian": 55200,
+          "homeMedian": 650000,
+          "mortgageMedian": 180000,
+          "tfsaMedian": 30000,
+          "rrspMedian": 140000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 1097500,
+          "netWorthAverage": 1461000,
+          "assetsMedian": 1144000,
+          "debtMedian": 12000,
+          "homeMedian": 600000,
+          "mortgageMedian": null,
+          "tfsaMedian": 90000,
+          "rrspMedian": 108100
+        }
+      ]
+    },
+    {
+      "geo": "Prairies",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 427000,
+          "netWorthAverage": 883900,
+          "assetsMedian": 614500,
+          "debtMedian": 147100,
+          "homeMedian": 360000,
+          "mortgageMedian": 197900,
+          "tfsaMedian": 20000,
+          "rrspMedian": 65000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 354900,
+          "netWorthAverage": 802400,
+          "assetsMedian": 601000,
+          "debtMedian": 168000,
+          "homeMedian": 380000,
+          "mortgageMedian": 200000,
+          "tfsaMedian": 13600,
+          "rrspMedian": 50000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 144100,
+          "netWorthAverage": 423900,
+          "assetsMedian": 355600,
+          "debtMedian": 142000,
+          "homeMedian": 340000,
+          "mortgageMedian": 195000,
+          "tfsaMedian": 8000,
+          "rrspMedian": 23400
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 279000,
+          "netWorthAverage": 619700,
+          "assetsMedian": 550000,
+          "debtMedian": 210000,
+          "homeMedian": 380000,
+          "mortgageMedian": 220000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 30000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 568600,
+          "netWorthAverage": 927700,
+          "assetsMedian": 790100,
+          "debtMedian": 197000,
+          "homeMedian": 400000,
+          "mortgageMedian": 201000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 80000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 832900,
+          "netWorthAverage": 1359200,
+          "assetsMedian": 930600,
+          "debtMedian": 100000,
+          "homeMedian": 400000,
+          "mortgageMedian": 160000,
+          "tfsaMedian": 30000,
+          "rrspMedian": 150000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 640200,
+          "netWorthAverage": 1132100,
+          "assetsMedian": 695000,
+          "debtMedian": 42600,
+          "homeMedian": 300000,
+          "mortgageMedian": 99000,
+          "tfsaMedian": 55000,
+          "rrspMedian": 117000
+        }
+      ]
+    },
+    {
+      "geo": "Prince Edward Island",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 399800,
+          "netWorthAverage": 681100,
+          "assetsMedian": 516000,
+          "debtMedian": 77000,
+          "homeMedian": 350000,
+          "mortgageMedian": 120000,
+          "tfsaMedian": 18000,
+          "rrspMedian": 60000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 358700,
+          "netWorthAverage": 638900,
+          "assetsMedian": 456400,
+          "debtMedian": 102100,
+          "homeMedian": 350000,
+          "mortgageMedian": 123500,
+          "tfsaMedian": 10000,
+          "rrspMedian": 50000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 211200,
+          "netWorthAverage": 308100,
+          "assetsMedian": 360800,
+          "debtMedian": null,
+          "homeMedian": null,
+          "mortgageMedian": null,
+          "tfsaMedian": null,
+          "rrspMedian": null
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 256600,
+          "netWorthAverage": 550200,
+          "assetsMedian": 358700,
+          "debtMedian": null,
+          "homeMedian": null,
+          "mortgageMedian": null,
+          "tfsaMedian": null,
+          "rrspMedian": null
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 436100,
+          "netWorthAverage": 767500,
+          "assetsMedian": 496100,
+          "debtMedian": 93400,
+          "homeMedian": 350000,
+          "mortgageMedian": null,
+          "tfsaMedian": null,
+          "rrspMedian": 40000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 638000,
+          "netWorthAverage": 1061100,
+          "assetsMedian": 802000,
+          "debtMedian": 77000,
+          "homeMedian": 375000,
+          "mortgageMedian": 151000,
+          "tfsaMedian": 36000,
+          "rrspMedian": 100000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 547000,
+          "netWorthAverage": 795400,
+          "assetsMedian": 571600,
+          "debtMedian": 25000,
+          "homeMedian": 300000,
+          "mortgageMedian": 70000,
+          "tfsaMedian": 50000,
+          "rrspMedian": 80000
+        }
+      ]
+    },
+    {
+      "geo": "Quebec",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 371000,
+          "netWorthAverage": 752400,
+          "assetsMedian": 484400,
+          "debtMedian": 72300,
+          "homeMedian": 385000,
+          "mortgageMedian": 150000,
+          "tfsaMedian": 25000,
+          "rrspMedian": 50000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 346900,
+          "netWorthAverage": 740900,
+          "assetsMedian": 498500,
+          "debtMedian": 104000,
+          "homeMedian": 400000,
+          "mortgageMedian": 160000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 40000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 155300,
+          "netWorthAverage": 299800,
+          "assetsMedian": 201600,
+          "debtMedian": 48200,
+          "homeMedian": 380000,
+          "mortgageMedian": 170000,
+          "tfsaMedian": 13000,
+          "rrspMedian": 12000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 277600,
+          "netWorthAverage": 559200,
+          "assetsMedian": 419000,
+          "debtMedian": 149000,
+          "homeMedian": 400000,
+          "mortgageMedian": 190000,
+          "tfsaMedian": 10000,
+          "rrspMedian": 22000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 533600,
+          "netWorthAverage": 958800,
+          "assetsMedian": 699300,
+          "debtMedian": 127000,
+          "homeMedian": 425000,
+          "mortgageMedian": 149000,
+          "tfsaMedian": 15000,
+          "rrspMedian": 70000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 657600,
+          "netWorthAverage": 1149800,
+          "assetsMedian": 730500,
+          "debtMedian": 70500,
+          "homeMedian": 400000,
+          "mortgageMedian": 120000,
+          "tfsaMedian": 45000,
+          "rrspMedian": 100000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 447000,
+          "netWorthAverage": 779600,
+          "assetsMedian": 466900,
+          "debtMedian": 22000,
+          "homeMedian": 325000,
+          "mortgageMedian": 72000,
+          "tfsaMedian": 45000,
+          "rrspMedian": 71100
+        }
+      ]
+    },
+    {
+      "geo": "Qu\u00e9bec, Quebec",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 398000,
+          "netWorthAverage": 709300,
+          "assetsMedian": 485500,
+          "debtMedian": 100000,
+          "homeMedian": 350000,
+          "mortgageMedian": 170000,
+          "tfsaMedian": 31000,
+          "rrspMedian": 55000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 322500,
+          "netWorthAverage": 650000,
+          "assetsMedian": 481500,
+          "debtMedian": 134100,
+          "homeMedian": 350000,
+          "mortgageMedian": 180000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 40000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 283800,
+          "netWorthAverage": 490600,
+          "assetsMedian": 500100,
+          "debtMedian": 205000,
+          "homeMedian": 340000,
+          "mortgageMedian": 205000,
+          "tfsaMedian": null,
+          "rrspMedian": 20000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 675900,
+          "netWorthAverage": 825600,
+          "assetsMedian": 913300,
+          "debtMedian": 170000,
+          "homeMedian": 350000,
+          "mortgageMedian": null,
+          "tfsaMedian": null,
+          "rrspMedian": 65000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 728000,
+          "netWorthAverage": 1203300,
+          "assetsMedian": 871300,
+          "debtMedian": 69000,
+          "homeMedian": 400000,
+          "mortgageMedian": null,
+          "tfsaMedian": 50000,
+          "rrspMedian": 124100
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 481000,
+          "netWorthAverage": 837700,
+          "assetsMedian": 485500,
+          "debtMedian": 19700,
+          "homeMedian": 308000,
+          "mortgageMedian": null,
+          "tfsaMedian": 50000,
+          "rrspMedian": 86300
+        }
+      ]
+    },
+    {
+      "geo": "Saskatchewan",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 394600,
+          "netWorthAverage": 824800,
+          "assetsMedian": 545700,
+          "debtMedian": 101500,
+          "homeMedian": 280000,
+          "mortgageMedian": 170000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 60000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 313400,
+          "netWorthAverage": 735200,
+          "assetsMedian": 474600,
+          "debtMedian": 144000,
+          "homeMedian": 300000,
+          "mortgageMedian": 179000,
+          "tfsaMedian": 12000,
+          "rrspMedian": 48000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 184400,
+          "netWorthAverage": 396700,
+          "assetsMedian": 308000,
+          "debtMedian": 115000,
+          "homeMedian": 300000,
+          "mortgageMedian": 180000,
+          "tfsaMedian": 9000,
+          "rrspMedian": 20000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 261700,
+          "netWorthAverage": 558800,
+          "assetsMedian": 490700,
+          "debtMedian": 187000,
+          "homeMedian": 300000,
+          "mortgageMedian": 181600,
+          "tfsaMedian": 8000,
+          "rrspMedian": 40000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 413100,
+          "netWorthAverage": 748400,
+          "assetsMedian": 637100,
+          "debtMedian": 138900,
+          "homeMedian": 280000,
+          "mortgageMedian": 170000,
+          "tfsaMedian": 8000,
+          "rrspMedian": 70000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 707000,
+          "netWorthAverage": 1350800,
+          "assetsMedian": 800000,
+          "debtMedian": 68000,
+          "homeMedian": 275000,
+          "mortgageMedian": 152000,
+          "tfsaMedian": 35000,
+          "rrspMedian": 125000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 623100,
+          "netWorthAverage": 1046900,
+          "assetsMedian": 657000,
+          "debtMedian": 22000,
+          "homeMedian": 250000,
+          "mortgageMedian": 90000,
+          "tfsaMedian": 50000,
+          "rrspMedian": 124000
+        }
+      ]
+    },
+    {
+      "geo": "Toronto, Ontario",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 743000,
+          "netWorthAverage": 1349600,
+          "assetsMedian": 1060000,
+          "debtMedian": 167500,
+          "homeMedian": 1000000,
+          "mortgageMedian": 350000,
+          "tfsaMedian": 28000,
+          "rrspMedian": 70000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 606600,
+          "netWorthAverage": 1190400,
+          "assetsMedian": 1015100,
+          "debtMedian": 207000,
+          "homeMedian": 1000000,
+          "mortgageMedian": 397600,
+          "tfsaMedian": 20000,
+          "rrspMedian": 52000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 237400,
+          "netWorthAverage": 731800,
+          "assetsMedian": 306000,
+          "debtMedian": 69000,
+          "homeMedian": 950000,
+          "mortgageMedian": 400000,
+          "tfsaMedian": 15000,
+          "rrspMedian": 22000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 587100,
+          "netWorthAverage": 955700,
+          "assetsMedian": 1092500,
+          "debtMedian": 330900,
+          "homeMedian": 1100000,
+          "mortgageMedian": 480000,
+          "tfsaMedian": 14000,
+          "rrspMedian": 40000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 912300,
+          "netWorthAverage": 1477400,
+          "assetsMedian": 1301300,
+          "debtMedian": 264500,
+          "homeMedian": 1000000,
+          "mortgageMedian": 346000,
+          "tfsaMedian": 21000,
+          "rrspMedian": 90000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 1175000,
+          "netWorthAverage": 1703800,
+          "assetsMedian": 1435200,
+          "debtMedian": 190000,
+          "homeMedian": 1000000,
+          "mortgageMedian": 277300,
+          "tfsaMedian": 45000,
+          "rrspMedian": 150000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 1183500,
+          "netWorthAverage": 1895100,
+          "assetsMedian": 1261700,
+          "debtMedian": 34000,
+          "homeMedian": 960000,
+          "mortgageMedian": 198000,
+          "tfsaMedian": 65000,
+          "rrspMedian": 179000
+        }
+      ]
+    },
+    {
+      "geo": "Vancouver, British Columbia",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 1008200,
+          "netWorthAverage": 1509100,
+          "assetsMedian": 1183000,
+          "debtMedian": 103000,
+          "homeMedian": 1200000,
+          "mortgageMedian": 340000,
+          "tfsaMedian": 32700,
+          "rrspMedian": 80000
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 842200,
+          "netWorthAverage": 1417800,
+          "assetsMedian": 1109000,
+          "debtMedian": 160000,
+          "homeMedian": 1268000,
+          "mortgageMedian": 350000,
+          "tfsaMedian": 30000,
+          "rrspMedian": 55000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 241900,
+          "netWorthAverage": 887000,
+          "assetsMedian": 293100,
+          "debtMedian": 44400,
+          "homeMedian": 1100000,
+          "mortgageMedian": 410000,
+          "tfsaMedian": 20000,
+          "rrspMedian": 20000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 725700,
+          "netWorthAverage": 1235000,
+          "assetsMedian": 1160200,
+          "debtMedian": 235300,
+          "homeMedian": 1100000,
+          "mortgageMedian": 400000,
+          "tfsaMedian": 27000,
+          "rrspMedian": 75000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 1245400,
+          "netWorthAverage": 1670200,
+          "assetsMedian": 1504000,
+          "debtMedian": 208100,
+          "homeMedian": 1400000,
+          "mortgageMedian": 341000,
+          "tfsaMedian": 30000,
+          "rrspMedian": 65000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 1476100,
+          "netWorthAverage": 2058200,
+          "assetsMedian": 1686000,
+          "debtMedian": 179000,
+          "homeMedian": 1300000,
+          "mortgageMedian": 235000,
+          "tfsaMedian": 72600,
+          "rrspMedian": 120000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 1268000,
+          "netWorthAverage": 1803400,
+          "assetsMedian": 1326800,
+          "debtMedian": 24000,
+          "homeMedian": 1000000,
+          "mortgageMedian": 200000,
+          "tfsaMedian": 60000,
+          "rrspMedian": 160000
+        }
+      ]
+    },
+    {
+      "geo": "Winnipeg, Manitoba",
+      "ageGroups": [
+        {
+          "ageGroup": "All ages",
+          "netWorthMedian": 424200,
+          "netWorthAverage": 786800,
+          "assetsMedian": 559400,
+          "debtMedian": 137800,
+          "homeMedian": 350000,
+          "mortgageMedian": 181500,
+          "tfsaMedian": 17000,
+          "rrspMedian": 57500
+        },
+        {
+          "ageGroup": "Under 65 years",
+          "netWorthMedian": 319100,
+          "netWorthAverage": 729300,
+          "assetsMedian": 536000,
+          "debtMedian": 158000,
+          "homeMedian": 360000,
+          "mortgageMedian": 181700,
+          "tfsaMedian": 10000,
+          "rrspMedian": 45000
+        },
+        {
+          "ageGroup": "Under 35 years",
+          "netWorthMedian": 151200,
+          "netWorthAverage": 383500,
+          "assetsMedian": 245800,
+          "debtMedian": 155000,
+          "homeMedian": 360000,
+          "mortgageMedian": 200000,
+          "tfsaMedian": 8000,
+          "rrspMedian": 30000
+        },
+        {
+          "ageGroup": "35 to 44 years",
+          "netWorthMedian": 272400,
+          "netWorthAverage": 592400,
+          "assetsMedian": 389800,
+          "debtMedian": 150000,
+          "homeMedian": 350000,
+          "mortgageMedian": 193000,
+          "tfsaMedian": 13300,
+          "rrspMedian": 18000
+        },
+        {
+          "ageGroup": "45 to 54 years",
+          "netWorthMedian": 562100,
+          "netWorthAverage": 903800,
+          "assetsMedian": 705800,
+          "debtMedian": 180000,
+          "homeMedian": 371000,
+          "mortgageMedian": 167000,
+          "tfsaMedian": 6000,
+          "rrspMedian": 80000
+        },
+        {
+          "ageGroup": "55 to 64 years",
+          "netWorthMedian": 768800,
+          "netWorthAverage": 1177300,
+          "assetsMedian": 846000,
+          "debtMedian": 172500,
+          "homeMedian": 390000,
+          "mortgageMedian": 145000,
+          "tfsaMedian": 28400,
+          "rrspMedian": 160000
+        },
+        {
+          "ageGroup": "65 years and older",
+          "netWorthMedian": 688000,
+          "netWorthAverage": 943900,
+          "assetsMedian": 711800,
+          "debtMedian": 30000,
+          "homeMedian": 300000,
+          "mortgageMedian": 130000,
+          "tfsaMedian": 63000,
+          "rrspMedian": 105000
+        }
+      ]
+    }
+  ]
 }
