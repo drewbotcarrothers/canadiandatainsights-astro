@@ -127,11 +127,11 @@ def ingest_wages():
             continue
 
         g_low = (row.get(gender_col) or "").strip().lower()
-        if g_low and g_low not in ("total - gender", "both sexes", "total"):
+        if g_low and "total" not in g_low and "both" not in g_low:
             continue
 
         a_low = (row.get(age_col) or "").strip().lower()
-        if a_low and a_low not in ("15 years and over", "all ages", "total"):
+        if a_low and "15 years and over" not in a_low and a_low not in ("all ages", "total"):
             continue
 
         val = parse_float(row.get("VALUE"))
@@ -220,6 +220,8 @@ def ingest_networth():
         "total debt": "totalDebt",
         "principal residence": "principalResidence",
         "mortgage on principal residence": "mortgage",
+        "tax free saving accounts (tfsa)": "tfsa",
+        "registered retirement savings plans (rrsps), registered retirement income funds (rrifs), locked-in retirement accounts (liras) and other": "rrsp",
     }
     wanted_stats = {
         "median value for those holding asset or debt": "median",
@@ -245,7 +247,12 @@ def ingest_networth():
         if len(sample_assets) < 15:
             sample_assets.add(asset)
 
-        if fam.lower() not in ("all family units", "total", ""):
+        if fam.lower() not in (
+            "economic families and persons not in an economic family",
+            "all family units",
+            "total",
+            "",
+        ):
             continue
         conf = (row.get(conf_col) or "").strip().lower()
         if conf and conf != "estimate":
@@ -297,6 +304,8 @@ def ingest_networth():
                 "debtMedian": metrics.get("totalDebt", {}).get("median"),
                 "homeMedian": metrics.get("principalResidence", {}).get("median"),
                 "mortgageMedian": metrics.get("mortgage", {}).get("median"),
+                "tfsaMedian": metrics.get("tfsa", {}).get("median"),
+                "rrspMedian": metrics.get("rrsp", {}).get("median"),
             })
         if ages:
             geos_out.append({"geo": geo, "ageGroups": ages})
