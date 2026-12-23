@@ -1,0 +1,37 @@
+name: Refresh Bank of Canada Rates & Household Debt
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Run every Wednesday at 15:30 UTC (after Bank of Canada 9:45 AM ET rate announcements)
+    - cron: '30 15 * * 3'
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ingest Bank of Canada rates & StatCan household debt
+        run: python3 scripts/datasets/ingest_rates_debt.py
+
+      - name: Commit updated JSON if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/statcan/rates-and-debt.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh Bank of Canada rates and household debt-to-income"
+            git push
+          else
+            echo "No rate/debt changes to commit."
+          fi
