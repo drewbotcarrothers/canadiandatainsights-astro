@@ -1,0 +1,190 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { inflation, formatDollars } from '../../lib/inflation';
+import { jobsRelease, housingRelease, formatRate } from '../../lib/release';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+const cpiPct = inflation.headline.yoyPct;
+const cpiLabel = cpiPct != null ? `${cpiPct > 0 ? '+' : ''}${cpiPct.toFixed(1).replace('.', ',')}%` : '—';
+const unempLabel =
+  jobsRelease.canada.unemploymentRate != null
+    ? `${jobsRelease.canada.unemploymentRate.toFixed(1).replace('.', ',')}%`
+    : '—';
+const startsLabel =
+  housingRelease.canada.saarUnits != null
+    ? Math.round(housingRelease.canada.saarUnits).toLocaleString('fr-CA')
+    : '—';
+const wageLabel =
+  inflation.wages?.hourly?.value != null
+    ? `${formatDollars(inflation.wages.hourly.value).replace('$', '')} $`
+    : '—';
+
+const jsonLd = [
+  breadcrumbJsonLd([{ name: 'Accueil (FR)', path: '/fr/' }]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: 'Données canadiennes en direct : Inflation, Emploi, Logement et Recensement',
+    inLanguage: 'fr-CA',
+    url: `${SITE_URL}/fr/`,
+  },
+];
+---
+
+<Layout
+  lang="fr-CA"
+  title="Données canadiennes en direct : Inflation, Emploi, Logement et Recensement | Canadian Data Insights"
+  appendBrand={false}
+  description="Tableaux de bord et calculatrices basés sur les données officielles de Statistique Canada : taux d'inflation (IPC), taux de chômage, mises en chantier, centiles de revenu et classements des villes canadiennes."
+  canonicalPath="/fr/"
+  alternates={[
+    { lang: 'en-CA', path: '/' },
+    { lang: 'fr-CA', path: '/fr/' },
+  ]}
+  jsonLd={jsonLd}
+>
+  <section class="bg-surface-soft py-12 sm:py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="mb-4 flex items-center justify-between gap-4">
+        <span class="font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+          Données officielles de Statistique Canada · Français
+        </span>
+        <a
+          href="/"
+          class="rounded-md border border-border/60 bg-surface px-3 py-1 font-sans text-xs font-semibold text-primary no-underline hover:border-primary"
+        >
+          English version
+        </a>
+      </div>
+
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Données canadiennes en direct : Inflation, Emploi et Villes
+      </h1>
+      <p class="mt-4 max-w-2xl font-sans text-base leading-relaxed text-on-surface-variant sm:text-lg">
+        Résumés clairs et vérifiés de l'inflation (IPC), du marché du travail, des mises en chantier et des
+        revenus pour plus de 700 municipalités et provinces canadiennes, directement tirés des tableaux de
+        Statistique Canada.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <a
+          href="/fr/inflation/"
+          class="rounded-xl border border-border/50 bg-surface p-5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+        >
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Inflation (IPC annuel)
+          </span>
+          <div class="mt-2 font-heading text-3xl font-extrabold tabular-nums text-primary">{cpiLabel}</div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Indice des prix à la consommation, Canada
+          </p>
+        </a>
+
+        <a
+          href="/data/jobs/"
+          class="rounded-xl border border-border/50 bg-surface p-5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+        >
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Taux de chômage
+          </span>
+          <div class="mt-2 font-heading text-3xl font-extrabold tabular-nums text-primary">{unempLabel}</div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Enquête sur la population active (EPA)
+          </p>
+        </a>
+
+        <a
+          href="/data/housing-starts/"
+          class="rounded-xl border border-border/50 bg-surface p-5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+        >
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Mises en chantier
+          </span>
+          <div class="mt-2 font-heading text-3xl font-extrabold tabular-nums text-primary">{startsLabel}</div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Taux annuel désaisonnalisé (SCHL)
+          </p>
+        </a>
+
+        <a
+          href="/inflation/wages/"
+          class="rounded-xl border border-border/50 bg-surface p-5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+        >
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Salaire horaire moyen
+          </span>
+          <div class="mt-2 font-heading text-3xl font-extrabold tabular-nums text-primary">{wageLabel}</div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Employés de 15 ans et plus, Canada
+          </p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 sm:py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <h2 class="mb-6 font-heading text-2xl font-bold text-primary sm:text-3xl">
+        Outils et pages populaires en français
+      </h2>
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <a
+          href="/fr/inflation/"
+          class="rounded-xl border border-border/50 bg-surface p-6 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+        >
+          <h3 class="font-heading text-lg font-bold text-primary">Taux d'inflation au Canada</h3>
+          <p class="mt-2 font-sans text-sm text-on-surface-variant">
+            IPC global, mesures de l'inflation fondamentale, alimentation, loyer et comparaison par province
+            (dont le Québec et Montréal).
+          </p>
+          <span class="mt-4 inline-block font-sans text-xs font-semibold text-primary">
+            Consulter le tableau de l'IPC →
+          </span>
+        </a>
+
+        <a
+          href="/fr/calculatrices/centile-revenu/"
+          class="rounded-xl border border-border/50 bg-surface p-6 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+        >
+          <h3 class="font-heading text-lg font-bold text-primary">Calculatrice de centile de revenu</h3>
+          <p class="mt-2 font-sans text-sm text-on-surface-variant">
+            Découvrez où se situe votre revenu individuel ou familial au Canada, au Québec, à Montréal, à
+            Québec ou dans 700+ municipalités.
+          </p>
+          <span class="mt-4 inline-block font-sans text-xs font-semibold text-primary">
+            Calculer mon centile →
+          </span>
+        </a>
+
+        <a
+          href="/fr/classements/"
+          class="rounded-xl border border-border/50 bg-surface p-6 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+        >
+          <h3 class="font-heading text-lg font-bold text-primary">Classements des villes canadiennes</h3>
+          <p class="mt-2 font-sans text-sm text-on-surface-variant">
+            Villes aux revenus les plus élevés, loyers les plus abordables, croissance démographique et
+            villes les plus bilingues du pays.
+          </p>
+          <span class="mt-4 inline-block font-sans text-xs font-semibold text-primary">
+            Explorer les classements →
+          </span>
+        </a>
+      </div>
+
+      <div class="mt-12 rounded-xl border border-border/50 bg-surface-soft p-6">
+        <h2 class="font-heading text-lg font-bold text-primary">Profils populaires au Québec</h2>
+        <div class="mt-4 flex flex-wrap gap-2.5 font-sans text-sm">
+          <a href="/location/quebec/" class="rounded-md border border-border/60 bg-surface px-3.5 py-2 font-medium text-primary no-underline hover:border-primary">Québec (province)</a>
+          <a href="/location/montreal/" class="rounded-md border border-border/60 bg-surface px-3.5 py-2 font-medium text-primary no-underline hover:border-primary">Montréal</a>
+          <a href="/location/quebec-city/" class="rounded-md border border-border/60 bg-surface px-3.5 py-2 font-medium text-primary no-underline hover:border-primary">Ville de Québec</a>
+          <a href="/location/laval/" class="rounded-md border border-border/60 bg-surface px-3.5 py-2 font-medium text-primary no-underline hover:border-primary">Laval</a>
+          <a href="/location/gatineau/" class="rounded-md border border-border/60 bg-surface px-3.5 py-2 font-medium text-primary no-underline hover:border-primary">Gatineau</a>
+          <a href="/location/longueuil/" class="rounded-md border border-border/60 bg-surface px-3.5 py-2 font-medium text-primary no-underline hover:border-primary">Longueuil</a>
+          <a href="/location/sherbrooke/" class="rounded-md border border-border/60 bg-surface px-3.5 py-2 font-medium text-primary no-underline hover:border-primary">Sherbrooke</a>
+          <a href="/compare/montreal-vs-quebec-city/" class="rounded-md border border-primary/40 bg-surface px-3.5 py-2 font-semibold text-primary no-underline hover:bg-primary/5">Montréal vs Québec →</a>
+          <a href="/compare/ontario-vs-quebec/" class="rounded-md border border-primary/40 bg-surface px-3.5 py-2 font-semibold text-primary no-underline hover:bg-primary/5">Ontario vs Québec →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

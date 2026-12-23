@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
 import {
   asOfLine,
   cpiRelease,
@@ -80,6 +81,9 @@ const cards = [
             </article>
           ))
         }
+      </div>
+      <div class="mt-12">
+        <ReleaseAlertBox />
       </div>
     </div>
   </section>

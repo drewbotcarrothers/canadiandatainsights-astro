@@ -1,0 +1,177 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import RankingTable from '../../components/rankings/RankingTable';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import {
+  RANKING_DEFINITIONS,
+  getRankingDefinition,
+  getRankingRows,
+} from '../../lib/rankings';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+export async function getStaticPaths() {
+  return RANKING_DEFINITIONS.map((def) => ({
+    params: { slug: def.slug },
+  }));
+}
+
+const { slug } = Astro.params;
+const def = getRankingDefinition(slug!);
+if (!def) {
+  throw new Error(`Unknown ranking slug: ${slug}`);
+}
+
+const rows = await getRankingRows(def.slug);
+const defaultFiltered =
+  def.supportsPopFilter && def.minPopDefault
+    ? rows.filter((r) => (r.population ?? 0) >= def.minPopDefault!)
+    : rows;
+const top3 = defaultFiltered.slice(0, 3);
+const siblings = RANKING_DEFINITIONS.filter((r) => r.slug !== def.slug);
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Rankings', path: '/rankings/' },
+    { name: def.shortLabel, path: `/rankings/${def.slug}/` },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: def.title,
+    description: def.description,
+    url: `${SITE_URL}/rankings/${def.slug}/`,
+    numberOfItems: Math.min(defaultFiltered.length, 25),
+    itemListElement: defaultFiltered.slice(0, 25).map((r, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: `${r.name}${r.province ? `, ${r.province}` : ''} (${r.formattedValue})`,
+      ...(r.slug ? { url: `${SITE_URL}/location/${r.slug}/` } : {}),
+    })),
+  },
+];
+---
+
+<Layout
+  title={def.seoTitle}
+  description={def.description}
+  canonicalPath={`/rankings/${def.slug}/`}
+  jsonLd={jsonLd}
+>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex flex-wrap items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/rankings/" class="no-underline hover:text-primary">Rankings</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">{def.shortLabel}</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        {def.category} · {def.sourceCitation}
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        {def.title}
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        {def.methodologyNote}
+      </p>
+
+      {
+        top3.length > 0 && (
+          <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            {top3.map((item, idx) => (
+              <div class="rounded-xl border border-border/50 bg-surface p-4 shadow-sm">
+                <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+                  #{idx + 1} in Canada{def.supportsPopFilter && def.minPopDefault ? ' (50k+ pop.)' : ''}
+                </span>
+                <div class="mt-1 font-heading text-xl font-bold text-primary">
+                  {item.slug ? (
+                    <a href={`/location/${item.slug}/`} class="no-underline hover:underline">
+                      {item.name}
+                    </a>
+                  ) : (
+                    item.name
+                  )}
+                </div>
+                <div class="text-xs text-on-surface-variant">{item.province}</div>
+                <div class="mt-2 font-heading text-2xl font-extrabold tabular-nums text-on-surface">
+                  {item.formattedValue}
+                </div>
+              </div>
+            ))}
+          </div>
+        )
+      }
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-12 px-4 sm:px-6">
+      <RankingTable
+        client:load
+        rows={rows}
+        metricLabel={def.metricLabel}
+        secondaryHeader={def.secondaryHeader}
+        supportsPopFilter={def.supportsPopFilter}
+        defaultMinPop={def.minPopDefault ?? 0}
+        chartTitle={def.chartTitle}
+        chartSubtitle={def.chartSubtitle}
+        sourceCitation={def.sourceCitation}
+        slug={def.slug}
+      />
+
+      <!-- Source & related tools -->
+      <div class="rounded-xl border border-border/50 bg-surface-soft p-5 sm:p-6">
+        <h2 class="font-heading text-lg font-bold text-primary">Source &amp; Methodology</h2>
+        <p class="mt-2 font-sans text-sm leading-relaxed text-on-surface-variant">
+          Data source:{' '}
+          <a
+            href={def.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-medium text-primary underline underline-offset-2"
+          >
+            {def.sourceCitation} (Table {def.sourceTableId})
+          </a>
+          . {def.methodologyNote}
+        </p>
+        <div class="mt-4 flex flex-wrap gap-3 font-sans text-sm">
+          <a
+            href="/calculators/income-percentile/"
+            class="font-semibold text-primary underline-offset-4 hover:underline"
+          >
+            Check your Canadian income percentile →
+          </a>
+          <a
+            href="/compare/"
+            class="font-semibold text-primary underline-offset-4 hover:underline"
+          >
+            Compare any two cities side-by-side →
+          </a>
+        </div>
+      </div>
+
+      <!-- Other rankings -->
+      <div>
+        <h2 class="mb-4 font-heading text-xl font-bold text-primary">More Canadian City Rankings</h2>
+        <div class="flex flex-wrap gap-2.5">
+          {siblings.map((s) => (
+            <a
+              href={`/rankings/${s.slug}/`}
+              class="rounded-md border border-border/60 bg-surface px-4 py-2 font-sans text-sm font-medium text-primary no-underline transition-colors hover:border-primary hover:bg-primary/5"
+            >
+              {s.title}
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

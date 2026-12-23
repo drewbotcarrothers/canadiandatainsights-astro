@@ -1,0 +1,89 @@
+---
+interface Props {
+  heading?: string;
+  compact?: boolean;
+}
+
+const {
+  heading = 'Get Canadian data updates on release day',
+  compact = false,
+} = Astro.props;
+
+// Optional: set PUBLIC_NEWSLETTER_ACTION in environment (e.g. Buttondown, Beehiiv, ConvertKit, Formspree)
+// to activate direct email capture without changing any templates.
+const formAction = import.meta.env.PUBLIC_NEWSLETTER_ACTION as string | undefined;
+---
+
+<section
+  class:list={[
+    'rounded-xl border border-primary/20 bg-surface-soft shadow-sm',
+    compact ? 'p-5' : 'p-6 sm:p-8',
+  ]}
+  aria-label="Release-day data alerts"
+>
+  <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+    <div class="max-w-xl">
+      <p class="mb-1.5 font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+        Release-Day Brief · CPI, Jobs &amp; Housing
+      </p>
+      <h2 class="font-heading text-xl font-bold text-primary sm:text-2xl">{heading}</h2>
+      <p class="mt-2 font-sans text-sm leading-relaxed text-on-surface-variant">
+        Statistics Canada publishes CPI inflation, Labour Force Survey jobs, and CMHC housing starts every
+        month. Follow along via RSS, Google Search, or release alerts — no spam, just official numbers.
+      </p>
+    </div>
+
+    <div class="w-full max-w-md shrink-0">
+      {
+        formAction ? (
+          <form
+            action={formAction}
+            method="post"
+            target="_blank"
+            class="flex flex-col gap-2.5 sm:flex-row"
+          >
+            <label for="cdi-alert-email" class="sr-only">
+              Email address
+            </label>
+            <input
+              id="cdi-alert-email"
+              name="email"
+              type="email"
+              required
+              placeholder="you@example.ca"
+              class="min-h-[44px] flex-1 rounded-md border border-border bg-surface px-3.5 py-2 font-sans text-sm text-on-surface placeholder:text-on-surface-variant/70 focus:border-primary focus:outline-none"
+            />
+            <button
+              type="submit"
+              class="min-h-[44px] shrink-0 rounded-md bg-primary px-5 py-2 font-heading text-sm font-bold text-white transition-colors hover:bg-primary/90"
+            >
+              Subscribe
+            </button>
+          </form>
+        ) : (
+          <div class="flex flex-wrap items-center gap-3">
+            <a
+              href="/rss.xml"
+              class="inline-flex min-h-[44px] items-center gap-2 rounded-md bg-primary px-5 py-2.5 font-heading text-sm font-bold text-white no-underline transition-colors hover:bg-primary/90"
+            >
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <circle cx="6.18" cy="17.82" r="2.18" />
+                <path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z" />
+              </svg>
+              Follow via RSS
+            </a>
+            <a
+              href="/data/"
+              class="inline-flex min-h-[44px] items-center rounded-md border border-primary/40 bg-surface px-5 py-2.5 font-heading text-sm font-bold text-primary no-underline transition-colors hover:bg-primary/5"
+            >
+              View release calendar →
+            </a>
+          </div>
+        )
+      }
+      <p class="mt-2.5 font-sans text-[11px] text-on-surface-variant">
+        Direct from Statistics Canada tables · Open Government Licence – Canada.
+      </p>
+    </div>
+  </div>
+</section>

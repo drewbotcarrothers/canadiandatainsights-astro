@@ -112,6 +112,16 @@ const toolCards = [
     description: 'Reweight the 8 Statistics Canada CPI categories with your own household spending.',
   },
   {
+    href: '/rankings/',
+    title: 'Canadian City Rankings',
+    description: 'Explore top-to-bottom rankings for income, rent, population growth, housing burden, and age.',
+  },
+  {
+    href: '/tools/chart-card/',
+    title: 'PNG Chart Card Generator',
+    description: 'Export clean, source-cited 16:9 or 1:1 Statistics Canada chart cards for Reddit, X, or slides.',
+  },
+  {
     href: '/compare/',
     title: 'Compare Cities & Provinces',
     description: 'Put any two Canadian communities side-by-side on population, income, jobs, and housing.',
@@ -123,6 +133,10 @@ const toolCards = [
   title="Canadian Data Insights | Live Inflation, Jobs, Housing & Census Data"
   description="Official Statistics Canada data made clear — live Canadian inflation, unemployment, housing starts, interactive calculators, and demographic profiles for 702 communities."
   canonicalPath="/"
+  alternates={[
+    { lang: 'en-CA', path: '/' },
+    { lang: 'fr-CA', path: '/fr/' },
+  ]}
   appendBrand={false}
 >
   <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
@@ -195,7 +209,7 @@ const toolCards = [
       <p class="mt-1.5 font-sans text-sm text-on-surface-variant">
         Run official Statistics Canada numbers for your income, inflation impact, or target city.
       </p>
-      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {
           toolCards.map((tool) => (
             <a

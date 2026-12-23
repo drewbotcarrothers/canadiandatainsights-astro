@@ -1,0 +1,145 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { RANKING_DEFINITIONS, getRankingRows } from '../../lib/rankings';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+const FR_LABELS: Record<string, { title: string; metric: string }> = {
+  'highest-income-cities': {
+    title: 'Villes aux revenus les plus élevés au Canada',
+    metric: 'Revenu médian après impôt des ménages',
+  },
+  'fastest-growing-cities': {
+    title: 'Villes à la croissance la plus rapide au Canada',
+    metric: 'Croissance démographique sur 5 ans',
+  },
+  'largest-cities': {
+    title: 'Plus grandes villes du Canada par population',
+    metric: 'Population municipale (Recensement)',
+  },
+  'most-expensive-rent-cities': {
+    title: 'Villes aux loyers les plus chers au Canada',
+    metric: 'Frais de logement mensuels médians (locataires)',
+  },
+  'most-affordable-rent-cities': {
+    title: 'Villes aux loyers les plus abordables au Canada',
+    metric: 'Frais de logement mensuels médians les plus bas',
+  },
+  'highest-housing-burden-cities': {
+    title: 'Villes où le fardeau du logement est le plus élevé',
+    metric: 'Ménages consacrant 30 % et plus au logement',
+  },
+  'youngest-cities': {
+    title: 'Villes les plus jeunes au Canada',
+    metric: 'Âge médian le plus bas',
+  },
+  'oldest-cities': {
+    title: 'Villes les plus âgées au Canada',
+    metric: 'Âge médian le plus élevé',
+  },
+  'highest-employment-rate-cities': {
+    title: 'Villes au taux d’emploi le plus élevé au Canada',
+    metric: 'Taux d’emploi (15 ans et plus)',
+  },
+  'most-bilingual-cities': {
+    title: 'Villes les plus bilingues au Canada (français et anglais)',
+    metric: 'Part de la population bilingue',
+  },
+};
+
+const cards = await Promise.all(
+  RANKING_DEFINITIONS.map(async (def) => {
+    const rows = await getRankingRows(def.slug);
+    const top3 =
+      def.supportsPopFilter && def.minPopDefault
+        ? rows.filter((r) => (r.population ?? 0) >= def.minPopDefault!).slice(0, 3)
+        : rows.slice(0, 3);
+    return { def, top3, fr: FR_LABELS[def.slug] ?? { title: def.title, metric: def.metricLabel } };
+  })
+);
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Accueil (FR)', path: '/fr/' },
+    { name: 'Classements', path: '/fr/classements/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Classements des villes canadiennes : Revenu, Croissance, Loyers et Bilinguisme',
+    inLanguage: 'fr-CA',
+    url: `${SITE_URL}/fr/classements/`,
+  },
+];
+---
+
+<Layout
+  lang="fr-CA"
+  title="Classements des villes canadiennes : Revenu, Loyers, Croissance et Bilinguisme"
+  description="Classements officiels de Statistique Canada : villes canadiennes aux revenus les plus élevés, loyers les plus abordables, croissance rapide et taux de bilinguisme."
+  canonicalPath="/fr/classements/"
+  alternates={[
+    { lang: 'en-CA', path: '/rankings/' },
+    { lang: 'fr-CA', path: '/fr/classements/' },
+  ]}
+  jsonLd={jsonLd}
+>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="mb-4 flex items-center justify-between gap-4">
+        <nav class="flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant">
+          <a href="/fr/" class="no-underline hover:text-primary">Accueil</a>
+          <span class="opacity-40">/</span>
+          <span class="font-bold text-primary">Classements</span>
+        </nav>
+        <a
+          href="/rankings/"
+          class="rounded-md border border-border/60 bg-surface px-3 py-1 font-sans text-xs font-semibold text-primary no-underline hover:border-primary"
+        >
+          English
+        </a>
+      </div>
+
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Classements des villes canadiennes
+      </h1>
+      <p class="mt-3 max-w-2xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Explorez 10 classements officiels basés sur les tableaux du Recensement et du logement de
+        Statistique Canada, avec filtres par province et exportation graphique PNG.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-12">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {cards.map(({ def, top3, fr }) => (
+          <a
+            href={`/rankings/${def.slug}/`}
+            class="group flex flex-col justify-between rounded-xl border border-border/50 bg-surface p-5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+          >
+            <div>
+              <h2 class="font-heading text-lg font-bold text-primary group-hover:underline">
+                {fr.title}
+              </h2>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">{fr.metric}</p>
+              <ol class="mt-4 space-y-1.5 border-t border-border/30 pt-3 font-sans text-sm">
+                {top3.map((r, i) => (
+                  <li class="flex items-center justify-between gap-2">
+                    <span class="truncate text-on-surface">
+                      <span class="mr-1.5 font-bold text-on-surface-variant">{i + 1}.</span>
+                      {r.name}
+                    </span>
+                    <span class="shrink-0 font-bold tabular-nums text-primary">{r.formattedValue}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <span class="mt-4 inline-block font-sans text-xs font-semibold text-primary">
+              Voir le classement complet →
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

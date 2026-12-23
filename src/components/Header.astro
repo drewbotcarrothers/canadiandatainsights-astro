@@ -3,14 +3,13 @@ const pathname = Astro.url.pathname;
 
 const links = [
   { href: '/', label: 'Dashboard' },
-  { href: '/compare/', label: 'Comparisons' },
+  { href: '/rankings/', label: 'Rankings' },
+  { href: '/compare/', label: 'Compare' },
   { href: '/calculators/income-percentile/', label: 'Calculators' },
   { href: '/inflation/', label: 'Inflation' },
-  { href: '/cost-of-living/', label: 'Cost of living' },
   { href: '/data/', label: 'Data' },
   { href: '/blog/', label: 'Blog' },
-  { href: '/sources/', label: 'Sources' },
-  { href: '/about/', label: 'About' },
+  { href: '/fr/', label: 'FR' },
 ];
 
 function isActive(href: string) {

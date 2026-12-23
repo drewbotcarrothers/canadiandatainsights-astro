@@ -16,8 +16,11 @@ Canadian Data Insights (CDI) turns official Statistics Canada data into accessib
 ## Key pages
 
 - Home / Interactive Atlas: https://canadiandatainsights.com/
+- Canadian City Rankings (10 rankings: income, growth, rent, housing burden, age, employment, bilingualism): https://canadiandatainsights.com/rankings/
+- PNG Chart Card Generator: https://canadiandatainsights.com/tools/chart-card/
 - Income Percentile Calculator: https://canadiandatainsights.com/calculators/income-percentile/
 - Location Comparison (plus 165 static city & province head-to-head pages at /compare/{a}-vs-{b}/): https://canadiandatainsights.com/compare/
+- Français (Données canadiennes en français): https://canadiandatainsights.com/fr/
 - Cost of living: https://canadiandatainsights.com/cost-of-living/
 - Canadian inflation: https://canadiandatainsights.com/inflation/
   - Components: https://canadiandatainsights.com/inflation/components/

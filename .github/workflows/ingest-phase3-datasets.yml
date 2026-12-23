@@ -1,0 +1,48 @@
+name: Refresh StatCan Annual Datasets (Pop, Crime, CMHC Rents)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dataset:
+        description: Dataset to refresh
+        required: true
+        default: all
+        type: choice
+        options:
+          - all
+          - population
+          - crime
+          - rents
+  schedule:
+    # Run monthly on the 2nd at 14:00 UTC to pick up annual StatCan/CMHC releases
+    - cron: '0 14 2 * *'
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ingest StatCan datasets
+        run: python3 scripts/datasets/ingest_phase3_statcan.py --dataset "${{ github.event.inputs.dataset || 'all' }}"
+
+      - name: Commit updated JSON datasets if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/statcan/population-estimates.json src/data/statcan/crime-severity-index.json src/data/statcan/cmhc-rents.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh StatCan population, crime severity, and CMHC rent tables"
+            git push
+          else
+            echo "No dataset changes to commit."
+          fi

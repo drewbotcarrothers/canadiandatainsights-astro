@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getAllLocations, generateSlug } from '../lib/locations';
 import { getStaticComparePairs } from '../lib/compare-pairs';
+import { RANKING_DEFINITIONS } from '../lib/rankings';
 import { blogPosts } from '../lib/blog-data';
 import { inflation, inflationPages } from '../lib/inflation';
 import { cpiRelease, housingRelease, jobsRelease } from '../lib/release';
@@ -44,6 +45,8 @@ export const GET: APIRoute = async () => {
 
   const staticEntries: { path: string; lastmod: string }[] = [
     { path: '/', lastmod: homeDate },
+    { path: '/rankings/', lastmod: STATIC_LASTMOD },
+    { path: '/tools/chart-card/', lastmod: STATIC_LASTMOD },
     { path: '/blog/', lastmod: latestBlogDate },
     { path: '/calculators/income-percentile/', lastmod: STATIC_LASTMOD },
     { path: '/compare/', lastmod: STATIC_LASTMOD },
@@ -52,11 +55,20 @@ export const GET: APIRoute = async () => {
     { path: '/data/cpi/', lastmod: cpiDate },
     { path: '/data/jobs/', lastmod: jobsDate },
     { path: '/data/housing-starts/', lastmod: housingDate },
+    { path: '/fr/', lastmod: homeDate },
+    { path: '/fr/inflation/', lastmod: inflationDate },
+    { path: '/fr/classements/', lastmod: STATIC_LASTMOD },
+    { path: '/fr/calculatrices/centile-revenu/', lastmod: STATIC_LASTMOD },
     { path: '/sources/', lastmod: STATIC_LASTMOD },
     { path: '/about/', lastmod: STATIC_LASTMOD },
     { path: '/privacy/', lastmod: STATIC_LASTMOD },
     { path: '/terms/', lastmod: STATIC_LASTMOD },
   ];
+
+  const rankingEntries = RANKING_DEFINITIONS.map((r) => ({
+    path: `/rankings/${r.slug}/`,
+    lastmod: STATIC_LASTMOD,
+  }));
 
   const inflationEntries = inflationPages.map((page) => ({
     path: page.href,
@@ -79,6 +91,7 @@ export const GET: APIRoute = async () => {
 
   const urls = [
     ...staticEntries,
+    ...rankingEntries,
     ...inflationEntries,
     ...compareEntries,
     ...blogEntries,

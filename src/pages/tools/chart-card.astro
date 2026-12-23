@@ -1,0 +1,95 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ChartCardStudio, { type StudioDataset } from '../../components/tools/ChartCardStudio';
+import { RANKING_DEFINITIONS, getRankingRows } from '../../lib/rankings';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+const datasets: StudioDataset[] = await Promise.all(
+  RANKING_DEFINITIONS.map(async (def) => {
+    const rows = await getRankingRows(def.slug);
+    return {
+      slug: def.slug,
+      label: def.title,
+      chartTitle: def.chartTitle,
+      chartSubtitle: def.chartSubtitle,
+      sourceCitation: def.sourceCitation,
+      supportsPopFilter: def.supportsPopFilter,
+      defaultMinPop: def.minPopDefault ?? 0,
+      // Keep payload lean: top 120 rows per dataset covers every province & threshold combination
+      rows: rows.slice(0, 120).map((r) => ({
+        name: r.name,
+        province: r.province,
+        population: r.population,
+        value: r.value,
+        formattedValue: r.formattedValue,
+      })),
+    };
+  })
+);
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Chart Card Generator', path: '/tools/chart-card/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Canadian Data Chart Card Generator',
+    url: `${SITE_URL}/tools/chart-card/`,
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'CAD' },
+    description:
+      'Generate clean, source-cited PNG chart cards from official Statistics Canada data for Reddit, X, LinkedIn, newsletters, and presentations.',
+  },
+];
+---
+
+<Layout
+  title="Canadian Data Chart Card Generator (Free StatCan PNG Exporter)"
+  description="Create clean, source-cited PNG charts of Canadian city income, rent, population growth, housing affordability, and demographics from official Statistics Canada data."
+  canonicalPath="/tools/chart-card/"
+  jsonLd={jsonLd}
+>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">Chart Card Generator</span>
+      </nav>
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Free Data Visualization Tool
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Canadian Data Chart Card Generator
+      </h1>
+      <p class="mt-3 max-w-2xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Pick any Statistics Canada ranking, filter by province or city size, and export a publication-ready
+        16:9 or 1:1 PNG chart card with official source citations built in.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <ChartCardStudio client:load datasets={datasets} />
+
+      <div class="mt-10 flex flex-wrap gap-4 font-sans text-sm">
+        <a href="/rankings/" class="font-semibold text-primary underline-offset-4 hover:underline">
+          Browse all 10 Canadian city rankings →
+        </a>
+        <a
+          href="/calculators/income-percentile/"
+          class="font-semibold text-primary underline-offset-4 hover:underline"
+        >
+          Income Percentile Calculator →
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>
