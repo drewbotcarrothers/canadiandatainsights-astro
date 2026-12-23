@@ -1,0 +1,106 @@
+{
+  "retrieved": "2026-12-23",
+  "referenceYear": "2026/2027",
+  "previousYear": "2025/2026",
+  "tableId": "37-10-0045-01",
+  "title": "Canadian and international tuition fees by level of study (current dollars)",
+  "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710004501",
+  "geographies": [
+    {
+      "geo": "New Brunswick",
+      "canadianUndergrad": 10373,
+      "canadianGrad": 8585,
+      "intlUndergrad": 20029,
+      "intlGrad": 16691,
+      "yoyUndergradPct": 4.7
+    },
+    {
+      "geo": "Saskatchewan",
+      "canadianUndergrad": 10167,
+      "canadianGrad": 5483,
+      "intlUndergrad": 33496,
+      "intlGrad": 9807,
+      "yoyUndergradPct": 2.9
+    },
+    {
+      "geo": "Nova Scotia",
+      "canadianUndergrad": 10029,
+      "canadianGrad": 11245,
+      "intlUndergrad": 31057,
+      "intlGrad": 26230,
+      "yoyUndergradPct": 0.4
+    },
+    {
+      "geo": "Ontario",
+      "canadianUndergrad": 9306,
+      "canadianGrad": 10048,
+      "intlUndergrad": 50088,
+      "intlGrad": 28900,
+      "yoyUndergradPct": 3.6
+    },
+    {
+      "geo": "Prince Edward Island",
+      "canadianUndergrad": 8691,
+      "canadianGrad": 7006,
+      "intlUndergrad": 22067,
+      "intlGrad": 14202,
+      "yoyUndergradPct": 6.2
+    },
+    {
+      "geo": "Alberta",
+      "canadianUndergrad": 8260,
+      "canadianGrad": 6962,
+      "intlUndergrad": 36369,
+      "intlGrad": 18302,
+      "yoyUndergradPct": 2.1
+    },
+    {
+      "geo": "Canada",
+      "canadianUndergrad": 8021,
+      "canadianGrad": 8106,
+      "intlUndergrad": 42062,
+      "intlGrad": 24693,
+      "yoyUndergradPct": 3.2
+    },
+    {
+      "geo": "British Columbia",
+      "canadianUndergrad": 7117,
+      "canadianGrad": 11388,
+      "intlUndergrad": 40314,
+      "intlGrad": 27612,
+      "yoyUndergradPct": 2.6
+    },
+    {
+      "geo": "Manitoba",
+      "canadianUndergrad": 6247,
+      "canadianGrad": 6328,
+      "intlUndergrad": 23160,
+      "intlGrad": 14030,
+      "yoyUndergradPct": 4.7
+    },
+    {
+      "geo": "Yukon",
+      "canadianUndergrad": 4560,
+      "canadianGrad": null,
+      "intlUndergrad": null,
+      "intlGrad": null,
+      "yoyUndergradPct": 2.0
+    },
+    {
+      "geo": "Quebec",
+      "canadianUndergrad": 4156,
+      "canadianGrad": 4395,
+      "intlUndergrad": 36879,
+      "intlGrad": 24694,
+      "yoyUndergradPct": 3.9
+    },
+    {
+      "geo": "Newfoundland and Labrador",
+      "canadianUndergrad": 3718,
+      "canadianGrad": 4037,
+      "intlUndergrad": 18911,
+      "intlGrad": 6996,
+      "yoyUndergradPct": 0.2
+    }
+  ]
+}

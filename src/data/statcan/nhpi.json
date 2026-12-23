@@ -1,0 +1,370 @@
+{
+  "retrieved": "2026-12-23",
+  "referenceMonth": "2026-11",
+  "indexBase": "December 2016 = 100",
+  "tableId": "18-10-0205-01",
+  "title": "New housing price index, monthly",
+  "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810020501",
+  "geographies": [
+    {
+      "geo": "Sherbrooke, Quebec",
+      "index": 114.4,
+      "houseIndex": 114.8,
+      "landIndex": 110.8,
+      "momPct": 1.96,
+      "yoyPct": 3.2,
+      "since2019Pct": 10.6
+    },
+    {
+      "geo": "Manitoba",
+      "index": 149.3,
+      "houseIndex": 163.2,
+      "landIndex": 118.4,
+      "momPct": 0.27,
+      "yoyPct": 3.0,
+      "since2019Pct": 42.1
+    },
+    {
+      "geo": "Winnipeg, Manitoba",
+      "index": 149.3,
+      "houseIndex": 163.2,
+      "landIndex": 118.4,
+      "momPct": 0.27,
+      "yoyPct": 3.0,
+      "since2019Pct": 42.1
+    },
+    {
+      "geo": "Qu\u00e9bec, Quebec",
+      "index": 144.2,
+      "houseIndex": 153.6,
+      "landIndex": 123.2,
+      "momPct": 0.0,
+      "yoyPct": 1.5,
+      "since2019Pct": 42.9
+    },
+    {
+      "geo": "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
+      "index": 162.6,
+      "houseIndex": 170.2,
+      "landIndex": 135.7,
+      "momPct": 0.43,
+      "yoyPct": 1.2,
+      "since2019Pct": 37.8
+    },
+    {
+      "geo": "Greater Sudbury, Ontario",
+      "index": 118.4,
+      "houseIndex": 118.4,
+      "landIndex": 116.6,
+      "momPct": 0.0,
+      "yoyPct": 1.1,
+      "since2019Pct": 16.5
+    },
+    {
+      "geo": "Quebec",
+      "index": 150.2,
+      "houseIndex": 158.6,
+      "landIndex": 128.0,
+      "momPct": 0.13,
+      "yoyPct": 1.0,
+      "since2019Pct": 38.3
+    },
+    {
+      "geo": "Montr\u00e9al, Quebec",
+      "index": 159.5,
+      "houseIndex": 169.8,
+      "landIndex": 132.6,
+      "momPct": 0.0,
+      "yoyPct": 0.8,
+      "since2019Pct": 42.9
+    },
+    {
+      "geo": "Saskatoon, Saskatchewan",
+      "index": 112.6,
+      "houseIndex": 121.8,
+      "landIndex": 98.1,
+      "momPct": -0.27,
+      "yoyPct": 0.5,
+      "since2019Pct": 16.2
+    },
+    {
+      "geo": "Saskatchewan",
+      "index": 110.5,
+      "houseIndex": 116.6,
+      "landIndex": 99.9,
+      "momPct": -0.27,
+      "yoyPct": 0.4,
+      "since2019Pct": 14.9
+    },
+    {
+      "geo": "Ottawa-Gatineau, Quebec part, Ontario/Quebec",
+      "index": 116.6,
+      "houseIndex": 121.2,
+      "landIndex": 104.5,
+      "momPct": 0.0,
+      "yoyPct": 0.3,
+      "since2019Pct": 10.3
+    },
+    {
+      "geo": "Charlottetown, Prince Edward Island",
+      "index": 123.7,
+      "houseIndex": 127.5,
+      "landIndex": 107.5,
+      "momPct": 0.0,
+      "yoyPct": 0.0,
+      "since2019Pct": 21.3
+    },
+    {
+      "geo": "Prince Edward Island",
+      "index": 123.7,
+      "houseIndex": 127.5,
+      "landIndex": 107.5,
+      "momPct": 0.0,
+      "yoyPct": 0.0,
+      "since2019Pct": 21.3
+    },
+    {
+      "geo": "Regina, Saskatchewan",
+      "index": 107.1,
+      "houseIndex": 108.1,
+      "landIndex": 103.4,
+      "momPct": -0.09,
+      "yoyPct": 0.0,
+      "since2019Pct": 12.9
+    },
+    {
+      "geo": "Prairie Region",
+      "index": 120.5,
+      "houseIndex": 124.6,
+      "landIndex": 112.1,
+      "momPct": 0.17,
+      "yoyPct": -0.1,
+      "since2019Pct": 23.1
+    },
+    {
+      "geo": "Trois-Rivi\u00e8res, Quebec",
+      "index": 119.0,
+      "houseIndex": 121.8,
+      "landIndex": 107.8,
+      "momPct": 0.0,
+      "yoyPct": -0.1,
+      "since2019Pct": 15.4
+    },
+    {
+      "geo": "Calgary, Alberta",
+      "index": 129.8,
+      "houseIndex": 135.9,
+      "landIndex": 118.9,
+      "momPct": 0.31,
+      "yoyPct": -0.3,
+      "since2019Pct": 33.5
+    },
+    {
+      "geo": "Windsor, Ontario",
+      "index": 144.1,
+      "houseIndex": 144.0,
+      "landIndex": 133.4,
+      "momPct": -0.07,
+      "yoyPct": -0.3,
+      "since2019Pct": 33.7
+    },
+    {
+      "geo": "Alberta",
+      "index": 118.2,
+      "houseIndex": 121.0,
+      "landIndex": 112.5,
+      "momPct": 0.17,
+      "yoyPct": -0.4,
+      "since2019Pct": 21.6
+    },
+    {
+      "geo": "Halifax, Nova Scotia",
+      "index": 127.2,
+      "houseIndex": 133.8,
+      "landIndex": 102.9,
+      "momPct": -0.24,
+      "yoyPct": -0.4,
+      "since2019Pct": 24.1
+    },
+    {
+      "geo": "New Brunswick",
+      "index": 120.2,
+      "houseIndex": 121.7,
+      "landIndex": 102.7,
+      "momPct": 0.0,
+      "yoyPct": -0.4,
+      "since2019Pct": 17.0
+    },
+    {
+      "geo": "Nova Scotia",
+      "index": 127.2,
+      "houseIndex": 133.8,
+      "landIndex": 102.9,
+      "momPct": -0.24,
+      "yoyPct": -0.4,
+      "since2019Pct": 24.1
+    },
+    {
+      "geo": "Saint John, Fredericton, and Moncton, New Brunswick",
+      "index": 120.2,
+      "houseIndex": 121.7,
+      "landIndex": 102.7,
+      "momPct": 0.0,
+      "yoyPct": -0.4,
+      "since2019Pct": 17.0
+    },
+    {
+      "geo": "Atlantic Region",
+      "index": 120.6,
+      "houseIndex": 124.4,
+      "landIndex": 104.5,
+      "momPct": -0.08,
+      "yoyPct": -0.5,
+      "since2019Pct": 19.6
+    },
+    {
+      "geo": "Edmonton, Alberta",
+      "index": 105.1,
+      "houseIndex": 104.9,
+      "landIndex": 103.7,
+      "momPct": 0.1,
+      "yoyPct": -0.5,
+      "since2019Pct": 8.1
+    },
+    {
+      "geo": "London, Ontario",
+      "index": 136.3,
+      "houseIndex": 142.9,
+      "landIndex": 111.9,
+      "momPct": 0.0,
+      "yoyPct": -1.1,
+      "since2019Pct": 19.1
+    },
+    {
+      "geo": "Newfoundland and Labrador",
+      "index": 108.2,
+      "houseIndex": 107.8,
+      "landIndex": 110.9,
+      "momPct": 0.0,
+      "yoyPct": -1.5,
+      "since2019Pct": 11.1
+    },
+    {
+      "geo": "St. John's, Newfoundland and Labrador",
+      "index": 108.2,
+      "houseIndex": 107.8,
+      "landIndex": 110.9,
+      "momPct": 0.0,
+      "yoyPct": -1.5,
+      "since2019Pct": 11.1
+    },
+    {
+      "geo": "St. Catharines-Niagara, Ontario",
+      "index": 120.7,
+      "houseIndex": 120.8,
+      "landIndex": 117.4,
+      "momPct": 0.0,
+      "yoyPct": -1.6,
+      "since2019Pct": 12.4
+    },
+    {
+      "geo": "Guelph, Ontario",
+      "index": 118.7,
+      "houseIndex": 126.5,
+      "landIndex": 107.8,
+      "momPct": 0.51,
+      "yoyPct": -1.7,
+      "since2019Pct": 10.9
+    },
+    {
+      "geo": "Canada",
+      "index": 119.7,
+      "houseIndex": 120.8,
+      "landIndex": 115.7,
+      "momPct": -0.17,
+      "yoyPct": -2.0,
+      "since2019Pct": 15.8
+    },
+    {
+      "geo": "Kitchener-Cambridge-Waterloo, Ontario",
+      "index": 150.0,
+      "houseIndex": 144.4,
+      "landIndex": 154.4,
+      "momPct": -0.13,
+      "yoyPct": -2.2,
+      "since2019Pct": 39.1
+    },
+    {
+      "geo": "British Columbia",
+      "index": 121.5,
+      "houseIndex": 118.2,
+      "landIndex": 119.2,
+      "momPct": -0.41,
+      "yoyPct": -2.7,
+      "since2019Pct": 14.9
+    },
+    {
+      "geo": "Kelowna, British Columbia",
+      "index": 116.3,
+      "houseIndex": 118.6,
+      "landIndex": 112.3,
+      "momPct": 0.0,
+      "yoyPct": -2.7,
+      "since2019Pct": 12.5
+    },
+    {
+      "geo": "Vancouver, British Columbia",
+      "index": 122.3,
+      "houseIndex": 118.1,
+      "landIndex": 120.5,
+      "momPct": -0.41,
+      "yoyPct": -2.7,
+      "since2019Pct": 15.2
+    },
+    {
+      "geo": "Victoria, British Columbia",
+      "index": 118.4,
+      "houseIndex": 118.1,
+      "landIndex": 114.5,
+      "momPct": -0.17,
+      "yoyPct": -3.0,
+      "since2019Pct": 16.3
+    },
+    {
+      "geo": "Ontario",
+      "index": 116.3,
+      "houseIndex": 116.8,
+      "landIndex": 115.3,
+      "momPct": -0.43,
+      "yoyPct": -3.2,
+      "since2019Pct": 10.2
+    },
+    {
+      "geo": "Hamilton, Ontario",
+      "index": 106.3,
+      "houseIndex": 106.0,
+      "landIndex": 100.9,
+      "momPct": 0.19,
+      "yoyPct": -4.1,
+      "since2019Pct": 1.8
+    },
+    {
+      "geo": "Oshawa, Ontario",
+      "index": 112.7,
+      "houseIndex": 113.2,
+      "landIndex": 111.0,
+      "momPct": -0.88,
+      "yoyPct": -4.1,
+      "since2019Pct": 9.2
+    },
+    {
+      "geo": "Toronto, Ontario",
+      "index": 103.9,
+      "houseIndex": 100.2,
+      "landIndex": 111.1,
+      "momPct": -0.76,
+      "yoyPct": -5.0,
+      "since2019Pct": 1.4
+    }
+  ]
+}
