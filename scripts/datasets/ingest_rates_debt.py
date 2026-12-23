@@ -53,11 +53,12 @@ def fetch_boc_series(series_id: str, recent: int = 120) -> list[dict]:
         v = parse_float(val_obj.get("v") if isinstance(val_obj, dict) else None)
         if d and v is not None:
             rows.append({"date": d, "value": round(v, 2)})
+    rows.sort(key=lambda x: x["date"])
     return rows
 
 
 def fetch_household_debt() -> dict:
-    url = "https://www150.statcan.gc.ca/n1/tbl/csv/36100639-eng.zip"
+    url = "https://www150.statcan.gc.ca/n1/tbl/csv/38100238-eng.zip"
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=180) as resp:
         raw = resp.read()
@@ -67,7 +68,7 @@ def fetch_household_debt() -> dict:
     sample_cats = set()
 
     with zipfile.ZipFile(io.BytesIO(raw)) as zf:
-        csv_name = "36100639.csv"
+        csv_name = "38100238.csv"
         if csv_name not in zf.namelist():
             csv_name = [n for n in zf.namelist() if n.endswith(".csv") and "MetaData" not in n][0]
         with zf.open(csv_name) as f:
@@ -88,7 +89,7 @@ def fetch_household_debt() -> dict:
                     continue
                 if "credit market debt to disposable income" in c_low:
                     debt_ratio_series.append({"quarter": ref, "value": round(val, 1)})
-                elif "household debt service ratio" in c_low and "interest and principal" in c_low:
+                elif "debt service ratio" in c_low and "interest and principal" in c_low:
                     dsr_series.append({"quarter": ref, "value": round(val, 2)})
 
     print(f"[debt] sample categories: {sorted(sample_cats)}")
@@ -96,8 +97,8 @@ def fetch_household_debt() -> dict:
     dsr_series.sort(key=lambda x: x["quarter"])
 
     return {
-        "tableId": "36-10-0639-01",
-        "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610063901",
+        "tableId": "38-10-0238-01",
+        "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810023801",
         "latestDebtToIncome": debt_ratio_series[-1] if debt_ratio_series else None,
         "previousDebtToIncome": debt_ratio_series[-2] if len(debt_ratio_series) >= 2 else None,
         "debtToIncomeHistory": debt_ratio_series[-24:],
