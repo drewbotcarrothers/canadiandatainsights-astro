@@ -9,8 +9,18 @@ import {
   displayName,
 } from '../lib/locations';
 import { CITY_COORDINATES } from '../lib/city-coordinates';
-import { formatNumber, formatCurrency, formatSignedPercentPoints } from '../lib/utils';
-import { coreMeasure, inflation, monthLabel } from '../lib/inflation';
+import {
+  formatNumber,
+  formatRefMonth,
+  formatSignedPercentPoints,
+} from '../lib/utils';
+import { coreMeasure, formatDollars, inflation, monthLabel } from '../lib/inflation';
+import {
+  formatRate,
+  housingRelease,
+  jobsRelease,
+} from '../lib/release';
+import { blogPosts } from '../lib/blog-data';
 import type { MapCity } from '../components/home/CanadaMap';
 
 const TOP_15 = new Set([
@@ -54,125 +64,209 @@ const mapCities: MapCity[] = mapSourceCities
   .filter((c): c is MapCity => c != null);
 
 const all = await getAllLocations();
-const canadaRow = all.find(
-  (l) => l.GEO_LEVEL === 'Country' || l.GEO_NAME === 'Canada'
-);
+const latestPosts = [...blogPosts]
+  .sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0))
+  .slice(0, 3);
 
-const kpis = [
+const pulseCards = [
   {
-    label: 'Population',
-    value: canadaRow?.POP_2021 ? formatNumber(canadaRow.POP_2021) : '36,991,981',
-    hint: 'Canada, Census 2021',
+    href: '/inflation/',
+    kicker: `Inflation · ${monthLabel(inflation.referenceMonth)}`,
+    value: formatSignedPercentPoints(inflation.headline.yoyPct),
+    sub: `All-items CPI (trim ${formatSignedPercentPoints(coreMeasure('trim').value)}, median ${formatSignedPercentPoints(coreMeasure('median').value)})`,
   },
   {
-    label: 'Growth',
-    value:
-      canadaRow?.POP_CHANGE_PCT != null
-        ? `${Number(canadaRow.POP_CHANGE_PCT).toFixed(1)}%`
-        : '5.2%',
-    hint: '2016–2021 population change',
+    href: '/data/jobs/',
+    kicker: `Unemployment · ${formatRefMonth(jobsRelease.referenceMonth)}`,
+    value: `${formatRate(jobsRelease.canada.unemploymentRate)}%`,
+    sub: 'Labour Force Survey, national rate',
   },
   {
-    label: 'Median income',
-    value: canadaRow?.HH_INCOME_MEDIAN_AFTER_TAX
-      ? formatCurrency(canadaRow.HH_INCOME_MEDIAN_AFTER_TAX)
-      : '$84,000',
-    hint: 'Household median (after tax)',
+    href: '/data/housing-starts/',
+    kicker: `Housing starts · ${formatRefMonth(housingRelease.referenceMonth)}`,
+    value: formatNumber(housingRelease.canada.saarUnits),
+    sub: 'Seasonally adjusted annual rate (units)',
+  },
+  {
+    href: '/inflation/wages/',
+    kicker: `Avg. hourly wage · ${monthLabel(inflation.wages.referenceMonth)}`,
+    value: formatDollars(inflation.wages.hourly.value),
+    sub: 'Employees 15+, all industries',
+  },
+];
+
+const toolCards = [
+  {
+    href: '/inflation/purchasing-power/',
+    title: 'Canada Inflation Calculator',
+    description: 'See what any dollar amount or salary from 1915–2025 is worth in today’s Canadian dollars.',
+  },
+  {
+    href: '/calculators/income-percentile/',
+    title: 'Income Percentile Calculator',
+    description: 'Check where your individual or household income ranks in your city, province, and Canada.',
+  },
+  {
+    href: '/inflation/basket/',
+    title: 'Personal Inflation Basket',
+    description: 'Reweight the 8 Statistics Canada CPI categories with your own household spending.',
+  },
+  {
+    href: '/compare/',
+    title: 'Compare Cities & Provinces',
+    description: 'Put any two Canadian communities side-by-side on population, income, jobs, and housing.',
   },
 ];
 ---
 
 <Layout
-  title="Canadian Data Insights | Interactive Statistics Canada census insights"
-  description="Interactive Statistics Canada census insights — population, growth, income, and demographics — plus a Consumer Price Index inflation section."
+  title="Canadian Data Insights | Live Inflation, Jobs, Housing & Census Data"
+  description="Official Statistics Canada data made clear — live Canadian inflation, unemployment, housing starts, interactive calculators, and demographic profiles for 702 communities."
   canonicalPath="/"
+  appendBrand={false}
 >
-  <div class="border-b border-primary/10 bg-primary/5 px-4 py-2 text-center">
-    <p class="text-xs text-on-surface-variant sm:text-sm">
-      Location profiles, the <a href="/compare/" class="font-medium text-primary underline-offset-2 hover:underline">comparison tool</a>, <a href="/inflation/" class="font-medium text-primary underline-offset-2 hover:underline">inflation</a>, <a href="/cost-of-living/" class="font-medium text-primary underline-offset-2 hover:underline">consumer prices</a>, and <a href="/data/" class="font-medium text-primary underline-offset-2 hover:underline">release-day data</a> are live.
-    </p>
-  </div>
-
-  <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
-    <div class="mb-12 max-w-2xl">
-      <h1 class="font-heading text-4xl font-bold text-primary sm:text-5xl">
+  <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+    <div class="mb-10 max-w-3xl">
+      <p class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+        Official Statistics Canada Data · Updated Monthly &amp; Daily
+      </p>
+      <h1 class="mt-2 font-heading text-4xl font-bold text-primary sm:text-5xl">
         Canadian <span class="text-tertiary">Data Insights</span>
       </h1>
       <p class="mt-4 font-sans text-lg leading-relaxed text-on-surface-variant">
-        Interactive Statistics Canada census insights — explore provinces, territories, and cities from the 2021 Census.
+        Clear, source-verified summaries of Canadian inflation, jobs, housing starts, grocery prices, and{' '}
+        {formatNumber(all.length)} community profiles — built directly from Statistics Canada tables.
       </p>
-      <div class="mt-8 flex flex-wrap gap-3 sm:gap-4">
+      <div class="mt-7 flex flex-wrap gap-3">
         <a
-          href="/compare/"
+          href="/inflation/purchasing-power/"
           class="inline-flex min-h-[44px] items-center rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-white no-underline transition-colors hover:bg-primary/90"
         >
+          Inflation calculator
+        </a>
+        <a
+          href="/calculators/income-percentile/"
+          class="inline-flex min-h-[44px] items-center rounded-md bg-tertiary px-5 py-2.5 text-sm font-semibold text-white no-underline transition-colors hover:bg-tertiary/90"
+        >
+          Income rank calculator
+        </a>
+        <a
+          href="/compare/"
+          class="inline-flex min-h-[44px] items-center rounded-md border border-primary/30 bg-surface px-5 py-2.5 text-sm font-semibold text-primary no-underline transition-colors hover:bg-primary/5"
+        >
           Compare locations
-        </a>
-        <a
-          href="#largest-cities"
-          class="inline-flex min-h-[44px] items-center rounded-md border border-primary/30 bg-surface px-5 py-2.5 text-sm font-semibold text-primary no-underline transition-colors hover:bg-primary/5"
-        >
-          Explore cities
-        </a>
-        <a
-          href="/inflation/"
-          class="inline-flex min-h-[44px] items-center rounded-md border border-primary/30 bg-surface px-5 py-2.5 text-sm font-semibold text-primary no-underline transition-colors hover:bg-primary/5"
-        >
-          Inflation
-        </a>
-        <a
-          href="/cost-of-living/"
-          class="inline-flex min-h-[44px] items-center rounded-md border border-primary/30 bg-surface px-5 py-2.5 text-sm font-semibold text-primary no-underline transition-colors hover:bg-primary/5"
-        >
-          Cost of living
         </a>
         <a
           href="/data/"
           class="inline-flex min-h-[44px] items-center rounded-md border border-primary/30 bg-surface px-5 py-2.5 text-sm font-semibold text-primary no-underline transition-colors hover:bg-primary/5"
         >
-          Data
-        </a>
-        <a
-          href="/sources/"
-          class="inline-flex min-h-[44px] items-center rounded-md border border-primary/20 bg-surface px-5 py-2.5 text-sm font-semibold text-on-surface-variant no-underline transition-colors hover:bg-primary/5 hover:text-primary"
-        >
-          Sources
-        </a>
-        <a
-          href="/about/"
-          class="inline-flex min-h-[44px] items-center rounded-md border border-primary/20 bg-surface px-5 py-2.5 text-sm font-semibold text-on-surface-variant no-underline transition-colors hover:bg-primary/5 hover:text-primary"
-        >
-          About
+          Release-day data
         </a>
       </div>
     </div>
 
-    <div class="grid gap-4 sm:grid-cols-3">
+    <!-- Live Canada Pulse -->
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {
-        kpis.map((kpi) => (
-          <article class="rounded-xl border border-border/50 bg-surface p-6 shadow-sm">
-            <p class="font-sans text-xs font-medium uppercase tracking-widest text-on-surface-variant">
-              {kpi.label}
+        pulseCards.map((card) => (
+          <a
+            href={card.href}
+            class="group block rounded-xl border border-border/50 bg-surface p-5 no-underline shadow-sm transition-colors hover:border-primary/40"
+          >
+            <p class="font-sans text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">
+              {card.kicker}
             </p>
-            <p class="mt-2 font-heading text-3xl font-bold text-primary">{kpi.value}</p>
-            <p class="mt-1 text-xs text-on-surface-variant">{kpi.hint}</p>
-          </article>
+            <p class="mt-2 font-heading text-3xl font-bold text-primary group-hover:text-tertiary">
+              {card.value}
+            </p>
+            <p class="mt-1.5 font-sans text-xs leading-relaxed text-on-surface-variant">
+              {card.sub}
+            </p>
+          </a>
         ))
       }
     </div>
+  </section>
 
-    <a href="/inflation/" class="mt-6 block rounded-xl border border-border/50 bg-surface p-6 no-underline shadow-sm hover:border-primary/40">
-      <p class="font-sans text-xs font-medium uppercase tracking-widest text-on-surface-variant">
-        Inflation · {monthLabel(inflation.referenceMonth)}
+  <!-- Interactive Tools & Calculators -->
+  <section class="border-t border-border/30 bg-surface-soft py-12 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <h2 class="font-heading text-2xl font-bold text-primary">Interactive Tools &amp; Calculators</h2>
+      <p class="mt-1.5 font-sans text-sm text-on-surface-variant">
+        Run official Statistics Canada numbers for your income, inflation impact, or target city.
       </p>
-      <p class="mt-2 font-heading text-2xl font-bold text-primary">
-        All-items CPI {formatSignedPercentPoints(inflation.headline.yoyPct)} in 12 months
-      </p>
-      <p class="mt-2 font-sans text-sm text-on-surface-variant">
-        CPI-trim {formatSignedPercentPoints(coreMeasure('trim').value)}, CPI-median {formatSignedPercentPoints(coreMeasure('median').value)}.
-        Open the inflation section for components, provinces, wages, and calculators.
-      </p>
-    </a>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          toolCards.map((tool) => (
+            <a
+              href={tool.href}
+              class="group flex flex-col rounded-xl border border-border/40 bg-surface p-5 no-underline shadow-sm transition-colors hover:border-primary/40"
+            >
+              <h3 class="font-heading text-lg font-bold text-primary group-hover:text-tertiary">
+                {tool.title}
+              </h3>
+              <p class="mt-2 flex-1 font-sans text-sm leading-relaxed text-on-surface-variant">
+                {tool.description}
+              </p>
+              <span class="mt-4 text-xs font-bold uppercase tracking-wider text-primary">
+                Open tool →
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Data Checks -->
+  <section class="border-t border-border/30 py-12 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 class="font-heading text-2xl font-bold text-primary">Latest Data Checks</h2>
+          <p class="mt-1.5 font-sans text-sm text-on-surface-variant">
+            Canadian headlines verified against official Statistics Canada tables.
+          </p>
+        </div>
+        <a href="/blog/" class="text-sm font-bold text-primary no-underline hover:underline">
+          View all insights →
+        </a>
+      </div>
+      <div class="mt-6 grid gap-5 md:grid-cols-3">
+        {
+          latestPosts.map((post) => (
+            <a
+              href={`/blog/${post.slug}/`}
+              class="group flex flex-col overflow-hidden rounded-xl border border-border/40 bg-surface no-underline shadow-sm transition-all hover:border-primary/30 hover:shadow-md"
+            >
+              {post.heroImage && (
+                <div class="aspect-video overflow-hidden bg-surface-soft">
+                  <img
+                    src={post.heroImage}
+                    alt=""
+                    width="640"
+                    height="360"
+                    loading="lazy"
+                    class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                </div>
+              )}
+              <div class="flex flex-1 flex-col p-5">
+                <p class="font-sans text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">
+                  {post.category} · {post.date}
+                </p>
+                <h3 class="mt-2 font-heading text-lg font-bold leading-snug text-primary group-hover:text-tertiary">
+                  {post.title}
+                </h3>
+                <p class="mt-2 line-clamp-3 flex-1 font-sans text-sm leading-relaxed text-on-surface-variant">
+                  {post.excerpt}
+                </p>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </div>
   </section>
 
   <!-- Interactive Atlas -->
@@ -196,13 +290,13 @@ const kpis = [
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <h2 class="mb-2 font-heading text-2xl font-bold text-primary">Provinces &amp; territories</h2>
       <p class="mb-8 font-sans text-sm text-on-surface-variant">
-        Census profiles for every province and territory.
+        Demographic, income, housing, and employment profiles for every province and territory.
       </p>
       <div class="grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {
           provinces.map((p) => (
             <a
-              href={`/location/${generateSlug(p.GEO_NAME)}/`}
+              href={`/location/${generateSlug(p.GEO_NAME, p.PROVINCE)}/`}
               class="rounded-lg border border-border/40 bg-surface px-4 py-3 font-medium text-primary no-underline shadow-sm transition-colors hover:border-primary/40 hover:bg-primary/5"
             >
               <span class="font-heading font-bold">{displayName(p.GEO_NAME)}</span>
@@ -220,7 +314,7 @@ const kpis = [
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <h2 class="mb-2 font-heading text-2xl font-bold text-primary">Largest cities</h2>
       <p class="mb-8 font-sans text-sm text-on-surface-variant">
-        Top census subdivisions by 2021 population.
+        Top Canadian municipalities by census population. Use the search bar above to find any of 700+ communities.
       </p>
       <div class="grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {

@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getAllLocations, generateSlug } from '../lib/locations';
+import { getStaticComparePairs } from '../lib/compare-pairs';
 import { blogPosts } from '../lib/blog-data';
 import { inflation, inflationPages } from '../lib/inflation';
 import { cpiRelease, housingRelease, jobsRelease } from '../lib/release';
@@ -44,6 +45,7 @@ export const GET: APIRoute = async () => {
   const staticEntries: { path: string; lastmod: string }[] = [
     { path: '/', lastmod: homeDate },
     { path: '/blog/', lastmod: latestBlogDate },
+    { path: '/calculators/income-percentile/', lastmod: STATIC_LASTMOD },
     { path: '/compare/', lastmod: STATIC_LASTMOD },
     { path: '/cost-of-living/', lastmod: costOfLivingDate },
     { path: '/data/', lastmod: dataHubDate },
@@ -62,16 +64,26 @@ export const GET: APIRoute = async () => {
   }));
 
   const locations = await getAllLocations();
-  const seen = new Set<string>();
+  const seenSlugs = new Set<string>();
   const locationEntries: { path: string; lastmod: string }[] = [];
   for (const loc of locations) {
-    const path = `/location/${generateSlug(loc.GEO_NAME, loc.PROVINCE)}/`;
-    if (seen.has(path)) continue;
-    seen.add(path);
-    locationEntries.push({ path, lastmod: LOCATION_LASTMOD });
+    const slug = generateSlug(loc.GEO_NAME, loc.PROVINCE);
+    if (seenSlugs.has(slug)) continue;
+    seenSlugs.add(slug);
+    locationEntries.push({ path: `/location/${slug}/`, lastmod: LOCATION_LASTMOD });
   }
 
-  const urls = [...staticEntries, ...inflationEntries, ...blogEntries, ...locationEntries]
+  const compareEntries = getStaticComparePairs()
+    .filter((p) => seenSlugs.has(p.slugA) && seenSlugs.has(p.slugB))
+    .map((p) => ({ path: `/compare/${p.pair}/`, lastmod: STATIC_LASTMOD }));
+
+  const urls = [
+    ...staticEntries,
+    ...inflationEntries,
+    ...compareEntries,
+    ...blogEntries,
+    ...locationEntries,
+  ]
     .map(
       ({ path, lastmod }) => `  <url>
     <loc>${SITE_URL}${path}</loc>

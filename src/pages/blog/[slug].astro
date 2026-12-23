@@ -25,16 +25,15 @@ const jsonLd = blogPostingJsonLd({
 const postUrl = `https://canadiandatainsights.com/blog/${post.slug}/`;
 const videoLd = videoObjectsJsonLd(embedIdsIn(post.content), postUrl);
 
-const BLOG_SUFFIX = ' | Canadian Data Insights Blog';
+const BLOG_SUFFIX = ' | Canadian Data Insights';
 const withBlogSuffix = `${post.title}${BLOG_SUFFIX}`;
-// Compare titles already carry the population figures. Drop the brand suffix
-// when adding it would push the document title past ~65 characters.
-const dropBrand = post.category === 'Comparisons' && withBlogSuffix.length > 65;
+// Avoid truncating long headlines in Google SERPs by dropping the brand suffix past ~65 chars.
+const dropBrand = withBlogSuffix.length > 65;
 ---
 
 <Layout
   title={dropBrand ? post.title : withBlogSuffix}
-  appendBrand={!dropBrand}
+  appendBrand={false}
   description={post.excerpt}
   canonicalPath={`/blog/${post.slug}/`}
   ogType="article"

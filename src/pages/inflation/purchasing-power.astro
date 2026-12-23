@@ -29,10 +29,10 @@ const jsonLd = inflationPageJsonLd({
 });
 ---
 
-<Layout title="Purchasing power calculator" description={description} canonicalPath="/inflation/purchasing-power/" jsonLd={jsonLd}>
+<Layout title={`Canada Inflation Calculator (1915–${month.split(' ').pop()}): Historical Purchasing Power`} description={description} canonicalPath="/inflation/purchasing-power/" jsonLd={jsonLd}>
   <article class="bg-background py-12 sm:py-16">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-      <PageHeader kicker={`All-items CPI · ${month}`} title="Purchasing" accent="power">
+      <PageHeader kicker={`All-items CPI · ${month}`} title="Canada inflation" accent="calculator">
         <p slot="lede">
           {description} The latest full year in the annual table is {latestAnnual.year}, when the annual average index was {formatIndex(latestAnnual.allItems)}.
           The calculator does not offer {month.split(' ').pop()} as a source year, because that annual average is not published yet.
@@ -62,6 +62,8 @@ const jsonLd = inflationPageJsonLd({
         <a href={inflationCsv.annual} class="font-medium text-primary underline-offset-2 hover:underline">Download the annual index CSV</a>
         <span aria-hidden="true"> · </span>
         <a href="/inflation/basket/" class="font-medium text-primary underline-offset-2 hover:underline">Weight a basket of your own</a>
+        <span aria-hidden="true"> · </span>
+        <a href="/calculators/income-percentile/" class="font-medium text-primary underline-offset-2 hover:underline">Check your Canadian income percentile</a>
       </p>
     </div>
   </article>

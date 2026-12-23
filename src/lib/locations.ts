@@ -275,6 +275,8 @@ export type CompareLocation = {
   MOTHER_TONGUE_FR?: number | null;
   MOTHER_TONGUE_NON_OFFICIAL?: number | null;
   MOTHER_TONGUE_TOTAL?: number | null;
+  /** URL slug (matches /location/{slug}/) — used for shareable /compare/?a=&b= links */
+  slug?: string;
 } & Partial<Record<WorkProfileField, number | null>>;
 
 export function toCompareLocation(loc: LocationData): CompareLocation {
@@ -283,6 +285,7 @@ export function toCompareLocation(loc: LocationData): CompareLocation {
     const val = loc[field];
     out[field] = val === undefined ? null : val;
   }
+  out.slug = generateSlug(loc.GEO_NAME, loc.PROVINCE as string | undefined);
   return out as CompareLocation;
 }
 

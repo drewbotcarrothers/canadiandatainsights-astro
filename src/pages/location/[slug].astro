@@ -24,6 +24,7 @@ import { formatNumber, formatPercent, formatCurrency, pct } from '../../lib/util
 import { locationJsonLd } from '../../lib/seo';
 import VideoEmbed from '../../components/VideoEmbed.astro';
 import { videosForLocation, videoObjectsJsonLd, getVideo, isShort as isShortVideo } from '../../lib/video-schema';
+import { getComparePairsForSlug } from '../../lib/compare-pairs';
 import {
   growthSince2016,
   placeMetaDescription,
@@ -47,6 +48,7 @@ export async function getStaticPaths() {
 }
 
 const { slug } = Astro.params;
+const allLocations = await getAllLocations();
 const location = await getLocationBySlug(slug!);
 
 if (!location) {
@@ -55,7 +57,7 @@ if (!location) {
 
 const d = location as LocationData;
 const legacySlug = generateLegacySlug(d.GEO_NAME);
-const geoLink = linksFor(await getAllLocations()).get(String(d.ALT_GEO_CODE));
+const geoLink = linksFor(allLocations).get(String(d.ALT_GEO_CODE));
 const snapshot = getLocationSnapshot(slug!, legacySlug);
 const isProvince = d.GEO_LEVEL === 'Province' || d.GEO_LEVEL === 'Territory';
 const isCountry = d.GEO_LEVEL === 'Country' || d.GEO_NAME === 'Canada';
@@ -64,6 +66,17 @@ const provinceSlug =
   !isProvince && !isCountry && d.PROVINCE ? generateSlug(String(d.PROVINCE)) : undefined;
 const provinceCities = isProvince ? await getLocationsByProvince(provinceKey) : [];
 const name = toDisplayName(d.GEO_NAME);
+
+const slugToName = new Map(
+  allLocations.map((l) => [generateSlug(l.GEO_NAME, l.PROVINCE), toDisplayName(l.GEO_NAME)])
+);
+const relatedComparisons = getComparePairsForSlug(slug!, 6)
+  .map((p) => {
+    const otherSlug = p.slugA === slug ? p.slugB : p.slugA;
+    const otherName = slugToName.get(otherSlug);
+    return otherName ? { pair: p.pair, otherName } : null;
+  })
+  .filter((x): x is { pair: string; otherName: string } => x !== null);
 
 const ageBrackets = [
   { label: '0–4', value: d.POP_AGE_0_4 as number },
@@ -786,19 +799,48 @@ const videoLd = videoObjectsJsonLd(videoIds, `https://canadiandatainsights.com/l
     )
   }
 
-  <!-- CTA -->
+  <!-- CTA & Related Comparisons -->
   <section class="bg-surface-soft py-10 sm:py-16 md:py-20">
-    <div class="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-      <h2 class="mb-6 font-heading text-2xl font-bold text-primary sm:text-3xl">Discover More Insights</h2>
-      <p class="mx-auto mb-8 max-w-xl font-sans text-sm text-on-surface-variant">
-        Compare {name} with other Canadian locations side-by-side.
-      </p>
-      <a
-        href="/compare/"
-        class="inline-flex rounded-md bg-primary px-8 py-3 font-heading font-bold text-white no-underline shadow-md transition-colors hover:bg-primary/90"
-      >
-        Open comparison tool
-      </a>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      {
+        relatedComparisons.length > 0 && (
+          <div class="mb-12">
+            <h2 class="mb-4 text-center font-heading text-xl font-bold text-primary sm:text-2xl">
+              Popular {name} Comparisons
+            </h2>
+            <div class="mx-auto flex max-w-4xl flex-wrap justify-center gap-2.5">
+              {relatedComparisons.map((c) => (
+                <a
+                  href={`/compare/${c.pair}/`}
+                  class="rounded-md border border-border/50 bg-surface px-4 py-2 font-sans text-sm font-medium text-primary no-underline transition-colors hover:border-primary hover:bg-primary/5"
+                >
+                  {name} vs {c.otherName}
+                </a>
+              ))}
+            </div>
+          </div>
+        )
+      }
+      <div class="text-center">
+        <h2 class="mb-4 font-heading text-2xl font-bold text-primary sm:text-3xl">Discover More Insights</h2>
+        <p class="mx-auto mb-8 max-w-xl font-sans text-sm text-on-surface-variant">
+          Compare {name} side-by-side with any Canadian location, or see where your income ranks in {name}.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a
+            href={`/compare/?a=${slug}`}
+            class="inline-flex rounded-md bg-primary px-6 py-3 font-heading font-bold text-white no-underline shadow-md transition-colors hover:bg-primary/90"
+          >
+            Compare {name}
+          </a>
+          <a
+            href={`/calculators/income-percentile/?loc=${slug}`}
+            class="inline-flex rounded-md border border-primary/40 bg-surface px-6 py-3 font-heading font-bold text-primary no-underline transition-colors hover:bg-primary/5"
+          >
+            {name} income percentile calculator
+          </a>
+        </div>
+      </div>
     </div>
   </section>
   <!-- Data source -->

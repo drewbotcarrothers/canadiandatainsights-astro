@@ -17,7 +17,7 @@ import { formatNumber, formatRefMonth } from '../../lib/utils';
 const file = housingRelease;
 const month = formatRefMonth(file.referenceMonth);
 const summary = housingSummary();
-const title = `Housing starts, ${month}`;
+const title = `Canada Housing Starts by City (${month}) — CMHC & StatCan`;
 const snippet = embedSnippet('housing-starts', housingChartTitle);
 const saar = file.tables.find((table) => table.role === 'saar');
 const starts = file.tables.find((table) => table.role === 'starts');

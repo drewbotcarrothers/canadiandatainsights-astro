@@ -1,31 +1,72 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { blogPosts } from '../../lib/blog-data';
+
+const sortedPosts = [...blogPosts].sort(
+  (a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0)
+);
+
+const categories = ['All', 'News', 'Comparisons', 'Labour', 'Housing & Prices', 'Census & Economy'];
+
+function bucketFor(category: string): string {
+  if (category === 'News') return 'News';
+  if (category === 'Comparisons') return 'Comparisons';
+  if (category === 'Labour') return 'Labour';
+  if (category === 'Housing' || category === 'Prices') return 'Housing & Prices';
+  return 'Census & Economy';
+}
 ---
 
 <Layout
-  title="Demographic Insights Blog"
-  description="Exploring the trends, challenges, and stories behind the 2021 Canadian Census. Long-form analysis to complement our data visualizations."
+  title="Canadian Data Checks, Inflation & Census Insights Blog"
+  description="Daily Statistics Canada data checks on Canadian news, inflation, housing, jobs, and head-to-head city comparisons."
   canonicalPath="/blog/"
 >
   <section class="bg-background py-12 sm:py-16">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-      <header class="mb-12 max-w-3xl sm:mb-16">
+      <header class="mb-8 max-w-3xl sm:mb-10">
         <h1 class="font-heading text-4xl font-black tracking-tight text-primary sm:text-5xl">
-          Demographic <span class="text-tertiary">Insights</span>
+          Data Checks &amp; <span class="text-tertiary">Insights</span>
         </h1>
         <p class="mt-4 font-sans text-lg font-medium leading-relaxed text-on-surface-variant">
-          Exploring the trends, challenges, and stories behind the 2021 Canadian Census.
-          Long-form analysis to complement our data visualizations.
+          Daily Statistics Canada data checks on Canadian news, inflation, housing, jobs, and
+          city-by-city comparisons.
         </p>
       </header>
 
-      <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <!-- Category filter pills -->
+      <div class="mb-8 flex flex-wrap gap-2" role="tablist" aria-label="Filter articles by topic" id="blog-filters">
         {
-          blogPosts.map((post) => (
+          categories.map((cat, idx) => (
+            <button
+              type="button"
+              role="tab"
+              aria-selected={idx === 0 ? 'true' : 'false'}
+              data-filter-cat={cat}
+              class:list={[
+                'min-h-[40px] rounded-full px-4 py-1.5 font-sans text-xs font-bold uppercase tracking-wider transition-colors',
+                idx === 0
+                  ? 'bg-primary text-white'
+                  : 'border border-border/60 bg-surface text-on-surface-variant hover:border-primary/40 hover:text-primary',
+              ]}
+            >
+              {cat}
+            </button>
+          ))
+        }
+      </div>
+
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3" id="blog-grid">
+        {
+          sortedPosts.map((post, i) => (
             <a
               href={`/blog/${post.slug}/`}
-              class="group flex h-full flex-col overflow-hidden rounded-2xl border border-border/40 bg-surface shadow-sm no-underline transition-all hover:border-primary/20 hover:shadow-md"
+              data-post-card
+              data-bucket={bucketFor(post.category)}
+              class:list={[
+                'group flex h-full flex-col overflow-hidden rounded-2xl border border-border/40 bg-surface shadow-sm no-underline transition-all hover:border-primary/20 hover:shadow-md',
+                i >= 18 ? 'hidden' : '',
+              ]}
             >
               {post.heroImage && (
                 <div class="aspect-video overflow-hidden bg-surface-soft">
@@ -39,7 +80,7 @@ import { blogPosts } from '../../lib/blog-data';
                   />
                 </div>
               )}
-              <div class="flex flex-1 flex-col p-6 sm:p-8">
+              <div class="flex flex-1 flex-col p-6 sm:p-7">
                 <div class="mb-4 flex flex-wrap items-center gap-2">
                   <span class="rounded-full border border-border/40 bg-surface-soft px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-on-surface-variant transition-colors group-hover:border-primary/20 group-hover:bg-primary/5 group-hover:text-primary">
                     {post.category}
@@ -52,7 +93,7 @@ import { blogPosts } from '../../lib/blog-data';
                   </span>
                 </div>
 
-                <h2 class="mb-3 font-heading text-xl font-bold leading-tight text-primary transition-colors group-hover:text-primary/80 sm:text-2xl">
+                <h2 class="mb-3 font-heading text-xl font-bold leading-tight text-primary transition-colors group-hover:text-primary/80">
                   {post.title}
                 </h2>
 
@@ -60,15 +101,12 @@ import { blogPosts } from '../../lib/blog-data';
                   {post.excerpt}
                 </p>
 
-                <div class="mt-auto flex items-center justify-between border-t border-border/30 pt-5">
+                <div class="mt-auto flex items-center justify-between border-t border-border/30 pt-4">
                   <span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">
                     {post.readTime}
                   </span>
                   <span class="flex items-center gap-1 text-xs font-bold text-primary transition-transform group-hover:translate-x-1">
-                    Read Article
-                    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                    </svg>
+                    Read Article →
                   </span>
                 </div>
               </div>
@@ -76,6 +114,80 @@ import { blogPosts } from '../../lib/blog-data';
           ))
         }
       </div>
+
+      {
+        sortedPosts.length > 18 && (
+          <div class="mt-10 text-center" id="blog-load-more-wrap">
+            <button
+              type="button"
+              id="blog-load-more"
+              class="inline-flex min-h-[44px] items-center rounded-md border border-primary/30 bg-surface px-6 py-2.5 font-sans text-sm font-semibold text-primary transition-colors hover:bg-primary/5"
+            >
+              Show all {sortedPosts.length} articles
+            </button>
+          </div>
+        )
+      }
     </div>
   </section>
 </Layout>
+
+<script is:inline>
+  (function () {
+    var filters = document.querySelectorAll('[data-filter-cat]');
+    var cards = Array.prototype.slice.call(document.querySelectorAll('[data-post-card]'));
+    var loadMoreBtn = document.getElementById('blog-load-more');
+    var loadMoreWrap = document.getElementById('blog-load-more-wrap');
+    var activeCat = 'All';
+    var showAll = false;
+
+    function apply() {
+      var shown = 0;
+      var matched = 0;
+      cards.forEach(function (card) {
+        var matches = activeCat === 'All' || card.getAttribute('data-bucket') === activeCat;
+        if (matches) {
+          matched++;
+          if (showAll || shown < 18) {
+            card.classList.remove('hidden');
+            shown++;
+          } else {
+            card.classList.add('hidden');
+          }
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+      if (loadMoreWrap && loadMoreBtn) {
+        if (showAll || matched <= 18) {
+          loadMoreWrap.classList.add('hidden');
+        } else {
+          loadMoreWrap.classList.remove('hidden');
+          loadMoreBtn.textContent = 'Show all ' + matched + ' articles';
+        }
+      }
+    }
+
+    filters.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeCat = btn.getAttribute('data-filter-cat') || 'All';
+        showAll = false;
+        filters.forEach(function (other) {
+          var isSelected = other === btn;
+          other.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          other.className = isSelected
+            ? 'min-h-[40px] rounded-full px-4 py-1.5 font-sans text-xs font-bold uppercase tracking-wider transition-colors bg-primary text-white'
+            : 'min-h-[40px] rounded-full px-4 py-1.5 font-sans text-xs font-bold uppercase tracking-wider transition-colors border border-border/60 bg-surface text-on-surface-variant hover:border-primary/40 hover:text-primary';
+        });
+        apply();
+      });
+    });
+
+    if (loadMoreBtn) {
+      loadMoreBtn.addEventListener('click', function () {
+        showAll = true;
+        apply();
+      });
+    }
+  })();
+</script>

@@ -3,6 +3,9 @@ import type { CompareLocation } from '../../lib/locations';
 import { formatNumber, formatCurrency, cn } from '../../lib/utils';
 import { trackEvent } from '../../lib/analytics';
 import WorkProfileCompare from './WorkProfileCompare';
+import { getStaticComparePairs } from '../../lib/compare-pairs';
+
+const STATIC_PAIR_SET = new Set(getStaticComparePairs().map((p) => p.pair));
 
 export default function ComparisonInterface() {
   const [locations, setLocations] = useState<CompareLocation[]>([]);
@@ -93,6 +96,63 @@ export default function ComparisonInterface() {
       location_b: locB.GEO_NAME,
     });
   }, [locA, locB, geoLevel, compareCompleteSent]);
+
+  // Hydrate selections from ?a=<slug|code>&b=<slug|code> once data has loaded.
+  const [urlHydrated, setUrlHydrated] = useState(false);
+  useEffect(() => {
+    if (loading || urlHydrated || locations.length === 0) return;
+    setUrlHydrated(true);
+    const params = new URLSearchParams(window.location.search);
+    const find = (key: string) => {
+      const v = params.get(key);
+      if (!v) return null;
+      return (
+        locations.find((l) => l.slug === v) ||
+        locations.find((l) => String(l.ALT_GEO_CODE) === v) ||
+        null
+      );
+    };
+    const a = find('a');
+    const b = find('b');
+    const level = a?.GEO_LEVEL || b?.GEO_LEVEL;
+    if (!level) return;
+    setGeoLevel(level);
+    if (a && a.GEO_LEVEL === level) setLocA(a);
+    if (b && b.GEO_LEVEL === level) setLocB(b);
+  }, [loading, locations, urlHydrated]);
+
+  // Keep the URL shareable as selections change.
+  useEffect(() => {
+    if (!urlHydrated) return;
+    const params = new URLSearchParams(window.location.search);
+    const key = (l: CompareLocation) => l.slug || String(l.ALT_GEO_CODE);
+    if (locA) params.set('a', key(locA));
+    else params.delete('a');
+    if (locB) params.set('b', key(locB));
+    else params.delete('b');
+    const qs = params.toString();
+    const next = `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`;
+    window.history.replaceState(null, '', next);
+  }, [locA, locB, urlHydrated]);
+
+  const [copied, setCopied] = useState(false);
+  const copyShareLink = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+      trackEvent('compare_share', { page_path: '/compare/' });
+    } catch {
+      /* clipboard unavailable */
+    }
+  };
+
+  const staticPair = (() => {
+    if (!locA?.slug || !locB?.slug) return null;
+    const p1 = `${locA.slug}-vs-${locB.slug}`;
+    const p2 = `${locB.slug}-vs-${locA.slug}`;
+    return STATIC_PAIR_SET.has(p1) ? p1 : STATIC_PAIR_SET.has(p2) ? p2 : null;
+  })();
 
   const renderDataRow = (
     label: string,
@@ -253,6 +313,25 @@ export default function ComparisonInterface() {
             </select>
           </div>
         </div>
+        {locA && locB && (
+          <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-border/30 pt-4 font-sans text-sm">
+            <button
+              type="button"
+              onClick={copyShareLink}
+              className="min-h-[40px] rounded-md bg-primary px-4 py-2 font-semibold text-white hover:opacity-90"
+            >
+              {copied ? 'Link copied!' : 'Copy share link'}
+            </button>
+            {staticPair && (
+              <a
+                href={`/compare/${staticPair}/`}
+                className="font-semibold text-primary underline-offset-4 hover:underline"
+              >
+                Read the full {locA.GEO_NAME.split(',')[0]} vs {locB.GEO_NAME.split(',')[0]} breakdown →
+              </a>
+            )}
+          </div>
+        )}
       </div>
 
       {/* Comparison Results */}

@@ -1,0 +1,89 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import IncomePercentileCalculator from '../../components/calculators/IncomePercentileCalculator';
+import { breadcrumbJsonLd, OGL_LICENSE_URL, SITE_URL } from '../../lib/seo';
+
+const title = 'Canada Income Percentile Calculator (Individual & Household by City)';
+const description =
+  'See where your individual or household income ranks in Canada, your province, or your city. Built directly from official Statistics Canada 2021 Census income brackets for 702 communities.';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: title,
+    description,
+    url: `${SITE_URL}/calculators/income-percentile/`,
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Any',
+    inLanguage: 'en-CA',
+    license: OGL_LICENSE_URL,
+    creator: { '@id': `${SITE_URL}/#organization` },
+  },
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Income Percentile Calculator', path: '/calculators/income-percentile/' },
+  ]),
+];
+---
+
+<Layout
+  title={title}
+  description={description}
+  canonicalPath="/calculators/income-percentile/"
+  jsonLd={jsonLd}
+>
+  <article class="bg-background py-12 sm:py-16">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <nav
+        class="mb-6 flex items-center gap-2 font-sans text-[10px] font-bold uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-30">/</span>
+        <span class="text-primary">Income Percentile Calculator</span>
+      </nav>
+
+      <header class="mb-8 max-w-3xl">
+        <p class="font-sans text-[10px] font-bold uppercase tracking-widest text-tertiary">
+          Statistics Canada · 702 Canadian Communities
+        </p>
+        <h1 class="mt-2 font-heading text-4xl font-bold text-primary sm:text-5xl">
+          Canada Income <span class="text-tertiary">Percentile Calculator</span>
+        </h1>
+        <p class="mt-4 font-sans text-lg leading-relaxed text-on-surface-variant">
+          Enter your annual pre-tax individual or household income to see where you rank in your city,
+          your province, and Canada overall — calculated directly from official Statistics Canada
+          Census income distribution counts.
+        </p>
+      </header>
+
+      <IncomePercentileCalculator client:load />
+
+      <section class="mt-12 max-w-3xl space-y-4 font-sans text-sm leading-relaxed text-on-surface-variant">
+        <h2 class="font-heading text-2xl font-bold text-primary">How this calculator works</h2>
+        <p>
+          Every number comes from the official Statistics Canada 2021 Census of Population (2020 total
+          pre-tax income reference year). For bounded income brackets (such as $50,000–$60,000 or
+          $125,000–$150,000), the percentile is estimated using linear interpolation inside that
+          published bracket.
+        </p>
+        <p>
+          For incomes in the top open-ended bracket (<strong>$100,000+</strong> for individuals and{' '}
+          <strong>$200,000+</strong> for households), we report the exact published share of earners
+          or households in that top bracket rather than inventing an extrapolated tail.
+        </p>
+        <p>
+          Want to adjust an earlier salary for inflation? Try the{' '}
+          <a href="/inflation/purchasing-power/" class="font-medium text-primary underline-offset-2 hover:underline">
+            Canada Inflation Calculator
+          </a>{' '}
+          or compare two cities side-by-side in the{' '}
+          <a href="/compare/" class="font-medium text-primary underline-offset-2 hover:underline">
+            Location Comparison Tool
+          </a>.
+        </p>
+      </section>
+    </div>
+  </article>
+</Layout>

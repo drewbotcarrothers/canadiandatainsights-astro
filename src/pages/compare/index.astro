@@ -1,28 +1,91 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import ComparisonInterface from '../../components/compare/ComparisonInterface';
+import { FEATURED_COMPARE_PAIRS, getStaticComparePairs } from '../../lib/compare-pairs';
+import { displayName, generateSlug, getAllLocations } from '../../lib/locations';
+
+const locations = await getAllLocations();
+const nameBySlug = new Map<string, string>();
+for (const loc of locations) {
+  nameBySlug.set(generateSlug(loc.GEO_NAME, loc.PROVINCE), displayName(loc.GEO_NAME));
+}
+
+const allPairs = getStaticComparePairs().filter(
+  (p) => nameBySlug.has(p.slugA) && nameBySlug.has(p.slugB)
+);
+const pairByKey = new Map(allPairs.map((p) => [p.pair, p]));
+const featured = FEATURED_COMPARE_PAIRS.map((key) => pairByKey.get(key)).filter(
+  (p): p is NonNullable<typeof p> => p != null
+);
+const cityPairs = allPairs.filter((p) => p.kind === 'city');
+const provincePairs = allPairs.filter((p) => p.kind === 'province');
+
+function label(p: { slugA: string; slugB: string }) {
+  return `${nameBySlug.get(p.slugA)} vs ${nameBySlug.get(p.slugB)}`;
+}
 ---
 
 <Layout
-  title="Location Comparison"
-  description="Side-by-side Census 2021 comparison for Canadian provinces, cities, and regional districts, including education, commute, occupation, and industry."
+  title="Compare Canadian Cities & Provinces: Population, Income, Jobs"
+  description="Compare any two Canadian cities or provinces side-by-side: population growth, median income, unemployment, age, languages, commute, and industry from Statistics Canada."
   canonicalPath="/compare/"
 >
   <section class="bg-background py-10 sm:py-16 md:py-20">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <div class="mb-8 sm:mb-12 md:mb-16">
+      <div class="mb-8 sm:mb-12">
         <h1 class="font-heading text-4xl font-bold text-primary sm:text-5xl">
-          Location <span class="text-tertiary">Comparison</span>
+          Compare Canadian <span class="text-tertiary">Cities &amp; Provinces</span>
         </h1>
         <p class="mt-4 max-w-2xl font-sans text-lg leading-relaxed text-on-surface-variant">
-          Side-by-side demographic analysis for Canadian provinces, cities,
-          and regional districts. Select two locations of the same level to begin.
-          Education, commute, occupation, and industry use the same section ids as
-          location pages: #education, #commute, #occupation, and #industry.
+          Pick two locations of the same level for a side-by-side Statistics Canada comparison. Your
+          selection updates the URL, so you can share any comparison you build.
         </p>
       </div>
 
+      <section class="mb-12" aria-labelledby="popular-compare">
+        <h2 id="popular-compare" class="font-heading text-xl font-bold text-primary">Popular comparisons</h2>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+          {
+            featured.map((p) => (
+              <a
+                href={`/compare/${p.pair}/`}
+                class="rounded-lg border border-border/40 bg-surface px-4 py-3 text-sm font-semibold text-primary no-underline shadow-sm hover:border-primary/40 hover:bg-primary/5"
+              >
+                {label(p)}
+              </a>
+            ))
+          }
+        </div>
+      </section>
+
       <ComparisonInterface client:load />
+
+      <section class="mt-16 border-t border-border/40 pt-10" aria-labelledby="all-compare">
+        <h2 id="all-compare" class="font-heading text-xl font-bold text-primary">All city comparisons</h2>
+        <ul class="mt-4 grid gap-x-6 gap-y-2 font-sans text-sm sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+          {
+            cityPairs.map((p) => (
+              <li>
+                <a href={`/compare/${p.pair}/`} class="text-primary no-underline hover:underline">
+                  {label(p)}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <h2 class="mt-10 font-heading text-xl font-bold text-primary">All province comparisons</h2>
+        <ul class="mt-4 grid gap-x-6 gap-y-2 font-sans text-sm sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+          {
+            provincePairs.map((p) => (
+              <li>
+                <a href={`/compare/${p.pair}/`} class="text-primary no-underline hover:underline">
+                  {label(p)}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
     </div>
   </section>
 </Layout>

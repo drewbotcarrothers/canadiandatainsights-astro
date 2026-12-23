@@ -16,7 +16,7 @@ import { formatIndex, formatRefMonth, formatSignedPercentPoints } from '../../li
 const file = cpiRelease;
 const month = formatRefMonth(file.referenceMonth);
 const summary = cpiSummary();
-const title = `Consumer Price Index, ${month}`;
+const title = `Canada CPI Release (${month}): All-Items & City Inflation Table`;
 const snippet = embedSnippet('cpi', cpiChartTitle);
 const jsonLd = releaseDatasetJsonLd({
   name: title,

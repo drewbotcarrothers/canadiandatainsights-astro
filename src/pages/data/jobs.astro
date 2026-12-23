@@ -19,7 +19,7 @@ import { formatNumber, formatRefMonth } from '../../lib/utils';
 const file = jobsRelease;
 const month = formatRefMonth(file.referenceMonth);
 const summary = jobsSummary();
-const title = `Labour Force Survey, ${month}`;
+const title = `Canada Unemployment Rate & Jobs Report (${month})`;
 const snippet = embedSnippet('jobs', jobsChartTitle);
 const national = file.tables.find((table) => table.role === 'national');
 const cma = file.tables.find((table) => table.role === 'cma');
