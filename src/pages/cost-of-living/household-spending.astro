@@ -1,0 +1,230 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ChartCardExport from '../../components/tools/ChartCardExport';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import spendingRaw from '../../data/statcan/household-spending.json';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+interface SpendingRow {
+  geo: string;
+  totalExpenditure: number;
+  currentConsumption: number;
+  food?: number;
+  shelter?: number;
+  transportation?: number;
+  householdOperations?: number;
+  healthCare?: number;
+  clothing?: number;
+  recreation?: number;
+  education?: number;
+  incomeTaxes?: number;
+}
+
+const data = spendingRaw as {
+  referenceYear: string;
+  tableId: string;
+  sourceUrl: string;
+  geographies: SpendingRow[];
+};
+
+const canada = data.geographies.find((g) => g.geo === 'Canada');
+const provinces = data.geographies.filter(
+  (g) => g.geo !== 'Canada' && !g.geo.includes('Region') && !g.geo.includes('provinces')
+);
+
+const fmtMoney = (v: number | undefined) =>
+  v != null ? `$${Math.round(v).toLocaleString('en-CA')}` : '—';
+const fmtMo = (v: number | undefined) =>
+  v != null ? `$${Math.round(v / 12).toLocaleString('en-CA')}/mo` : '—';
+
+const chartItems = provinces.slice(0, 10).map((p) => ({
+  label: p.geo,
+  value: p.currentConsumption,
+  formattedValue: `${fmtMoney(p.currentConsumption)}/yr`,
+}));
+
+const title = `Average Canadian Household Spending & Monthly Budget by Province (${data.referenceYear})`;
+const description = `How much does the average Canadian household spend on shelter, food, transportation, and taxes? Official Statistics Canada Survey of Household Spending (${data.referenceYear}, Table ${data.tableId}) by province.`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Cost of living', path: '/cost-of-living/' },
+    { name: 'Household Spending', path: '/cost-of-living/household-spending/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: title,
+    description,
+    url: `${SITE_URL}/cost-of-living/household-spending/`,
+    creator: { '@type': 'Organization', name: 'Statistics Canada' },
+  },
+];
+---
+
+<Layout
+  title={title}
+  description={description}
+  canonicalPath="/cost-of-living/household-spending/"
+  jsonLd={jsonLd}
+>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/cost-of-living/" class="no-underline hover:text-primary">Cost of living</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">Household Spending</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · Survey of Household Spending ({data.referenceYear}) · Table {data.tableId}
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Average Canadian Household Spending by Province ({data.referenceYear})
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Official annual and monthly household spending breakdown across shelter, food, transportation, health
+        care, recreation, and income taxes for Canada and every province.
+      </p>
+
+      {
+        canada && (
+          <div class="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+                Canada Current Consumption
+              </span>
+              <div class="mt-1 font-heading text-2xl font-extrabold tabular-nums text-primary sm:text-3xl">
+                {fmtMoney(canada.currentConsumption)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">
+                {fmtMo(canada.currentConsumption)} (excl. income tax)
+              </p>
+            </div>
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+                Avg. Shelter
+              </span>
+              <div class="mt-1 font-heading text-2xl font-extrabold tabular-nums text-primary sm:text-3xl">
+                {fmtMoney(canada.shelter)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">{fmtMo(canada.shelter)}</p>
+            </div>
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+                Avg. Food
+              </span>
+              <div class="mt-1 font-heading text-2xl font-extrabold tabular-nums text-primary sm:text-3xl">
+                {fmtMoney(canada.food)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">{fmtMo(canada.food)}</p>
+            </div>
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+                Avg. Transportation
+              </span>
+              <div class="mt-1 font-heading text-2xl font-extrabold tabular-nums text-primary sm:text-3xl">
+                {fmtMoney(canada.transportation)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">{fmtMo(canada.transportation)}</p>
+            </div>
+          </div>
+        )
+      }
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6">
+      <ChartCardExport
+        client:load
+        title={`Average Household Consumption by Province (${data.referenceYear})`}
+        subtitle={`Annual household current consumption (CAD) · StatCan Table ${data.tableId}`}
+        source={`Statistics Canada, Table ${data.tableId} (${data.referenceYear})`}
+        items={chartItems}
+        filename={`cdi-household-spending-${data.referenceYear}.png`}
+        compact
+      />
+
+      <div>
+        <h2 class="mb-4 font-heading text-2xl font-bold text-primary">
+          Annual Household Budget Breakdown by Province ({data.referenceYear})
+        </h2>
+        <div class="overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+          <table class="w-full border-collapse text-left font-sans text-sm">
+            <thead>
+              <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                <th class="px-4 py-3">Province</th>
+                <th class="px-4 py-3 text-right">Consumption</th>
+                <th class="px-4 py-3 text-right">Shelter</th>
+                <th class="px-4 py-3 text-right">Food</th>
+                <th class="px-4 py-3 text-right">Transport</th>
+                <th class="px-4 py-3 text-right">Income Tax</th>
+                <th class="px-4 py-3 text-right">Total Spend</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/30">
+              {canada && (
+                <tr class="bg-primary/5 font-semibold">
+                  <td class="px-4 py-3 text-primary">Canada (Average)</td>
+                  <td class="px-4 py-3 text-right tabular-nums text-primary">
+                    {fmtMoney(canada.currentConsumption)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtMoney(canada.shelter)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtMoney(canada.food)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtMoney(canada.transportation)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtMoney(canada.incomeTaxes)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtMoney(canada.totalExpenditure)}</td>
+                </tr>
+              )}
+              {provinces.map((p) => (
+                <tr class="hover:bg-surface-soft/60">
+                  <td class="px-4 py-3 font-semibold text-primary">{p.geo}</td>
+                  <td class="px-4 py-3 text-right font-bold tabular-nums text-on-surface">
+                    {fmtMoney(p.currentConsumption)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtMoney(p.shelter)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtMoney(p.food)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtMoney(p.transportation)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtMoney(p.incomeTaxes)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtMoney(p.totalExpenditure)}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Source:{' '}
+        <a
+          href={data.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {data.tableId} (Survey of Household Spending, {data.referenceYear})
+        </a>
+        .
+      </p>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,201 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ChartCardExport from '../../components/tools/ChartCardExport';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import lifeRaw from '../../data/statcan/life-expectancy.json';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+interface LifeRow {
+  geo: string;
+  atBirthBoth: number | null;
+  atBirthFemale: number | null;
+  atBirthMale: number | null;
+  atAge65Both: number | null;
+  atAge65Female: number | null;
+  atAge65Male: number | null;
+}
+
+const data = lifeRaw as {
+  referencePeriod: string;
+  tableId: string;
+  sourceUrl: string;
+  geographies: LifeRow[];
+};
+
+const canada = data.geographies.find((g) => g.geo === 'Canada');
+const provinces = data.geographies.filter((g) => g.geo !== 'Canada');
+const highest = provinces[0];
+
+const fmtYrs = (v: number | null | undefined) => (v != null ? `${v.toFixed(2)} yrs` : '—');
+
+const chartItems = provinces.map((p) => ({
+  label: p.geo,
+  value: p.atBirthBoth ?? 0,
+  formattedValue: p.atBirthBoth != null ? `${p.atBirthBoth.toFixed(1)} yrs` : '—',
+}));
+
+const title = `Life Expectancy in Canada by Province (${data.referencePeriod}) — At Birth & Age 65`;
+const description = `Official Statistics Canada life expectancy by province (${data.referencePeriod}, Table ${data.tableId}): Canada average ${canada?.atBirthBoth?.toFixed(2)} years at birth (women ${canada?.atBirthFemale?.toFixed(2)}, men ${canada?.atBirthMale?.toFixed(2)}).`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Data', path: '/data/' },
+    { name: 'Life Expectancy', path: '/data/life-expectancy/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: title,
+    description,
+    url: `${SITE_URL}/data/life-expectancy/`,
+    creator: { '@type': 'Organization', name: 'Statistics Canada' },
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath="/data/life-expectancy/" jsonLd={jsonLd}>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/data/" class="no-underline hover:text-primary">Data</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">Life Expectancy</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · Table {data.tableId} · {data.referencePeriod} Complete Life Table
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Life Expectancy in Canada by Province ({data.referencePeriod})
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Official three-year life table estimates of life expectancy at birth and remaining years at age 65 for
+        Canada and published provinces, broken down by sex.
+      </p>
+
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        {
+          canada && (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+                Canada At Birth (Both Sexes)
+              </span>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                {fmtYrs(canada.atBirthBoth)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">
+                Female {fmtYrs(canada.atBirthFemale)} · Male {fmtYrs(canada.atBirthMale)}
+              </p>
+            </div>
+          )
+        }
+        {
+          canada && (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+                Remaining Years at Age 65
+              </span>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                +{fmtYrs(canada.atAge65Both)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">
+                Expected total age ≈ {canada.atAge65Both ? (65 + canada.atAge65Both).toFixed(1) : '—'}
+              </p>
+            </div>
+          )
+        }
+        {
+          highest && (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+                Highest Province ({highest.geo})
+              </span>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                {fmtYrs(highest.atBirthBoth)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">At birth, both sexes</p>
+            </div>
+          )
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6">
+      <ChartCardExport
+        client:load
+        title={`Life Expectancy at Birth by Province (${data.referencePeriod})`}
+        subtitle={`Years at birth, both sexes · Statistics Canada Table ${data.tableId}`}
+        source={`Statistics Canada, Table ${data.tableId} (${data.referencePeriod})`}
+        items={chartItems}
+        filename={`cdi-life-expectancy-${data.referencePeriod.replace('/', '-')}.png`}
+        compact
+      />
+
+      <div class="overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+        <table class="w-full border-collapse text-left font-sans text-sm">
+          <thead>
+            <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+              <th class="px-4 py-3">Province</th>
+              <th class="px-4 py-3 text-right">At Birth (Both)</th>
+              <th class="px-4 py-3 text-right">Female</th>
+              <th class="px-4 py-3 text-right">Male</th>
+              <th class="px-4 py-3 text-right">Remaining at Age 65</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border/30">
+            {canada && (
+              <tr class="bg-primary/5 font-semibold">
+                <td class="px-4 py-3 text-primary">Canada</td>
+                <td class="px-4 py-3 text-right tabular-nums text-primary">{fmtYrs(canada.atBirthBoth)}</td>
+                <td class="px-4 py-3 text-right tabular-nums">{fmtYrs(canada.atBirthFemale)}</td>
+                <td class="px-4 py-3 text-right tabular-nums">{fmtYrs(canada.atBirthMale)}</td>
+                <td class="px-4 py-3 text-right tabular-nums">+{fmtYrs(canada.atAge65Both)}</td>
+              </tr>
+            )}
+            {provinces.map((p) => (
+              <tr class="hover:bg-surface-soft/60">
+                <td class="px-4 py-3 font-semibold text-primary">{p.geo}</td>
+                <td class="px-4 py-3 text-right font-bold tabular-nums text-on-surface">
+                  {fmtYrs(p.atBirthBoth)}
+                </td>
+                <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                  {fmtYrs(p.atBirthFemale)}
+                </td>
+                <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                  {fmtYrs(p.atBirthMale)}
+                </td>
+                <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                  +{fmtYrs(p.atAge65Both)}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Source:{' '}
+        <a
+          href={data.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {data.tableId} ({data.referencePeriod})
+        </a>
+        . Note: Prince Edward Island and the three territories are published by Statistics Canada in a
+        separate abridged life table and are not included in Table 13-10-0114-01.
+      </p>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

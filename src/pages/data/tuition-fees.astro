@@ -1,0 +1,213 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ChartCardExport from '../../components/tools/ChartCardExport';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import tuitionRaw from '../../data/statcan/tuition-fees.json';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+interface TuitionRow {
+  geo: string;
+  canadianUndergrad: number;
+  canadianGrad: number | null;
+  intlUndergrad: number | null;
+  intlGrad: number | null;
+  yoyUndergradPct: number | null;
+}
+
+const data = tuitionRaw as {
+  referenceYear: string;
+  previousYear: string;
+  tableId: string;
+  sourceUrl: string;
+  geographies: TuitionRow[];
+};
+
+const canada = data.geographies.find((g) => g.geo === 'Canada');
+const provinces = data.geographies.filter((g) => g.geo !== 'Canada');
+const highest = provinces[0];
+const cheapest = provinces[provinces.length - 1];
+
+const fmtMoney = (v: number | null | undefined) =>
+  v != null ? `$${Math.round(v).toLocaleString('en-CA')}` : '—';
+
+const chartItems = provinces.slice(0, 10).map((p) => ({
+  label: p.geo,
+  value: p.canadianUndergrad,
+  formattedValue: fmtMoney(p.canadianUndergrad),
+}));
+
+const title = `University Tuition Fees in Canada by Province (${data.referenceYear}) — Domestic & International`;
+const description = `Official ${data.referenceYear} Statistics Canada university tuition fees (Table ${data.tableId}): Canada average ${fmtMoney(canada?.canadianUndergrad)} domestic undergrad, from ${fmtMoney(cheapest?.canadianUndergrad)} in ${cheapest?.geo} to ${fmtMoney(highest?.canadianUndergrad)} in ${highest?.geo}.`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Data', path: '/data/' },
+    { name: 'University Tuition Fees', path: '/data/tuition-fees/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: title,
+    description,
+    url: `${SITE_URL}/data/tuition-fees/`,
+    creator: { '@type': 'Organization', name: 'Statistics Canada' },
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath="/data/tuition-fees/" jsonLd={jsonLd}>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/data/" class="no-underline hover:text-primary">Data</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">University Tuition</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · Table {data.tableId} · {data.referenceYear} Academic Year
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        University Tuition Fees in Canada by Province ({data.referenceYear})
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Weighted average annual tuition fees for Canadian and international undergraduate and graduate
+        students across every province.
+      </p>
+
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        {
+          canada && (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+                Canada Average (Domestic Undergrad)
+              </span>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                {fmtMoney(canada.canadianUndergrad)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">
+                International undergrad: {fmtMoney(canada.intlUndergrad)}
+              </p>
+            </div>
+          )
+        }
+        {
+          cheapest && (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-primary">
+                Lowest Tuition ({cheapest.geo})
+              </span>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                {fmtMoney(cheapest.canadianUndergrad)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">Domestic undergraduate / year</p>
+            </div>
+          )
+        }
+        {
+          highest && (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+                Highest Tuition ({highest.geo})
+              </span>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-tertiary">
+                {fmtMoney(highest.canadianUndergrad)}
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">Domestic undergraduate / year</p>
+            </div>
+          )
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6">
+      <ChartCardExport
+        client:load
+        title={`Canadian Undergraduate Tuition by Province (${data.referenceYear})`}
+        subtitle={`Weighted average annual domestic tuition (CAD) · StatCan Table ${data.tableId}`}
+        source={`Statistics Canada, Table ${data.tableId} (${data.referenceYear})`}
+        items={chartItems}
+        filename={`cdi-university-tuition-${data.referenceYear.replace('/', '-')}.png`}
+        compact
+      />
+
+      <div class="overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+        <table class="w-full border-collapse text-left font-sans text-sm">
+          <thead>
+            <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+              <th class="px-4 py-3">Province</th>
+              <th class="px-4 py-3 text-right">Canadian Undergrad</th>
+              <th class="px-4 py-3 text-right">YoY %</th>
+              <th class="px-4 py-3 text-right">Canadian Grad</th>
+              <th class="px-4 py-3 text-right">Intl. Undergrad</th>
+              <th class="px-4 py-3 text-right">Intl. Grad</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border/30">
+            {canada && (
+              <tr class="bg-primary/5 font-semibold">
+                <td class="px-4 py-3 text-primary">Canada (Average)</td>
+                <td class="px-4 py-3 text-right tabular-nums text-primary">
+                  {fmtMoney(canada.canadianUndergrad)}
+                </td>
+                <td class="px-4 py-3 text-right tabular-nums">
+                  {canada.yoyUndergradPct != null
+                    ? `${canada.yoyUndergradPct > 0 ? '+' : ''}${canada.yoyUndergradPct.toFixed(1)}%`
+                    : '—'}
+                </td>
+                <td class="px-4 py-3 text-right tabular-nums">{fmtMoney(canada.canadianGrad)}</td>
+                <td class="px-4 py-3 text-right tabular-nums">{fmtMoney(canada.intlUndergrad)}</td>
+                <td class="px-4 py-3 text-right tabular-nums">{fmtMoney(canada.intlGrad)}</td>
+              </tr>
+            )}
+            {provinces.map((p) => (
+              <tr class="hover:bg-surface-soft/60">
+                <td class="px-4 py-3 font-semibold text-primary">{p.geo}</td>
+                <td class="px-4 py-3 text-right font-bold tabular-nums text-on-surface">
+                  {fmtMoney(p.canadianUndergrad)}
+                </td>
+                <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                  {p.yoyUndergradPct != null
+                    ? `${p.yoyUndergradPct > 0 ? '+' : ''}${p.yoyUndergradPct.toFixed(1)}%`
+                    : '—'}
+                </td>
+                <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                  {fmtMoney(p.canadianGrad)}
+                </td>
+                <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                  {fmtMoney(p.intlUndergrad)}
+                </td>
+                <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                  {fmtMoney(p.intlGrad)}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Source:{' '}
+        <a
+          href={data.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {data.tableId} ({data.referenceYear})
+        </a>
+        .
+      </p>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

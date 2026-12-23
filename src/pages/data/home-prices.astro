@@ -1,0 +1,224 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ChartCardExport from '../../components/tools/ChartCardExport';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import nhpiRaw from '../../data/statcan/nhpi.json';
+import { monthLabel } from '../../lib/inflation';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+interface NhpiRow {
+  geo: string;
+  index: number;
+  houseIndex: number | null;
+  landIndex: number | null;
+  momPct: number | null;
+  yoyPct: number | null;
+  since2019Pct: number | null;
+}
+
+const data = nhpiRaw as {
+  referenceMonth: string;
+  indexBase: string;
+  tableId: string;
+  sourceUrl: string;
+  geographies: NhpiRow[];
+};
+
+const refLabel = monthLabel(data.referenceMonth);
+const canada = data.geographies.find((g) => g.geo === 'Canada');
+const cmas = data.geographies
+  .filter((g) => g.geo.includes(','))
+  .sort((a, b) => (b.yoyPct ?? -999) - (a.yoyPct ?? -999));
+
+const topGainer = cmas[0];
+const biggestDrop = cmas[cmas.length - 1];
+
+const chartItems = [...cmas]
+  .filter((c) => c.since2019Pct != null)
+  .sort((a, b) => (b.since2019Pct ?? 0) - (a.since2019Pct ?? 0))
+  .slice(0, 10)
+  .map((c) => ({
+    label: c.geo.split(',')[0].trim(),
+    value: c.since2019Pct!,
+    formattedValue: `${c.since2019Pct! > 0 ? '+' : ''}${c.since2019Pct!.toFixed(1)}%`,
+  }));
+
+const fmtSigned = (v: number | null | undefined, digits = 1) =>
+  v != null ? `${v > 0 ? '+' : ''}${v.toFixed(digits)}%` : '—';
+
+const title = `Canada New Housing Price Index (NHPI) by City (${refLabel}) — StatCan`;
+const description = `Official Statistics Canada New Housing Price Index (${refLabel}, Table ${data.tableId}): track monthly, year-over-year, and post-2019 new home price changes across ${cmas.length} Canadian cities.`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Data', path: '/data/' },
+    { name: 'New Housing Prices', path: '/data/home-prices/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: title,
+    description,
+    url: `${SITE_URL}/data/home-prices/`,
+    creator: { '@type': 'Organization', name: 'Statistics Canada' },
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath="/data/home-prices/" jsonLd={jsonLd}>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/data/" class="no-underline hover:text-primary">Data</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">New Housing Prices</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · Table {data.tableId} · {refLabel} ({data.indexBase})
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Canada New Housing Price Index by City ({refLabel})
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Monthly changes in builders’ selling prices for new residential homes (house and land) across{' '}
+        {cmas.length} Canadian metropolitan areas, including year-over-year and cumulative change since
+        December 2019.
+      </p>
+
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        {
+          canada && (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+                Canada NHPI ({refLabel})
+              </span>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                {fmtSigned(canada.yoyPct)} YoY
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">
+                Index {canada.index.toFixed(1)} · {fmtSigned(canada.since2019Pct)} since Dec 2019
+              </p>
+            </div>
+          )
+        }
+        {
+          topGainer && (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-primary">
+                Fastest Rising YoY
+              </span>
+              <div class="mt-1 font-heading text-xl font-bold text-primary">
+                {topGainer.geo.split(',')[0]}
+              </div>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                {fmtSigned(topGainer.yoyPct)}
+              </div>
+            </div>
+          )
+        }
+        {
+          biggestDrop && (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+                Biggest Decline YoY
+              </span>
+              <div class="mt-1 font-heading text-xl font-bold text-primary">
+                {biggestDrop.geo.split(',')[0]}
+              </div>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-tertiary">
+                {fmtSigned(biggestDrop.yoyPct)}
+              </div>
+            </div>
+          )
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6">
+      <ChartCardExport
+        client:load
+        title="Biggest New Home Price Gains Since 2019"
+        subtitle={`Cumulative NHPI % change (Dec 2019 to ${refLabel}) · StatCan Table ${data.tableId}`}
+        source={`Statistics Canada, Table ${data.tableId} (${refLabel})`}
+        items={chartItems}
+        filename={`cdi-nhpi-since-2019-${data.referenceMonth}.png`}
+        compact
+      />
+
+      <div>
+        <h2 class="mb-4 font-heading text-2xl font-bold text-primary">
+          New Housing Price Index by Canadian City ({refLabel})
+        </h2>
+        <div class="overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+          <table class="w-full border-collapse text-left font-sans text-sm">
+            <thead>
+              <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                <th class="px-4 py-3">Metro Area</th>
+                <th class="px-4 py-3 text-right">YoY %</th>
+                <th class="px-4 py-3 text-right">MoM %</th>
+                <th class="px-4 py-3 text-right">Since Dec 2019</th>
+                <th class="px-4 py-3 text-right">Index (2016=100)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/30">
+              {cmas.map((c) => (
+                <tr class="hover:bg-surface-soft/60">
+                  <td class="px-4 py-3 font-semibold text-primary">{c.geo}</td>
+                  <td
+                    class={`px-4 py-3 text-right font-bold tabular-nums ${
+                      (c.yoyPct ?? 0) >= 0 ? 'text-primary' : 'text-tertiary'
+                    }`}
+                  >
+                    {fmtSigned(c.yoyPct)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtSigned(c.momPct, 2)}
+                  </td>
+                  <td class="px-4 py-3 text-right font-semibold tabular-nums text-on-surface">
+                    {fmtSigned(c.since2019Pct)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {c.index.toFixed(1)}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-4 font-sans text-sm">
+        <a href="/data/housing-starts/" class="font-semibold text-primary hover:underline">
+          Canada Housing Starts by City →
+        </a>
+        <a href="/rankings/2026-average-rent-cities/" class="font-semibold text-primary hover:underline">
+          2026 Average Rent by City (CMHC) →
+        </a>
+      </div>
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Source:{' '}
+        <a
+          href={data.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {data.tableId} (New housing price index, monthly, {refLabel})
+        </a>
+        .
+      </p>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

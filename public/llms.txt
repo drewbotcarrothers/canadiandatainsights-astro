@@ -25,6 +25,7 @@ Canadian Data Insights (CDI) turns official Statistics Canada data into accessib
 - Location Comparison (plus 165 static city & province head-to-head pages at /compare/{a}-vs-{b}/): https://canadiandatainsights.com/compare/
 - Français (Données canadiennes en français): https://canadiandatainsights.com/fr/
 - Cost of living: https://canadiandatainsights.com/cost-of-living/
+  - Average household spending by province (table 11-10-0222-01): https://canadiandatainsights.com/cost-of-living/household-spending/
 - Canadian inflation: https://canadiandatainsights.com/inflation/
   - Components: https://canadiandatainsights.com/inflation/components/
   - Provinces and cities: https://canadiandatainsights.com/inflation/places/
@@ -41,6 +42,9 @@ Canadian Data Insights (CDI) turns official Statistics Canada data into accessib
   - Labour Force Survey (tables 14-10-0287-01 and 14-10-0459-01): https://canadiandatainsights.com/data/jobs/
   - Housing starts (tables 34-10-0156-01 and 34-10-0154-01): https://canadiandatainsights.com/data/housing-starts/
   - Interprovincial migration (table 17-10-0045-01): https://canadiandatainsights.com/data/migration/
+  - New Housing Price Index (table 18-10-0205-01): https://canadiandatainsights.com/data/home-prices/
+  - University tuition fees (table 37-10-0045-01): https://canadiandatainsights.com/data/tuition-fees/
+  - Life expectancy by province (table 13-10-0114-01): https://canadiandatainsights.com/data/life-expectancy/
 - Blog: https://canadiandatainsights.com/blog/
 - Sources & methodology: https://canadiandatainsights.com/sources/
 - About: https://canadiandatainsights.com/about/
