@@ -98,7 +98,7 @@ def ingest_wages():
     wage_col = next((c for c in fields if c.lower() == "wages"), "Wages")
     work_col = next((c for c in fields if "type of work" in c.lower()), "Type of work")
     gender_col = next((c for c in fields if c.lower() in ("gender", "sex")), "Gender")
-    age_col = next((c for c in fields if "age" in c.lower()), "Age group")
+    age_col = next((c for c in fields if "age group" in c.lower()), "Age group")
 
     sample_wages = set()
     sample_work = set()
@@ -258,8 +258,22 @@ def ingest_networth():
         if conf and conf != "estimate":
             continue
 
-        item_key = wanted_items.get(asset.lower())
-        if not item_key:
+        a_low = asset.lower()
+        if "net worth" in a_low:
+            item_key = "netWorth"
+        elif a_low == "total assets":
+            item_key = "totalAssets"
+        elif a_low in ("total debt", "total debts"):
+            item_key = "totalDebt"
+        elif a_low == "principal residence":
+            item_key = "principalResidence"
+        elif "mortgage on principal residence" in a_low:
+            item_key = "mortgage"
+        elif "tfsa" in a_low:
+            item_key = "tfsa"
+        elif "rrsp" in a_low:
+            item_key = "rrsp"
+        else:
             continue
         stat_key = wanted_stats.get(stat.lower())
         if not stat_key:
