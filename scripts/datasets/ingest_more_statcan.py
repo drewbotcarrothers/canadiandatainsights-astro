@@ -173,6 +173,7 @@ def ingest_spending():
         "total expenditure": "totalExpenditure",
         "total current consumption": "currentConsumption",
         "food": "food",
+        "food expenditures": "food",
         "shelter": "shelter",
         "household operations": "householdOperations",
         "transportation": "transportation",
@@ -317,7 +318,7 @@ def ingest_life():
             sample_el.add(el)
         if len(sample_ages) < 8:
             sample_ages.add(age)
-        if el.lower() != "life expectancy":
+        if not el.lower().startswith("life expectancy"):
             continue
         age_low = age.lower()
         if age_low in ("0 years", "at birth"):
