@@ -45,9 +45,11 @@ Canadian Data Insights (CDI) turns official Statistics Canada data into accessib
   - New Housing Price Index (table 18-10-0205-01): https://canadiandatainsights.com/data/home-prices/
   - University tuition fees (table 37-10-0045-01): https://canadiandatainsights.com/data/tuition-fees/
   - Life expectancy by province (table 13-10-0114-01): https://canadiandatainsights.com/data/life-expectancy/
+  - Bank of Canada interest rates & household debt (Valet API & table 38-10-0238-01): https://canadiandatainsights.com/data/interest-rates/
 - Blog: https://canadiandatainsights.com/blog/
 - Sources & methodology: https://canadiandatainsights.com/sources/
 - About: https://canadiandatainsights.com/about/
+- Author (Andrew): https://canadiandatainsights.com/author/andrew/
 - Sitemap: https://canadiandatainsights.com/sitemap.xml
 
 ## Location profiles

@@ -9,6 +9,7 @@ import PopulationByCity from '../../components/location/PopulationByCity.astro';
 import WorkProfile from '../../components/location/WorkProfile.astro';
 import HousingSection from '../../components/location/HousingSection.astro';
 import CpiCard from '../../components/location/CpiCard.astro';
+import MapFacade from '../../components/location/MapFacade.astro';
 import MetroLatestStats from '../../components/location/MetroLatestStats.astro';
 import { getCityLiveStats } from '../../lib/city-live-stats';
 import { linksFor } from '../../lib/geo-links';
@@ -319,15 +320,12 @@ const videoLd = videoObjectsJsonLd(videoIds, `https://canadiandatainsights.com/l
           </nav>
         </div>
 
-        <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-surface-soft shadow-md lg:w-1/2">
-          <iframe
-            title={`Map of ${name}, Canada`}
-            class="absolute inset-0 h-full w-full border-0"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            src={`https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=${mapQuery}&zoom=${mapZoom}`}
-          ></iframe>
-        </div>
+        <MapFacade
+          name={name}
+          province={!isProvince && !isCountry ? (d.PROVINCE as string | undefined) : undefined}
+          mapQuery={mapQuery}
+          mapZoom={mapZoom}
+        />
       </div>
       {geoLink?.cpi && <CpiCard placeName={name} cpi={geoLink.cpi} />}
     </div>

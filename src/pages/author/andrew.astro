@@ -1,0 +1,128 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { blogPosts } from '../../lib/blog-data';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+const recentPosts = [...blogPosts]
+  .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
+  .slice(0, 12);
+
+const title = 'Andrew — Founder & Data Editor | Canadian Data Insights';
+const description =
+  'Andrew is the founder and data editor of Canadian Data Insights, publishing source-verified summaries of Statistics Canada, CMHC, and Bank of Canada economic and demographic data.';
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'About', path: '/about/' },
+    { name: 'Andrew', path: '/author/andrew/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    url: `${SITE_URL}/author/andrew/`,
+    mainEntity: {
+      '@type': 'Person',
+      '@id': `${SITE_URL}/author/andrew/#person`,
+      name: 'Andrew',
+      jobTitle: 'Founder & Data Editor',
+      worksFor: {
+        '@type': 'Organization',
+        name: 'Canadian Data Insights',
+        url: SITE_URL,
+      },
+      url: `${SITE_URL}/author/andrew/`,
+      sameAs: ['https://www.youtube.com/channel/UCkKDB5U853YVBnfAPIlPHTw'],
+      knowsAbout: [
+        'Statistics Canada Census Data',
+        'Canadian Inflation (CPI)',
+        'Canadian Housing Market & CMHC Data',
+        'Canadian Labour Force Survey',
+        'Canadian Household Income & Net Worth',
+      ],
+    },
+  },
+];
+---
+
+<Layout
+  title={title}
+  appendBrand={false}
+  description={description}
+  canonicalPath="/author/andrew/"
+  jsonLd={jsonLd}
+>
+  <section class="bg-surface-soft py-12 sm:py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6">
+      <nav
+        class="mb-6 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/about/" class="no-underline hover:text-primary">About</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">Andrew</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Founder &amp; Data Editor
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Andrew
+      </h1>
+      <p class="mt-4 max-w-2xl font-sans text-base leading-relaxed text-on-surface-variant sm:text-lg">
+        Andrew builds and edits Canadian Data Insights, turning official Statistics Canada, CMHC, and Bank
+        of Canada tables into clear, reproducible briefings, city profiles, and interactive calculators.
+      </p>
+
+      <div class="mt-6 rounded-xl border border-border/50 bg-surface p-5 font-sans text-sm leading-relaxed text-on-surface-variant">
+        <h2 class="font-heading text-base font-bold text-primary">Editorial &amp; Data Standards</h2>
+        <ul class="mt-2 list-disc space-y-1.5 pl-5">
+          <li>Every figure is traced directly to an official Statistics Canada, CMHC, or Bank of Canada table ID.</li>
+          <li>No invented municipal proxies or extrapolated top-bracket estimates — missing geographies are shown as unavailable.</li>
+          <li>Release-day pages (CPI, Labour Force Survey, Housing Starts, Bank of Canada rates, Gas Prices, Migration) update via automated pipelines.</li>
+        </ul>
+        <p class="mt-3 text-xs">
+          Contact:{' '}
+          <a href="mailto:contact@canadiandatainsights.com" class="font-semibold text-primary hover:underline">
+            contact@canadiandatainsights.com
+          </a>
+          {' · '}
+          <a href="/sources/" class="font-semibold text-primary hover:underline">
+            Full Sources &amp; Methodology →
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 sm:py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6">
+      <h2 class="mb-6 font-heading text-2xl font-bold text-primary">Recent Data Checks &amp; Analysis</h2>
+      <div class="space-y-4">
+        {recentPosts.map((post) => (
+          <a
+            href={`/blog/${post.slug}/`}
+            class="block rounded-xl border border-border/40 bg-surface p-5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+          >
+            <div class="flex flex-wrap items-center gap-2 font-sans text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">
+              <span class="text-tertiary">{post.category}</span>
+              <span>•</span>
+              <span>{post.date}</span>
+              <span>•</span>
+              <span>{post.readTime}</span>
+            </div>
+            <h3 class="mt-1.5 font-heading text-lg font-bold text-primary">{post.title}</h3>
+            <p class="mt-1 font-sans text-sm text-on-surface-variant">{post.excerpt}</p>
+          </a>
+        ))}
+      </div>
+      <div class="mt-8">
+        <a href="/blog/" class="font-sans text-sm font-semibold text-primary hover:underline">
+          View all articles →
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

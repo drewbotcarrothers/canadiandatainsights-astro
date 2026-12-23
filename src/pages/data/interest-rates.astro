@@ -1,0 +1,268 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ChartCardExport from '../../components/tools/ChartCardExport';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import ratesRaw from '../../data/statcan/rates-and-debt.json';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+interface RatePoint {
+  date: string;
+  value: number;
+}
+
+interface DebtPoint {
+  quarter: string;
+  value: number;
+}
+
+const data = ratesRaw as {
+  retrieved: string;
+  boc: {
+    sourceUrl: string;
+    policyRate: RatePoint | null;
+    previousPolicyChange: RatePoint | null;
+    policyChanges: RatePoint[];
+    bond5Year: RatePoint | null;
+    bond5YearMonthly: RatePoint[];
+    primeRate: RatePoint | null;
+  };
+  householdDebt: {
+    tableId: string;
+    sourceUrl: string;
+    latestDebtToIncome: DebtPoint | null;
+    previousDebtToIncome: DebtPoint | null;
+    debtToIncomeHistory: DebtPoint[];
+  };
+};
+
+const policy = data.boc.policyRate;
+const bond5y = data.boc.bond5Year;
+const prime = data.boc.primeRate;
+const dti = data.householdDebt.latestDebtToIncome;
+const prevDti = data.householdDebt.previousDebtToIncome;
+
+// Filter out duplicate consecutive values in policyChanges for clean decision history
+const rateDecisions: RatePoint[] = [];
+for (const row of data.boc.policyChanges) {
+  if (rateDecisions.length === 0 || rateDecisions[rateDecisions.length - 1].value !== row.value) {
+    rateDecisions.push(row);
+  }
+}
+
+const chartItems = data.boc.bond5YearMonthly.slice(-10).map((r) => ({
+  label: r.date.slice(0, 7),
+  value: r.value,
+  formattedValue: `${r.value.toFixed(2)}%`,
+}));
+
+const title = `Bank of Canada Interest Rate (${policy?.value.toFixed(2)}%), 5-Year Bond Yield & Household Debt`;
+const description = `Live Bank of Canada policy rate (${policy?.value.toFixed(2)}% as of ${policy?.date}), 5-year Government of Canada bond yield (${bond5y?.value.toFixed(2)}%), prime rate (${prime?.value.toFixed(2)}%), and Statistics Canada household debt-to-income ratio (${dti?.value.toFixed(1)}%).`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Data', path: '/data/' },
+    { name: 'Interest Rates & Household Debt', path: '/data/interest-rates/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: title,
+    description,
+    url: `${SITE_URL}/data/interest-rates/`,
+    creator: { '@type': 'Organization', name: 'Bank of Canada & Statistics Canada' },
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath="/data/interest-rates/" jsonLd={jsonLd}>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/data/" class="no-underline hover:text-primary">Data</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">Interest Rates &amp; Debt</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Bank of Canada Valet API &amp; Statistics Canada Table {data.householdDebt.tableId}
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Bank of Canada Interest Rates &amp; Household Debt
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Track the Bank of Canada overnight policy rate, 5-year Government of Canada benchmark bond yield (the
+        primary driver of 5-year fixed mortgages), chartered bank prime rate, and Canada’s household
+        debt-to-disposable-income ratio.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            BoC Policy Rate
+          </span>
+          <div class="mt-1 font-heading text-4xl font-extrabold tabular-nums text-primary">
+            {policy ? `${policy.value.toFixed(2)}%` : '—'}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">As of {policy?.date ?? '—'}</p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            5-Year GoC Bond Yield
+          </span>
+          <div class="mt-1 font-heading text-4xl font-extrabold tabular-nums text-primary">
+            {bond5y ? `${bond5y.value.toFixed(2)}%` : '—'}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Benchmark for 5-yr fixed rates ({bond5y?.date ?? '—'})
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            Bank Prime Rate
+          </span>
+          <div class="mt-1 font-heading text-4xl font-extrabold tabular-nums text-primary">
+            {prime ? `${prime.value.toFixed(2)}%` : '—'}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Chartered bank prime ({prime?.date ?? '—'})
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Household Debt-to-Income
+          </span>
+          <div class="mt-1 font-heading text-4xl font-extrabold tabular-nums text-primary">
+            {dti ? `${dti.value.toFixed(1)}%` : '—'}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            {dti ? `$${(dti.value / 100).toFixed(2)} owed per $1 income (${dti.quarter})` : '—'}
+            {prevDti ? ` · prior ${prevDti.value.toFixed(1)}%` : ''}
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6">
+      {
+        chartItems.length >= 3 && (
+          <ChartCardExport
+            client:load
+            title="Canada 5-Year Government Bond Yield (Recent Months)"
+            subtitle="Benchmark yield driving Canadian 5-year fixed mortgage rates · Bank of Canada"
+            source="Bank of Canada Valet API (BD.CDN.5YR.DQ.YLD)"
+            items={chartItems}
+            filename={`cdi-5yr-bond-yield-${bond5y?.date ?? 'latest'}.png`}
+            compact
+          />
+        )
+      }
+
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
+        <!-- Policy Rate History -->
+        <div>
+          <h2 class="mb-4 font-heading text-2xl font-bold text-primary">
+            Bank of Canada Policy Rate History
+          </h2>
+          <div class="overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+            <table class="w-full border-collapse text-left font-sans text-sm">
+              <thead>
+                <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                  <th class="px-4 py-3">Date</th>
+                  <th class="px-4 py-3 text-right">Overnight Target Rate</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border/30">
+                {rateDecisions.slice(0, 15).map((r) => (
+                  <tr class="hover:bg-surface-soft/60">
+                    <td class="px-4 py-3 font-medium text-on-surface">{r.date}</td>
+                    <td class="px-4 py-3 text-right font-bold tabular-nums text-primary">
+                      {r.value.toFixed(2)}%
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Household Debt-to-Income History -->
+        <div>
+          <h2 class="mb-4 font-heading text-2xl font-bold text-primary">
+            Household Debt-to-Disposable-Income Ratio
+          </h2>
+          <div class="overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+            <table class="w-full border-collapse text-left font-sans text-sm">
+              <thead>
+                <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                  <th class="px-4 py-3">Quarter</th>
+                  <th class="px-4 py-3 text-right">Debt-to-Income (%)</th>
+                  <th class="px-4 py-3 text-right">Debt per $1 Income</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border/30">
+                {[...data.householdDebt.debtToIncomeHistory].reverse().slice(0, 15).map((r) => (
+                  <tr class="hover:bg-surface-soft/60">
+                    <td class="px-4 py-3 font-medium text-on-surface">{r.quarter}</td>
+                    <td class="px-4 py-3 text-right font-bold tabular-nums text-primary">
+                      {r.value.toFixed(1)}%
+                    </td>
+                    <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                      ${(r.value / 100).toFixed(2)}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-4 font-sans text-sm">
+        <a href="/inflation/shelter/" class="font-semibold text-primary hover:underline">
+          Canada Rent &amp; Mortgage Interest Inflation →
+        </a>
+        <a href="/data/home-prices/" class="font-semibold text-primary hover:underline">
+          New Housing Price Index by City →
+        </a>
+        <a href="/calculators/net-worth-by-age/" class="font-semibold text-primary hover:underline">
+          Net Worth &amp; Debt by Age Calculator →
+        </a>
+      </div>
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Sources:{' '}
+        <a
+          href={data.boc.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Bank of Canada Valet API (V39079, BD.CDN.5YR.DQ.YLD, V80691311)
+        </a>
+        {' & '}
+        <a
+          href={data.householdDebt.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {data.householdDebt.tableId}
+        </a>
+        .
+      </p>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

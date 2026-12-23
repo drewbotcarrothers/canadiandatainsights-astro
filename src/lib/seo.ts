@@ -173,6 +173,8 @@ export function blogPostingJsonLd(opts: {
   slug: string;
   description: string;
   datePublished: string;
+  dateModified?: string;
+  category?: string;
   image?: string;
   authorName?: string;
 }): Record<string, unknown>[] {
@@ -183,24 +185,45 @@ export function blogPostingJsonLd(opts: {
       : `${SITE_URL}${opts.image}`
     : DEFAULT_OG_IMAGE;
 
-  // Blog dates are human strings like "September 25, 2025" — keep as-is for datePublished text;
-  // ISO if parseable.
   let isoDate = opts.datePublished;
   const parsed = Date.parse(opts.datePublished);
   if (!Number.isNaN(parsed)) {
     isoDate = new Date(parsed).toISOString().slice(0, 10);
   }
 
+  let isoMod = isoDate;
+  if (opts.dateModified) {
+    const parsedMod = Date.parse(opts.dateModified);
+    isoMod = Number.isNaN(parsedMod) ? opts.dateModified : new Date(parsedMod).toISOString().slice(0, 10);
+  }
+
+  const isNews =
+    (opts.category || '').toLowerCase().includes('news') ||
+    opts.slug.includes('news-roundup');
+
+  const authorObj = opts.authorName
+    ? {
+        '@type': 'Person',
+        '@id': `${SITE_URL}/author/andrew/#person`,
+        name: opts.authorName,
+        url: `${SITE_URL}/author/andrew/`,
+      }
+    : {
+        '@type': 'Person',
+        '@id': `${SITE_URL}/author/andrew/#person`,
+        name: 'Andrew',
+        url: `${SITE_URL}/author/andrew/`,
+      };
+
   const article = {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': isNews ? 'NewsArticle' : 'BlogPosting',
     headline: opts.title,
     description: opts.description,
-    image: imageUrl,
+    image: [imageUrl],
     datePublished: isoDate,
-    author: opts.authorName
-      ? { '@type': 'Person', name: opts.authorName }
-      : organization,
+    dateModified: isoMod,
+    author: authorObj,
     publisher: organization,
     mainEntityOfPage: {
       '@type': 'WebPage',

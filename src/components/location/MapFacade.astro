@@ -1,0 +1,92 @@
+---
+interface Props {
+  name: string;
+  province?: string;
+  mapQuery: string;
+  mapZoom: number;
+}
+
+const { name, province, mapQuery, mapZoom } = Astro.props;
+const embedUrl = `https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=${mapQuery}&zoom=${mapZoom}`;
+const externalMapsUrl = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
+const subtitle = province ? `${name}, ${province}, Canada` : `${name}, Canada`;
+---
+
+<div
+  class="relative flex aspect-video w-full flex-col items-center justify-center overflow-hidden rounded-xl border border-border/50 bg-surface shadow-md lg:w-1/2"
+  data-map-facade
+  data-map-src={embedUrl}
+  data-map-title={`Interactive map of ${name}, Canada`}
+>
+  <!-- Lightweight static SVG grid background (zero external network requests on load) -->
+  <svg
+    class="pointer-events-none absolute inset-0 h-full w-full opacity-25"
+    viewBox="0 0 640 360"
+    fill="none"
+    aria-hidden="true"
+  >
+    <defs>
+      <pattern id="cdi-map-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+        <path d="M 40 0 L 0 0 0 40" stroke="currentColor" stroke-width="0.75" class="text-primary/40" />
+      </pattern>
+    </defs>
+    <rect width="640" height="360" fill="url(#cdi-map-grid)" />
+    <path
+      d="M40 280 Q 180 210, 320 230 T 600 120"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-dasharray="6 6"
+      class="text-primary/40"
+    />
+  </svg>
+
+  <div class="relative z-10 flex flex-col items-center px-6 text-center">
+    <div class="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
+      </svg>
+    </div>
+    <p class="font-heading text-lg font-bold text-primary">{subtitle}</p>
+    <p class="mt-1 font-sans text-xs text-on-surface-variant">
+      Interactive map loads on click to keep this page fast.
+    </p>
+    <div class="mt-4 flex flex-wrap items-center justify-center gap-2.5">
+      <button
+        type="button"
+        data-map-load-btn
+        class="min-h-[42px] cursor-pointer rounded-md bg-primary px-4 py-2 font-sans text-xs font-semibold text-white shadow-sm transition-colors hover:bg-primary/90"
+      >
+        Load interactive map
+      </button>
+      <a
+        href={externalMapsUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex min-h-[42px] items-center rounded-md border border-border/60 bg-surface px-3.5 py-2 font-sans text-xs font-semibold text-primary no-underline hover:border-primary"
+      >
+        Open in Google Maps ↗
+      </a>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    document.querySelectorAll('[data-map-facade]').forEach(function (box) {
+      var btn = box.querySelector('[data-map-load-btn]');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var src = box.getAttribute('data-map-src');
+        var title = box.getAttribute('data-map-title') || 'Interactive map';
+        if (!src) return;
+        var iframe = document.createElement('iframe');
+        iframe.src = src;
+        iframe.title = title;
+        iframe.className = 'absolute inset-0 h-full w-full border-0';
+        iframe.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+        box.innerHTML = '';
+        box.appendChild(iframe);
+      });
+    });
+  })();
+</script>

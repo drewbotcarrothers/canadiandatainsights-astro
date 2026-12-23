@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import BlogVisualization from '../../components/blog/BlogVisualization';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
 import { blogPosts } from '../../lib/blog-data';
 import { blogPostingJsonLd } from '../../lib/seo';
 import { embedIdsIn, videoObjectsJsonLd } from '../../lib/video-schema';
@@ -18,8 +19,9 @@ const jsonLd = blogPostingJsonLd({
   slug: post.slug,
   description: post.excerpt,
   datePublished: post.date,
+  category: post.category,
   image: post.heroImage,
-  authorName: post.author,
+  authorName: post.author || 'Andrew',
 });
 
 const postUrl = `https://canadiandatainsights.com/blog/${post.slug}/`;
@@ -66,16 +68,13 @@ const dropBrand = withBlogSuffix.length > 65;
           <span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">
             {post.readTime}
           </span>
-          {
-            post.author && (
-              <>
-                <span class="text-[10px] font-medium uppercase tracking-widest text-on-surface-variant">
-                  •
-                </span>
-                <span class="text-xs font-semibold text-on-surface">By {post.author}</span>
-              </>
-            )
-          }
+          <span class="text-[10px] font-medium uppercase tracking-widest text-on-surface-variant">•</span>
+          <a
+            href="/author/andrew/"
+            class="text-xs font-semibold text-primary no-underline hover:underline"
+          >
+            By {post.author || 'Andrew'}
+          </a>
         </div>
 
         <h1
@@ -117,7 +116,11 @@ const dropBrand = withBlogSuffix.length > 65;
         )
       }
 
-      <div class="mt-12 border-t border-border/40 pt-8 sm:mt-16 sm:pt-10">
+      <div class="mt-12">
+        <ReleaseAlertBox compact />
+      </div>
+
+      <div class="mt-10 border-t border-border/40 pt-8 sm:pt-10">
         <p class="mb-8 font-sans text-sm text-on-surface-variant">
           <a href="/sources/" class="font-medium text-primary underline-offset-2 hover:underline">Data source</a>
           {' '}→ Census methodology &amp; attribution
