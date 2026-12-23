@@ -1,0 +1,130 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SalariesTable, { type OccupationRow } from '../../components/salaries/SalariesTable';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import wagesRaw from '../../data/statcan/occupation-wages.json';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+const data = wagesRaw as {
+  referenceYear: string;
+  tableId: string;
+  sourceUrl: string;
+  occupations: OccupationRow[];
+};
+
+const allOcc = data.occupations.find((o) => o.slug === 'total-employees-all-occupations');
+const specificOccs = data.occupations.filter((o) => o.slug !== 'total-employees-all-occupations');
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Salaries by Occupation', path: '/salaries/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `Average Salaries & Wages by Occupation in Canada (${data.referenceYear})`,
+    url: `${SITE_URL}/salaries/`,
+    description: `Official ${data.referenceYear} Statistics Canada median and average hourly wages for ${specificOccs.length} Canadian occupation groups across every province.`,
+  },
+];
+---
+
+<Layout
+  title={`Average Salaries & Wages by Occupation in Canada (${data.referenceYear})`}
+  description={`Official ${data.referenceYear} Statistics Canada median and average hourly wages across ${specificOccs.length} NOC occupation groups in Canada, Ontario, BC, Alberta, Quebec, and all provinces.`}
+  canonicalPath="/salaries/"
+  jsonLd={jsonLd}
+>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">Salaries by Occupation</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · Table {data.tableId} · {data.referenceYear}
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Salaries &amp; Wages by Occupation in Canada ({data.referenceYear})
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Compare official median and average hourly wages across {specificOccs.length} National Occupational
+        Classification (NOC) groups in Canada and by province, directly from Statistics Canada’s Labour Force
+        Survey.
+      </p>
+
+      {
+        allOcc && (
+          <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            <div class="rounded-xl border border-border/50 bg-surface p-4 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+                Canada Median Hourly ({data.referenceYear})
+              </span>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                ${allOcc.canada.medianHourly?.toFixed(2)}/hr
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">All employees, all occupations</p>
+            </div>
+            <div class="rounded-xl border border-border/50 bg-surface p-4 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+                Canada Average Hourly ({data.referenceYear})
+              </span>
+              <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                ${allOcc.canada.avgHourly?.toFixed(2)}/hr
+              </div>
+              <p class="mt-1 font-sans text-xs text-on-surface-variant">
+                Median weekly: ${allOcc.canada.medianWeekly?.toLocaleString('en-CA')}
+              </p>
+            </div>
+            <div class="rounded-xl border border-border/50 bg-surface p-4 shadow-sm">
+              <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+                Related Calculators
+              </span>
+              <div class="mt-2 flex flex-col gap-1.5 font-sans text-sm">
+                <a href="/calculators/income-percentile/" class="font-semibold text-primary hover:underline">
+                  Income Percentile Calculator →
+                </a>
+                <a href="/calculators/income-by-age/" class="font-semibold text-primary hover:underline">
+                  Average Income by Age →
+                </a>
+              </div>
+            </div>
+          </div>
+        )
+      }
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6">
+      <SalariesTable
+        client:load
+        occupations={data.occupations}
+        referenceYear={data.referenceYear}
+        tableId={data.tableId}
+      />
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Source:{' '}
+        <a
+          href={data.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {data.tableId} (Employee wages by occupation, annual, {data.referenceYear})
+        </a>
+        . Full-time annualized estimates multiply published median weekly wages by 52 (or median hourly wages
+        by 1,950 hours for provincial rows where weekly rates are not separately shown).
+      </p>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { getAllLocations, generateSlug } from '../lib/locations';
 import { getStaticComparePairs } from '../lib/compare-pairs';
 import { RANKING_DEFINITIONS } from '../lib/rankings';
+import wagesRaw from '../data/statcan/occupation-wages.json';
 import { blogPosts } from '../lib/blog-data';
 import { inflation, inflationPages } from '../lib/inflation';
 import { cpiRelease, housingRelease, jobsRelease } from '../lib/release';
@@ -14,7 +15,7 @@ import { SITE_URL } from '../lib/seo';
  * so Google does not ignore `<lastmod>` across the sitemap.
  */
 const LOCATION_LASTMOD = '2026-12-22';
-const STATIC_LASTMOD = '2026-12-22';
+const STATIC_LASTMOD = '2026-12-23';
 
 function toIsoDate(input: string | undefined, fallback: string): string {
   if (!input) return fallback;
@@ -46,9 +47,12 @@ export const GET: APIRoute = async () => {
   const staticEntries: { path: string; lastmod: string }[] = [
     { path: '/', lastmod: homeDate },
     { path: '/rankings/', lastmod: STATIC_LASTMOD },
+    { path: '/salaries/', lastmod: STATIC_LASTMOD },
     { path: '/tools/chart-card/', lastmod: STATIC_LASTMOD },
     { path: '/blog/', lastmod: latestBlogDate },
     { path: '/calculators/income-percentile/', lastmod: STATIC_LASTMOD },
+    { path: '/calculators/net-worth-by-age/', lastmod: STATIC_LASTMOD },
+    { path: '/calculators/income-by-age/', lastmod: STATIC_LASTMOD },
     { path: '/compare/', lastmod: STATIC_LASTMOD },
     { path: '/cost-of-living/', lastmod: costOfLivingDate },
     { path: '/data/', lastmod: dataHubDate },
@@ -69,6 +73,13 @@ export const GET: APIRoute = async () => {
     path: `/rankings/${r.slug}/`,
     lastmod: STATIC_LASTMOD,
   }));
+
+  const salaryEntries = (wagesRaw.occupations as { slug: string }[])
+    .filter((o) => o.slug !== 'total-employees-all-occupations')
+    .map((o) => ({
+      path: `/salaries/${o.slug}/`,
+      lastmod: STATIC_LASTMOD,
+    }));
 
   const inflationEntries = inflationPages.map((page) => ({
     path: page.href,
@@ -92,6 +103,7 @@ export const GET: APIRoute = async () => {
   const urls = [
     ...staticEntries,
     ...rankingEntries,
+    ...salaryEntries,
     ...inflationEntries,
     ...compareEntries,
     ...blogEntries,

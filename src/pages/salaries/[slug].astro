@@ -1,0 +1,231 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ChartCardExport from '../../components/tools/ChartCardExport';
+import wagesRaw from '../../data/statcan/occupation-wages.json';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+import type { OccupationRow } from '../../components/salaries/SalariesTable';
+
+const data = wagesRaw as {
+  referenceYear: string;
+  previousYear: string;
+  tableId: string;
+  sourceUrl: string;
+  occupations: OccupationRow[];
+};
+
+export async function getStaticPaths() {
+  const raw = wagesRaw as { occupations: OccupationRow[] };
+  return raw.occupations
+    .filter((o) => o.slug !== 'total-employees-all-occupations')
+    .map((o) => ({ params: { slug: o.slug } }));
+}
+
+const { slug } = Astro.params;
+const occ = data.occupations.find((o) => o.slug === slug);
+if (!occ) throw new Error(`Unknown occupation slug: ${slug}`);
+
+const provRows = Object.entries(occ.provinces)
+  .filter(([, v]) => v.medianHourly != null || v.avgHourly != null)
+  .map(([province, v]) => ({
+    province,
+    medianHourly: v.medianHourly,
+    avgHourly: v.avgHourly,
+    estAnnual: v.medianHourly != null ? Math.round(v.medianHourly * 1950) : null,
+  }))
+  .sort((a, b) => (b.medianHourly ?? 0) - (a.medianHourly ?? 0));
+
+const chartItems = provRows
+  .filter((r) => r.medianHourly != null)
+  .map((r) => ({
+    label: r.province,
+    value: r.medianHourly!,
+    formattedValue: `$${r.medianHourly!.toFixed(2)}/hr`,
+  }));
+
+const estCanadaAnnual =
+  occ.canada.medianWeekly != null
+    ? Math.round(occ.canada.medianWeekly * 52)
+    : occ.canada.medianHourly != null
+      ? Math.round(occ.canada.medianHourly * 1950)
+      : null;
+
+const similarOccs = data.occupations
+  .filter((o) => o.slug !== occ.slug && o.slug !== 'total-employees-all-occupations')
+  .sort(
+    (a, b) =>
+      Math.abs((a.canada.medianHourly ?? 0) - (occ.canada.medianHourly ?? 0)) -
+      Math.abs((b.canada.medianHourly ?? 0) - (occ.canada.medianHourly ?? 0))
+  )
+  .slice(0, 8);
+
+const title = `${occ.name} Salary & Hourly Wage in Canada (${data.referenceYear})`;
+const description = `Official ${data.referenceYear} Statistics Canada wages for ${occ.name} (NOC ${occ.noc}): median $${occ.canada.medianHourly?.toFixed(2)}/hr and average $${occ.canada.avgHourly?.toFixed(2)}/hr across Canada, with full provincial breakdown.`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Salaries', path: '/salaries/' },
+    { name: occ.name, path: `/salaries/${occ.slug}/` },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url: `${SITE_URL}/salaries/${occ.slug}/`,
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath={`/salaries/${occ.slug}/`} jsonLd={jsonLd}>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex flex-wrap items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/salaries/" class="no-underline hover:text-primary">Salaries</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">{occ.name}</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · NOC {occ.noc} · {data.referenceYear}
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-4xl">
+        {occ.name} Wage &amp; Salary in Canada ({data.referenceYear})
+      </h1>
+
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Canada Median Hourly
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            ${occ.canada.medianHourly?.toFixed(2)}/hr
+          </div>
+          {occ.canada.yoyMedianPct != null && (
+            <p class="mt-1 font-sans text-xs text-on-surface-variant">
+              {occ.canada.yoyMedianPct > 0 ? '+' : ''}
+              {occ.canada.yoyMedianPct.toFixed(1)}% vs. {data.previousYear}
+            </p>
+          )}
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            Canada Average Hourly
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            ${occ.canada.avgHourly?.toFixed(2)}/hr
+          </div>
+          {occ.canada.avgWeekly != null && (
+            <p class="mt-1 font-sans text-xs text-on-surface-variant">
+              Avg weekly: ${Math.round(occ.canada.avgWeekly).toLocaleString('en-CA')}
+            </p>
+          )}
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            Est. Annual (Median FT)
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            {estCanadaAnnual != null ? `$${estCanadaAnnual.toLocaleString('en-CA')}` : '—'}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            {estCanadaAnnual != null && (
+              <a
+                href={`/calculators/income-percentile/?income=${estCanadaAnnual}`}
+                class="font-semibold text-primary hover:underline"
+              >
+                See where this ranks in Canada →
+              </a>
+            )}
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-5xl space-y-10 px-4 sm:px-6">
+      {
+        chartItems.length >= 3 && (
+          <ChartCardExport
+            client:load
+            title={`${occ.name} — Median Wage by Province`}
+            subtitle={`${data.referenceYear} hourly wage rate · Statistics Canada Table ${data.tableId}`}
+            source={`Statistics Canada, Table ${data.tableId} (${data.referenceYear})`}
+            items={chartItems}
+            filename={`cdi-salary-${occ.slug}-${data.referenceYear}.png`}
+            compact
+          />
+        )
+      }
+
+      <div>
+        <h2 class="mb-4 font-heading text-2xl font-bold text-primary">
+          Wages by Province ({data.referenceYear})
+        </h2>
+        <div class="overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+          <table class="w-full border-collapse text-left font-sans text-sm">
+            <thead>
+              <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                <th class="px-4 py-3">Province</th>
+                <th class="px-4 py-3 text-right">Median Hourly</th>
+                <th class="px-4 py-3 text-right">Average Hourly</th>
+                <th class="px-4 py-3 text-right">Est. Annual (1,950 hrs)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/30">
+              {provRows.map((r) => (
+                <tr class="hover:bg-surface-soft/60">
+                  <td class="px-4 py-3 font-semibold text-primary">{r.province}</td>
+                  <td class="px-4 py-3 text-right font-bold tabular-nums text-on-surface">
+                    {r.medianHourly != null ? `$${r.medianHourly.toFixed(2)}/hr` : '—'}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {r.avgHourly != null ? `$${r.avgHourly.toFixed(2)}/hr` : '—'}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {r.estAnnual != null ? `$${r.estAnnual.toLocaleString('en-CA')}` : '—'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="mb-4 font-heading text-xl font-bold text-primary">Similar-Paying Occupations in Canada</h2>
+        <div class="flex flex-wrap gap-2.5">
+          {similarOccs.map((s) => (
+            <a
+              href={`/salaries/${s.slug}/`}
+              class="rounded-md border border-border/60 bg-surface px-3.5 py-2 font-sans text-sm font-medium text-primary no-underline hover:border-primary hover:bg-primary/5"
+            >
+              {s.name} (${s.canada.medianHourly?.toFixed(2)}/hr)
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Source:{' '}
+        <a
+          href={data.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {data.tableId} ({data.referenceYear})
+        </a>
+        .
+      </p>
+    </div>
+  </section>
+</Layout>
