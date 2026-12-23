@@ -3,184 +3,287 @@
   "boc": {
     "sourceUrl": "https://www.bankofcanada.ca/rates/interest-rates/canadian-interest-rates/",
     "policyRate": {
-      "date": "2021-03-05",
-      "value": 0.25
+      "date": "2026-12-22",
+      "value": 2.75
     },
     "previousPolicyChange": {
-      "date": "2022-03-02",
-      "value": 0.25
+      "date": "2026-12-10",
+      "value": 2.75
     },
     "policyChanges": [
       {
-        "date": "2021-03-05",
-        "value": 0.25
-      },
-      {
-        "date": "2022-03-02",
-        "value": 0.25
-      },
-      {
-        "date": "2022-04-13",
-        "value": 0.5
-      },
-      {
-        "date": "2022-06-01",
-        "value": 1.0
-      },
-      {
-        "date": "2022-07-13",
-        "value": 1.5
-      },
-      {
-        "date": "2022-09-07",
-        "value": 2.5
-      },
-      {
-        "date": "2022-10-26",
-        "value": 3.25
-      },
-      {
-        "date": "2022-12-07",
-        "value": 3.75
-      },
-      {
-        "date": "2023-01-25",
-        "value": 4.25
-      },
-      {
-        "date": "2023-06-07",
-        "value": 4.5
-      },
-      {
-        "date": "2023-07-12",
-        "value": 4.75
-      },
-      {
-        "date": "2024-06-05",
-        "value": 5.0
-      },
-      {
-        "date": "2024-07-24",
-        "value": 4.75
-      },
-      {
-        "date": "2024-09-04",
-        "value": 4.5
-      },
-      {
-        "date": "2024-10-23",
-        "value": 4.25
-      },
-      {
-        "date": "2024-12-11",
-        "value": 3.75
-      },
-      {
-        "date": "2025-01-29",
-        "value": 3.25
-      },
-      {
-        "date": "2025-03-12",
-        "value": 3.0
-      },
-      {
-        "date": "2025-09-17",
+        "date": "2026-12-22",
         "value": 2.75
       },
       {
-        "date": "2025-10-29",
+        "date": "2026-12-10",
+        "value": 2.75
+      },
+      {
+        "date": "2026-10-29",
         "value": 2.5
       },
       {
-        "date": "2026-10-28",
+        "date": "2025-10-30",
         "value": 2.25
       },
       {
-        "date": "2026-12-09",
+        "date": "2025-09-18",
         "value": 2.5
       },
       {
-        "date": "2026-12-22",
+        "date": "2025-03-13",
         "value": 2.75
-      }
-    ],
-    "bond5Year": {
-      "date": "2025-10-09",
-      "value": 2.76
-    },
-    "bond5YearMonthly": [
-      {
-        "date": "2025-10-09",
-        "value": 2.76
       },
       {
-        "date": "2025-11-03",
-        "value": 2.72
-      },
-      {
-        "date": "2025-12-01",
-        "value": 2.81
-      },
-      {
-        "date": "2026-01-02",
+        "date": "2025-01-30",
         "value": 3.0
       },
       {
-        "date": "2026-02-02",
-        "value": 2.94
+        "date": "2024-12-12",
+        "value": 3.25
       },
       {
-        "date": "2026-03-02",
-        "value": 2.76
+        "date": "2024-10-24",
+        "value": 3.75
       },
       {
-        "date": "2026-04-01",
-        "value": 3.11
+        "date": "2024-09-05",
+        "value": 4.25
       },
       {
-        "date": "2026-05-01",
-        "value": 3.18
+        "date": "2024-07-25",
+        "value": 4.5
       },
       {
-        "date": "2026-06-01",
-        "value": 3.08
+        "date": "2024-06-06",
+        "value": 4.75
       },
       {
-        "date": "2026-07-02",
-        "value": 3.06
+        "date": "2023-07-13",
+        "value": 5.0
       },
       {
-        "date": "2026-08-04",
-        "value": 3.17
+        "date": "2023-06-08",
+        "value": 4.75
       },
       {
-        "date": "2026-09-01",
-        "value": 3.35
+        "date": "2023-01-26",
+        "value": 4.5
       },
       {
-        "date": "2026-10-01",
-        "value": 3.62
+        "date": "2022-12-08",
+        "value": 4.25
       },
       {
-        "date": "2026-11-02",
+        "date": "2022-10-27",
+        "value": 3.75
+      },
+      {
+        "date": "2022-09-08",
+        "value": 3.25
+      },
+      {
+        "date": "2022-07-14",
+        "value": 2.5
+      },
+      {
+        "date": "2022-06-02",
+        "value": 1.5
+      },
+      {
+        "date": "2022-04-14",
+        "value": 1.0
+      },
+      {
+        "date": "2022-03-03",
+        "value": 0.5
+      },
+      {
+        "date": "2021-03-05",
+        "value": 0.25
+      }
+    ],
+    "bond5Year": {
+      "date": "2026-12-22",
+      "value": 3.43
+    },
+    "bond5YearMonthly": [
+      {
+        "date": "2025-10-31",
+        "value": 2.7
+      },
+      {
+        "date": "2025-11-28",
+        "value": 2.72
+      },
+      {
+        "date": "2025-12-31",
+        "value": 2.96
+      },
+      {
+        "date": "2026-01-30",
+        "value": 2.93
+      },
+      {
+        "date": "2026-02-27",
+        "value": 2.67
+      },
+      {
+        "date": "2026-03-31",
+        "value": 3.09
+      },
+      {
+        "date": "2026-04-30",
+        "value": 3.2
+      },
+      {
+        "date": "2026-05-29",
+        "value": 3.05
+      },
+      {
+        "date": "2026-06-30",
+        "value": 3.01
+      },
+      {
+        "date": "2026-07-31",
+        "value": 3.27
+      },
+      {
+        "date": "2026-08-31",
+        "value": 3.33
+      },
+      {
+        "date": "2026-09-29",
+        "value": 3.69
+      },
+      {
+        "date": "2026-10-30",
+        "value": 3.51
+      },
+      {
+        "date": "2026-11-30",
         "value": 3.46
       },
       {
-        "date": "2026-12-01",
-        "value": 3.56
+        "date": "2026-12-22",
+        "value": 3.43
       }
     ],
     "primeRate": {
-      "date": "2021-03-24",
-      "value": 2.45
+      "date": "2026-12-16",
+      "value": 4.95
     }
   },
   "householdDebt": {
-    "tableId": "36-10-0639-01",
-    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610063901",
-    "latestDebtToIncome": null,
-    "previousDebtToIncome": null,
-    "debtToIncomeHistory": [],
+    "tableId": "38-10-0238-01",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810023801",
+    "latestDebtToIncome": {
+      "quarter": "2026-07",
+      "value": 177.2
+    },
+    "previousDebtToIncome": {
+      "quarter": "2026-04",
+      "value": 176.2
+    },
+    "debtToIncomeHistory": [
+      {
+        "quarter": "2020-10",
+        "value": 180.2
+      },
+      {
+        "quarter": "2021-01",
+        "value": 175.8
+      },
+      {
+        "quarter": "2021-04",
+        "value": 180.7
+      },
+      {
+        "quarter": "2021-07",
+        "value": 182.7
+      },
+      {
+        "quarter": "2021-10",
+        "value": 187.9
+      },
+      {
+        "quarter": "2022-01",
+        "value": 186.8
+      },
+      {
+        "quarter": "2022-04",
+        "value": 187.7
+      },
+      {
+        "quarter": "2022-07",
+        "value": 188.2
+      },
+      {
+        "quarter": "2022-10",
+        "value": 183.9
+      },
+      {
+        "quarter": "2023-01",
+        "value": 186.9
+      },
+      {
+        "quarter": "2023-04",
+        "value": 184.9
+      },
+      {
+        "quarter": "2023-07",
+        "value": 182.0
+      },
+      {
+        "quarter": "2023-10",
+        "value": 181.8
+      },
+      {
+        "quarter": "2024-01",
+        "value": 181.0
+      },
+      {
+        "quarter": "2024-04",
+        "value": 178.0
+      },
+      {
+        "quarter": "2024-07",
+        "value": 175.9
+      },
+      {
+        "quarter": "2024-10",
+        "value": 176.4
+      },
+      {
+        "quarter": "2025-01",
+        "value": 176.1
+      },
+      {
+        "quarter": "2025-04",
+        "value": 177.6
+      },
+      {
+        "quarter": "2025-07",
+        "value": 177.9
+      },
+      {
+        "quarter": "2025-10",
+        "value": 178.0
+      },
+      {
+        "quarter": "2026-01",
+        "value": 178.7
+      },
+      {
+        "quarter": "2026-04",
+        "value": 176.2
+      },
+      {
+        "quarter": "2026-07",
+        "value": 177.2
+      }
+    ],
     "latestDebtServiceRatio": null,
     "debtServiceRatioHistory": []
   }
