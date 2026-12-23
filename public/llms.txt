@@ -32,6 +32,7 @@ Canadian Data Insights (CDI) turns official Statistics Canada data into accessib
   - Shelter and rent: https://canadiandatainsights.com/inflation/shelter/
   - Wages: https://canadiandatainsights.com/inflation/wages/
   - Grocery prices: https://canadiandatainsights.com/inflation/groceries/
+  - Gas prices by city (table 18-10-0001-01): https://canadiandatainsights.com/inflation/gas-prices/
   - Purchasing power: https://canadiandatainsights.com/inflation/purchasing-power/
   - Personal basket: https://canadiandatainsights.com/inflation/basket/
   - Methodology: https://canadiandatainsights.com/inflation/methodology/
@@ -39,6 +40,7 @@ Canadian Data Insights (CDI) turns official Statistics Canada data into accessib
   - Consumer Price Index (table 18-10-0004-01): https://canadiandatainsights.com/data/cpi/
   - Labour Force Survey (tables 14-10-0287-01 and 14-10-0459-01): https://canadiandatainsights.com/data/jobs/
   - Housing starts (tables 34-10-0156-01 and 34-10-0154-01): https://canadiandatainsights.com/data/housing-starts/
+  - Interprovincial migration (table 17-10-0045-01): https://canadiandatainsights.com/data/migration/
 - Blog: https://canadiandatainsights.com/blog/
 - Sources & methodology: https://canadiandatainsights.com/sources/
 - About: https://canadiandatainsights.com/about/

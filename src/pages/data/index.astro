@@ -82,7 +82,33 @@ const cards = [
           ))
         }
       </div>
-      <div class="mt-12">
+      <div class="mt-8 grid gap-4 sm:grid-cols-2">
+        <a
+          href="/data/migration/"
+          class="rounded-xl border border-border/40 bg-surface p-5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+        >
+          <p class="font-sans text-[10px] font-bold uppercase tracking-widest text-tertiary">
+            Quarterly · Table 17-10-0045-01
+          </p>
+          <h2 class="mt-1 font-heading text-xl font-bold text-primary">Interprovincial Migration Tracker</h2>
+          <p class="mt-1.5 font-sans text-sm text-on-surface-variant">
+            Rolling 12-month net flows and top bilateral corridors across all 13 provinces and territories.
+          </p>
+        </a>
+        <a
+          href="/inflation/gas-prices/"
+          class="rounded-xl border border-border/40 bg-surface p-5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+        >
+          <p class="font-sans text-[10px] font-bold uppercase tracking-widest text-tertiary">
+            Monthly · Table 18-10-0001-01
+          </p>
+          <h2 class="mt-1 font-heading text-xl font-bold text-primary">Average Gas Prices by City</h2>
+          <p class="mt-1.5 font-sans text-sm text-on-surface-variant">
+            Monthly self-serve retail prices for regular, premium, and diesel across 19 Canadian cities.
+          </p>
+        </a>
+      </div>
+      <div class="mt-10">
         <ReleaseAlertBox />
       </div>
     </div>

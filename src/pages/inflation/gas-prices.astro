@@ -1,0 +1,148 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GasPricesTable, { type GasCityRow } from '../../components/inflation/GasPricesTable';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import gasRaw from '../../data/statcan/gas-prices.json';
+import { monthLabel } from '../../lib/inflation';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+const data = gasRaw as {
+  referenceMonth: string;
+  tableId: string;
+  sourceUrl: string;
+  cityAverageRegular: number;
+  cities: GasCityRow[];
+};
+
+const refLabel = monthLabel(data.referenceMonth);
+const highest = data.cities[0];
+const lowest = data.cities[data.cities.length - 1];
+const tankDiff = highest && lowest ? ((highest.regular - lowest.regular) / 100) * 60 : null;
+
+const title = `Average Gas Prices in Canada by City (${refLabel}) — Regular, Premium & Diesel`;
+const description = `Official Statistics Canada monthly retail gas prices (${refLabel}): ${data.cityAverageRegular.toFixed(1)}¢/L average across ${data.cities.length} Canadian cities, from ${lowest.regular.toFixed(1)}¢/L in ${lowest.geo.split(',')[0]} to ${highest.regular.toFixed(1)}¢/L in ${highest.geo.split(',')[0]}.`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Inflation', path: '/inflation/' },
+    { name: 'Gas Prices', path: '/inflation/gas-prices/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: title,
+    description,
+    url: `${SITE_URL}/inflation/gas-prices/`,
+    creator: { '@type': 'Organization', name: 'Statistics Canada' },
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath="/inflation/gas-prices/" jsonLd={jsonLd}>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/inflation/" class="no-underline hover:text-primary">Inflation</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">Gas Prices</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · Table {data.tableId} · {refLabel}
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Average Gas Prices in Canada by City ({refLabel})
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Monthly average self-serve retail prices for regular unleaded, premium unleaded, and diesel across{' '}
+        {data.cities.length} Canadian urban centres, directly from Statistics Canada.
+      </p>
+
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            {data.cities.length}-City Average (Regular)
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            {data.cityAverageRegular.toFixed(1)}¢/L
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            ${((data.cityAverageRegular / 100) * 60).toFixed(2)} per 60L fill-up
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Most Expensive ({highest.geo.split(',')[0]})
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-tertiary">
+            {highest.regular.toFixed(1)}¢/L
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            ${((highest.regular / 100) * 60).toFixed(2)} per 60L tank
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-primary">
+            Cheapest ({lowest.geo.split(',')[0]})
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            {lowest.regular.toFixed(1)}¢/L
+          </div>
+          {tankDiff != null && (
+            <p class="mt-1 font-sans text-xs text-on-surface-variant">
+              ${tankDiff.toFixed(2)} less per 60L tank vs. {highest.geo.split(',')[0]}
+            </p>
+          )}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6">
+      <GasPricesTable
+        client:load
+        cities={data.cities}
+        referenceMonthLabel={refLabel}
+        referenceMonth={data.referenceMonth}
+        tableId={data.tableId}
+      />
+
+      <div class="flex flex-wrap gap-4 font-sans text-sm">
+        <a href="/inflation/groceries/" class="font-semibold text-primary hover:underline">
+          Average Grocery Prices in Canada →
+        </a>
+        <a href="/inflation/" class="font-semibold text-primary hover:underline">
+          Canada Inflation Rate (CPI) →
+        </a>
+        <a href="/data/migration/" class="font-semibold text-primary hover:underline">
+          Interprovincial Migration Tracker →
+        </a>
+      </div>
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Source:{' '}
+        <a
+          href={data.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {data.tableId} (Monthly average retail prices for gasoline and fuel oil,
+          {refLabel})
+        </a>
+        .
+      </p>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

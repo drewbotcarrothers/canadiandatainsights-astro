@@ -1,0 +1,132 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import MigrationExplorer, {
+  type ProvinceMigration,
+  type MigrationCorridor,
+} from '../../components/data/MigrationExplorer';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import migRaw from '../../data/statcan/interprovincial-migration.json';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+const data = migRaw as {
+  latestQuarter: string;
+  rollingQuarters: string[];
+  tableId: string;
+  sourceUrl: string;
+  provinces: ProvinceMigration[];
+  topCorridors: MigrationCorridor[];
+};
+
+const topGainer = data.provinces[0];
+const topLoser = data.provinces[data.provinces.length - 1];
+const topCorridor = data.topCorridors[0];
+
+const title = `Canada Interprovincial Migration (${data.latestQuarter}): Where Canadians Are Moving`;
+const description = `Official Statistics Canada interprovincial migration tracker (Table ${data.tableId}): ${topGainer.province} led with +${topGainer.net12m.toLocaleString('en-CA')} net migrants over the past 12 months. Explore flows for all 13 provinces and territories.`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Data', path: '/data/' },
+    { name: 'Interprovincial Migration', path: '/data/migration/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: title,
+    description,
+    url: `${SITE_URL}/data/migration/`,
+    creator: { '@type': 'Organization', name: 'Statistics Canada' },
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath="/data/migration/" jsonLd={jsonLd}>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/data/" class="no-underline hover:text-primary">Data</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">Interprovincial Migration</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · Table {data.tableId} · Rolling 12 Months through {data.latestQuarter}
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Canada Interprovincial Migration Tracker
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Where are Canadians moving? Official quarterly estimates of people moving between provinces and
+        territories — including net gainers, net losers, and the largest bilateral corridors.
+      </p>
+
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            #1 Net Gainer (12m)
+          </span>
+          <div class="mt-1 font-heading text-2xl font-bold text-primary">{topGainer.province}</div>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            +{topGainer.net12m.toLocaleString('en-CA')}
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            Largest Net Outflow (12m)
+          </span>
+          <div class="mt-1 font-heading text-2xl font-bold text-primary">{topLoser.province}</div>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-tertiary">
+            {topLoser.net12m.toLocaleString('en-CA')}
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            #1 Bilateral Corridor (12m)
+          </span>
+          <div class="mt-1 font-heading text-lg font-bold text-primary">
+            {topCorridor.origin} → {topCorridor.destination}
+          </div>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            +{topCorridor.netFlow.toLocaleString('en-CA')}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6">
+      <MigrationExplorer
+        client:load
+        provinces={data.provinces}
+        corridors={data.topCorridors}
+        latestQuarter={data.latestQuarter}
+        tableId={data.tableId}
+      />
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Source:{' '}
+        <a
+          href={data.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {data.tableId} (Estimates of interprovincial migrants by province or
+          territory of origin and destination, quarterly)
+        </a>
+        . Rolling 12-month totals sum the 4 most recent published quarters ({data.rollingQuarters.join(', ')}).
+      </p>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

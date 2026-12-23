@@ -21,6 +21,7 @@ export const inflationPages = [
   { href: '/inflation/shelter/', label: 'Shelter' },
   { href: '/inflation/wages/', label: 'Wages' },
   { href: '/inflation/groceries/', label: 'Groceries' },
+  { href: '/inflation/gas-prices/', label: 'Gas prices' },
   { href: '/inflation/purchasing-power/', label: 'Purchasing power' },
   { href: '/inflation/basket/', label: 'Your basket' },
   { href: '/inflation/methodology/', label: 'Methodology' },
