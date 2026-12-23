@@ -1,0 +1,1497 @@
+{
+  "retrieved": "2026-12-23",
+  "referenceYear": "2026",
+  "tableId": "34-10-0133-01",
+  "title": "Canada Mortgage and Housing Corporation, average rents for areas with a population of 10,000 and over",
+  "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013301",
+  "geographies": [
+    {
+      "geo": "Canmore, Alberta",
+      "bachelor": null,
+      "oneBed": 1816,
+      "twoBed": 2525,
+      "threeBed": null,
+      "twoBedYoyPct": 3.6
+    },
+    {
+      "geo": "Vancouver, British Columbia",
+      "bachelor": 1669,
+      "oneBed": 1841,
+      "twoBed": 2421,
+      "threeBed": 2849,
+      "twoBedYoyPct": 2.4
+    },
+    {
+      "geo": "Squamish, British Columbia",
+      "bachelor": 1654,
+      "oneBed": 1905,
+      "twoBed": 2405,
+      "threeBed": null,
+      "twoBedYoyPct": 10.4
+    },
+    {
+      "geo": "Yellowknife, Northwest Territories",
+      "bachelor": 1700,
+      "oneBed": 1802,
+      "twoBed": 2252,
+      "threeBed": 2533,
+      "twoBedYoyPct": 6.8
+    },
+    {
+      "geo": "Victoria, British Columbia",
+      "bachelor": 1453,
+      "oneBed": 1643,
+      "twoBed": 2165,
+      "threeBed": 2674,
+      "twoBedYoyPct": 2.1
+    },
+    {
+      "geo": "The Nation, Ontario",
+      "bachelor": null,
+      "oneBed": 1699,
+      "twoBed": 2102,
+      "threeBed": null,
+      "twoBedYoyPct": 24.2
+    },
+    {
+      "geo": "Toronto, Ontario",
+      "bachelor": 1472,
+      "oneBed": 1748,
+      "twoBed": 2044,
+      "threeBed": 2304,
+      "twoBedYoyPct": -0.0
+    },
+    {
+      "geo": "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
+      "bachelor": 1383,
+      "oneBed": 1624,
+      "twoBed": 2041,
+      "threeBed": 2236,
+      "twoBedYoyPct": 6.5
+    },
+    {
+      "geo": "Nanaimo, British Columbia",
+      "bachelor": 1337,
+      "oneBed": 1563,
+      "twoBed": 1985,
+      "threeBed": 2082,
+      "twoBedYoyPct": 4.7
+    },
+    {
+      "geo": "Kelowna, British Columbia",
+      "bachelor": 1416,
+      "oneBed": 1608,
+      "twoBed": 1979,
+      "threeBed": 2474,
+      "twoBedYoyPct": -5.7
+    },
+    {
+      "geo": "Red Deer County, Alberta",
+      "bachelor": null,
+      "oneBed": null,
+      "twoBed": 1946,
+      "threeBed": null,
+      "twoBedYoyPct": 14.3
+    },
+    {
+      "geo": "Gravenhurst, Ontario",
+      "bachelor": null,
+      "oneBed": 1371,
+      "twoBed": 1942,
+      "threeBed": 2364,
+      "twoBedYoyPct": 24.9
+    },
+    {
+      "geo": "Halifax, Nova Scotia",
+      "bachelor": 1336,
+      "oneBed": 1548,
+      "twoBed": 1923,
+      "threeBed": 2495,
+      "twoBedYoyPct": 5.2
+    },
+    {
+      "geo": "Calgary, Alberta",
+      "bachelor": 1365,
+      "oneBed": 1575,
+      "twoBed": 1906,
+      "threeBed": 2161,
+      "twoBedYoyPct": -0.1
+    },
+    {
+      "geo": "Barrie, Ontario",
+      "bachelor": 1162,
+      "oneBed": 1680,
+      "twoBed": 1885,
+      "threeBed": 2028,
+      "twoBedYoyPct": 7.8
+    },
+    {
+      "geo": "Guelph, Ontario",
+      "bachelor": 1301,
+      "oneBed": 1643,
+      "twoBed": 1871,
+      "threeBed": 1942,
+      "twoBedYoyPct": 3.8
+    },
+    {
+      "geo": "Ottawa-Gatineau, Ontario/Quebec",
+      "bachelor": 1350,
+      "oneBed": 1570,
+      "twoBed": 1868,
+      "threeBed": 2040,
+      "twoBedYoyPct": 6.3
+    },
+    {
+      "geo": "Collingwood, Ontario",
+      "bachelor": null,
+      "oneBed": 1510,
+      "twoBed": 1853,
+      "threeBed": null,
+      "twoBedYoyPct": 13.4
+    },
+    {
+      "geo": "Scugog, Ontario",
+      "bachelor": null,
+      "oneBed": 1179,
+      "twoBed": 1848,
+      "threeBed": null,
+      "twoBedYoyPct": 27.3
+    },
+    {
+      "geo": "Kitchener-Cambridge-Waterloo, Ontario",
+      "bachelor": 1263,
+      "oneBed": 1585,
+      "twoBed": 1843,
+      "threeBed": 1927,
+      "twoBedYoyPct": 1.5
+    },
+    {
+      "geo": "Kincardine, Ontario",
+      "bachelor": null,
+      "oneBed": 1611,
+      "twoBed": 1824,
+      "threeBed": null,
+      "twoBedYoyPct": 3.2
+    },
+    {
+      "geo": "Kingston, Ontario",
+      "bachelor": 1199,
+      "oneBed": 1538,
+      "twoBed": 1817,
+      "threeBed": 2671,
+      "twoBedYoyPct": 3.1
+    },
+    {
+      "geo": "Oshawa, Ontario",
+      "bachelor": 1187,
+      "oneBed": 1565,
+      "twoBed": 1808,
+      "threeBed": 2011,
+      "twoBedYoyPct": 2.6
+    },
+    {
+      "geo": "Okotoks, Alberta",
+      "bachelor": null,
+      "oneBed": 1385,
+      "twoBed": 1778,
+      "threeBed": 2021,
+      "twoBedYoyPct": 0.0
+    },
+    {
+      "geo": "Saugeen Shores, Ontario",
+      "bachelor": null,
+      "oneBed": 1283,
+      "twoBed": 1762,
+      "threeBed": 1904,
+      "twoBedYoyPct": -1.6
+    },
+    {
+      "geo": "Woodstock, Ontario",
+      "bachelor": null,
+      "oneBed": 1509,
+      "twoBed": 1736,
+      "threeBed": 1709,
+      "twoBedYoyPct": 5.5
+    },
+    {
+      "geo": "Courtenay, British Columbia",
+      "bachelor": 1321,
+      "oneBed": 1528,
+      "twoBed": 1733,
+      "threeBed": 2322,
+      "twoBedYoyPct": 2.5
+    },
+    {
+      "geo": "Kamloops, British Columbia",
+      "bachelor": 1210,
+      "oneBed": 1333,
+      "twoBed": 1732,
+      "threeBed": 1940,
+      "twoBedYoyPct": 3.5
+    },
+    {
+      "geo": "London, Ontario",
+      "bachelor": 1040,
+      "oneBed": 1424,
+      "twoBed": 1730,
+      "threeBed": 1952,
+      "twoBedYoyPct": 5.2
+    },
+    {
+      "geo": "Summerland, British Columbia",
+      "bachelor": null,
+      "oneBed": 1346,
+      "twoBed": 1717,
+      "threeBed": null,
+      "twoBedYoyPct": 2.8
+    },
+    {
+      "geo": "Hamilton, Ontario",
+      "bachelor": 1086,
+      "oneBed": 1441,
+      "twoBed": 1682,
+      "threeBed": 1924,
+      "twoBedYoyPct": 1.4
+    },
+    {
+      "geo": "Greater Sudbury, Ontario",
+      "bachelor": 1031,
+      "oneBed": 1376,
+      "twoBed": 1672,
+      "threeBed": 1729,
+      "twoBedYoyPct": 7.5
+    },
+    {
+      "geo": "Vernon, British Columbia",
+      "bachelor": 939,
+      "oneBed": 1338,
+      "twoBed": 1655,
+      "threeBed": 1891,
+      "twoBedYoyPct": 3.0
+    },
+    {
+      "geo": "Port Hope, Ontario",
+      "bachelor": 1078,
+      "oneBed": 1506,
+      "twoBed": 1653,
+      "threeBed": null,
+      "twoBedYoyPct": 4.1
+    },
+    {
+      "geo": "Abbotsford-Mission, British Columbia",
+      "bachelor": 1070,
+      "oneBed": 1374,
+      "twoBed": 1647,
+      "threeBed": 2447,
+      "twoBedYoyPct": 1.5
+    },
+    {
+      "geo": "Edmonton, Alberta",
+      "bachelor": 1139,
+      "oneBed": 1299,
+      "twoBed": 1638,
+      "threeBed": 1840,
+      "twoBedYoyPct": 2.5
+    },
+    {
+      "geo": "Parksville, British Columbia",
+      "bachelor": 1290,
+      "oneBed": 1480,
+      "twoBed": 1634,
+      "threeBed": 2151,
+      "twoBedYoyPct": 4.5
+    },
+    {
+      "geo": "Centre Wellington, Ontario",
+      "bachelor": null,
+      "oneBed": 1274,
+      "twoBed": 1608,
+      "threeBed": 1652,
+      "twoBedYoyPct": 2.9
+    },
+    {
+      "geo": "Cobourg, Ontario",
+      "bachelor": null,
+      "oneBed": 1278,
+      "twoBed": 1608,
+      "threeBed": 1902,
+      "twoBedYoyPct": -0.1
+    },
+    {
+      "geo": "Winnipeg, Manitoba",
+      "bachelor": 933,
+      "oneBed": 1281,
+      "twoBed": 1600,
+      "threeBed": 1927,
+      "twoBedYoyPct": 1.9
+    },
+    {
+      "geo": "St. Catharines-Niagara, Ontario",
+      "bachelor": 1134,
+      "oneBed": 1378,
+      "twoBed": 1599,
+      "threeBed": 1538,
+      "twoBedYoyPct": 4.7
+    },
+    {
+      "geo": "Pr\u00e9vost, Quebec",
+      "bachelor": null,
+      "oneBed": 767,
+      "twoBed": 1596,
+      "threeBed": 1533,
+      "twoBedYoyPct": 20.7
+    },
+    {
+      "geo": "Peterborough, Ontario",
+      "bachelor": 995,
+      "oneBed": 1303,
+      "twoBed": 1595,
+      "threeBed": 1838,
+      "twoBedYoyPct": 5.4
+    },
+    {
+      "geo": "Saskatoon, Saskatchewan",
+      "bachelor": 1033,
+      "oneBed": 1305,
+      "twoBed": 1593,
+      "threeBed": 1878,
+      "twoBedYoyPct": 2.2
+    },
+    {
+      "geo": "Stratford, Ontario",
+      "bachelor": 994,
+      "oneBed": 1433,
+      "twoBed": 1584,
+      "threeBed": 1723,
+      "twoBedYoyPct": -4.8
+    },
+    {
+      "geo": "Midland, Ontario",
+      "bachelor": null,
+      "oneBed": 1358,
+      "twoBed": 1579,
+      "threeBed": null,
+      "twoBedYoyPct": 2.5
+    },
+    {
+      "geo": "Sarnia, Ontario",
+      "bachelor": 1039,
+      "oneBed": 1259,
+      "twoBed": 1573,
+      "threeBed": 1826,
+      "twoBedYoyPct": 4.7
+    },
+    {
+      "geo": "Penticton, British Columbia",
+      "bachelor": 1018,
+      "oneBed": 1250,
+      "twoBed": 1571,
+      "threeBed": 2111,
+      "twoBedYoyPct": 4.0
+    },
+    {
+      "geo": "Brantford, Ontario",
+      "bachelor": 1282,
+      "oneBed": 1460,
+      "twoBed": 1562,
+      "threeBed": 1645,
+      "twoBedYoyPct": -2.6
+    },
+    {
+      "geo": "Duncan, British Columbia",
+      "bachelor": 874,
+      "oneBed": 1299,
+      "twoBed": 1562,
+      "threeBed": 2219,
+      "twoBedYoyPct": -3.8
+    },
+    {
+      "geo": "Thunder Bay, Ontario",
+      "bachelor": 1011,
+      "oneBed": 1229,
+      "twoBed": 1554,
+      "threeBed": 1881,
+      "twoBedYoyPct": 4.1
+    },
+    {
+      "geo": "Orillia, Ontario",
+      "bachelor": 1056,
+      "oneBed": 1483,
+      "twoBed": 1551,
+      "threeBed": 1698,
+      "twoBedYoyPct": -0.1
+    },
+    {
+      "geo": "Owen Sound, Ontario",
+      "bachelor": 965,
+      "oneBed": 1148,
+      "twoBed": 1550,
+      "threeBed": 1485,
+      "twoBedYoyPct": 13.9
+    },
+    {
+      "geo": "Brooks, Alberta",
+      "bachelor": 1050,
+      "oneBed": 1451,
+      "twoBed": 1547,
+      "threeBed": 1656,
+      "twoBedYoyPct": 10.0
+    },
+    {
+      "geo": "Campbell River, British Columbia",
+      "bachelor": 1269,
+      "oneBed": 1260,
+      "twoBed": 1544,
+      "threeBed": 2029,
+      "twoBedYoyPct": -6.8
+    },
+    {
+      "geo": "Chilliwack, British Columbia",
+      "bachelor": 948,
+      "oneBed": 1251,
+      "twoBed": 1544,
+      "threeBed": 2257,
+      "twoBedYoyPct": 1.4
+    },
+    {
+      "geo": "Ottawa-Gatineau, Quebec part, Ontario/Quebec",
+      "bachelor": 1059,
+      "oneBed": 1372,
+      "twoBed": 1541,
+      "threeBed": 1574,
+      "twoBedYoyPct": 6.2
+    },
+    {
+      "geo": "Kawartha Lakes, Ontario",
+      "bachelor": null,
+      "oneBed": 1323,
+      "twoBed": 1538,
+      "threeBed": null,
+      "twoBedYoyPct": -3.3
+    },
+    {
+      "geo": "Brock, Ontario",
+      "bachelor": null,
+      "oneBed": 1331,
+      "twoBed": 1535,
+      "threeBed": null,
+      "twoBedYoyPct": 18.4
+    },
+    {
+      "geo": "Belleville, Ontario",
+      "bachelor": 1077,
+      "oneBed": 1388,
+      "twoBed": 1534,
+      "threeBed": 1790,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Lambton Shores, Ontario",
+      "bachelor": null,
+      "oneBed": null,
+      "twoBed": 1514,
+      "threeBed": null,
+      "twoBedYoyPct": 2.8
+    },
+    {
+      "geo": "Tillsonburg, Ontario",
+      "bachelor": 1084,
+      "oneBed": 1315,
+      "twoBed": 1512,
+      "threeBed": null,
+      "twoBedYoyPct": 15.6
+    },
+    {
+      "geo": "Haldimand County, Ontario",
+      "bachelor": null,
+      "oneBed": 1262,
+      "twoBed": 1511,
+      "threeBed": null,
+      "twoBedYoyPct": 32.9
+    },
+    {
+      "geo": "Fredericton, New Brunswick",
+      "bachelor": 1160,
+      "oneBed": 1289,
+      "twoBed": 1507,
+      "threeBed": 1891,
+      "twoBedYoyPct": 5.3
+    },
+    {
+      "geo": "Lacombe, Alberta",
+      "bachelor": null,
+      "oneBed": 1222,
+      "twoBed": 1501,
+      "threeBed": 1662,
+      "twoBedYoyPct": 3.4
+    },
+    {
+      "geo": "Moncton, New Brunswick",
+      "bachelor": 1032,
+      "oneBed": 1183,
+      "twoBed": 1501,
+      "threeBed": 1741,
+      "twoBedYoyPct": 3.4
+    },
+    {
+      "geo": "Regina, Saskatchewan",
+      "bachelor": 912,
+      "oneBed": 1242,
+      "twoBed": 1501,
+      "threeBed": 1793,
+      "twoBedYoyPct": 1.6
+    },
+    {
+      "geo": "Grande Prairie, Alberta",
+      "bachelor": 1095,
+      "oneBed": 1246,
+      "twoBed": 1499,
+      "threeBed": 1652,
+      "twoBedYoyPct": 5.0
+    },
+    {
+      "geo": "Brockville, Ontario",
+      "bachelor": 1001,
+      "oneBed": 1301,
+      "twoBed": 1497,
+      "threeBed": 1277,
+      "twoBedYoyPct": 11.8
+    },
+    {
+      "geo": "Cranbrook, British Columbia",
+      "bachelor": null,
+      "oneBed": 1103,
+      "twoBed": 1495,
+      "threeBed": 2147,
+      "twoBedYoyPct": 1.6
+    },
+    {
+      "geo": "Sylvan Lake, Alberta",
+      "bachelor": null,
+      "oneBed": 1334,
+      "twoBed": 1492,
+      "threeBed": 1792,
+      "twoBedYoyPct": 1.7
+    },
+    {
+      "geo": "Windsor, Ontario",
+      "bachelor": 1024,
+      "oneBed": 1186,
+      "twoBed": 1492,
+      "threeBed": 1615,
+      "twoBedYoyPct": 2.8
+    },
+    {
+      "geo": "Strathmore, Alberta",
+      "bachelor": null,
+      "oneBed": 1324,
+      "twoBed": 1486,
+      "threeBed": 1497,
+      "twoBedYoyPct": -2.2
+    },
+    {
+      "geo": "Prince George, British Columbia",
+      "bachelor": 997,
+      "oneBed": 1271,
+      "twoBed": 1482,
+      "threeBed": 1488,
+      "twoBedYoyPct": 4.2
+    },
+    {
+      "geo": "Cold Lake, Alberta",
+      "bachelor": null,
+      "oneBed": 1250,
+      "twoBed": 1469,
+      "threeBed": 1565,
+      "twoBedYoyPct": 10.6
+    },
+    {
+      "geo": "Wood Buffalo, Alberta",
+      "bachelor": 980,
+      "oneBed": 1192,
+      "twoBed": 1456,
+      "threeBed": 2000,
+      "twoBedYoyPct": -0.1
+    },
+    {
+      "geo": "Huntsville, Ontario",
+      "bachelor": null,
+      "oneBed": 1805,
+      "twoBed": 1448,
+      "threeBed": 3191,
+      "twoBedYoyPct": -8.4
+    },
+    {
+      "geo": "Red Deer, Alberta",
+      "bachelor": 930,
+      "oneBed": 1253,
+      "twoBed": 1443,
+      "threeBed": 1677,
+      "twoBedYoyPct": 1.8
+    },
+    {
+      "geo": "Bracebridge, Ontario",
+      "bachelor": null,
+      "oneBed": 1195,
+      "twoBed": 1427,
+      "threeBed": 1552,
+      "twoBedYoyPct": -5.7
+    },
+    {
+      "geo": "Prince Edward, Ontario",
+      "bachelor": null,
+      "oneBed": 1178,
+      "twoBed": 1427,
+      "threeBed": null,
+      "twoBedYoyPct": 1.6
+    },
+    {
+      "geo": "North Bay, Ontario",
+      "bachelor": 886,
+      "oneBed": 1185,
+      "twoBed": 1424,
+      "threeBed": 1744,
+      "twoBedYoyPct": 1.4
+    },
+    {
+      "geo": "Summerside, Prince Edward Island",
+      "bachelor": null,
+      "oneBed": 1131,
+      "twoBed": 1418,
+      "threeBed": null,
+      "twoBedYoyPct": 14.3
+    },
+    {
+      "geo": "Timmins, Ontario",
+      "bachelor": null,
+      "oneBed": 1164,
+      "twoBed": 1414,
+      "threeBed": 1690,
+      "twoBedYoyPct": 9.5
+    },
+    {
+      "geo": "St. John's, Newfoundland and Labrador",
+      "bachelor": 1031,
+      "oneBed": 1117,
+      "twoBed": 1410,
+      "threeBed": 1432,
+      "twoBedYoyPct": 4.6
+    },
+    {
+      "geo": "Lloydminster, Alberta part, Saskachewan/Alberta",
+      "bachelor": 944,
+      "oneBed": 1193,
+      "twoBed": 1403,
+      "threeBed": 1540,
+      "twoBedYoyPct": 7.8
+    },
+    {
+      "geo": "Sault Ste. Marie, Ontario",
+      "bachelor": 883,
+      "oneBed": 1182,
+      "twoBed": 1403,
+      "threeBed": 1519,
+      "twoBedYoyPct": 0.6
+    },
+    {
+      "geo": "Greater Napanee, Ontario",
+      "bachelor": 1082,
+      "oneBed": 976,
+      "twoBed": 1402,
+      "threeBed": 1446,
+      "twoBedYoyPct": 12.7
+    },
+    {
+      "geo": "Williams Lake, British Columbia",
+      "bachelor": null,
+      "oneBed": 1073,
+      "twoBed": 1401,
+      "threeBed": 1855,
+      "twoBedYoyPct": -3.7
+    },
+    {
+      "geo": "Lloydminster, Saskatchewan part, Saskatchewan/Alberta",
+      "bachelor": null,
+      "oneBed": 1148,
+      "twoBed": 1400,
+      "threeBed": 1558,
+      "twoBedYoyPct": 4.1
+    },
+    {
+      "geo": "Charlottetown, Prince Edward Island",
+      "bachelor": 942,
+      "oneBed": 1101,
+      "twoBed": 1394,
+      "threeBed": 1898,
+      "twoBedYoyPct": 3.0
+    },
+    {
+      "geo": "Montr\u00e9al, Quebec",
+      "bachelor": 1029,
+      "oneBed": 1223,
+      "twoBed": 1391,
+      "threeBed": 1768,
+      "twoBedYoyPct": 3.3
+    },
+    {
+      "geo": "Chatham-Kent, Ontario",
+      "bachelor": 1038,
+      "oneBed": 1224,
+      "twoBed": 1364,
+      "threeBed": 1501,
+      "twoBedYoyPct": -0.1
+    },
+    {
+      "geo": "Petawawa, Ontario",
+      "bachelor": null,
+      "oneBed": 1059,
+      "twoBed": 1353,
+      "threeBed": 1149,
+      "twoBedYoyPct": 10.4
+    },
+    {
+      "geo": "Camrose, Alberta",
+      "bachelor": null,
+      "oneBed": 1214,
+      "twoBed": 1352,
+      "threeBed": 1573,
+      "twoBedYoyPct": 0.4
+    },
+    {
+      "geo": "Port Alberni, British Columbia",
+      "bachelor": 1106,
+      "oneBed": 1094,
+      "twoBed": 1348,
+      "threeBed": 1673,
+      "twoBedYoyPct": 5.4
+    },
+    {
+      "geo": "Saint John, New Brunswick",
+      "bachelor": 866,
+      "oneBed": 1077,
+      "twoBed": 1338,
+      "threeBed": 1368,
+      "twoBedYoyPct": 3.7
+    },
+    {
+      "geo": "High River, Alberta",
+      "bachelor": null,
+      "oneBed": 1205,
+      "twoBed": 1329,
+      "threeBed": null,
+      "twoBedYoyPct": 3.3
+    },
+    {
+      "geo": "Kings Subdivision, Ontario",
+      "bachelor": null,
+      "oneBed": 816,
+      "twoBed": 1327,
+      "threeBed": null,
+      "twoBedYoyPct": 30.1
+    },
+    {
+      "geo": "Salmon Arm, British Columbia",
+      "bachelor": null,
+      "oneBed": 1009,
+      "twoBed": 1323,
+      "threeBed": null,
+      "twoBedYoyPct": -1.0
+    },
+    {
+      "geo": "Cornwall, Ontario",
+      "bachelor": 1061,
+      "oneBed": 1170,
+      "twoBed": 1320,
+      "threeBed": 1344,
+      "twoBedYoyPct": 3.4
+    },
+    {
+      "geo": "Wetaskiwin, Alberta",
+      "bachelor": 897,
+      "oneBed": 1092,
+      "twoBed": 1320,
+      "threeBed": 1476,
+      "twoBedYoyPct": 2.0
+    },
+    {
+      "geo": "Hawkesbury, Quebec part, Ontario/Quebec",
+      "bachelor": null,
+      "oneBed": 1178,
+      "twoBed": 1313,
+      "threeBed": null,
+      "twoBedYoyPct": 24.3
+    },
+    {
+      "geo": "Qu\u00e9bec, Quebec",
+      "bachelor": 888,
+      "oneBed": 1148,
+      "twoBed": 1312,
+      "threeBed": 1508,
+      "twoBedYoyPct": 2.8
+    },
+    {
+      "geo": "Granby, Quebec",
+      "bachelor": 913,
+      "oneBed": 911,
+      "twoBed": 1310,
+      "threeBed": 1493,
+      "twoBedYoyPct": 13.5
+    },
+    {
+      "geo": "Truro, Nova Scotia",
+      "bachelor": 820,
+      "oneBed": 1097,
+      "twoBed": 1310,
+      "threeBed": 1691,
+      "twoBedYoyPct": 2.9
+    },
+    {
+      "geo": "Saint-Hyacinthe, Quebec",
+      "bachelor": 787,
+      "oneBed": 976,
+      "twoBed": 1308,
+      "threeBed": 1556,
+      "twoBedYoyPct": 8.7
+    },
+    {
+      "geo": "Pembroke, Ontario",
+      "bachelor": 940,
+      "oneBed": 1032,
+      "twoBed": 1304,
+      "threeBed": 1570,
+      "twoBedYoyPct": 8.7
+    },
+    {
+      "geo": "Moose Jaw, Saskatchewan",
+      "bachelor": 748,
+      "oneBed": 972,
+      "twoBed": 1303,
+      "threeBed": 1716,
+      "twoBedYoyPct": -2.5
+    },
+    {
+      "geo": "North Perth, Ontario",
+      "bachelor": null,
+      "oneBed": 1478,
+      "twoBed": 1294,
+      "threeBed": null,
+      "twoBedYoyPct": 0.9
+    },
+    {
+      "geo": "Yorkton, Saskatchewan",
+      "bachelor": 928,
+      "oneBed": 1102,
+      "twoBed": 1294,
+      "threeBed": 1447,
+      "twoBedYoyPct": 6.3
+    },
+    {
+      "geo": "Portage La Prairie, Manitoba",
+      "bachelor": 814,
+      "oneBed": 981,
+      "twoBed": 1292,
+      "threeBed": 1486,
+      "twoBedYoyPct": 2.8
+    },
+    {
+      "geo": "Brighton, Ontario",
+      "bachelor": null,
+      "oneBed": null,
+      "twoBed": 1291,
+      "threeBed": null,
+      "twoBedYoyPct": -8.0
+    },
+    {
+      "geo": "Prince Albert, Saskatchewan",
+      "bachelor": 769,
+      "oneBed": 1097,
+      "twoBed": 1288,
+      "threeBed": 1311,
+      "twoBedYoyPct": 6.2
+    },
+    {
+      "geo": "Prince Rupert, British Columbia",
+      "bachelor": 783,
+      "oneBed": 1150,
+      "twoBed": 1276,
+      "threeBed": 1286,
+      "twoBedYoyPct": 10.6
+    },
+    {
+      "geo": "Terrace, British Columbia",
+      "bachelor": null,
+      "oneBed": null,
+      "twoBed": 1263,
+      "threeBed": 1738,
+      "twoBedYoyPct": 4.8
+    },
+    {
+      "geo": "Powell River, British Columbia",
+      "bachelor": 956,
+      "oneBed": 1125,
+      "twoBed": 1259,
+      "threeBed": 1193,
+      "twoBedYoyPct": 6.5
+    },
+    {
+      "geo": "Thompson, Manitoba",
+      "bachelor": 969,
+      "oneBed": 1201,
+      "twoBed": 1248,
+      "threeBed": 1223,
+      "twoBedYoyPct": 9.9
+    },
+    {
+      "geo": "Medicine Hat, Alberta",
+      "bachelor": 1104,
+      "oneBed": 1155,
+      "twoBed": 1247,
+      "threeBed": 1499,
+      "twoBedYoyPct": 2.5
+    },
+    {
+      "geo": "Kentville, Nova Scotia",
+      "bachelor": 827,
+      "oneBed": 1096,
+      "twoBed": 1246,
+      "threeBed": 1819,
+      "twoBedYoyPct": 10.5
+    },
+    {
+      "geo": "Bathurst, New Brunswick",
+      "bachelor": 686,
+      "oneBed": 794,
+      "twoBed": 1241,
+      "threeBed": 1510,
+      "twoBedYoyPct": 12.0
+    },
+    {
+      "geo": "Sainte-Ad\u00e8le, Quebec",
+      "bachelor": 656,
+      "oneBed": 967,
+      "twoBed": 1236,
+      "threeBed": 1597,
+      "twoBedYoyPct": 19.5
+    },
+    {
+      "geo": "Dawson Creek, British Columbia",
+      "bachelor": 864,
+      "oneBed": 970,
+      "twoBed": 1233,
+      "threeBed": 1402,
+      "twoBedYoyPct": 2.6
+    },
+    {
+      "geo": "Fort St. John, British Columbia",
+      "bachelor": 865,
+      "oneBed": 949,
+      "twoBed": 1225,
+      "threeBed": 1400,
+      "twoBedYoyPct": 2.4
+    },
+    {
+      "geo": "Miramichi, New Brunswick",
+      "bachelor": 878,
+      "oneBed": 943,
+      "twoBed": 1209,
+      "threeBed": null,
+      "twoBedYoyPct": 6.8
+    },
+    {
+      "geo": "Ingersoll, Ontario",
+      "bachelor": null,
+      "oneBed": 1176,
+      "twoBed": 1208,
+      "threeBed": null,
+      "twoBedYoyPct": 1.2
+    },
+    {
+      "geo": "Lachute, Quebec",
+      "bachelor": 625,
+      "oneBed": 943,
+      "twoBed": 1207,
+      "threeBed": 1601,
+      "twoBedYoyPct": 6.4
+    },
+    {
+      "geo": "Salaberry-de-Valleyfield, Quebec",
+      "bachelor": 768,
+      "oneBed": 885,
+      "twoBed": 1194,
+      "threeBed": 1299,
+      "twoBedYoyPct": 6.1
+    },
+    {
+      "geo": "Steinbach, Manitoba",
+      "bachelor": null,
+      "oneBed": 1040,
+      "twoBed": 1194,
+      "threeBed": 1489,
+      "twoBedYoyPct": 20.5
+    },
+    {
+      "geo": "Estevan, Saskatchewan",
+      "bachelor": 775,
+      "oneBed": 947,
+      "twoBed": 1190,
+      "threeBed": 1270,
+      "twoBedYoyPct": 18.4
+    },
+    {
+      "geo": "North Battleford, Saskatchewan",
+      "bachelor": 674,
+      "oneBed": 937,
+      "twoBed": 1185,
+      "threeBed": 1310,
+      "twoBedYoyPct": 2.2
+    },
+    {
+      "geo": "Sainte- Sophie, Quebec",
+      "bachelor": null,
+      "oneBed": 1024,
+      "twoBed": 1184,
+      "threeBed": 1480,
+      "twoBedYoyPct": -1.2
+    },
+    {
+      "geo": "New Glasgow, Nova Scotia",
+      "bachelor": null,
+      "oneBed": 965,
+      "twoBed": 1180,
+      "threeBed": 1429,
+      "twoBedYoyPct": 10.3
+    },
+    {
+      "geo": "Cowansville, Quebec",
+      "bachelor": 613,
+      "oneBed": 857,
+      "twoBed": 1159,
+      "threeBed": 1328,
+      "twoBedYoyPct": 1.0
+    },
+    {
+      "geo": "West Nipissing, Ontario",
+      "bachelor": null,
+      "oneBed": 937,
+      "twoBed": 1157,
+      "threeBed": null,
+      "twoBedYoyPct": 0.5
+    },
+    {
+      "geo": "Sorel-Tracy, Quebec",
+      "bachelor": 575,
+      "oneBed": 747,
+      "twoBed": 1155,
+      "threeBed": 1253,
+      "twoBedYoyPct": 22.5
+    },
+    {
+      "geo": "Norfolk, Ontario",
+      "bachelor": 863,
+      "oneBed": 1143,
+      "twoBed": 1154,
+      "threeBed": null,
+      "twoBedYoyPct": 16.8
+    },
+    {
+      "geo": "Val-d'Or, Quebec",
+      "bachelor": 752,
+      "oneBed": 833,
+      "twoBed": 1153,
+      "threeBed": 1164,
+      "twoBedYoyPct": 7.7
+    },
+    {
+      "geo": "Drummondville, Quebec",
+      "bachelor": 829,
+      "oneBed": 979,
+      "twoBed": 1152,
+      "threeBed": 1387,
+      "twoBedYoyPct": 10.3
+    },
+    {
+      "geo": "Cape Breton, Nova Scotia",
+      "bachelor": 898,
+      "oneBed": 860,
+      "twoBed": 1147,
+      "threeBed": 1648,
+      "twoBedYoyPct": 1.1
+    },
+    {
+      "geo": "Joliette, Quebec",
+      "bachelor": 720,
+      "oneBed": 895,
+      "twoBed": 1146,
+      "threeBed": 1242,
+      "twoBedYoyPct": 2.9
+    },
+    {
+      "geo": "Meaford, Ontario",
+      "bachelor": null,
+      "oneBed": 1006,
+      "twoBed": 1146,
+      "threeBed": null,
+      "twoBedYoyPct": -3.9
+    },
+    {
+      "geo": "Brandon, Manitoba",
+      "bachelor": 639,
+      "oneBed": 860,
+      "twoBed": 1132,
+      "threeBed": 1383,
+      "twoBedYoyPct": 3.3
+    },
+    {
+      "geo": "Sept-\u00celes, Quebec",
+      "bachelor": 736,
+      "oneBed": 876,
+      "twoBed": 1132,
+      "threeBed": 1274,
+      "twoBedYoyPct": 18.4
+    },
+    {
+      "geo": "Trois-Rivi\u00e8res, Quebec",
+      "bachelor": 731,
+      "oneBed": 913,
+      "twoBed": 1131,
+      "threeBed": 1257,
+      "twoBedYoyPct": 11.2
+    },
+    {
+      "geo": "Hawkesbury, Ontario part, Ontario/Quebec",
+      "bachelor": 660,
+      "oneBed": 780,
+      "twoBed": 1122,
+      "threeBed": 1231,
+      "twoBedYoyPct": 1.3
+    },
+    {
+      "geo": "Sherbrooke, Quebec",
+      "bachelor": 721,
+      "oneBed": 916,
+      "twoBed": 1114,
+      "threeBed": 1515,
+      "twoBedYoyPct": 4.9
+    },
+    {
+      "geo": "Rawdon, Quebec",
+      "bachelor": null,
+      "oneBed": 706,
+      "twoBed": 1098,
+      "threeBed": 1531,
+      "twoBedYoyPct": 2.7
+    },
+    {
+      "geo": "Rouyn-Noranda, Quebec",
+      "bachelor": 702,
+      "oneBed": 838,
+      "twoBed": 1091,
+      "threeBed": 1075,
+      "twoBedYoyPct": 8.3
+    },
+    {
+      "geo": "Saguenay, Quebec",
+      "bachelor": 828,
+      "oneBed": 869,
+      "twoBed": 1090,
+      "threeBed": 1046,
+      "twoBedYoyPct": 10.5
+    },
+    {
+      "geo": "Rimouski, Quebec",
+      "bachelor": 761,
+      "oneBed": 893,
+      "twoBed": 1073,
+      "threeBed": 1226,
+      "twoBedYoyPct": 14.8
+    },
+    {
+      "geo": "Quesnel, British Columbia",
+      "bachelor": null,
+      "oneBed": 931,
+      "twoBed": 1061,
+      "threeBed": 1220,
+      "twoBedYoyPct": -13.5
+    },
+    {
+      "geo": "Victoriaville, Quebec",
+      "bachelor": 781,
+      "oneBed": 891,
+      "twoBed": 1061,
+      "threeBed": 1137,
+      "twoBedYoyPct": 7.1
+    },
+    {
+      "geo": "Amos, Quebec",
+      "bachelor": 895,
+      "oneBed": 974,
+      "twoBed": 1050,
+      "threeBed": 1119,
+      "twoBedYoyPct": 4.8
+    },
+    {
+      "geo": "Campbellton, New Brunswick part, New Brunswick/Quebec",
+      "bachelor": 675,
+      "oneBed": 911,
+      "twoBed": 1042,
+      "threeBed": 1182,
+      "twoBedYoyPct": 13.0
+    },
+    {
+      "geo": "Edmundston, New Brunswick",
+      "bachelor": 587,
+      "oneBed": 733,
+      "twoBed": 1035,
+      "threeBed": 1253,
+      "twoBedYoyPct": 4.0
+    },
+    {
+      "geo": "Swift Current, Saskatchewan",
+      "bachelor": 693,
+      "oneBed": 841,
+      "twoBed": 1015,
+      "threeBed": 1387,
+      "twoBedYoyPct": 1.6
+    },
+    {
+      "geo": "Grand Falls-Windsor, Newfoundland and Labrador",
+      "bachelor": null,
+      "oneBed": null,
+      "twoBed": 1003,
+      "threeBed": null,
+      "twoBedYoyPct": 6.1
+    },
+    {
+      "geo": "Les \u00celes-de-la-Madeleine, Quebec",
+      "bachelor": null,
+      "oneBed": 760,
+      "twoBed": 999,
+      "threeBed": 1134,
+      "twoBedYoyPct": 8.5
+    },
+    {
+      "geo": "Gasp\u00e9, Quebec",
+      "bachelor": 588,
+      "oneBed": 731,
+      "twoBed": 989,
+      "threeBed": 898,
+      "twoBedYoyPct": 7.7
+    },
+    {
+      "geo": "Corner Brook, Newfoundland and Labrador",
+      "bachelor": null,
+      "oneBed": 814,
+      "twoBed": 977,
+      "threeBed": null,
+      "twoBedYoyPct": 3.0
+    },
+    {
+      "geo": "Rivi\u00e8re-du-Loup, Quebec",
+      "bachelor": 669,
+      "oneBed": 787,
+      "twoBed": 970,
+      "threeBed": 1323,
+      "twoBedYoyPct": 13.2
+    },
+    {
+      "geo": "Thetford Mines, Quebec",
+      "bachelor": 577,
+      "oneBed": 729,
+      "twoBed": 951,
+      "threeBed": 995,
+      "twoBedYoyPct": 16.1
+    },
+    {
+      "geo": "Montmagny, Quebec",
+      "bachelor": 599,
+      "oneBed": 696,
+      "twoBed": 950,
+      "threeBed": 1241,
+      "twoBedYoyPct": 9.8
+    },
+    {
+      "geo": "Shawinigan, Quebec",
+      "bachelor": 535,
+      "oneBed": 688,
+      "twoBed": 907,
+      "threeBed": 988,
+      "twoBedYoyPct": 9.3
+    },
+    {
+      "geo": "Matane, Quebec",
+      "bachelor": 588,
+      "oneBed": 630,
+      "twoBed": 886,
+      "threeBed": 1347,
+      "twoBedYoyPct": 12.7
+    },
+    {
+      "geo": "Mont-Laurier, Quebec",
+      "bachelor": 581,
+      "oneBed": 673,
+      "twoBed": 882,
+      "threeBed": 922,
+      "twoBedYoyPct": 11.9
+    },
+    {
+      "geo": "Baie-Comeau, Quebec",
+      "bachelor": 600,
+      "oneBed": 748,
+      "twoBed": 868,
+      "threeBed": 1044,
+      "twoBedYoyPct": 1.5
+    },
+    {
+      "geo": "Elliot Lake, Ontario",
+      "bachelor": null,
+      "oneBed": 786,
+      "twoBed": 854,
+      "threeBed": 925,
+      "twoBedYoyPct": -2.0
+    },
+    {
+      "geo": "Saint-Georges, Quebec",
+      "bachelor": 508,
+      "oneBed": 663,
+      "twoBed": 849,
+      "threeBed": 883,
+      "twoBedYoyPct": 6.4
+    },
+    {
+      "geo": "Alma, Quebec",
+      "bachelor": 601,
+      "oneBed": 647,
+      "twoBed": 812,
+      "threeBed": 848,
+      "twoBedYoyPct": -1.9
+    },
+    {
+      "geo": "Saint-F\u00e9licien, Quebec",
+      "bachelor": 482,
+      "oneBed": 575,
+      "twoBed": 780,
+      "threeBed": 916,
+      "twoBedYoyPct": -3.9
+    },
+    {
+      "geo": "Dolbeau-Mistassini, Quebec",
+      "bachelor": 455,
+      "oneBed": 590,
+      "twoBed": 735,
+      "threeBed": 701,
+      "twoBedYoyPct": 8.6
+    },
+    {
+      "geo": "La Tuque, Quebec",
+      "bachelor": 556,
+      "oneBed": 635,
+      "twoBed": 686,
+      "threeBed": 946,
+      "twoBedYoyPct": 14.3
+    },
+    {
+      "geo": "Bay Roberts, Newfoundland and Labrador",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "East Hants, Nova Scotia",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Essex, Ontario",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Kenora, Ontario",
+      "bachelor": null,
+      "oneBed": 1057,
+      "twoBed": null,
+      "threeBed": null,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Leamington, Ontario",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Mississippi Mills, Ontario",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "North Grenville, Ontario",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Roberval, Quebec",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Saint-Jean-sur-Richelieu, Quebec",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Saint-Lin--Laurentides, Quebec",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Temiskaming Shores, Ontario",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Yarmouth, Nova Scotia",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    },
+    {
+      "geo": "Yellowhead County, Alberta",
+      "bachelor": 0,
+      "oneBed": 0,
+      "twoBed": 0,
+      "threeBed": 0,
+      "twoBedYoyPct": null
+    }
+  ]
+}

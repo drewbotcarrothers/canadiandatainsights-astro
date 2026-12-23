@@ -1,0 +1,1275 @@
+{
+  "retrieved": "2026-12-23",
+  "referenceYear": "2025",
+  "tableId": "17-10-0148-01",
+  "title": "Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+  "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+  "geographies": [
+    {
+      "geo": "Canada",
+      "population": 20841344,
+      "previousPopulation": 20637580,
+      "yoyPct": 0.99
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Canada",
+      "population": 17696209,
+      "previousPopulation": 17516307,
+      "yoyPct": 1.03
+    },
+    {
+      "geo": "All census metropolitan areas, Canada",
+      "population": 15635584,
+      "previousPopulation": 15472779,
+      "yoyPct": 1.05
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Ontario",
+      "population": 7389013,
+      "previousPopulation": 7332006,
+      "yoyPct": 0.78
+    },
+    {
+      "geo": "All census metropolitan areas, Ontario",
+      "population": 6799935,
+      "previousPopulation": 6747581,
+      "yoyPct": 0.78
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Quebec",
+      "population": 3713884,
+      "previousPopulation": 3690411,
+      "yoyPct": 0.64
+    },
+    {
+      "geo": "Toronto (CMA), Ontario",
+      "population": 3585430,
+      "previousPopulation": 3580991,
+      "yoyPct": 0.12
+    },
+    {
+      "geo": "All census metropolitan areas, Quebec",
+      "population": 3285162,
+      "previousPopulation": 3264298,
+      "yoyPct": 0.64
+    },
+    {
+      "geo": "All areas outside census metropolitan areas and census agglomerations, Canada",
+      "population": 3145135,
+      "previousPopulation": 3121273,
+      "yoyPct": 0.76
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, British Columbia",
+      "population": 2599723,
+      "previousPopulation": 2584779,
+      "yoyPct": 0.58
+    },
+    {
+      "geo": "Montr\u00e9al (CMA), Quebec",
+      "population": 2297253,
+      "previousPopulation": 2285655,
+      "yoyPct": 0.51
+    },
+    {
+      "geo": "All census metropolitan areas, British Columbia",
+      "population": 2227519,
+      "previousPopulation": 2214876,
+      "yoyPct": 0.57
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Alberta",
+      "population": 2094810,
+      "previousPopulation": 2038407,
+      "yoyPct": 2.77
+    },
+    {
+      "geo": "All census agglomerations, Canada",
+      "population": 2060625,
+      "previousPopulation": 2043528,
+      "yoyPct": 0.84
+    },
+    {
+      "geo": "All census metropolitan areas, Alberta",
+      "population": 1885406,
+      "previousPopulation": 1831706,
+      "yoyPct": 2.93
+    },
+    {
+      "geo": "Vancouver (CMA), British Columbia",
+      "population": 1565168,
+      "previousPopulation": 1559410,
+      "yoyPct": 0.37
+    },
+    {
+      "geo": "Calgary (CMA), Alberta",
+      "population": 913932,
+      "previousPopulation": 888044,
+      "yoyPct": 2.92
+    },
+    {
+      "geo": "Ottawa - Gatineau (CMA), Ontario/Quebec",
+      "population": 859624,
+      "previousPopulation": 839798,
+      "yoyPct": 2.36
+    },
+    {
+      "geo": "Edmonton (CMA), Alberta",
+      "population": 841888,
+      "previousPopulation": 816572,
+      "yoyPct": 3.1
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Quebec",
+      "population": 790749,
+      "previousPopulation": 783607,
+      "yoyPct": 0.91
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Ontario",
+      "population": 769733,
+      "previousPopulation": 763040,
+      "yoyPct": 0.88
+    },
+    {
+      "geo": "Ottawa - Gatineau (CMA), Ontario part, Ontario",
+      "population": 671345,
+      "previousPopulation": 653367,
+      "yoyPct": 2.75
+    },
+    {
+      "geo": "All census agglomerations, Ontario",
+      "population": 589078,
+      "previousPopulation": 584425,
+      "yoyPct": 0.8
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Manitoba",
+      "population": 545330,
+      "previousPopulation": 538662,
+      "yoyPct": 1.24
+    },
+    {
+      "geo": "All census metropolitan areas, Manitoba",
+      "population": 471819,
+      "previousPopulation": 466290,
+      "yoyPct": 1.19
+    },
+    {
+      "geo": "Winnipeg (CMA), Manitoba",
+      "population": 471819,
+      "previousPopulation": 466290,
+      "yoyPct": 1.19
+    },
+    {
+      "geo": "Qu\u00e9bec (CMA), Quebec",
+      "population": 453614,
+      "previousPopulation": 448633,
+      "yoyPct": 1.11
+    },
+    {
+      "geo": "Hamilton (CMA), Ontario",
+      "population": 439905,
+      "previousPopulation": 435792,
+      "yoyPct": 0.94
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Saskatchewan",
+      "population": 429396,
+      "previousPopulation": 421180,
+      "yoyPct": 1.95
+    },
+    {
+      "geo": "All census agglomerations, Quebec",
+      "population": 428722,
+      "previousPopulation": 426113,
+      "yoyPct": 0.61
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Alberta",
+      "population": 402090,
+      "previousPopulation": 398343,
+      "yoyPct": 0.94
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Nova Scotia",
+      "population": 391047,
+      "previousPopulation": 386397,
+      "yoyPct": 1.2
+    },
+    {
+      "geo": "All census agglomerations, British Columbia",
+      "population": 372204,
+      "previousPopulation": 369903,
+      "yoyPct": 0.62
+    },
+    {
+      "geo": "Kitchener - Cambridge - Waterloo (CMA), Ontario",
+      "population": 341857,
+      "previousPopulation": 339727,
+      "yoyPct": 0.63
+    },
+    {
+      "geo": "All census metropolitan areas, Saskatchewan",
+      "population": 332904,
+      "previousPopulation": 325603,
+      "yoyPct": 2.24
+    },
+    {
+      "geo": "London (CMA), Ontario",
+      "population": 317398,
+      "previousPopulation": 313997,
+      "yoyPct": 1.08
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, New Brunswick",
+      "population": 287199,
+      "previousPopulation": 282118,
+      "yoyPct": 1.8
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, British Columbia",
+      "population": 276911,
+      "previousPopulation": 275828,
+      "yoyPct": 0.39
+    },
+    {
+      "geo": "All census metropolitan areas, Nova Scotia",
+      "population": 273822,
+      "previousPopulation": 269536,
+      "yoyPct": 1.59
+    },
+    {
+      "geo": "Halifax (CMA), Nova Scotia",
+      "population": 273822,
+      "previousPopulation": 269536,
+      "yoyPct": 1.59
+    },
+    {
+      "geo": "St. Catharines - Niagara (CMA), Ontario",
+      "population": 254178,
+      "previousPopulation": 248941,
+      "yoyPct": 2.1
+    },
+    {
+      "geo": "Oshawa (CMA), Ontario",
+      "population": 247060,
+      "previousPopulation": 241578,
+      "yoyPct": 2.27
+    },
+    {
+      "geo": "Windsor (CMA), Ontario",
+      "population": 238661,
+      "previousPopulation": 236490,
+      "yoyPct": 0.92
+    },
+    {
+      "geo": "All census metropolitan areas, New Brunswick",
+      "population": 235773,
+      "previousPopulation": 231215,
+      "yoyPct": 1.97
+    },
+    {
+      "geo": "Victoria (CMA), British Columbia",
+      "population": 228672,
+      "previousPopulation": 226915,
+      "yoyPct": 0.77
+    },
+    {
+      "geo": "All census agglomerations, Alberta",
+      "population": 209404,
+      "previousPopulation": 206701,
+      "yoyPct": 1.31
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Manitoba",
+      "population": 202053,
+      "previousPopulation": 199900,
+      "yoyPct": 1.08
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Saskatchewan",
+      "population": 198110,
+      "previousPopulation": 196868,
+      "yoyPct": 0.63
+    },
+    {
+      "geo": "Saskatoon (CMA), Saskatchewan",
+      "population": 188299,
+      "previousPopulation": 183947,
+      "yoyPct": 2.37
+    },
+    {
+      "geo": "Ottawa - Gatineau (CMA), Quebec part, Quebec",
+      "population": 188279,
+      "previousPopulation": 186431,
+      "yoyPct": 0.99
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Nova Scotia",
+      "population": 161441,
+      "previousPopulation": 160779,
+      "yoyPct": 0.41
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Newfoundland and Labrador",
+      "population": 154386,
+      "previousPopulation": 152485,
+      "yoyPct": 1.25
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, New Brunswick",
+      "population": 151762,
+      "previousPopulation": 151179,
+      "yoyPct": 0.39
+    },
+    {
+      "geo": "Regina (CMA), Saskatchewan",
+      "population": 144605,
+      "previousPopulation": 141656,
+      "yoyPct": 2.08
+    },
+    {
+      "geo": "Kelowna (CMA), British Columbia",
+      "population": 128692,
+      "previousPopulation": 127403,
+      "yoyPct": 1.01
+    },
+    {
+      "geo": "Barrie (CMA), Ontario",
+      "population": 124736,
+      "previousPopulation": 122160,
+      "yoyPct": 2.11
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Newfoundland and Labrador",
+      "population": 123807,
+      "previousPopulation": 123977,
+      "yoyPct": -0.14
+    },
+    {
+      "geo": "All census metropolitan areas, Newfoundland and Labrador",
+      "population": 123244,
+      "previousPopulation": 121674,
+      "yoyPct": 1.29
+    },
+    {
+      "geo": "St. John's (CMA), Newfoundland and Labrador",
+      "population": 123244,
+      "previousPopulation": 121674,
+      "yoyPct": 1.29
+    },
+    {
+      "geo": "Sherbrooke (CMA), Quebec",
+      "population": 121671,
+      "previousPopulation": 120871,
+      "yoyPct": 0.66
+    },
+    {
+      "geo": "All census agglomerations, Nova Scotia",
+      "population": 117225,
+      "previousPopulation": 116861,
+      "yoyPct": 0.31
+    },
+    {
+      "geo": "Abbotsford - Mission (CMA), British Columbia",
+      "population": 110204,
+      "previousPopulation": 108733,
+      "yoyPct": 1.35
+    },
+    {
+      "geo": "Moncton (CMA), New Brunswick",
+      "population": 98536,
+      "previousPopulation": 95768,
+      "yoyPct": 2.89
+    },
+    {
+      "geo": "Kingston (CMA), Ontario",
+      "population": 97144,
+      "previousPopulation": 96674,
+      "yoyPct": 0.49
+    },
+    {
+      "geo": "All census agglomerations, Saskatchewan",
+      "population": 96492,
+      "previousPopulation": 95577,
+      "yoyPct": 0.96
+    },
+    {
+      "geo": "Greater Sudbury (CMA), Ontario",
+      "population": 95692,
+      "previousPopulation": 94996,
+      "yoyPct": 0.73
+    },
+    {
+      "geo": "Guelph (CMA), Ontario",
+      "population": 92669,
+      "previousPopulation": 92182,
+      "yoyPct": 0.53
+    },
+    {
+      "geo": "Brantford (CMA), Ontario",
+      "population": 88126,
+      "previousPopulation": 86654,
+      "yoyPct": 1.7
+    },
+    {
+      "geo": "Trois-Rivi\u00e8res (CMA), Quebec",
+      "population": 87169,
+      "previousPopulation": 86526,
+      "yoyPct": 0.74
+    },
+    {
+      "geo": "Saguenay (CMA), Quebec",
+      "population": 83329,
+      "previousPopulation": 82994,
+      "yoyPct": 0.4
+    },
+    {
+      "geo": "Peterborough (CMA), Ontario",
+      "population": 76889,
+      "previousPopulation": 75998,
+      "yoyPct": 1.17
+    },
+    {
+      "geo": "All census agglomerations, Manitoba",
+      "population": 73511,
+      "previousPopulation": 72372,
+      "yoyPct": 1.57
+    },
+    {
+      "geo": "Saint John (CMA), New Brunswick",
+      "population": 73461,
+      "previousPopulation": 72716,
+      "yoyPct": 1.02
+    },
+    {
+      "geo": "Lethbridge (CMA), Alberta",
+      "population": 71636,
+      "previousPopulation": 70220,
+      "yoyPct": 2.02
+    },
+    {
+      "geo": "Thunder Bay (CMA), Ontario",
+      "population": 66688,
+      "previousPopulation": 66471,
+      "yoyPct": 0.33
+    },
+    {
+      "geo": "Nanaimo (CMA), British Columbia",
+      "population": 66048,
+      "previousPopulation": 65261,
+      "yoyPct": 1.21
+    },
+    {
+      "geo": "Chilliwack (CMA), British Columbia",
+      "population": 65024,
+      "previousPopulation": 63392,
+      "yoyPct": 2.57
+    },
+    {
+      "geo": "Fredericton (CMA), New Brunswick",
+      "population": 63776,
+      "previousPopulation": 62731,
+      "yoyPct": 1.67
+    },
+    {
+      "geo": "Kamloops (CMA), British Columbia",
+      "population": 63711,
+      "previousPopulation": 63762,
+      "yoyPct": -0.08
+    },
+    {
+      "geo": "Belleville - Quinte West (CMA), Ontario",
+      "population": 62157,
+      "previousPopulation": 61563,
+      "yoyPct": 0.96
+    },
+    {
+      "geo": "All census agglomerations, Prince Edward Island",
+      "population": 60072,
+      "previousPopulation": 59153,
+      "yoyPct": 1.55
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Prince Edward Island",
+      "population": 60072,
+      "previousPopulation": 59153,
+      "yoyPct": 1.55
+    },
+    {
+      "geo": "Red Deer (CMA), Alberta",
+      "population": 57950,
+      "previousPopulation": 56870,
+      "yoyPct": 1.9
+    },
+    {
+      "geo": "Cape Breton (CA), Nova Scotia",
+      "population": 57249,
+      "previousPopulation": 57372,
+      "yoyPct": -0.21
+    },
+    {
+      "geo": "Chatham-Kent (CA), Ontario",
+      "population": 56143,
+      "previousPopulation": 55754,
+      "yoyPct": 0.7
+    },
+    {
+      "geo": "Sarnia (CA), Ontario",
+      "population": 54850,
+      "previousPopulation": 54691,
+      "yoyPct": 0.29
+    },
+    {
+      "geo": "Drummondville (CMA), Quebec",
+      "population": 53847,
+      "previousPopulation": 53188,
+      "yoyPct": 1.24
+    },
+    {
+      "geo": "All census agglomerations, New Brunswick",
+      "population": 51426,
+      "previousPopulation": 50903,
+      "yoyPct": 1.03
+    },
+    {
+      "geo": "Prince George (CA), British Columbia",
+      "population": 49667,
+      "previousPopulation": 49112,
+      "yoyPct": 1.13
+    },
+    {
+      "geo": "Charlottetown (CA), Prince Edward Island",
+      "population": 49146,
+      "previousPopulation": 48428,
+      "yoyPct": 1.48
+    },
+    {
+      "geo": "Granby (CA), Quebec",
+      "population": 48202,
+      "previousPopulation": 47792,
+      "yoyPct": 0.86
+    },
+    {
+      "geo": "Sault Ste. Marie (CA), Ontario",
+      "population": 44613,
+      "previousPopulation": 44584,
+      "yoyPct": 0.07
+    },
+    {
+      "geo": "Kawartha Lakes (CA), Ontario",
+      "population": 42473,
+      "previousPopulation": 42185,
+      "yoyPct": 0.68
+    },
+    {
+      "geo": "North Bay (CA), Ontario",
+      "population": 42050,
+      "previousPopulation": 41960,
+      "yoyPct": 0.21
+    },
+    {
+      "geo": "Medicine Hat (CA), Alberta",
+      "population": 41401,
+      "previousPopulation": 40992,
+      "yoyPct": 1.0
+    },
+    {
+      "geo": "Wood Buffalo (CA), Alberta",
+      "population": 39322,
+      "previousPopulation": 38774,
+      "yoyPct": 1.41
+    },
+    {
+      "geo": "Vernon (CA), British Columbia",
+      "population": 37447,
+      "previousPopulation": 37340,
+      "yoyPct": 0.29
+    },
+    {
+      "geo": "Norfolk (CA), Ontario",
+      "population": 37089,
+      "previousPopulation": 36803,
+      "yoyPct": 0.78
+    },
+    {
+      "geo": "Courtenay (CA), British Columbia",
+      "population": 36469,
+      "previousPopulation": 36020,
+      "yoyPct": 1.25
+    },
+    {
+      "geo": "Grande Prairie (CA), Alberta",
+      "population": 35180,
+      "previousPopulation": 34282,
+      "yoyPct": 2.62
+    },
+    {
+      "geo": "Cornwall (CA), Ontario",
+      "population": 34532,
+      "previousPopulation": 34187,
+      "yoyPct": 1.01
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Prince Edward Island",
+      "population": 33016,
+      "previousPopulation": 32474,
+      "yoyPct": 1.67
+    },
+    {
+      "geo": "Saint-Hyacinthe (CA), Quebec",
+      "population": 32274,
+      "previousPopulation": 32095,
+      "yoyPct": 0.56
+    },
+    {
+      "geo": "Brandon (CA), Manitoba",
+      "population": 31293,
+      "previousPopulation": 30759,
+      "yoyPct": 1.74
+    },
+    {
+      "geo": "All census agglomerations, Newfoundland and Labrador",
+      "population": 31142,
+      "previousPopulation": 30811,
+      "yoyPct": 1.07
+    },
+    {
+      "geo": "Joliette (CA), Quebec",
+      "population": 29385,
+      "previousPopulation": 29030,
+      "yoyPct": 1.22
+    },
+    {
+      "geo": "Rimouski (CA), Quebec",
+      "population": 28671,
+      "previousPopulation": 28514,
+      "yoyPct": 0.55
+    },
+    {
+      "geo": "Victoriaville (CA), Quebec",
+      "population": 27830,
+      "previousPopulation": 27755,
+      "yoyPct": 0.27
+    },
+    {
+      "geo": "Woodstock (CA), Ontario",
+      "population": 26901,
+      "previousPopulation": 26384,
+      "yoyPct": 1.96
+    },
+    {
+      "geo": "Truro (CA), Nova Scotia",
+      "population": 26254,
+      "previousPopulation": 25962,
+      "yoyPct": 1.12
+    },
+    {
+      "geo": "Duncan (CA), British Columbia",
+      "population": 26234,
+      "previousPopulation": 26017,
+      "yoyPct": 0.83
+    },
+    {
+      "geo": "Shawinigan (CA), Quebec",
+      "population": 26113,
+      "previousPopulation": 26036,
+      "yoyPct": 0.3
+    },
+    {
+      "geo": "Penticton (CA), British Columbia",
+      "population": 25920,
+      "previousPopulation": 25833,
+      "yoyPct": 0.34
+    },
+    {
+      "geo": "Prince Albert (CA), Saskatchewan",
+      "population": 23888,
+      "previousPopulation": 23782,
+      "yoyPct": 0.45
+    },
+    {
+      "geo": "Salaberry-de-Valleyfield (CA), Quebec",
+      "population": 23655,
+      "previousPopulation": 23188,
+      "yoyPct": 2.01
+    },
+    {
+      "geo": "Timmins (CA), Ontario",
+      "population": 22293,
+      "previousPopulation": 22263,
+      "yoyPct": 0.13
+    },
+    {
+      "geo": "Campbell River (CA), British Columbia",
+      "population": 22253,
+      "previousPopulation": 22105,
+      "yoyPct": 0.67
+    },
+    {
+      "geo": "Sorel-Tracy (CA), Quebec",
+      "population": 21542,
+      "previousPopulation": 21407,
+      "yoyPct": 0.63
+    },
+    {
+      "geo": "Rouyn-Noranda (CA), Quebec",
+      "population": 21264,
+      "previousPopulation": 21224,
+      "yoyPct": 0.19
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Nunavut",
+      "population": 20572,
+      "previousPopulation": 20393,
+      "yoyPct": 0.88
+    },
+    {
+      "geo": "Orillia (CA), Ontario",
+      "population": 19752,
+      "previousPopulation": 19449,
+      "yoyPct": 1.56
+    },
+    {
+      "geo": "All census agglomerations, Yukon",
+      "population": 19671,
+      "previousPopulation": 19310,
+      "yoyPct": 1.87
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Yukon",
+      "population": 19671,
+      "previousPopulation": 19310,
+      "yoyPct": 1.87
+    },
+    {
+      "geo": "Whitehorse (CA), Yukon",
+      "population": 19671,
+      "previousPopulation": 19310,
+      "yoyPct": 1.87
+    },
+    {
+      "geo": "Lloydminster (CA), Alberta/Saskatchewan",
+      "population": 19498,
+      "previousPopulation": 19245,
+      "yoyPct": 1.31
+    },
+    {
+      "geo": "New Glasgow (CA), Nova Scotia",
+      "population": 18727,
+      "previousPopulation": 18611,
+      "yoyPct": 0.62
+    },
+    {
+      "geo": "Winkler (CA), Manitoba",
+      "population": 18658,
+      "previousPopulation": 18308,
+      "yoyPct": 1.91
+    },
+    {
+      "geo": "Moose Jaw (CA), Saskatchewan",
+      "population": 18615,
+      "previousPopulation": 18668,
+      "yoyPct": -0.28
+    },
+    {
+      "geo": "Owen Sound (CA), Ontario",
+      "population": 18162,
+      "previousPopulation": 18016,
+      "yoyPct": 0.81
+    },
+    {
+      "geo": "Centre Wellington (CA), Ontario",
+      "population": 18088,
+      "previousPopulation": 17584,
+      "yoyPct": 2.87
+    },
+    {
+      "geo": "Stratford (CA), Ontario",
+      "population": 18083,
+      "previousPopulation": 18032,
+      "yoyPct": 0.28
+    },
+    {
+      "geo": "Saint-Georges (CA), Quebec",
+      "population": 17821,
+      "previousPopulation": 17804,
+      "yoyPct": 0.1
+    },
+    {
+      "geo": "Brockville (CA), Ontario",
+      "population": 17532,
+      "previousPopulation": 17466,
+      "yoyPct": 0.38
+    },
+    {
+      "geo": "Parksville (CA), British Columbia",
+      "population": 17482,
+      "previousPopulation": 17399,
+      "yoyPct": 0.48
+    },
+    {
+      "geo": "Val-d'Or (CA), Quebec",
+      "population": 17032,
+      "previousPopulation": 17000,
+      "yoyPct": 0.19
+    },
+    {
+      "geo": "Bathurst (CA), New Brunswick",
+      "population": 16914,
+      "previousPopulation": 16783,
+      "yoyPct": 0.78
+    },
+    {
+      "geo": "Okotoks (CA), Alberta",
+      "population": 16588,
+      "previousPopulation": 16410,
+      "yoyPct": 1.08
+    },
+    {
+      "geo": "Corner Brook (CA), Newfoundland and Labrador",
+      "population": 16325,
+      "previousPopulation": 16065,
+      "yoyPct": 1.62
+    },
+    {
+      "geo": "Miramichi (CA), New Brunswick",
+      "population": 15709,
+      "previousPopulation": 15575,
+      "yoyPct": 0.86
+    },
+    {
+      "geo": "Rivi\u00e8re-du-Loup (CA), Quebec",
+      "population": 15535,
+      "previousPopulation": 15456,
+      "yoyPct": 0.51
+    },
+    {
+      "geo": "Alma (CA), Quebec",
+      "population": 15321,
+      "previousPopulation": 15413,
+      "yoyPct": -0.6
+    },
+    {
+      "geo": "Midland (CA), Ontario",
+      "population": 15216,
+      "previousPopulation": 15164,
+      "yoyPct": 0.34
+    },
+    {
+      "geo": "Kentville (CA), Nova Scotia",
+      "population": 14995,
+      "previousPopulation": 14916,
+      "yoyPct": 0.53
+    },
+    {
+      "geo": "Cranbrook (CA), British Columbia",
+      "population": 14893,
+      "previousPopulation": 14853,
+      "yoyPct": 0.27
+    },
+    {
+      "geo": "Thetford Mines (CA), Quebec",
+      "population": 14865,
+      "previousPopulation": 14733,
+      "yoyPct": 0.9
+    },
+    {
+      "geo": "Wasaga Beach (CA), Ontario",
+      "population": 14777,
+      "previousPopulation": 14236,
+      "yoyPct": 3.8
+    },
+    {
+      "geo": "Fort St. John (CA), British Columbia",
+      "population": 14733,
+      "previousPopulation": 14609,
+      "yoyPct": 0.85
+    },
+    {
+      "geo": "Squamish (CA), British Columbia",
+      "population": 14582,
+      "previousPopulation": 14400,
+      "yoyPct": 1.26
+    },
+    {
+      "geo": "Collingwood (CA), Ontario",
+      "population": 14171,
+      "previousPopulation": 14077,
+      "yoyPct": 0.67
+    },
+    {
+      "geo": "Port Alberni (CA), British Columbia",
+      "population": 13934,
+      "previousPopulation": 13832,
+      "yoyPct": 0.74
+    },
+    {
+      "geo": "Sept-\u00celes (CA), Quebec",
+      "population": 13731,
+      "previousPopulation": 13728,
+      "yoyPct": 0.02
+    },
+    {
+      "geo": "Baie-Comeau (CA), Quebec",
+      "population": 12876,
+      "previousPopulation": 12930,
+      "yoyPct": -0.42
+    },
+    {
+      "geo": "Essa (CA), Ontario",
+      "population": 12623,
+      "previousPopulation": 12404,
+      "yoyPct": 1.77
+    },
+    {
+      "geo": "Pembroke (CA), Ontario",
+      "population": 12565,
+      "previousPopulation": 12677,
+      "yoyPct": -0.88
+    },
+    {
+      "geo": "Edmundston (CA), New Brunswick",
+      "population": 12436,
+      "previousPopulation": 12218,
+      "yoyPct": 1.78
+    },
+    {
+      "geo": "Williams Lake (CA), British Columbia",
+      "population": 12335,
+      "previousPopulation": 12314,
+      "yoyPct": 0.17
+    },
+    {
+      "geo": "Quesnel (CA), British Columbia",
+      "population": 11868,
+      "previousPopulation": 11897,
+      "yoyPct": -0.24
+    },
+    {
+      "geo": "All census agglomerations, Northwest Territories",
+      "population": 11678,
+      "previousPopulation": 11399,
+      "yoyPct": 2.45
+    },
+    {
+      "geo": "All census metropolitan areas and census agglomerations, Northwest Territories",
+      "population": 11678,
+      "previousPopulation": 11399,
+      "yoyPct": 2.45
+    },
+    {
+      "geo": "Yellowknife (CA), Northwest Territories",
+      "population": 11678,
+      "previousPopulation": 11399,
+      "yoyPct": 2.45
+    },
+    {
+      "geo": "Cobourg (CA), Ontario",
+      "population": 11199,
+      "previousPopulation": 11193,
+      "yoyPct": 0.05
+    },
+    {
+      "geo": "Salmon Arm (CA), British Columbia",
+      "population": 10991,
+      "previousPopulation": 10930,
+      "yoyPct": 0.56
+    },
+    {
+      "geo": "Summerside (CA), Prince Edward Island",
+      "population": 10926,
+      "previousPopulation": 10725,
+      "yoyPct": 1.87
+    },
+    {
+      "geo": "Yorkton (CA), Saskatchewan",
+      "population": 10849,
+      "previousPopulation": 10682,
+      "yoyPct": 1.56
+    },
+    {
+      "geo": "Sainte-Agathe-des-Monts (CA), Quebec",
+      "population": 10797,
+      "previousPopulation": 10612,
+      "yoyPct": 1.74
+    },
+    {
+      "geo": "North Battleford (CA), Saskatchewan",
+      "population": 10769,
+      "previousPopulation": 10556,
+      "yoyPct": 2.02
+    },
+    {
+      "geo": "Terrace (CA), British Columbia",
+      "population": 10722,
+      "previousPopulation": 10645,
+      "yoyPct": 0.72
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Northwest Territories",
+      "population": 10611,
+      "previousPopulation": 10589,
+      "yoyPct": 0.21
+    },
+    {
+      "geo": "Lloydminster (CA), Alberta part, Alberta",
+      "population": 10575,
+      "previousPopulation": 10552,
+      "yoyPct": 0.22
+    },
+    {
+      "geo": "Tillsonburg (CA), Ontario",
+      "population": 10476,
+      "previousPopulation": 10234,
+      "yoyPct": 2.36
+    },
+    {
+      "geo": "Camrose (CA), Alberta",
+      "population": 10372,
+      "previousPopulation": 10283,
+      "yoyPct": 0.87
+    },
+    {
+      "geo": "Swift Current (CA), Saskatchewan",
+      "population": 10287,
+      "previousPopulation": 10141,
+      "yoyPct": 1.44
+    },
+    {
+      "geo": "Dawson Creek (CA), British Columbia",
+      "population": 10238,
+      "previousPopulation": 10165,
+      "yoyPct": 0.72
+    },
+    {
+      "geo": "Steinbach (CA), Manitoba",
+      "population": 10131,
+      "previousPopulation": 9935,
+      "yoyPct": 1.97
+    },
+    {
+      "geo": "Nelson (CA), British Columbia",
+      "population": 10063,
+      "previousPopulation": 10102,
+      "yoyPct": -0.39
+    },
+    {
+      "geo": "Powell River (CA), British Columbia",
+      "population": 9718,
+      "previousPopulation": 9687,
+      "yoyPct": 0.32
+    },
+    {
+      "geo": "Sylvan Lake (CA), Alberta",
+      "population": 9430,
+      "previousPopulation": 9202,
+      "yoyPct": 2.48
+    },
+    {
+      "geo": "Port Hope (CA), Ontario",
+      "population": 9364,
+      "previousPopulation": 9413,
+      "yoyPct": -0.52
+    },
+    {
+      "geo": "Amos (CA), Quebec",
+      "population": 9302,
+      "previousPopulation": 9343,
+      "yoyPct": -0.44
+    },
+    {
+      "geo": "Petawawa (CA), Ontario",
+      "population": 9293,
+      "previousPopulation": 9077,
+      "yoyPct": 2.38
+    },
+    {
+      "geo": "Matane (CA), Quebec",
+      "population": 9222,
+      "previousPopulation": 9225,
+      "yoyPct": -0.03
+    },
+    {
+      "geo": "Canmore (CA), Alberta",
+      "population": 8976,
+      "previousPopulation": 9054,
+      "yoyPct": -0.86
+    },
+    {
+      "geo": "Lloydminster (CA), Saskatchewan part, Saskatchewan",
+      "population": 8923,
+      "previousPopulation": 8693,
+      "yoyPct": 2.65
+    },
+    {
+      "geo": "Cowansville (CA), Quebec",
+      "population": 8624,
+      "previousPopulation": 8370,
+      "yoyPct": 3.03
+    },
+    {
+      "geo": "Ladysmith (CA), British Columbia",
+      "population": 8443,
+      "previousPopulation": 8368,
+      "yoyPct": 0.9
+    },
+    {
+      "geo": "Strathmore (CA), Alberta",
+      "population": 7981,
+      "previousPopulation": 7863,
+      "yoyPct": 1.5
+    },
+    {
+      "geo": "High River (CA), Alberta",
+      "population": 7927,
+      "previousPopulation": 7853,
+      "yoyPct": 0.94
+    },
+    {
+      "geo": "Brooks (CA), Alberta",
+      "population": 7907,
+      "previousPopulation": 7739,
+      "yoyPct": 2.17
+    },
+    {
+      "geo": "Campbellton (CA), New Brunswick/Quebec",
+      "population": 7846,
+      "previousPopulation": 7800,
+      "yoyPct": 0.59
+    },
+    {
+      "geo": "Lachute (CA), Quebec",
+      "population": 7841,
+      "previousPopulation": 7745,
+      "yoyPct": 1.24
+    },
+    {
+      "geo": "Kenora (CA), Ontario",
+      "population": 7660,
+      "previousPopulation": 7648,
+      "yoyPct": 0.16
+    },
+    {
+      "geo": "Trail (CA), British Columbia",
+      "population": 7602,
+      "previousPopulation": 7613,
+      "yoyPct": -0.14
+    },
+    {
+      "geo": "Grand Falls-Windsor (CA), Newfoundland and Labrador",
+      "population": 7512,
+      "previousPopulation": 7505,
+      "yoyPct": 0.09
+    },
+    {
+      "geo": "Dolbeau-Mistassini (CA), Quebec",
+      "population": 7456,
+      "previousPopulation": 7495,
+      "yoyPct": -0.52
+    },
+    {
+      "geo": "Ingersoll (CA), Ontario",
+      "population": 7412,
+      "previousPopulation": 7349,
+      "yoyPct": 0.86
+    },
+    {
+      "geo": "Gander (CA), Newfoundland and Labrador",
+      "population": 7305,
+      "previousPopulation": 7241,
+      "yoyPct": 0.88
+    },
+    {
+      "geo": "Lacombe (CA), Alberta",
+      "population": 7075,
+      "previousPopulation": 7057,
+      "yoyPct": 0.26
+    },
+    {
+      "geo": "Portage la Prairie (CA), Manitoba",
+      "population": 7055,
+      "previousPopulation": 6980,
+      "yoyPct": 1.07
+    },
+    {
+      "geo": "Sainte-Marie (CA), Quebec",
+      "population": 6902,
+      "previousPopulation": 6798,
+      "yoyPct": 1.53
+    },
+    {
+      "geo": "Hawkesbury (CA), Ontario/Quebec",
+      "population": 6749,
+      "previousPopulation": 6526,
+      "yoyPct": 3.42
+    },
+    {
+      "geo": "Weyburn (CA), Saskatchewan",
+      "population": 6699,
+      "previousPopulation": 6592,
+      "yoyPct": 1.62
+    },
+    {
+      "geo": "Wetaskiwin (CA), Alberta",
+      "population": 6670,
+      "previousPopulation": 6640,
+      "yoyPct": 0.45
+    },
+    {
+      "geo": "Prince Rupert (CA), British Columbia",
+      "population": 6610,
+      "previousPopulation": 6662,
+      "yoyPct": -0.78
+    },
+    {
+      "geo": "Estevan (CA), Saskatchewan",
+      "population": 6462,
+      "previousPopulation": 6463,
+      "yoyPct": -0.02
+    },
+    {
+      "geo": "Thompson (CA), Manitoba",
+      "population": 6374,
+      "previousPopulation": 6390,
+      "yoyPct": -0.25
+    },
+    {
+      "geo": "Campbellton (CA), New Brunswick part, New Brunswick",
+      "population": 6367,
+      "previousPopulation": 6327,
+      "yoyPct": 0.63
+    },
+    {
+      "geo": "Elliot Lake (CA), Ontario",
+      "population": 5994,
+      "previousPopulation": 6016,
+      "yoyPct": -0.37
+    },
+    {
+      "geo": "Hawkesbury (CA), Ontario part, Ontario",
+      "population": 5767,
+      "previousPopulation": 5579,
+      "yoyPct": 3.37
+    },
+    {
+      "geo": "Area outside census metropolitan areas and census agglomerations, Yukon",
+      "population": 4280,
+      "previousPopulation": 4296,
+      "yoyPct": -0.37
+    },
+    {
+      "geo": "Campbellton (CA), Quebec part, Quebec",
+      "population": 1479,
+      "previousPopulation": 1473,
+      "yoyPct": 0.41
+    },
+    {
+      "geo": "Hawkesbury (CA), Quebec part, Quebec",
+      "population": 982,
+      "previousPopulation": 947,
+      "yoyPct": 3.7
+    }
+  ]
+}

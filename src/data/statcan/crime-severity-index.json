@@ -1,0 +1,401 @@
+{
+  "retrieved": "2026-12-23",
+  "referenceYear": "2025",
+  "tableId": "35-10-0026-01",
+  "title": "Crime severity index and weighted clearance rates, Canada, provinces, territories and Census Metropolitan Areas",
+  "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601",
+  "geographies": [
+    {
+      "geo": "Northwest Territories [61]",
+      "csi": 485.88,
+      "violentCsi": 556.3,
+      "nonViolentCsi": 461.84,
+      "yoyPct": -7.5
+    },
+    {
+      "geo": "Nunavut [62]",
+      "csi": 461.22,
+      "violentCsi": 719.01,
+      "nonViolentCsi": 362.08,
+      "yoyPct": 9.5
+    },
+    {
+      "geo": "Yukon [60]",
+      "csi": 195.42,
+      "violentCsi": 235.95,
+      "nonViolentCsi": 180.88,
+      "yoyPct": -6.1
+    },
+    {
+      "geo": "Saskatchewan [47]",
+      "csi": 146.64,
+      "violentCsi": 194.27,
+      "nonViolentCsi": 128.84,
+      "yoyPct": -5.0
+    },
+    {
+      "geo": "Chilliwack, British Columbia [59930]",
+      "csi": 134.27,
+      "violentCsi": 164.74,
+      "nonViolentCsi": 123.23,
+      "yoyPct": -3.5
+    },
+    {
+      "geo": "Manitoba [46]",
+      "csi": 130.04,
+      "violentCsi": 194.55,
+      "nonViolentCsi": 105.35,
+      "yoyPct": -8.8
+    },
+    {
+      "geo": "Kamloops, British Columbia [59925]",
+      "csi": 126.22,
+      "violentCsi": 128.98,
+      "nonViolentCsi": 126.18,
+      "yoyPct": -4.5
+    },
+    {
+      "geo": "Red Deer, Alberta [48830]",
+      "csi": 114.36,
+      "violentCsi": 121.92,
+      "nonViolentCsi": 112.31,
+      "yoyPct": -3.4
+    },
+    {
+      "geo": "Thunder Bay, Ontario [35595]",
+      "csi": 114.13,
+      "violentCsi": 195.14,
+      "nonViolentCsi": 82.72,
+      "yoyPct": 3.1
+    },
+    {
+      "geo": "Winnipeg, Manitoba [46602]",
+      "csi": 113.42,
+      "violentCsi": 170.06,
+      "nonViolentCsi": 91.74,
+      "yoyPct": -9.4
+    },
+    {
+      "geo": "Lethbridge, Alberta [48810]",
+      "csi": 107.69,
+      "violentCsi": 125.27,
+      "nonViolentCsi": 101.58,
+      "yoyPct": 1.9
+    },
+    {
+      "geo": "Nanaimo, British Columbia [59938]",
+      "csi": 106.02,
+      "violentCsi": 115.38,
+      "nonViolentCsi": 103.17,
+      "yoyPct": -1.4
+    },
+    {
+      "geo": "Moncton, New Brunswick [13305]",
+      "csi": 105.63,
+      "violentCsi": 107.76,
+      "nonViolentCsi": 105.67,
+      "yoyPct": 11.2
+    },
+    {
+      "geo": "Kelowna, British Columbia [59915]",
+      "csi": 103.68,
+      "violentCsi": 101.94,
+      "nonViolentCsi": 105.25,
+      "yoyPct": -3.5
+    },
+    {
+      "geo": "Saskatoon, Saskatchewan [47725]",
+      "csi": 98.87,
+      "violentCsi": 130.64,
+      "nonViolentCsi": 87.0,
+      "yoyPct": -7.0
+    },
+    {
+      "geo": "Edmonton, Alberta [48835]",
+      "csi": 95.55,
+      "violentCsi": 110.52,
+      "nonViolentCsi": 90.38,
+      "yoyPct": -6.9
+    },
+    {
+      "geo": "Abbotsford-Mission, British Columbia [59932]",
+      "csi": 95.53,
+      "violentCsi": 127.52,
+      "nonViolentCsi": 83.55,
+      "yoyPct": -1.1
+    },
+    {
+      "geo": "British Columbia [59]",
+      "csi": 92.37,
+      "violentCsi": 98.02,
+      "nonViolentCsi": 90.89,
+      "yoyPct": -1.6
+    },
+    {
+      "geo": "Alberta [48]",
+      "csi": 90.62,
+      "violentCsi": 102.04,
+      "nonViolentCsi": 86.82,
+      "yoyPct": -6.6
+    },
+    {
+      "geo": "New Brunswick [13]",
+      "csi": 90.36,
+      "violentCsi": 108.63,
+      "nonViolentCsi": 83.82,
+      "yoyPct": 5.6
+    },
+    {
+      "geo": "Newfoundland and Labrador [10]",
+      "csi": 88.74,
+      "violentCsi": 100.24,
+      "nonViolentCsi": 84.89,
+      "yoyPct": -3.6
+    },
+    {
+      "geo": "Regina, Saskatchewan [47705]",
+      "csi": 87.36,
+      "violentCsi": 117.65,
+      "nonViolentCsi": 75.99,
+      "yoyPct": -12.3
+    },
+    {
+      "geo": "Vancouver, British Columbia [59933]",
+      "csi": 83.51,
+      "violentCsi": 80.67,
+      "nonViolentCsi": 85.35,
+      "yoyPct": 1.5
+    },
+    {
+      "geo": "Fredericton, New Brunswick [13320]",
+      "csi": 80.52,
+      "violentCsi": 102.36,
+      "nonViolentCsi": 72.47,
+      "yoyPct": 7.0
+    },
+    {
+      "geo": "St. John's, Newfoundland and Labrador [10001]",
+      "csi": 79.22,
+      "violentCsi": 104.32,
+      "nonViolentCsi": 69.86,
+      "yoyPct": -2.4
+    },
+    {
+      "geo": "Canada",
+      "csi": 75.01,
+      "violentCsi": 97.19,
+      "nonViolentCsi": 66.78,
+      "yoyPct": -4.9
+    },
+    {
+      "geo": "Victoria, British Columbia [59935]",
+      "csi": 74.57,
+      "violentCsi": 85.42,
+      "nonViolentCsi": 70.87,
+      "yoyPct": 4.8
+    },
+    {
+      "geo": "Nova Scotia [12]",
+      "csi": 72.96,
+      "violentCsi": 89.78,
+      "nonViolentCsi": 66.85,
+      "yoyPct": -3.3
+    },
+    {
+      "geo": "Drummondville, Quebec [24447]",
+      "csi": 72.3,
+      "violentCsi": 129.83,
+      "nonViolentCsi": 49.91,
+      "yoyPct": 4.1
+    },
+    {
+      "geo": "Brantford, Ontario [35543]",
+      "csi": 72.08,
+      "violentCsi": 98.18,
+      "nonViolentCsi": 62.26,
+      "yoyPct": 7.8
+    },
+    {
+      "geo": "Saint John, New Brunswick [13310]",
+      "csi": 69.98,
+      "violentCsi": 101.18,
+      "nonViolentCsi": 58.1,
+      "yoyPct": 20.2
+    },
+    {
+      "geo": "Halifax, Nova Scotia [12205]",
+      "csi": 68.61,
+      "violentCsi": 89.39,
+      "nonViolentCsi": 60.89,
+      "yoyPct": -6.4
+    },
+    {
+      "geo": "Prince Edward Island [11]",
+      "csi": 68.4,
+      "violentCsi": 71.55,
+      "nonViolentCsi": 67.72,
+      "yoyPct": -5.8
+    },
+    {
+      "geo": "Kitchener-Cambridge-Waterloo, Ontario [35541]",
+      "csi": 66.82,
+      "violentCsi": 85.09,
+      "nonViolentCsi": 60.09,
+      "yoyPct": -8.6
+    },
+    {
+      "geo": "London, Ontario [35555]",
+      "csi": 65.95,
+      "violentCsi": 79.59,
+      "nonViolentCsi": 61.06,
+      "yoyPct": 7.7
+    },
+    {
+      "geo": "Greater Sudbury, Ontario [35580]",
+      "csi": 64.93,
+      "violentCsi": 106.49,
+      "nonViolentCsi": 48.87,
+      "yoyPct": -2.5
+    },
+    {
+      "geo": "Belleville-Quinte West, Ontario [35522]",
+      "csi": 63.06,
+      "violentCsi": 81.43,
+      "nonViolentCsi": 56.25,
+      "yoyPct": -3.0
+    },
+    {
+      "geo": "Calgary, Alberta [48825]",
+      "csi": 61.66,
+      "violentCsi": 68.49,
+      "nonViolentCsi": 59.45,
+      "yoyPct": -2.6
+    },
+    {
+      "geo": "Quebec [24]",
+      "csi": 61.55,
+      "violentCsi": 97.99,
+      "nonViolentCsi": 47.5,
+      "yoyPct": -5.1
+    },
+    {
+      "geo": "Kingston, Ontario [35521]",
+      "csi": 61.48,
+      "violentCsi": 65.17,
+      "nonViolentCsi": 60.52,
+      "yoyPct": 0.8
+    },
+    {
+      "geo": "Montr\u00e9al, Quebec [24462]",
+      "csi": 61.29,
+      "violentCsi": 92.04,
+      "nonViolentCsi": 49.52,
+      "yoyPct": -4.9
+    },
+    {
+      "geo": "Ottawa-Gatineau, Quebec part [24505]",
+      "csi": 60.55,
+      "violentCsi": 93.39,
+      "nonViolentCsi": 47.94,
+      "yoyPct": -1.6
+    },
+    {
+      "geo": "Guelph, Ontario [35550]",
+      "csi": 57.82,
+      "violentCsi": 74.99,
+      "nonViolentCsi": 51.45,
+      "yoyPct": 2.0
+    },
+    {
+      "geo": "Peterborough, Ontario [35529]",
+      "csi": 57.33,
+      "violentCsi": 65.16,
+      "nonViolentCsi": 54.69,
+      "yoyPct": -6.2
+    },
+    {
+      "geo": "Ontario [35]",
+      "csi": 57.17,
+      "violentCsi": 74.91,
+      "nonViolentCsi": 50.56,
+      "yoyPct": -6.2
+    },
+    {
+      "geo": "Trois-Rivi\u00e8res, Quebec [24442]",
+      "csi": 55.98,
+      "violentCsi": 92.27,
+      "nonViolentCsi": 41.94,
+      "yoyPct": -9.5
+    },
+    {
+      "geo": "Windsor, Ontario [35559]",
+      "csi": 55.39,
+      "violentCsi": 70.78,
+      "nonViolentCsi": 49.71,
+      "yoyPct": -11.9
+    },
+    {
+      "geo": "Toronto, Ontario [35535]",
+      "csi": 54.99,
+      "violentCsi": 71.57,
+      "nonViolentCsi": 48.82,
+      "yoyPct": -7.5
+    },
+    {
+      "geo": "Qu\u00e9bec, Quebec [24421]",
+      "csi": 54.97,
+      "violentCsi": 81.02,
+      "nonViolentCsi": 45.03,
+      "yoyPct": -1.0
+    },
+    {
+      "geo": "Hamilton, Ontario [35537]",
+      "csi": 54.82,
+      "violentCsi": 68.79,
+      "nonViolentCsi": 49.7,
+      "yoyPct": -6.6
+    },
+    {
+      "geo": "St.Catharines-Niagara, Ontario [35539]",
+      "csi": 53.84,
+      "violentCsi": 69.83,
+      "nonViolentCsi": 47.91,
+      "yoyPct": -8.7
+    },
+    {
+      "geo": "Ottawa-Gatineau, Ontario/Quebec [24505/35505]",
+      "csi": 52.76,
+      "violentCsi": 68.78,
+      "nonViolentCsi": 46.81,
+      "yoyPct": -5.4
+    },
+    {
+      "geo": "Ottawa-Gatineau, Ontario part [35505]",
+      "csi": 50.61,
+      "violentCsi": 61.98,
+      "nonViolentCsi": 46.49,
+      "yoyPct": -6.5
+    },
+    {
+      "geo": "Sherbrooke, Quebec [24433]",
+      "csi": 50.25,
+      "violentCsi": 77.85,
+      "nonViolentCsi": 39.64,
+      "yoyPct": -7.1
+    },
+    {
+      "geo": "Saguenay, Quebec [24408]",
+      "csi": 49.31,
+      "violentCsi": 87.99,
+      "nonViolentCsi": 34.27,
+      "yoyPct": -12.6
+    },
+    {
+      "geo": "Barrie, Ontario [35568]",
+      "csi": 46.93,
+      "violentCsi": 55.88,
+      "nonViolentCsi": 43.76,
+      "yoyPct": -2.8
+    }
+  ]
+}
