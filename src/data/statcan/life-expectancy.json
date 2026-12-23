@@ -1,8 +1,99 @@
 {
   "retrieved": "2026-12-23",
-  "referencePeriod": "",
+  "referencePeriod": "2022/2024",
   "tableId": "13-10-0114-01",
   "title": "Life expectancy and other elements of the complete life table, three-year estimates, Canada, all provinces except Prince Edward Island",
   "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310011401",
-  "geographies": []
+  "geographies": [
+    {
+      "geo": "Quebec",
+      "atBirthBoth": 82.39,
+      "atBirthFemale": 84.14,
+      "atBirthMale": 80.6,
+      "atAge65Both": 20.67,
+      "atAge65Female": 21.78,
+      "atAge65Male": 19.4
+    },
+    {
+      "geo": "Ontario",
+      "atBirthBoth": 82.27,
+      "atBirthFemale": 84.47,
+      "atBirthMale": 80.06,
+      "atAge65Both": 21.18,
+      "atAge65Female": 22.52,
+      "atAge65Male": 19.72
+    },
+    {
+      "geo": "British Columbia",
+      "atBirthBoth": 81.98,
+      "atBirthFemale": 84.69,
+      "atBirthMale": 79.38,
+      "atAge65Both": 21.49,
+      "atAge65Female": 22.94,
+      "atAge65Male": 19.99
+    },
+    {
+      "geo": "Canada",
+      "atBirthBoth": 81.65,
+      "atBirthFemale": 83.86,
+      "atBirthMale": 79.47,
+      "atAge65Both": 20.85,
+      "atAge65Female": 22.15,
+      "atAge65Male": 19.43
+    },
+    {
+      "geo": "Alberta",
+      "atBirthBoth": 80.81,
+      "atBirthFemale": 83.2,
+      "atBirthMale": 78.52,
+      "atAge65Both": 20.7,
+      "atAge65Female": 22.03,
+      "atAge65Male": 19.31
+    },
+    {
+      "geo": "Nova Scotia",
+      "atBirthBoth": 80.3,
+      "atBirthFemale": 82.53,
+      "atBirthMale": 78.13,
+      "atAge65Both": 19.55,
+      "atAge65Female": 20.89,
+      "atAge65Male": 18.13
+    },
+    {
+      "geo": "New Brunswick",
+      "atBirthBoth": 80.12,
+      "atBirthFemale": 82.24,
+      "atBirthMale": 78.07,
+      "atAge65Both": 19.91,
+      "atAge65Female": 21.16,
+      "atAge65Male": 18.62
+    },
+    {
+      "geo": "Newfoundland and Labrador",
+      "atBirthBoth": 79.17,
+      "atBirthFemale": 81.22,
+      "atBirthMale": 77.14,
+      "atAge65Both": 18.99,
+      "atAge65Female": 20.06,
+      "atAge65Male": 17.79
+    },
+    {
+      "geo": "Saskatchewan",
+      "atBirthBoth": 79.02,
+      "atBirthFemale": 81.47,
+      "atBirthMale": 76.74,
+      "atAge65Both": 20.15,
+      "atAge65Female": 21.63,
+      "atAge65Male": 18.6
+    },
+    {
+      "geo": "Manitoba",
+      "atBirthBoth": 78.9,
+      "atBirthFemale": 81.45,
+      "atBirthMale": 76.49,
+      "atAge65Both": 19.9,
+      "atAge65Female": 21.53,
+      "atAge65Male": 18.2
+    }
+  ]
 }
