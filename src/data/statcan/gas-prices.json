@@ -1,0 +1,1229 @@
+{
+  "retrieved": "2026-12-23",
+  "referenceMonth": "2026-11",
+  "previousMonth": "2026-10",
+  "yearAgoMonth": "2025-11",
+  "unit": "cents per litre",
+  "tableId": "18-10-0001-01",
+  "title": "Monthly average retail prices for gasoline and fuel oil, by geography",
+  "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101",
+  "cityAverageRegular": 159.9,
+  "cities": [
+    {
+      "geo": "Victoria, British Columbia",
+      "regular": 187.4,
+      "premium": 214.3,
+      "diesel": 258.7,
+      "momPct": -6.2,
+      "yoyPct": 17.2,
+      "prevRegular": 199.8,
+      "yearAgoRegular": 159.9,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 159.9
+        },
+        {
+          "month": "2025-12",
+          "regular": 150.7
+        },
+        {
+          "month": "2026-01",
+          "regular": 147.5
+        },
+        {
+          "month": "2026-02",
+          "regular": 166.6
+        },
+        {
+          "month": "2026-03",
+          "regular": 193.2
+        },
+        {
+          "month": "2026-04",
+          "regular": 207.1
+        },
+        {
+          "month": "2026-05",
+          "regular": 215.6
+        },
+        {
+          "month": "2026-06",
+          "regular": 197.7
+        },
+        {
+          "month": "2026-07",
+          "regular": 191.3
+        },
+        {
+          "month": "2026-08",
+          "regular": 201.2
+        },
+        {
+          "month": "2026-09",
+          "regular": 210.0
+        },
+        {
+          "month": "2026-10",
+          "regular": 199.8
+        },
+        {
+          "month": "2026-11",
+          "regular": 187.4
+        }
+      ]
+    },
+    {
+      "geo": "Whitehorse, Yukon",
+      "regular": 185.3,
+      "premium": 199.0,
+      "diesel": 257.5,
+      "momPct": -7.3,
+      "yoyPct": 23.6,
+      "prevRegular": 199.9,
+      "yearAgoRegular": 149.9,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 149.9
+        },
+        {
+          "month": "2025-12",
+          "regular": 149.9
+        },
+        {
+          "month": "2026-01",
+          "regular": 148.7
+        },
+        {
+          "month": "2026-02",
+          "regular": 148.9
+        },
+        {
+          "month": "2026-03",
+          "regular": 178.8
+        },
+        {
+          "month": "2026-04",
+          "regular": 194.0
+        },
+        {
+          "month": "2026-05",
+          "regular": 207.0
+        },
+        {
+          "month": "2026-06",
+          "regular": 196.4
+        },
+        {
+          "month": "2026-07",
+          "regular": 189.5
+        },
+        {
+          "month": "2026-08",
+          "regular": 195.9
+        },
+        {
+          "month": "2026-09",
+          "regular": 199.6
+        },
+        {
+          "month": "2026-10",
+          "regular": 199.9
+        },
+        {
+          "month": "2026-11",
+          "regular": 185.3
+        }
+      ]
+    },
+    {
+      "geo": "Vancouver, British Columbia",
+      "regular": 185.1,
+      "premium": 211.3,
+      "diesel": 262.3,
+      "momPct": -10.5,
+      "yoyPct": 14.5,
+      "prevRegular": 206.9,
+      "yearAgoRegular": 161.7,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 161.7
+        },
+        {
+          "month": "2025-12",
+          "regular": 147.4
+        },
+        {
+          "month": "2026-01",
+          "regular": 153.3
+        },
+        {
+          "month": "2026-02",
+          "regular": 171.3
+        },
+        {
+          "month": "2026-03",
+          "regular": 197.9
+        },
+        {
+          "month": "2026-04",
+          "regular": 213.1
+        },
+        {
+          "month": "2026-05",
+          "regular": 220.6
+        },
+        {
+          "month": "2026-06",
+          "regular": 201.5
+        },
+        {
+          "month": "2026-07",
+          "regular": 200.7
+        },
+        {
+          "month": "2026-08",
+          "regular": 206.7
+        },
+        {
+          "month": "2026-09",
+          "regular": 209.5
+        },
+        {
+          "month": "2026-10",
+          "regular": 206.9
+        },
+        {
+          "month": "2026-11",
+          "regular": 185.1
+        }
+      ]
+    },
+    {
+      "geo": "St. John's, Newfoundland and Labrador",
+      "regular": 177.3,
+      "premium": 183.4,
+      "diesel": 249.4,
+      "momPct": -15.7,
+      "yoyPct": 16.1,
+      "prevRegular": 210.4,
+      "yearAgoRegular": 152.7,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 152.7
+        },
+        {
+          "month": "2025-12",
+          "regular": 144.3
+        },
+        {
+          "month": "2026-01",
+          "regular": 138.9
+        },
+        {
+          "month": "2026-02",
+          "regular": 144.3
+        },
+        {
+          "month": "2026-03",
+          "regular": 171.8
+        },
+        {
+          "month": "2026-04",
+          "regular": 193.4
+        },
+        {
+          "month": "2026-05",
+          "regular": 204.1
+        },
+        {
+          "month": "2026-06",
+          "regular": 184.3
+        },
+        {
+          "month": "2026-07",
+          "regular": 196.4
+        },
+        {
+          "month": "2026-08",
+          "regular": 194.3
+        },
+        {
+          "month": "2026-09",
+          "regular": 213.7
+        },
+        {
+          "month": "2026-10",
+          "regular": 210.4
+        },
+        {
+          "month": "2026-11",
+          "regular": 177.3
+        }
+      ]
+    },
+    {
+      "geo": "Yellowknife, Northwest Territories",
+      "regular": 173.0,
+      "premium": 198.0,
+      "diesel": 233.6,
+      "momPct": -4.0,
+      "yoyPct": 19.9,
+      "prevRegular": 180.3,
+      "yearAgoRegular": 144.3,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 144.3
+        },
+        {
+          "month": "2025-12",
+          "regular": 139.3
+        },
+        {
+          "month": "2026-01",
+          "regular": 133.9
+        },
+        {
+          "month": "2026-02",
+          "regular": 133.4
+        },
+        {
+          "month": "2026-03",
+          "regular": 156.0
+        },
+        {
+          "month": "2026-04",
+          "regular": 178.6
+        },
+        {
+          "month": "2026-05",
+          "regular": 197.0
+        },
+        {
+          "month": "2026-06",
+          "regular": 181.4
+        },
+        {
+          "month": "2026-07",
+          "regular": 180.9
+        },
+        {
+          "month": "2026-08",
+          "regular": 180.5
+        },
+        {
+          "month": "2026-09",
+          "regular": 181.3
+        },
+        {
+          "month": "2026-10",
+          "regular": 180.3
+        },
+        {
+          "month": "2026-11",
+          "regular": 173.0
+        }
+      ]
+    },
+    {
+      "geo": "Qu\u00e9bec, Quebec",
+      "regular": 170.1,
+      "premium": 196.8,
+      "diesel": 274.5,
+      "momPct": -10.7,
+      "yoyPct": 13.1,
+      "prevRegular": 190.4,
+      "yearAgoRegular": 150.4,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 150.4
+        },
+        {
+          "month": "2025-12",
+          "regular": 147.0
+        },
+        {
+          "month": "2026-01",
+          "regular": 141.2
+        },
+        {
+          "month": "2026-02",
+          "regular": 142.6
+        },
+        {
+          "month": "2026-03",
+          "regular": 167.4
+        },
+        {
+          "month": "2026-04",
+          "regular": 189.7
+        },
+        {
+          "month": "2026-05",
+          "regular": 193.8
+        },
+        {
+          "month": "2026-06",
+          "regular": 177.5
+        },
+        {
+          "month": "2026-07",
+          "regular": 180.5
+        },
+        {
+          "month": "2026-08",
+          "regular": 181.8
+        },
+        {
+          "month": "2026-09",
+          "regular": 195.0
+        },
+        {
+          "month": "2026-10",
+          "regular": 190.4
+        },
+        {
+          "month": "2026-11",
+          "regular": 170.1
+        }
+      ]
+    },
+    {
+      "geo": "Montr\u00e9al, Quebec",
+      "regular": 168.8,
+      "premium": 195.8,
+      "diesel": 271.0,
+      "momPct": -12.1,
+      "yoyPct": 8.3,
+      "prevRegular": 192.1,
+      "yearAgoRegular": 155.8,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 155.8
+        },
+        {
+          "month": "2025-12",
+          "regular": 146.6
+        },
+        {
+          "month": "2026-01",
+          "regular": 146.3
+        },
+        {
+          "month": "2026-02",
+          "regular": 150.0
+        },
+        {
+          "month": "2026-03",
+          "regular": 178.8
+        },
+        {
+          "month": "2026-04",
+          "regular": 190.3
+        },
+        {
+          "month": "2026-05",
+          "regular": 197.1
+        },
+        {
+          "month": "2026-06",
+          "regular": 179.0
+        },
+        {
+          "month": "2026-07",
+          "regular": 187.4
+        },
+        {
+          "month": "2026-08",
+          "regular": 184.9
+        },
+        {
+          "month": "2026-09",
+          "regular": 198.4
+        },
+        {
+          "month": "2026-10",
+          "regular": 192.1
+        },
+        {
+          "month": "2026-11",
+          "regular": 168.8
+        }
+      ]
+    },
+    {
+      "geo": "Charlottetown and Summerside, Prince Edward Island",
+      "regular": 167.8,
+      "premium": 186.7,
+      "diesel": 239.5,
+      "momPct": -14.6,
+      "yoyPct": 13.9,
+      "prevRegular": 196.4,
+      "yearAgoRegular": 147.3,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 147.3
+        },
+        {
+          "month": "2025-12",
+          "regular": 141.8
+        },
+        {
+          "month": "2026-01",
+          "regular": 141.3
+        },
+        {
+          "month": "2026-02",
+          "regular": 147.5
+        },
+        {
+          "month": "2026-03",
+          "regular": 173.5
+        },
+        {
+          "month": "2026-04",
+          "regular": 188.2
+        },
+        {
+          "month": "2026-05",
+          "regular": 199.1
+        },
+        {
+          "month": "2026-06",
+          "regular": 182.9
+        },
+        {
+          "month": "2026-07",
+          "regular": 192.3
+        },
+        {
+          "month": "2026-08",
+          "regular": 188.5
+        },
+        {
+          "month": "2026-09",
+          "regular": 206.7
+        },
+        {
+          "month": "2026-10",
+          "regular": 196.4
+        },
+        {
+          "month": "2026-11",
+          "regular": 167.8
+        }
+      ]
+    },
+    {
+      "geo": "Saint John, New Brunswick",
+      "regular": 163.8,
+      "premium": 196.1,
+      "diesel": 247.6,
+      "momPct": -12.2,
+      "yoyPct": 10.2,
+      "prevRegular": 186.5,
+      "yearAgoRegular": 148.7,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 148.7
+        },
+        {
+          "month": "2025-12",
+          "regular": 136.4
+        },
+        {
+          "month": "2026-01",
+          "regular": 130.0
+        },
+        {
+          "month": "2026-02",
+          "regular": 134.7
+        },
+        {
+          "month": "2026-03",
+          "regular": 159.0
+        },
+        {
+          "month": "2026-04",
+          "regular": 178.3
+        },
+        {
+          "month": "2026-05",
+          "regular": 191.1
+        },
+        {
+          "month": "2026-06",
+          "regular": 172.6
+        },
+        {
+          "month": "2026-07",
+          "regular": 180.6
+        },
+        {
+          "month": "2026-08",
+          "regular": 179.4
+        },
+        {
+          "month": "2026-09",
+          "regular": 192.5
+        },
+        {
+          "month": "2026-10",
+          "regular": 186.5
+        },
+        {
+          "month": "2026-11",
+          "regular": 163.8
+        }
+      ]
+    },
+    {
+      "geo": "Halifax, Nova Scotia",
+      "regular": 163.4,
+      "premium": 181.3,
+      "diesel": 243.4,
+      "momPct": -13.5,
+      "yoyPct": 14.1,
+      "prevRegular": 188.9,
+      "yearAgoRegular": 143.2,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 143.2
+        },
+        {
+          "month": "2025-12",
+          "regular": 132.3
+        },
+        {
+          "month": "2026-01",
+          "regular": 130.3
+        },
+        {
+          "month": "2026-02",
+          "regular": 136.5
+        },
+        {
+          "month": "2026-03",
+          "regular": 163.5
+        },
+        {
+          "month": "2026-04",
+          "regular": 179.8
+        },
+        {
+          "month": "2026-05",
+          "regular": 190.8
+        },
+        {
+          "month": "2026-06",
+          "regular": 170.9
+        },
+        {
+          "month": "2026-07",
+          "regular": 184.2
+        },
+        {
+          "month": "2026-08",
+          "regular": 181.4
+        },
+        {
+          "month": "2026-09",
+          "regular": 193.2
+        },
+        {
+          "month": "2026-10",
+          "regular": 188.9
+        },
+        {
+          "month": "2026-11",
+          "regular": 163.4
+        }
+      ]
+    },
+    {
+      "geo": "Thunder Bay, Ontario",
+      "regular": 156.8,
+      "premium": 187.5,
+      "diesel": null,
+      "momPct": -14.6,
+      "yoyPct": 17.5,
+      "prevRegular": 183.7,
+      "yearAgoRegular": 133.4,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 133.4
+        },
+        {
+          "month": "2025-12",
+          "regular": 118.7
+        },
+        {
+          "month": "2026-01",
+          "regular": 122.9
+        },
+        {
+          "month": "2026-02",
+          "regular": 124.2
+        },
+        {
+          "month": "2026-03",
+          "regular": 160.1
+        },
+        {
+          "month": "2026-04",
+          "regular": 175.0
+        },
+        {
+          "month": "2026-05",
+          "regular": 189.6
+        },
+        {
+          "month": "2026-06",
+          "regular": 167.8
+        },
+        {
+          "month": "2026-07",
+          "regular": 175.3
+        },
+        {
+          "month": "2026-08",
+          "regular": 172.0
+        },
+        {
+          "month": "2026-09",
+          "regular": 175.8
+        },
+        {
+          "month": "2026-10",
+          "regular": 183.7
+        },
+        {
+          "month": "2026-11",
+          "regular": 156.8
+        }
+      ]
+    },
+    {
+      "geo": "Toronto, Ontario",
+      "regular": 155.9,
+      "premium": 187.4,
+      "diesel": 231.0,
+      "momPct": -12.9,
+      "yoyPct": 13.8,
+      "prevRegular": 179.0,
+      "yearAgoRegular": 137.0,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 137.0
+        },
+        {
+          "month": "2025-12",
+          "regular": 126.0
+        },
+        {
+          "month": "2026-01",
+          "regular": 127.3
+        },
+        {
+          "month": "2026-02",
+          "regular": 132.2
+        },
+        {
+          "month": "2026-03",
+          "regular": 161.4
+        },
+        {
+          "month": "2026-04",
+          "regular": 176.6
+        },
+        {
+          "month": "2026-05",
+          "regular": 186.9
+        },
+        {
+          "month": "2026-06",
+          "regular": 165.4
+        },
+        {
+          "month": "2026-07",
+          "regular": 172.7
+        },
+        {
+          "month": "2026-08",
+          "regular": 170.3
+        },
+        {
+          "month": "2026-09",
+          "regular": 183.7
+        },
+        {
+          "month": "2026-10",
+          "regular": 179.0
+        },
+        {
+          "month": "2026-11",
+          "regular": 155.9
+        }
+      ]
+    },
+    {
+      "geo": "Canada",
+      "regular": 155.0,
+      "premium": null,
+      "diesel": null,
+      "momPct": -13.7,
+      "yoyPct": 11.0,
+      "prevRegular": 179.6,
+      "yearAgoRegular": 139.6,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 139.6
+        },
+        {
+          "month": "2025-12",
+          "regular": 129.6
+        },
+        {
+          "month": "2026-01",
+          "regular": 130.4
+        },
+        {
+          "month": "2026-02",
+          "regular": 134.9
+        },
+        {
+          "month": "2026-03",
+          "regular": 164.2
+        },
+        {
+          "month": "2026-04",
+          "regular": 178.8
+        },
+        {
+          "month": "2026-05",
+          "regular": 188.7
+        },
+        {
+          "month": "2026-06",
+          "regular": 169.4
+        },
+        {
+          "month": "2026-07",
+          "regular": 175.5
+        },
+        {
+          "month": "2026-08",
+          "regular": 173.8
+        },
+        {
+          "month": "2026-09",
+          "regular": 184.3
+        },
+        {
+          "month": "2026-10",
+          "regular": 179.6
+        },
+        {
+          "month": "2026-11",
+          "regular": 155.0
+        }
+      ]
+    },
+    {
+      "geo": "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
+      "regular": 149.8,
+      "premium": 180.3,
+      "diesel": 236.0,
+      "momPct": -13.3,
+      "yoyPct": 10.1,
+      "prevRegular": 172.8,
+      "yearAgoRegular": 136.1,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 136.1
+        },
+        {
+          "month": "2025-12",
+          "regular": 125.0
+        },
+        {
+          "month": "2026-01",
+          "regular": 126.3
+        },
+        {
+          "month": "2026-02",
+          "regular": 131.5
+        },
+        {
+          "month": "2026-03",
+          "regular": 161.0
+        },
+        {
+          "month": "2026-04",
+          "regular": 176.0
+        },
+        {
+          "month": "2026-05",
+          "regular": 186.2
+        },
+        {
+          "month": "2026-06",
+          "regular": 164.7
+        },
+        {
+          "month": "2026-07",
+          "regular": 170.8
+        },
+        {
+          "month": "2026-08",
+          "regular": 165.0
+        },
+        {
+          "month": "2026-09",
+          "regular": 178.4
+        },
+        {
+          "month": "2026-10",
+          "regular": 172.8
+        },
+        {
+          "month": "2026-11",
+          "regular": 149.8
+        }
+      ]
+    },
+    {
+      "geo": "Saskatoon, Saskatchewan",
+      "regular": 144.4,
+      "premium": 170.9,
+      "diesel": 234.5,
+      "momPct": -17.2,
+      "yoyPct": 14.2,
+      "prevRegular": 174.5,
+      "yearAgoRegular": 126.4,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 126.4
+        },
+        {
+          "month": "2025-12",
+          "regular": 116.9
+        },
+        {
+          "month": "2026-01",
+          "regular": 119.7
+        },
+        {
+          "month": "2026-02",
+          "regular": 123.3
+        },
+        {
+          "month": "2026-03",
+          "regular": 157.2
+        },
+        {
+          "month": "2026-04",
+          "regular": 169.9
+        },
+        {
+          "month": "2026-05",
+          "regular": 182.9
+        },
+        {
+          "month": "2026-06",
+          "regular": 163.9
+        },
+        {
+          "month": "2026-07",
+          "regular": 167.4
+        },
+        {
+          "month": "2026-08",
+          "regular": 163.7
+        },
+        {
+          "month": "2026-09",
+          "regular": 175.5
+        },
+        {
+          "month": "2026-10",
+          "regular": 174.5
+        },
+        {
+          "month": "2026-11",
+          "regular": 144.4
+        }
+      ]
+    },
+    {
+      "geo": "Winnipeg, Manitoba",
+      "regular": 140.7,
+      "premium": 167.0,
+      "diesel": 239.0,
+      "momPct": -18.7,
+      "yoyPct": 7.7,
+      "prevRegular": 173.0,
+      "yearAgoRegular": 130.6,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 130.6
+        },
+        {
+          "month": "2025-12",
+          "regular": 116.8
+        },
+        {
+          "month": "2026-01",
+          "regular": 119.0
+        },
+        {
+          "month": "2026-02",
+          "regular": 123.3
+        },
+        {
+          "month": "2026-03",
+          "regular": 155.7
+        },
+        {
+          "month": "2026-04",
+          "regular": 171.2
+        },
+        {
+          "month": "2026-05",
+          "regular": 178.9
+        },
+        {
+          "month": "2026-06",
+          "regular": 159.2
+        },
+        {
+          "month": "2026-07",
+          "regular": 166.2
+        },
+        {
+          "month": "2026-08",
+          "regular": 166.9
+        },
+        {
+          "month": "2026-09",
+          "regular": 171.5
+        },
+        {
+          "month": "2026-10",
+          "regular": 173.0
+        },
+        {
+          "month": "2026-11",
+          "regular": 140.7
+        }
+      ]
+    },
+    {
+      "geo": "Regina, Saskatchewan",
+      "regular": 139.6,
+      "premium": 165.5,
+      "diesel": 232.8,
+      "momPct": -22.0,
+      "yoyPct": 8.1,
+      "prevRegular": 178.9,
+      "yearAgoRegular": 129.1,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 129.1
+        },
+        {
+          "month": "2025-12",
+          "regular": 125.9
+        },
+        {
+          "month": "2026-01",
+          "regular": 122.2
+        },
+        {
+          "month": "2026-02",
+          "regular": 127.3
+        },
+        {
+          "month": "2026-03",
+          "regular": 155.3
+        },
+        {
+          "month": "2026-04",
+          "regular": 170.7
+        },
+        {
+          "month": "2026-05",
+          "regular": 184.3
+        },
+        {
+          "month": "2026-06",
+          "regular": 166.2
+        },
+        {
+          "month": "2026-07",
+          "regular": 168.1
+        },
+        {
+          "month": "2026-08",
+          "regular": 167.5
+        },
+        {
+          "month": "2026-09",
+          "regular": 174.0
+        },
+        {
+          "month": "2026-10",
+          "regular": 178.9
+        },
+        {
+          "month": "2026-11",
+          "regular": 139.6
+        }
+      ]
+    },
+    {
+      "geo": "Calgary, Alberta",
+      "regular": 127.6,
+      "premium": 153.9,
+      "diesel": 213.7,
+      "momPct": -19.2,
+      "yoyPct": 0.8,
+      "prevRegular": 157.9,
+      "yearAgoRegular": 126.6,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 126.6
+        },
+        {
+          "month": "2025-12",
+          "regular": 114.9
+        },
+        {
+          "month": "2026-01",
+          "regular": 121.6
+        },
+        {
+          "month": "2026-02",
+          "regular": 122.1
+        },
+        {
+          "month": "2026-03",
+          "regular": 155.0
+        },
+        {
+          "month": "2026-04",
+          "regular": 164.3
+        },
+        {
+          "month": "2026-05",
+          "regular": 176.9
+        },
+        {
+          "month": "2026-06",
+          "regular": 161.8
+        },
+        {
+          "month": "2026-07",
+          "regular": 168.2
+        },
+        {
+          "month": "2026-08",
+          "regular": 162.3
+        },
+        {
+          "month": "2026-09",
+          "regular": 167.3
+        },
+        {
+          "month": "2026-10",
+          "regular": 157.9
+        },
+        {
+          "month": "2026-11",
+          "regular": 127.6
+        }
+      ]
+    },
+    {
+      "geo": "Edmonton, Alberta",
+      "regular": 126.0,
+      "premium": 153.4,
+      "diesel": 217.5,
+      "momPct": -19.0,
+      "yoyPct": 2.8,
+      "prevRegular": 155.5,
+      "yearAgoRegular": 122.6,
+      "history": [
+        {
+          "month": "2025-11",
+          "regular": 122.6
+        },
+        {
+          "month": "2025-12",
+          "regular": 112.4
+        },
+        {
+          "month": "2026-01",
+          "regular": 118.9
+        },
+        {
+          "month": "2026-02",
+          "regular": 118.5
+        },
+        {
+          "month": "2026-03",
+          "regular": 151.2
+        },
+        {
+          "month": "2026-04",
+          "regular": 161.6
+        },
+        {
+          "month": "2026-05",
+          "regular": 172.9
+        },
+        {
+          "month": "2026-06",
+          "regular": 154.6
+        },
+        {
+          "month": "2026-07",
+          "regular": 162.5
+        },
+        {
+          "month": "2026-08",
+          "regular": 160.3
+        },
+        {
+          "month": "2026-09",
+          "regular": 162.5
+        },
+        {
+          "month": "2026-10",
+          "regular": 155.5
+        },
+        {
+          "month": "2026-11",
+          "regular": 126.0
+        }
+      ]
+    }
+  ]
+}

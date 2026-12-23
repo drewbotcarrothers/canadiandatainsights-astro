@@ -1,0 +1,868 @@
+{
+  "retrieved": "2026-12-23",
+  "latestQuarter": "2026-07",
+  "rollingQuarters": [
+    "2025-10",
+    "2026-01",
+    "2026-04",
+    "2026-07"
+  ],
+  "tableId": "17-10-0045-01",
+  "title": "Estimates of interprovincial migrants by province or territory of origin and destination, quarterly",
+  "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710004501",
+  "provinces": [
+    {
+      "province": "Alberta",
+      "inMigrants12m": 77590,
+      "outMigrants12m": 57236,
+      "net12m": 20354,
+      "prevNet12m": 22320,
+      "netLatestQuarter": 4442,
+      "topOrigins": [
+        {
+          "province": "Ontario",
+          "count": 26001
+        },
+        {
+          "province": "British Columbia",
+          "count": 22749
+        },
+        {
+          "province": "Saskatchewan",
+          "count": 9900
+        },
+        {
+          "province": "Manitoba",
+          "count": 5984
+        },
+        {
+          "province": "Quebec",
+          "count": 4443
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "British Columbia",
+          "count": 22415
+        },
+        {
+          "province": "Ontario",
+          "count": 15744
+        },
+        {
+          "province": "Saskatchewan",
+          "count": 7129
+        },
+        {
+          "province": "Manitoba",
+          "count": 2674
+        },
+        {
+          "province": "Quebec",
+          "count": 2553
+        }
+      ]
+    },
+    {
+      "province": "British Columbia",
+      "inMigrants12m": 60935,
+      "outMigrants12m": 49405,
+      "net12m": 11530,
+      "prevNet12m": 5163,
+      "netLatestQuarter": 6025,
+      "topOrigins": [
+        {
+          "province": "Alberta",
+          "count": 22415
+        },
+        {
+          "province": "Ontario",
+          "count": 21175
+        },
+        {
+          "province": "Quebec",
+          "count": 4220
+        },
+        {
+          "province": "Manitoba",
+          "count": 4158
+        },
+        {
+          "province": "Saskatchewan",
+          "count": 3841
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Alberta",
+          "count": 22749
+        },
+        {
+          "province": "Ontario",
+          "count": 14765
+        },
+        {
+          "province": "Saskatchewan",
+          "count": 2619
+        },
+        {
+          "province": "Quebec",
+          "count": 2485
+        },
+        {
+          "province": "Manitoba",
+          "count": 2329
+        }
+      ]
+    },
+    {
+      "province": "Nova Scotia",
+      "inMigrants12m": 18648,
+      "outMigrants12m": 16079,
+      "net12m": 2569,
+      "prevNet12m": 6238,
+      "netLatestQuarter": -691,
+      "topOrigins": [
+        {
+          "province": "Ontario",
+          "count": 8102
+        },
+        {
+          "province": "New Brunswick",
+          "count": 2393
+        },
+        {
+          "province": "Alberta",
+          "count": 2275
+        },
+        {
+          "province": "British Columbia",
+          "count": 1770
+        },
+        {
+          "province": "Quebec",
+          "count": 1120
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Ontario",
+          "count": 6586
+        },
+        {
+          "province": "Alberta",
+          "count": 2716
+        },
+        {
+          "province": "New Brunswick",
+          "count": 2052
+        },
+        {
+          "province": "British Columbia",
+          "count": 1596
+        },
+        {
+          "province": "Quebec",
+          "count": 841
+        }
+      ]
+    },
+    {
+      "province": "Yukon",
+      "inMigrants12m": 1975,
+      "outMigrants12m": 1544,
+      "net12m": 431,
+      "prevNet12m": 343,
+      "netLatestQuarter": -85,
+      "topOrigins": [
+        {
+          "province": "British Columbia",
+          "count": 580
+        },
+        {
+          "province": "Alberta",
+          "count": 456
+        },
+        {
+          "province": "Ontario",
+          "count": 399
+        },
+        {
+          "province": "Quebec",
+          "count": 172
+        },
+        {
+          "province": "Northwest Territories",
+          "count": 136
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "British Columbia",
+          "count": 639
+        },
+        {
+          "province": "Alberta",
+          "count": 227
+        },
+        {
+          "province": "Ontario",
+          "count": 216
+        },
+        {
+          "province": "Quebec",
+          "count": 115
+        },
+        {
+          "province": "Saskatchewan",
+          "count": 105
+        }
+      ]
+    },
+    {
+      "province": "Newfoundland and Labrador",
+      "inMigrants12m": 7068,
+      "outMigrants12m": 6646,
+      "net12m": 422,
+      "prevNet12m": 1616,
+      "netLatestQuarter": -663,
+      "topOrigins": [
+        {
+          "province": "Ontario",
+          "count": 3006
+        },
+        {
+          "province": "Alberta",
+          "count": 1463
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 686
+        },
+        {
+          "province": "British Columbia",
+          "count": 582
+        },
+        {
+          "province": "New Brunswick",
+          "count": 380
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Ontario",
+          "count": 1903
+        },
+        {
+          "province": "Alberta",
+          "count": 1645
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 1053
+        },
+        {
+          "province": "British Columbia",
+          "count": 919
+        },
+        {
+          "province": "New Brunswick",
+          "count": 462
+        }
+      ]
+    },
+    {
+      "province": "Nunavut",
+      "inMigrants12m": 1518,
+      "outMigrants12m": 1205,
+      "net12m": 313,
+      "prevNet12m": -42,
+      "netLatestQuarter": -22,
+      "topOrigins": [
+        {
+          "province": "Ontario",
+          "count": 665
+        },
+        {
+          "province": "Alberta",
+          "count": 206
+        },
+        {
+          "province": "Quebec",
+          "count": 151
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 109
+        },
+        {
+          "province": "Manitoba",
+          "count": 98
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Ontario",
+          "count": 494
+        },
+        {
+          "province": "Alberta",
+          "count": 200
+        },
+        {
+          "province": "Quebec",
+          "count": 115
+        },
+        {
+          "province": "Manitoba",
+          "count": 72
+        },
+        {
+          "province": "Northwest Territories",
+          "count": 70
+        }
+      ]
+    },
+    {
+      "province": "New Brunswick",
+      "inMigrants12m": 13463,
+      "outMigrants12m": 13290,
+      "net12m": 173,
+      "prevNet12m": 4176,
+      "netLatestQuarter": -420,
+      "topOrigins": [
+        {
+          "province": "Ontario",
+          "count": 5263
+        },
+        {
+          "province": "Quebec",
+          "count": 2478
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 2052
+        },
+        {
+          "province": "Alberta",
+          "count": 1254
+        },
+        {
+          "province": "British Columbia",
+          "count": 848
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Ontario",
+          "count": 4217
+        },
+        {
+          "province": "Quebec",
+          "count": 2517
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 2393
+        },
+        {
+          "province": "Alberta",
+          "count": 2144
+        },
+        {
+          "province": "British Columbia",
+          "count": 969
+        }
+      ]
+    },
+    {
+      "province": "Prince Edward Island",
+      "inMigrants12m": 4028,
+      "outMigrants12m": 4497,
+      "net12m": -469,
+      "prevNet12m": 891,
+      "netLatestQuarter": 44,
+      "topOrigins": [
+        {
+          "province": "Ontario",
+          "count": 1615
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 684
+        },
+        {
+          "province": "Quebec",
+          "count": 432
+        },
+        {
+          "province": "Alberta",
+          "count": 416
+        },
+        {
+          "province": "British Columbia",
+          "count": 414
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Ontario",
+          "count": 1409
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 804
+        },
+        {
+          "province": "Quebec",
+          "count": 602
+        },
+        {
+          "province": "Alberta",
+          "count": 539
+        },
+        {
+          "province": "British Columbia",
+          "count": 482
+        }
+      ]
+    },
+    {
+      "province": "Northwest Territories",
+      "inMigrants12m": 1684,
+      "outMigrants12m": 2422,
+      "net12m": -738,
+      "prevNet12m": -278,
+      "netLatestQuarter": -118,
+      "topOrigins": [
+        {
+          "province": "Alberta",
+          "count": 651
+        },
+        {
+          "province": "Ontario",
+          "count": 395
+        },
+        {
+          "province": "British Columbia",
+          "count": 194
+        },
+        {
+          "province": "Newfoundland and Labrador",
+          "count": 81
+        },
+        {
+          "province": "Nunavut",
+          "count": 70
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Alberta",
+          "count": 1042
+        },
+        {
+          "province": "British Columbia",
+          "count": 476
+        },
+        {
+          "province": "Ontario",
+          "count": 232
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 145
+        },
+        {
+          "province": "Yukon",
+          "count": 136
+        }
+      ]
+    },
+    {
+      "province": "Saskatchewan",
+      "inMigrants12m": 18159,
+      "outMigrants12m": 21512,
+      "net12m": -3353,
+      "prevNet12m": -3596,
+      "netLatestQuarter": -1875,
+      "topOrigins": [
+        {
+          "province": "Alberta",
+          "count": 7129
+        },
+        {
+          "province": "Ontario",
+          "count": 5187
+        },
+        {
+          "province": "British Columbia",
+          "count": 2619
+        },
+        {
+          "province": "Manitoba",
+          "count": 1960
+        },
+        {
+          "province": "Quebec",
+          "count": 505
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Alberta",
+          "count": 9900
+        },
+        {
+          "province": "Ontario",
+          "count": 4640
+        },
+        {
+          "province": "British Columbia",
+          "count": 3841
+        },
+        {
+          "province": "Manitoba",
+          "count": 1728
+        },
+        {
+          "province": "Quebec",
+          "count": 591
+        }
+      ]
+    },
+    {
+      "province": "Manitoba",
+      "inMigrants12m": 14196,
+      "outMigrants12m": 20248,
+      "net12m": -6052,
+      "prevNet12m": -3136,
+      "netLatestQuarter": -2416,
+      "topOrigins": [
+        {
+          "province": "Ontario",
+          "count": 5766
+        },
+        {
+          "province": "Alberta",
+          "count": 2674
+        },
+        {
+          "province": "British Columbia",
+          "count": 2329
+        },
+        {
+          "province": "Saskatchewan",
+          "count": 1728
+        },
+        {
+          "province": "Quebec",
+          "count": 757
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Alberta",
+          "count": 5984
+        },
+        {
+          "province": "Ontario",
+          "count": 5833
+        },
+        {
+          "province": "British Columbia",
+          "count": 4158
+        },
+        {
+          "province": "Saskatchewan",
+          "count": 1960
+        },
+        {
+          "province": "Quebec",
+          "count": 837
+        }
+      ]
+    },
+    {
+      "province": "Quebec",
+      "inMigrants12m": 29585,
+      "outMigrants12m": 37789,
+      "net12m": -8204,
+      "prevNet12m": -9213,
+      "netLatestQuarter": -3448,
+      "topOrigins": [
+        {
+          "province": "Ontario",
+          "count": 18590
+        },
+        {
+          "province": "Alberta",
+          "count": 2553
+        },
+        {
+          "province": "New Brunswick",
+          "count": 2517
+        },
+        {
+          "province": "British Columbia",
+          "count": 2485
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 841
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Ontario",
+          "count": 23149
+        },
+        {
+          "province": "Alberta",
+          "count": 4443
+        },
+        {
+          "province": "British Columbia",
+          "count": 4220
+        },
+        {
+          "province": "New Brunswick",
+          "count": 2478
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 1120
+        }
+      ]
+    },
+    {
+      "province": "Ontario",
+      "inMigrants12m": 79188,
+      "outMigrants12m": 96164,
+      "net12m": -16976,
+      "prevNet12m": -24482,
+      "netLatestQuarter": -773,
+      "topOrigins": [
+        {
+          "province": "Quebec",
+          "count": 23149
+        },
+        {
+          "province": "Alberta",
+          "count": 15744
+        },
+        {
+          "province": "British Columbia",
+          "count": 14765
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 6586
+        },
+        {
+          "province": "Manitoba",
+          "count": 5833
+        }
+      ],
+      "topDestinations": [
+        {
+          "province": "Alberta",
+          "count": 26001
+        },
+        {
+          "province": "British Columbia",
+          "count": 21175
+        },
+        {
+          "province": "Quebec",
+          "count": 18590
+        },
+        {
+          "province": "Nova Scotia",
+          "count": 8102
+        },
+        {
+          "province": "Manitoba",
+          "count": 5766
+        }
+      ]
+    }
+  ],
+  "topCorridors": [
+    {
+      "origin": "Ontario",
+      "destination": "Alberta",
+      "movedToDest": 26001,
+      "movedToOrigin": 15744,
+      "netFlow": 10257
+    },
+    {
+      "origin": "Ontario",
+      "destination": "British Columbia",
+      "movedToDest": 21175,
+      "movedToOrigin": 14765,
+      "netFlow": 6410
+    },
+    {
+      "origin": "Quebec",
+      "destination": "Ontario",
+      "movedToDest": 23149,
+      "movedToOrigin": 18590,
+      "netFlow": 4559
+    },
+    {
+      "origin": "Manitoba",
+      "destination": "Alberta",
+      "movedToDest": 5984,
+      "movedToOrigin": 2674,
+      "netFlow": 3310
+    },
+    {
+      "origin": "Saskatchewan",
+      "destination": "Alberta",
+      "movedToDest": 9900,
+      "movedToOrigin": 7129,
+      "netFlow": 2771
+    },
+    {
+      "origin": "Quebec",
+      "destination": "Alberta",
+      "movedToDest": 4443,
+      "movedToOrigin": 2553,
+      "netFlow": 1890
+    },
+    {
+      "origin": "Manitoba",
+      "destination": "British Columbia",
+      "movedToDest": 4158,
+      "movedToOrigin": 2329,
+      "netFlow": 1829
+    },
+    {
+      "origin": "Quebec",
+      "destination": "British Columbia",
+      "movedToDest": 4220,
+      "movedToOrigin": 2485,
+      "netFlow": 1735
+    },
+    {
+      "origin": "Ontario",
+      "destination": "Nova Scotia",
+      "movedToDest": 8102,
+      "movedToOrigin": 6586,
+      "netFlow": 1516
+    },
+    {
+      "origin": "Saskatchewan",
+      "destination": "British Columbia",
+      "movedToDest": 3841,
+      "movedToOrigin": 2619,
+      "netFlow": 1222
+    },
+    {
+      "origin": "Ontario",
+      "destination": "Newfoundland and Labrador",
+      "movedToDest": 3006,
+      "movedToOrigin": 1903,
+      "netFlow": 1103
+    },
+    {
+      "origin": "Ontario",
+      "destination": "New Brunswick",
+      "movedToDest": 5263,
+      "movedToOrigin": 4217,
+      "netFlow": 1046
+    },
+    {
+      "origin": "New Brunswick",
+      "destination": "Alberta",
+      "movedToDest": 2144,
+      "movedToOrigin": 1254,
+      "netFlow": 890
+    },
+    {
+      "origin": "Ontario",
+      "destination": "Saskatchewan",
+      "movedToDest": 5187,
+      "movedToOrigin": 4640,
+      "netFlow": 547
+    },
+    {
+      "origin": "Nova Scotia",
+      "destination": "Alberta",
+      "movedToDest": 2716,
+      "movedToOrigin": 2275,
+      "netFlow": 441
+    },
+    {
+      "origin": "Northwest Territories",
+      "destination": "Alberta",
+      "movedToDest": 1042,
+      "movedToOrigin": 651,
+      "netFlow": 391
+    },
+    {
+      "origin": "Newfoundland and Labrador",
+      "destination": "Nova Scotia",
+      "movedToDest": 1053,
+      "movedToOrigin": 686,
+      "netFlow": 367
+    },
+    {
+      "origin": "New Brunswick",
+      "destination": "Nova Scotia",
+      "movedToDest": 2393,
+      "movedToOrigin": 2052,
+      "netFlow": 341
+    },
+    {
+      "origin": "Newfoundland and Labrador",
+      "destination": "British Columbia",
+      "movedToDest": 919,
+      "movedToOrigin": 582,
+      "netFlow": 337
+    },
+    {
+      "origin": "British Columbia",
+      "destination": "Alberta",
+      "movedToDest": 22749,
+      "movedToOrigin": 22415,
+      "netFlow": 334
+    },
+    {
+      "origin": "Northwest Territories",
+      "destination": "British Columbia",
+      "movedToDest": 476,
+      "movedToOrigin": 194,
+      "netFlow": 282
+    },
+    {
+      "origin": "Quebec",
+      "destination": "Nova Scotia",
+      "movedToDest": 1120,
+      "movedToOrigin": 841,
+      "netFlow": 279
+    },
+    {
+      "origin": "Manitoba",
+      "destination": "Saskatchewan",
+      "movedToDest": 1960,
+      "movedToOrigin": 1728,
+      "netFlow": 232
+    },
+    {
+      "origin": "Alberta",
+      "destination": "Yukon",
+      "movedToDest": 456,
+      "movedToOrigin": 227,
+      "netFlow": 229
+    },
+    {
+      "origin": "Manitoba",
+      "destination": "Nova Scotia",
+      "movedToDest": 620,
+      "movedToOrigin": 411,
+      "netFlow": 209
+    }
+  ]
+}
