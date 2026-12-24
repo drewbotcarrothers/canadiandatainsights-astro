@@ -25,6 +25,59 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Bank of Canada Confirms Holiday Cash-Withdrawal Surge as Notes in Circulation Hit a Record $127.5B — While 78% of Canadians Keep Zero Emergency Cash at Home",
+    slug: "canadian-news-roundup-2026-12-24",
+    date: "December 24, 2026",
+    category: "News",
+    readTime: "4 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-24.webp",
+    chartType: 'bar',
+    chartTitle: "Bank of Canada notes in circulation, mid-December 2019–2026 ($ billions, weekly B2 series V36625)",
+    chartData: [
+      { name: "Dec 2019", value: 91.5 },
+      { name: "Dec 2020", value: 105.2 },
+      { name: "Dec 2021", value: 113.0 },
+      { name: "Dec 2022", value: 116.9 },
+      { name: "Dec 2023", value: 117.3 },
+      { name: "Dec 2024", value: 119.9 },
+      { name: "Dec 2025", value: 122.8 },
+      { name: "Dec 2026", value: 127.5 },
+    ],
+    excerpt: "The Bank of Canada confirmed Wednesday that physical cash withdrawals have climbed 'over and above regular holiday demand' after Ottawa's 72-hour cyberattack checklist — leaving some TD and Desjardins branches temporarily short on bills. Our check of Bank of Canada data shows why branches were caught off guard: notes in circulation were already at a record $127.5B, Christmas week normally adds $1.0B–$1.6B in seven days, and 78% of Canadians keep zero emergency cash at home.",
+    content: `
+<p><strong>TL;DR:</strong> The <strong>Bank of Canada</strong> acknowledged on Wednesday evening that demand for physical cash has surged <em>"over and above regular holiday demand"</em> after Ottawa advised Canadians on Dec. 15 to keep <strong>72 hours of cash on hand</strong> — specifically small bills — in case AI-fuelled cyberattacks disrupt digital payments. Some bank branches and ATMs (including <strong>TD</strong> and <strong>Desjardins</strong> locations) temporarily ran low on cash or imposed withdrawal limits, especially on <strong>$5 and $10 bills</strong>. Our check of two primary Bank of Canada datasets shows why a routine preparedness tip created branch bottlenecks right before Christmas: physical notes in circulation were already at an <strong>all-time record $127.51 billion</strong> on Dec. 16, the final week before Christmas normally pulls an extra <strong>$1.0 billion to $1.6 billion</strong> out of the system on its own, and <strong>78% of Canadians keep zero emergency cash at home</strong>.</p>
+
+<h2 id="boc-cash-withdrawal-rush-record-notes">What happened at Canadian banks this week</h2>
+<ul>
+<li><strong>The central bank's confirmation:</strong> In a statement reported by <a href="https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/" target="_blank" rel="noopener">Global News</a> on Wednesday night, the Bank of Canada confirmed withdrawals are running above seasonal norms and said it is working with financial institutions to deliver more bills — emphasizing it <em>"has adequate cash on hand to meet this increased demand."</em></li>
+<li><strong>Branch and ATM bottlenecks:</strong> <a href="https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491" target="_blank" rel="noopener">CBC News</a> and Global News reported temporary cash shortages, withdrawal limits, and missing $5 and $10 bills at some branches and ATMs, including Desjardins locations in Quebec on Sunday and Monday evenings and a TD branch in Fraserville, Ont., before restocking resumed.</li>
+<li><strong>The two-step messaging spark:</strong> Ottawa published its "digital disruptions" checklist on <strong>Dec. 15 at 11 a.m. ET</strong> — giving major banks only a few hours' notice in an embargoed morning briefing, according to a Finance official cited by Global News. Days later, the <strong>Canada Deposit Insurance Corporation (CDIC)</strong> posted that deposit insurance does not cover losses from cyberattacks or fraud, sparking confusion until CDIC apologized and Finance Minister François-Philippe Champagne reiterated that Ottawa stands behind Canadian deposits.</li>
+<li><strong>Illiquidity vs. insolvency:</strong> University of Waterloo finance professor James Thompson and C.D. Howe Institute fellow Don Drummond both told CBC and Global News there is <strong>no solvency risk</strong> to Canada's banks. Branches simply stock tills and ATMs for normal daily demand — so a sudden spike takes up to 24 hours to restock from central vaults.</li>
+</ul>
+
+<h2>The data overlay: why this week was a perfect cash-supply pinch</h2>
+<p>Wire coverage notes that Canadians use less cash than they used to — but two official Bank of Canada datasets put exact numbers on why Ottawa's Dec. 15 checklist hit branches so hard during Christmas week:</p>
+<ul>
+<li><strong>1. Record cash already in circulation ($127.51B):</strong> According to the Bank of Canada's weekly balance sheet (<a href="https://www.bankofcanada.ca/rates/banking-and-financial-statistics/bank-of-canada-assets-and-liabilities-weekly-formerly-b2/" target="_blank" rel="noopener">Series V36625, Notes in Circulation</a>), total Canadian bank notes circulating reached an all-time high of <strong>$127,508 million ($127.51B)</strong> as of Wednesday, <strong>Dec. 16, 2026</strong> — up <strong>+$591 million (+0.47%)</strong> in a single week (ahead of the +$475M gain in the comparable week of 2025), up <strong>+$4.74 billion (+3.86%)</strong> year-over-year, and <strong>+43.4%</strong> above the 2019 annual average ($88.94B). Crucially, that Dec. 16 snapshot captured just <em>one day</em> after Ottawa's Dec. 15 announcement; next week's Dec. 23 balance sheet will reflect the full rush.</li>
+<li><strong>2. The single biggest cash week of the year (+$1.0B to +$1.6B):</strong> Looking back across every December from 2019 through 2025 in Series V36625, the final seven days before Christmas consistently produce the year's sharpest cash surge — adding <strong>+$1.58 billion</strong> in Dec. 2025, <strong>+$1.17B</strong> in 2024, <strong>+$1.01B</strong> in 2023, <strong>+$1.07B</strong> in 2022, <strong>+$1.22B</strong> in 2021, <strong>+$1.25B</strong> in 2020, and <strong>+$1.56B</strong> in 2019. Layering an unexpected federal preparedness prompt onto that peak week strained branch delivery schedules.</li>
+<li><strong>3. 78% of Canadians keep zero emergency cash at home:</strong> In the Bank of Canada's <a href="https://www.bankofcanada.ca/2026/08/staff-analytical-paper-2026-36/" target="_blank" rel="noopener">2025 Methods-of-Payment Survey Report</a> (Staff Analytical Paper 2026-36, released August 2026), only <strong>22% of Canadian adults</strong> reported keeping "other cash holdings" outside their wallet (such as at home or in a car) — less than half the <strong>53%</strong> who did in 2009. Among the 22% who hold home cash, the median stash is <strong>$200</strong>.</li>
+<li><strong>4. Thin wallets and shrinking small-bill supply:</strong> The same BoC survey found <strong>24% of Canadians carry $0 cash</strong> in their wallet (down from 95% holding cash in 2009 to 76% in 2025), and among those who do carry cash, the <strong>median wallet holds just $70</strong> (mean $141). Point-of-sale cash use fell again in 2025 to <strong>18% of transaction volume</strong> and <strong>10% of transaction value</strong>, while contactless cards topped 60%. Meanwhile, the Bank of Canada notes that <strong>small denominations ($5 and $10 bills) have been declining in circulation</strong> as larger bills ($50s and $100s) grew — explaining why $5s and $10s vanished first when customers asked for small bills.</li>
+</ul>
+
+<h2>What to watch next</h2>
+<p>The Bank of Canada's next weekly balance sheet release (covering Wednesday, <strong>Dec. 23, 2026</strong>) will show for the first time how much the cyberattack-preparedness rush pushed weekly bank note issuance above the typical <strong>+$1.2B to +$1.6B</strong> Christmas spike. For everyday Canadians, experts' advice remains practical: call ahead before withdrawing large sums or specific small denominations, and keep a modest emergency buffer on hand without mistaking a temporarily empty ATM for a bank failure.</p>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>IKEA Canada warns of third-party data breach:</strong> IKEA Canada notified customers that unauthorized actors accessed and downloaded personal information from <strong>Yopto</strong>, an external vendor managing product ratings and reviews on its Canadian and international websites (<a href="https://www.ctvnews.ca/sci-tech/article/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/" target="_blank" rel="noopener">CTV News</a>).</li>
+<li><strong>October GDP rebounds +0.2%:</strong> Following yesterday's preview, <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm" target="_blank" rel="noopener">Statistics Canada</a> reported real GDP by industry rose <strong>0.2%</strong> in October — matching its advance estimate — as goods-producing industries jumped <strong>1.2%</strong> (led by mining, quarrying, and oil and gas extraction at +3.2%) while services slipped <strong>0.2%</strong>.</li>
+<li><strong>Cohere completes Aleph Alpha merger:</strong> Toronto-based AI firm <a href="https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination" target="_blank" rel="noopener">Cohere</a> finalized its business combination with German sovereign-AI company Aleph Alpha after receiving regulatory approvals.</li>
+<li><strong>Cowichan Nation proposes private-sale terms in Richmond land dispute:</strong> Quw'utsun Nation chiefs asked the B.C. Court of Appeal to reject the province's stay request over 325 hectares in South Richmond while offering not to enforce Aboriginal title on private land during the appeal if sales are made to B.C. or Canada at fair market value (<a href="https://globalnews.ca/news/12204920/cowichan-nation-limit-private-property-sales-richmond-land-dispute/" target="_blank" rel="noopener">Global News</a>).</li>
+</ul>
+`
+  },
+  {
     title: "Canada's October GDP Drops at 8:30 ET After September's Worst Slide Since 2022 — Even a +0.2% Rebound Barely Clears Q3",
     slug: "canadian-news-roundup-2026-12-23",
     date: "December 23, 2026",
