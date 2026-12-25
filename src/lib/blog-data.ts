@@ -25,6 +25,84 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Federal Deficit Shrinks 40% to $11.0B Through October — but Ottawa's Interest-Bearing Debt Rose $83.4B to $2.08T in Seven Months",
+    slug: "canadian-news-roundup-2026-12-25",
+    date: "December 25, 2026",
+    category: "News",
+    readTime: "5 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-25.webp",
+    chartType: 'bar',
+    chartTitle: "Federal budgetary deficit: first 7 months vs. full fiscal year ($ billions, Finance Canada Fiscal Monitor — October 2026)",
+    chartData: [
+      { name: "Apr–Oct 2025-26", value: 18.4 },
+      { name: "Apr–Oct 2026-27", value: 11.0 },
+      { name: "Full year 2025-26", value: 39.3 },
+      { name: "2026-27 Budget 2026", value: 62.3 },
+    ],
+    excerpt: "Finance Canada's October Fiscal Monitor shows the federal deficit fell to $11.0B for April–October 2026, down about 40% from $18.4B a year earlier. Our check of the same report's balance sheet shows a different picture underneath: Ottawa's interest-bearing debt rose $83.4B to $2.08T in seven months, public debt charges climbed 9.5%, and the $11.0B is just 17.6% of the $62.3B deficit Budget 2026 projects for the full year.",
+    content: `
+<p><strong>TL;DR:</strong> <strong>Finance Canada</strong> reported on Thursday that the federal government ran a budgetary deficit of <strong>$11.0 billion</strong> from April to October 2026, down from <strong>$18.4 billion</strong> in the same seven months last year — a drop of about <strong>40%</strong>. October alone posted a <strong>$471 million</strong> deficit, versus <strong>$2.28 billion</strong> in October 2025. Revenues grew faster than spending. But our check of the same report's balance sheet shows the debt kept climbing: <strong>total interest-bearing debt rose $83.4 billion to $2.08 trillion</strong> between March 31 and Oct. 31, 2026, and <strong>public debt charges rose 9.5%</strong>. And the seven-month deficit is only <strong>17.6%</strong> of the <strong>$62.3 billion</strong> shortfall Budget 2026 projects for the full fiscal year.</p>
+
+<h2 id="federal-deficit-11b-october-fiscal-monitor-debt-2t">What the October Fiscal Monitor says</h2>
+<ul>
+<li><strong>Seven-month deficit down 40%:</strong> <a href="https://www.canada.ca/en/department-finance/services/publications/fiscal-monitor/2026/10.html" target="_blank" rel="noopener">The Fiscal Monitor — October 2026</a> puts the April–October budgetary deficit at <strong>$10,970 million</strong>, compared with <strong>$18,369 million</strong> a year earlier — <strong>$7.4 billion</strong> smaller. <a href="https://globalnews.ca/news/12206210/budget-deficit-october-2026/" target="_blank" rel="noopener">Global News</a> (Canadian Press/Reuters) and <a href="https://www.morningstar.com/news/dow-jones/202612242469/canada-budget-deficit-narrows-in-october-to-c471-million" target="_blank" rel="noopener">Dow Jones</a> both reported the roughly 40% drop on Thursday afternoon.</li>
+<li><strong>October alone:</strong> The monthly deficit was <strong>$471 million</strong>, compared with <strong>$2,278 million</strong> in October 2025 — nearly 80% narrower.</li>
+<li><strong>Revenues outpaced expenses:</strong> Year-to-date revenues rose <strong>$18.1 billion (+6.5%)</strong> to <strong>$297.9 billion</strong>. Program expenses rose <strong>$10.8 billion (+4.1%)</strong> to <strong>$274.1 billion</strong>.</li>
+<li><strong>Before accounting adjustments:</strong> Excluding net actuarial gains and losses on pensions, the seven-month deficit was <strong>$11.2 billion</strong>, versus <strong>$15.5 billion</strong> a year earlier.</li>
+</ul>
+
+<h2>The breakdown: where the money came from and went</h2>
+<table>
+<thead><tr><th>April–October ($ millions)</th><th>2025-26</th><th>2026-27</th><th>Change</th></tr></thead>
+<tbody>
+<tr><td>Personal income tax</td><td>125,939</td><td>135,857</td><td><strong>+7.9%</strong></td></tr>
+<tr><td>Corporate income tax</td><td>52,563</td><td>52,821</td><td>+0.5%</td></tr>
+<tr><td>Non-resident income tax</td><td>7,519</td><td>8,648</td><td>+15.0%</td></tr>
+<tr><td>Goods and Services Tax</td><td>32,964</td><td>35,263</td><td>+7.0%</td></tr>
+<tr><td>Customs import duties</td><td>7,198</td><td>5,530</td><td><strong>−23.2%</strong></td></tr>
+<tr><td>Energy taxes</td><td>3,305</td><td>1,248</td><td>−62.2%</td></tr>
+<tr><td>Employment Insurance premiums</td><td>18,495</td><td>19,347</td><td>+4.6%</td></tr>
+<tr><td>Other revenues</td><td>27,499</td><td>34,851</td><td>+26.7%</td></tr>
+<tr><td><strong>Total revenues</strong></td><td><strong>279,769</strong></td><td><strong>297,904</strong></td><td><strong>+6.5%</strong></td></tr>
+<tr><td>Major transfers to persons (OAS, EI, children's benefits)</td><td>80,301</td><td>84,403</td><td>+5.1%</td></tr>
+<tr><td>Major transfers to provinces, territories and municipalities</td><td>62,303</td><td>63,318</td><td>+1.6%</td></tr>
+<tr><td>Direct program expenses</td><td>117,956</td><td>125,940</td><td>+6.8%</td></tr>
+<tr><td>Program expenses (excl. net actuarial losses/gains)</td><td>263,283</td><td>274,107</td><td>+4.1%</td></tr>
+<tr><td>Public debt charges</td><td>31,950</td><td>34,977</td><td><strong>+9.5%</strong></td></tr>
+<tr><td><strong>Budgetary deficit</strong></td><td><strong>18,369</strong></td><td><strong>10,970</strong></td><td><strong>−40.3%</strong></td></tr>
+</tbody>
+</table>
+<p>Personal income tax did most of the lifting, rising <strong>$9.9 billion</strong> on higher wages, salaries and employment. Customs import duties fell <strong>$1.7 billion</strong> over the seven months, even though they jumped <strong>55.9%</strong> in October alone. On the spending side, Old Age Security rose <strong>5.8%</strong> to <strong>$50.3 billion</strong>, and direct program expenses rose <strong>6.8%</strong>.</p>
+
+<h2>Did lower interest rates cut Ottawa's debt costs? No.</h2>
+<p>Public debt charges rose <strong>$3.0 billion (+9.5%)</strong> to <strong>$35.0 billion</strong> over the seven months, and <strong>10.4%</strong> in October alone. Finance Canada says the increase mainly reflects <em>"an increased stock of marketable bonds with higher average effective interest rates,"</em> plus higher interest on pension obligations and inflation adjustments on Real Return Bonds. Lower short-term interest rates on treasury bills only <em>"partly tempered"</em> the rise. In other words, cheaper short-term borrowing did not stop debt-servicing costs from growing.</p>
+
+<h2>The data overlay: a smaller deficit, a bigger debt</h2>
+<ul>
+<li><strong>1. Interest-bearing debt up $83.4B in seven months:</strong> The Fiscal Monitor's balance sheet shows total interest-bearing debt at <strong>$2,076,818 million ($2.08 trillion)</strong> on <strong>Oct. 31, 2026</strong>, up from <strong>$1,993,369 million</strong> on <strong>March 31, 2026</strong> — an increase of <strong>$83,449 million</strong>. Marketable bonds alone rose <strong>$67.4 billion</strong> and treasury bills <strong>$15.9 billion</strong>.</li>
+<li><strong>2. The accumulated deficit rose only $9.2B:</strong> Federal debt (the accumulated deficit) went from <strong>$1,306,114 million</strong> to <strong>$1,315,325 million</strong>, up <strong>$9,211 million</strong>. The gap exists because borrowing also funds items outside the deficit. Loans, investments and advances rose <strong>$42.7 billion</strong>, and non-budgetary transactions required <strong>$74.5 billion</strong> of cash. The government's financial requirement for April–October was <strong>$85.5 billion</strong> — far larger than the $11.0 billion budgetary deficit.</li>
+<li><strong>3. Seven months is not the full year:</strong> The same Fiscal Monitor lists Budget 2026's projected 2026-27 budgetary deficit at <strong>$62,267 million ($62.3 billion)</strong>. The $11.0 billion booked so far is <strong>17.6%</strong> of that. Last year, the April–October deficit of $18.4 billion was 46.7% of the <strong>$39.3 billion</strong> final 2025-26 deficit.</li>
+<li><strong>4. Deficits are back-loaded:</strong> Finance Canada notes that <em>"a large share of government spending is typically reported in the March Fiscal Monitor."</em> In 2025-26, March alone posted a <strong>$29.7 billion</strong> deficit, and November through March added <strong>$36.9 billion</strong> to the year-to-date shortfall. Year-end adjustments then lowered the annual result. So a smaller seven-month deficit does not guarantee a smaller full-year deficit.</li>
+<li><strong>5. Per Canadian:</strong> Using <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216a-eng.htm" target="_blank" rel="noopener">Statistics Canada's</a> population estimate of <strong>41,859,936</strong> on Oct. 1, 2026, the seven-month deficit works out to about <strong>$262 per Canadian</strong>, versus about <strong>$439</strong> a year earlier. The $62.3 billion full-year projection is about <strong>$1,488 per Canadian</strong>. Interest-bearing debt equals about <strong>$49,614 per Canadian</strong>, and the accumulated deficit about <strong>$31,422</strong>.</li>
+</ul>
+
+<h2>What to watch next</h2>
+<p>The November Fiscal Monitor will show whether the improvement held through the holiday season. The bigger test comes with the March figures, when much of the year's spending is typically recorded, and with the final 2026-27 results in the Public Accounts. Watch public debt charges too: they are growing faster than both revenues and program spending.</p>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Canadian Blood Services responds to cybersecurity incident:</strong> Canadian Blood Services said it is responding to a cybersecurity incident and has shut down access to certain systems, but donor centres remain open, appointments are proceeding, and it has no evidence that any information has been misused (<a href="https://www.cbc.ca/news/canada/ottawa/canadian-blood-services-cybersecurity-incident-9.7473953" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Messy Christmas weather across parts of Canada:</strong> Heavy rain, strong winds and snow squalls hit parts of the country over Christmas, with flooding concerns in Ottawa, snow on the Coquihalla and Sea-to-Sky highways, and possible power outages in P.E.I., while storms disrupted more than 1,000 flights in the U.S. (<a href="https://www.cbc.ca/news/canada/christmas-weather-canada-us-9.7474197" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Air Canada plane clips Auckland-bound flight at YVR:</strong> An Air New Zealand flight from Vancouver to Auckland was cancelled after an Air Canada jet pushing back from its gate made wingtip contact with it on Wednesday; no injuries were reported (<a href="https://www.cbc.ca/news/canada/british-columbia/vancouver-flight-to-new-zealand-cancelled-following-contact-made-9.7474094" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Health Canada warns about contaminated online peptides:</strong> Health Canada warned consumers not to use unauthorized injectable peptides sold online after lab tests found bacteria or fungus, including <strong>1,618 units</strong> seized in Edmonton linked to TGM Pure Peptides, and confirmed it opened a compliance case into a London, Ont., peptide store after denying claims that it had raided the shop (<a href="https://recalls-rappels.canada.ca/en/alert-recall/health-canada-warns-about-contaminated-unauthorized-injectable-drugs-seized-tgm-pure" target="_blank" rel="noopener">Health Canada</a>; <a href="https://www.cbc.ca/news/canada/london/london-peptide-store-health-canada-9.7474384" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Flu and COVID-19 rising together over the holidays:</strong> Experts told Global News that influenza and COVID-19 are rising at the same time and starting to peak across Canada, while new <a href="https://globalnews.ca/news/12206348/long-covid-guidelines-cmaj/" target="_blank" rel="noopener">CMAJ guidelines</a> on preventing long COVID recommend masking, vaccination and indoor ventilation to prevent infection (<a href="https://globalnews.ca/news/12206158/flu-covid-risks-holidays-2026/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>HelloFresh says AI cyberattack accessed some customer data:</strong> HelloFresh said unauthorized actors used AI-powered methods to access some customer information, possibly including names, contact details, addresses and order information (<a href="https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>Carney's Christmas message stresses unity:</strong> In his Christmas Day message, Prime Minister Mark Carney said Canadians know they are <em>"stronger together,"</em> highlighting compassion and community after a year marked by the trade war with the United States (<a href="https://www.cbc.ca/news/canada/carney-christmas-message-9.7474801" target="_blank" rel="noopener">CBC News</a>).</li>
+</ul>
+`
+  },
+  {
     title: "Bank of Canada Confirms Holiday Cash-Withdrawal Surge as Notes in Circulation Hit a Record $127.5B — While 78% of Canadians Keep Zero Emergency Cash at Home",
     slug: "canadian-news-roundup-2026-12-24",
     date: "December 24, 2026",
