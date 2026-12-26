@@ -25,6 +25,84 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "55% of Canadians Want to Wait Out Trump on a U.S. Trade Deal — StatCan Data Shows Why Waiting Isn't Free",
+    slug: "canadian-news-roundup-2026-12-26",
+    date: "December 26, 2026",
+    category: "News",
+    readTime: "5 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-26.webp",
+    chartType: 'bar',
+    chartTitle: "U.S. share of Canadian goods exports (% of total exports, StatCan Table 12-10-0011-01)",
+    chartData: [
+      { name: "2024 avg", value: 75.7 },
+      { name: "2025 avg", value: 71.5 },
+      { name: "2026 YTD", value: 68.3 },
+      { name: "Oct. 2026", value: 67.5 },
+    ],
+    excerpt: "A new Global News / Ipsos poll released Saturday shows 55% of Canadians think Ottawa should wait until Donald Trump leaves office before negotiating a new U.S. trade deal — just six days before 50% U.S. tariffs on Canadian autos and steel are slated to hit on Jan. 1, 2027. Statistics Canada's latest merchandise trade data shows Canada is diversifying fast, but still relies on the U.S. for 67.5% of goods exports and its entire global trade surplus.",
+    content: `
+<p><strong>TL;DR:</strong> An exclusive <strong>Global News / Ipsos</strong> poll released Saturday morning shows <strong>55% of Canadians</strong> believe Canada should wait until President Donald Trump leaves office before negotiating a new U.S. trade deal, while only <strong>36%</strong> are confident Prime Minister Mark Carney will succeed in striking one. The poll lands six days before <strong>Jan. 1, 2027</strong>, when U.S. tariffs on Canadian cars, trucks, auto parts and steel are slated to double to <strong>50%</strong>. Our check of <strong>Statistics Canada's</strong> latest merchandise trade data (October 2026, released Dec. 8) shows the real tension behind that mood: Canada has meaningfully reduced its U.S. export share from <strong>75.7%</strong> in 2024 to <strong>67.5%</strong> in October 2026 — yet the United States still bought <strong>$52.26 billion</strong> of Canadian goods in a single month and generated a <strong>+$10.32 billion</strong> surplus that carried a <strong>−$5.78 billion</strong> deficit with the rest of the world.</p>
+
+<h2 id="canadians-delay-us-trade-deal-until-trump-gone-statcan-check">What the Global News / Ipsos poll says</h2>
+<ul>
+<li><strong>Majority favours waiting:</strong> According to the <a href="https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/" target="_blank" rel="noopener">Global News / Ipsos poll</a> (fielded Dec. 11–14, 2026, n=1,000 Canadian adults, ±3.8 percentage points 19 times out of 20), <strong>55%</strong> agree Canada should delay making a new U.S. trade deal until Trump has left office (24% strongly agree, 31% somewhat agree), up two points from 53% in November. Just <strong>17%</strong> disagree, while <strong>28%</strong> are neutral (<a href="https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/Ipsos_MEDIARELEASE_CanadaUSTradeDeal_Dec24.pdf" target="_blank" rel="noopener">Ipsos Media Release</a>).</li>
+<li><strong>Low confidence in a 2027 breakthrough:</strong> Only <strong>36%</strong> agree that Prime Minister Mark Carney will succeed in making a new trade deal with Trump and the U.S. (down from 39% in November), while <strong>26%</strong> disagree and <strong>38%</strong> are neutral. Looking specifically at 2027, <strong>53%</strong> are pessimistic and <strong>47%</strong> are optimistic.</li>
+<li><strong>Skepticism on the terms:</strong> Even if Ottawa lands a deal in 2027, <strong>60%</strong> say it is unlikely to be the most favourable trade deal the U.S. has struck with any other country (40% say likely).</li>
+<li><strong>Split on CUSMA compromises:</strong> Asked about renewing the Canada-U.S. free trade agreement, <strong>39%</strong> say Canada should try to make a deal even if compromises are required, <strong>29%</strong> say Ottawa should walk away even if that means higher costs and job losses, and <strong>31%</strong> aren't sure (<a href="https://www.ipsos.com/en-ca/half-canadians-favour-delaying-trade-deal-until-trumps-departure" target="_blank" rel="noopener">Ipsos Canada</a>).</li>
+<li><strong>The Jan. 1 clock:</strong> Bilateral trade talks stalled in August, and on <strong>Jan. 1, 2027</strong>, U.S. tariffs on Canadian cars, trucks, auto parts and steel are scheduled to rise to <strong>50%</strong>, alongside higher rates on products such as furniture and cabinets. Ipsos Canada chairman Darrell Bricker told Global News most Canadians aren't feeling the full tariff pinch yet — but warned that could shift if the broader January hikes take effect.</li>
+</ul>
+
+<h2>What the StatCan trade ledger shows underneath</h2>
+<p>Waiting out a U.S. presidency sounds easier when diversification is visibly working — and Statistics Canada's <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261208/dq261208a-eng.htm" target="_blank" rel="noopener">October 2026 international merchandise trade release</a> (Table 12-10-0011-01, balance-of-payments basis, seasonally adjusted) confirms that Canada has shifted a real slice of its exports away from the American market over the past two years.</p>
+<p>The share of Canadian goods exports going to countries <em>other than</em> the United States climbed from an average of <strong>24.3%</strong> in 2024 to <strong>28.5%</strong> in 2025, averaged <strong>31.7%</strong> across the first ten months of 2026, and reached <strong>32.5%</strong> in October 2026 (up from 29.8% in September). Put the other way around, the U.S. share of Canadian goods exports has fallen <strong>8.2 percentage points</strong>, from <strong>75.7%</strong> in 2024 to <strong>67.5%</strong> in October 2026.</p>
+<p>But the dollar table in <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261208/t001a-eng.htm" target="_blank" rel="noopener">StatCan Table 1</a> shows why "just wait two more years" still carries steep economic risk:</p>
+
+<table>
+<thead><tr><th>Trading partner (Oct. 2026, $M)</th><th>Exports</th><th>Imports</th><th>Trade balance</th><th>YoY export change</th></tr></thead>
+<tbody>
+<tr><td><strong>United States</strong></td><td><strong>52,257</strong></td><td><strong>41,938</strong></td><td><strong>+10,319</strong></td><td><strong>+17.9%</strong></td></tr>
+<tr><td>United Kingdom</td><td>6,033</td><td>843</td><td>+5,190</td><td>+2.1%</td></tr>
+<tr><td>China</td><td>4,153</td><td>6,232</td><td>−2,079</td><td>+19.9%</td></tr>
+<tr><td>Japan</td><td>1,163</td><td>1,776</td><td>−613</td><td>−5.3%</td></tr>
+<tr><td>Netherlands</td><td>1,150</td><td>1,030</td><td>+120</td><td>−10.9%</td></tr>
+<tr><td>Mexico</td><td>1,033</td><td>3,277</td><td>−2,244</td><td>+25.9%</td></tr>
+<tr><td>Germany</td><td>625</td><td>1,831</td><td>−1,206</td><td>+1.5%</td></tr>
+<tr><td>South Korea</td><td>536</td><td>1,697</td><td>−1,161</td><td>+6.0%</td></tr>
+<tr><td><em>All non-U.S. countries combined</em></td><td><em>25,132</em></td><td><em>30,907</em></td><td><em>−5,775</em></td><td><em>+17.0%</em></td></tr>
+<tr><td><strong>Total world merchandise trade</strong></td><td><strong>77,389</strong></td><td><strong>72,845</strong></td><td><strong>+4,544</strong></td><td><strong>+17.6%</strong></td></tr>
+</tbody>
+</table>
+
+<ul>
+<li><strong>No other buyer comes close:</strong> Even after falling 5.4% from September, Canada's October goods exports to the U.S. (<strong>$52.26 billion</strong>) were <strong>8.7 times</strong> larger than shipments to its No. 2 destination, the United Kingdom ($6.03B, boosted heavily by unwrought gold), and <strong>12.6 times</strong> larger than exports to China ($4.15B).</li>
+<li><strong>The U.S. carries Canada's entire trade surplus:</strong> Canada's <strong>+$10.32 billion</strong> merchandise surplus with the United States in October more than offset a <strong>−$5.78 billion</strong> deficit with the rest of the world combined (including deficits of −$2.24B with Mexico, −$2.08B with China, −$1.21B with Germany and −$1.16B with South Korea), leaving a net global goods surplus of <strong>+$4.54 billion</strong>.</li>
+<li><strong>The exact sectors on the Jan. 1 tariff list are already strained:</strong> In <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261208/t002a-eng.htm" target="_blank" rel="noopener">StatCan Table 2</a> (Table 12-10-0163-01), <strong>motor vehicles and parts</strong> accounted for <strong>$7.55 billion</strong> in October exports (9.8% of total goods exports) and was one of only two major product sections to decline year-over-year (<strong>−2.2%</strong>), while imports reached $11.76 billion (a −$4.21B monthly sector deficit). <strong>Metal and non-metallic mineral products</strong> — which includes steel, aluminum and gold — was Canada's second-largest export category at <strong>$13.80 billion</strong> (17.8% of exports), trailing only energy products at $20.73 billion.</li>
+</ul>
+
+<h2>Why it matters</h2>
+<p>Public patience for a "bad deal" is thin, and the Ipsos numbers make clear that a majority of Canadians would rather stall than lock in unfavourable terms. But Statistics Canada's monthly trade ledger shows that diversification — while real and accelerating — has mostly been powered by gold shipments to the U.K. and Hong Kong and energy exports, not by replacing integrated North American auto and steel supply chains. If the 50% U.S. tariffs take effect on Jan. 1, the gap between voter patience and factory-floor exposure will be tested almost immediately.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/" target="_blank" rel="noopener">Global News — 55% Canadians want delay in U.S. trade deal until Trump's gone: poll (Dec. 26, 2026)</a></li>
+<li><a href="https://www.ipsos.com/en-ca/half-canadians-favour-delaying-trade-deal-until-trumps-departure" target="_blank" rel="noopener">Ipsos Canada — Half of Canadians Favour Delaying Trade Deal Until Trump's Departure</a> (<a href="https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/Ipsos_MEDIARELEASE_CanadaUSTradeDeal_Dec24.pdf" target="_blank" rel="noopener">Media Release PDF</a>)</li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261208/dq261208a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily — Canadian international merchandise trade, October 2026 (released Dec. 8, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261208/t001a-eng.htm" target="_blank" rel="noopener">Statistics Canada — Table 1 (12-10-0011-01): 10 principal trading partners, October 2026</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261208/t002a-eng.htm" target="_blank" rel="noopener">Statistics Canada — Table 2 (12-10-0163-01): Merchandise trade by NAPCS product section, October 2026</a></li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Indigenous Services Minister vows shift away from the Indian Act:</strong> In a year-end interview with <a href="https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982" target="_blank" rel="noopener">CBC News</a>, Minister Mandy Gull-Masty said she plans to introduce Jordan's Principle reforms and a bill recognizing First Nations jurisdiction over membership and status in 2027, following a turbulent year of stalled legislation.</li>
+<li><strong>Christmas Day storms knock out power across the Maritimes:</strong> Thousands of households across three Eastern provinces woke up without electricity on Christmas morning as high winds, heavy rain, snow and freezing rain swept across much of Canada (<a href="https://globalnews.ca/news/12206782/christmas-day-weather-2026/" target="_blank" rel="noopener">Global News / CP</a>).</li>
+<li><strong>Advocate urges Canada to pilot German disaster-volunteer model:</strong> Civil Protection Youth Canada founder Eva Cohen is urging Ottawa to test a structured citizen volunteer corps modelled on Germany's civil-protection network to improve disaster readiness (<a href="https://globalnews.ca/news/12206839/canada-crisis-response-volunteer/" target="_blank" rel="noopener">Global News / CP</a>).</li>
+<li><strong>Saskatchewan Premier Scott Moe rules out an early election:</strong> Despite the Saskatchewan Party beginning candidate nominations nearly two years ahead of the next scheduled vote, Moe said in a year-end interview that his government intends to serve its full four-year mandate (<a href="https://globalnews.ca/news/12202810/moe-says-no-early-election-planned-as-sask-party-starts-lining-up-candidates/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>King Charles highlights shared humanity amid rapid tech change:</strong> In his annual Christmas address, King Charles III reflected on compassion and community during a period of rapid scientific and technological change (<a href="https://globalnews.ca/news/12204644/kings-christmas-message-focuses-on-shared-humanity-amid-scientific-change/" target="_blank" rel="noopener">Global News</a>).</li>
+</ul>
+`
+  },
+  {
     title: "Federal Deficit Shrinks 40% to $11.0B Through October — but Ottawa's Interest-Bearing Debt Rose $83.4B to $2.08T in Seven Months",
     slug: "canadian-news-roundup-2026-12-25",
     date: "December 25, 2026",
