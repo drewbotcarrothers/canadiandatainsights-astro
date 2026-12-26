@@ -14,8 +14,8 @@ import { SITE_URL } from '../lib/seo';
  * Bump only when location templates, snapshots, or census datasets actually change
  * so Google does not ignore `<lastmod>` across the sitemap.
  */
-const LOCATION_LASTMOD = '2026-12-22';
-const STATIC_LASTMOD = '2026-12-23';
+const LOCATION_LASTMOD = '2026-12-26';
+const STATIC_LASTMOD = '2026-12-26';
 
 function toIsoDate(input: string | undefined, fallback: string): string {
   if (!input) return fallback;
@@ -46,6 +46,7 @@ export const GET: APIRoute = async () => {
 
   const staticEntries: { path: string; lastmod: string }[] = [
     { path: '/', lastmod: homeDate },
+    { path: '/census-2026/', lastmod: STATIC_LASTMOD },
     { path: '/rankings/', lastmod: STATIC_LASTMOD },
     { path: '/salaries/', lastmod: STATIC_LASTMOD },
     { path: '/tools/chart-card/', lastmod: STATIC_LASTMOD },
@@ -69,6 +70,7 @@ export const GET: APIRoute = async () => {
     { path: '/fr/inflation/', lastmod: inflationDate },
     { path: '/fr/classements/', lastmod: STATIC_LASTMOD },
     { path: '/fr/calculatrices/centile-revenu/', lastmod: STATIC_LASTMOD },
+    { path: '/fr/calculatrices/inflation/', lastmod: STATIC_LASTMOD },
     { path: '/author/andrew/', lastmod: STATIC_LASTMOD },
     { path: '/sources/', lastmod: STATIC_LASTMOD },
     { path: '/about/', lastmod: STATIC_LASTMOD },
@@ -96,11 +98,15 @@ export const GET: APIRoute = async () => {
   const locations = await getAllLocations();
   const seenSlugs = new Set<string>();
   const locationEntries: { path: string; lastmod: string }[] = [];
+  const frLocationEntries: { path: string; lastmod: string }[] = [];
   for (const loc of locations) {
     const slug = generateSlug(loc.GEO_NAME, loc.PROVINCE);
     if (seenSlugs.has(slug)) continue;
     seenSlugs.add(slug);
     locationEntries.push({ path: `/location/${slug}/`, lastmod: LOCATION_LASTMOD });
+    if (loc.GEO_LEVEL === 'Country' || slug === 'quebec' || loc.PROVINCE === 'Quebec') {
+      frLocationEntries.push({ path: `/fr/emplacement/${slug}/`, lastmod: STATIC_LASTMOD });
+    }
   }
 
   const compareEntries = getStaticComparePairs()
@@ -115,6 +121,7 @@ export const GET: APIRoute = async () => {
     ...compareEntries,
     ...blogEntries,
     ...locationEntries,
+    ...frLocationEntries,
   ]
     .map(
       ({ path, lastmod }) => `  <url>

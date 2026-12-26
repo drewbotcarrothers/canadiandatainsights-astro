@@ -28,6 +28,8 @@ export default function ChartCardExport({
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const [aspect, setAspect] = useState<'landscape' | 'square'>('landscape');
   const [copied, setCopied] = useState(false);
+  const [copiedCitation, setCopiedCitation] = useState(false);
+  const [copiedEmbed, setCopiedEmbed] = useState(false);
   const [copyError, setCopyError] = useState(false);
 
   const topItems = items.slice(0, 10);
@@ -194,6 +196,44 @@ export default function ChartCardExport({
     }
   };
 
+  const getCanonicalUrl = () => {
+    if (typeof window === 'undefined') return 'https://canadiandatainsights.com/';
+    return `https://canadiandatainsights.com${window.location.pathname}`;
+  };
+
+  const handleCopyCitation = async () => {
+    const pageUrl = getCanonicalUrl();
+    const citation = `${title} — Source: ${source}, compiled by Canadian Data Insights (${pageUrl})`;
+    try {
+      await navigator.clipboard.writeText(citation);
+      setCopiedCitation(true);
+      setTimeout(() => setCopiedCitation(false), 2500);
+      trackEvent('chart_card_copy_citation', { title });
+    } catch {
+      /* clipboard unavailable */
+    }
+  };
+
+  const handleCopyEmbed = async () => {
+    const pageUrl = getCanonicalUrl();
+    const rowsHtml = topItems
+      .slice(0, 5)
+      .map(
+        (item, idx) =>
+          `<tr><td style="padding:6px 8px;border-bottom:1px solid #e2e8f0;">${idx + 1}. ${item.label}${item.sublabel ? `, ${item.sublabel}` : ''}</td><td style="padding:6px 8px;border-bottom:1px solid #e2e8f0;text-align:right;font-weight:700;">${item.formattedValue}</td></tr>`
+      )
+      .join('');
+    const snippet = `<div style="border:1px solid #e2e8f0;border-radius:10px;padding:16px;font-family:system-ui,-apple-system,sans-serif;max-width:560px;background:#fff;"><div style="font-size:16px;font-weight:700;color:#0f2942;margin-bottom:4px;">${title}</div><div style="font-size:12px;color:#475569;margin-bottom:12px;">${subtitle}</div><table style="width:100%;border-collapse:collapse;font-size:13px;">${rowsHtml}</table><div style="margin-top:10px;font-size:11px;color:#64748b;">Source: ${source} · <a href="${pageUrl}" style="color:#0f2942;font-weight:600;">View full interactive data on Canadian Data Insights</a></div></div>`;
+    try {
+      await navigator.clipboard.writeText(snippet);
+      setCopiedEmbed(true);
+      setTimeout(() => setCopiedEmbed(false), 2500);
+      trackEvent('chart_card_copy_embed', { title });
+    } catch {
+      /* clipboard unavailable */
+    }
+  };
+
   if (topItems.length === 0) return null;
 
   return (
@@ -204,7 +244,7 @@ export default function ChartCardExport({
             {compact ? 'Shareable Chart Card (PNG)' : title}
           </h3>
           <p className="font-sans text-xs text-on-surface-variant">
-            Export a clean, source-cited PNG for Reddit, X, LinkedIn, or slides.
+            Export a source-cited PNG, copy a citation, or embed a clean summary table with attribution.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
@@ -245,6 +285,20 @@ export default function ChartCardExport({
             className="min-h-[38px] rounded-md border border-primary/40 bg-surface px-3.5 py-1.5 font-sans text-xs font-semibold text-primary transition-colors hover:bg-primary/5"
           >
             {copied ? 'Copied!' : 'Copy image'}
+          </button>
+          <button
+            type="button"
+            onClick={handleCopyCitation}
+            className="min-h-[38px] rounded-md border border-border/70 bg-surface px-3 py-1.5 font-sans text-xs font-semibold text-on-surface-variant transition-colors hover:border-primary/40 hover:text-primary"
+          >
+            {copiedCitation ? 'Citation copied!' : 'Copy citation'}
+          </button>
+          <button
+            type="button"
+            onClick={handleCopyEmbed}
+            className="min-h-[38px] rounded-md border border-border/70 bg-surface px-3 py-1.5 font-sans text-xs font-semibold text-on-surface-variant transition-colors hover:border-primary/40 hover:text-primary"
+          >
+            {copiedEmbed ? 'Embed copied!' : 'Embed HTML'}
           </button>
         </div>
       </div>

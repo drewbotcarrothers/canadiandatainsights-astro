@@ -28,6 +28,7 @@ import { locationJsonLd } from '../../lib/seo';
 import VideoEmbed from '../../components/VideoEmbed.astro';
 import { videosForLocation, videoObjectsJsonLd, getVideo, isShort as isShortVideo } from '../../lib/video-schema';
 import { getComparePairsForSlug } from '../../lib/compare-pairs';
+import { blogPosts } from '../../lib/blog-data';
 import {
   growthSince2016,
   placeMetaDescription,
@@ -81,6 +82,55 @@ const relatedComparisons = getComparePairsForSlug(slug!, 6)
     return otherName ? { pair: p.pair, otherName } : null;
   })
   .filter((x): x is { pair: string; otherName: string } => x !== null);
+
+// Peer-sized municipalities in the same province (for internal link equity & discovery)
+const peerCities = !isProvince && !isCountry && d.PROVINCE
+  ? allLocations
+      .filter(
+        (l) =>
+          l.GEO_LEVEL === 'Census subdivision' &&
+          l.PROVINCE === d.PROVINCE &&
+          generateSlug(l.GEO_NAME, l.PROVINCE) !== slug &&
+          l.POP_2021 != null
+      )
+      .sort(
+        (a, b) =>
+          Math.abs((a.POP_2021 ?? 0) - (d.POP_2021 ?? 0)) -
+          Math.abs((b.POP_2021 ?? 0) - (d.POP_2021 ?? 0))
+      )
+      .slice(0, 6)
+      .map((l) => ({
+        name: toDisplayName(l.GEO_NAME),
+        slug: generateSlug(l.GEO_NAME, l.PROVINCE),
+        pop: l.POP_2021 ?? 0,
+      }))
+  : [];
+
+// Related blog posts mentioning this city or province (newest first, up to 4)
+const normForMatch = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+const needle = normForMatch(name);
+const relatedPosts =
+  needle.length >= 4 && !isCountry
+    ? [...blogPosts]
+        .filter((p) => {
+          const hay = normForMatch(`${p.title} ${p.excerpt} ${p.slug}`);
+          return new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(hay);
+        })
+        .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
+        .slice(0, 4)
+    : [];
+
+const hasFrenchProfile = isCountry || slug === 'quebec' || d.PROVINCE === 'Quebec';
+const alternates = hasFrenchProfile
+  ? [
+      { lang: 'en-CA', path: `/location/${slug}/` },
+      { lang: 'fr-CA', path: `/fr/emplacement/${slug}/` },
+    ]
+  : [];
 
 const ageBrackets = [
   { label: '0–4', value: d.POP_AGE_0_4 as number },
@@ -221,7 +271,13 @@ const videoIds = videosForLocation(slug!, legacySlug);
 const videoLd = videoObjectsJsonLd(videoIds, `https://canadiandatainsights.com/location/${slug}/`);
 ---
 
-<Layout title={pageTitle} description={description} canonicalPath={`/location/${slug}/`} jsonLd={[...jsonLd, ...videoLd]}>
+<Layout
+  title={pageTitle}
+  description={description}
+  canonicalPath={`/location/${slug}/`}
+  alternates={alternates}
+  jsonLd={[...jsonLd, ...videoLd]}
+>
   <!-- Hero -->
   <section class="bg-surface-soft py-8 sm:py-12 md:py-16">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -799,6 +855,62 @@ const videoLd = videoObjectsJsonLd(videoIds, `https://canadiandatainsights.com/l
   {
     snapshot && (
       <CommunitySnapshot name={name} snapshot={snapshot} />
+    )
+  }
+
+  <!-- Contextual Cross-Links: Peer Cities & Related Articles -->
+  {
+    (peerCities.length > 0 || relatedPosts.length > 0) && (
+      <section class="border-t border-border/30 bg-background py-10 sm:py-14">
+        <div class="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          {
+            peerCities.length > 0 && (
+              <div>
+                <h2 class="mb-4 font-heading text-xl font-bold text-primary sm:text-2xl">
+                  Similar-Sized Communities in {d.PROVINCE}
+                </h2>
+                <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+                  {peerCities.map((c) => (
+                    <a
+                      href={`/location/${c.slug}/`}
+                      class="rounded-lg border border-border/40 bg-surface p-3.5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+                    >
+                      <div class="truncate font-heading text-sm font-bold text-primary">{c.name}</div>
+                      <div class="mt-0.5 font-sans text-xs tabular-nums text-on-surface-variant">
+                        {formatNumber(c.pop)} pop.
+                      </div>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )
+          }
+
+          {
+            relatedPosts.length > 0 && (
+              <div>
+                <h2 class="mb-4 font-heading text-xl font-bold text-primary sm:text-2xl">
+                  Related {name} Analysis &amp; Data Checks
+                </h2>
+                <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+                  {relatedPosts.map((p) => (
+                    <a
+                      href={`/blog/${p.slug}/`}
+                      class="rounded-xl border border-border/40 bg-surface p-4 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+                    >
+                      <div class="font-sans text-[10px] font-bold uppercase tracking-widest text-tertiary">
+                        {p.category} · {p.date}
+                      </div>
+                      <div class="mt-1 font-heading text-base font-bold text-primary">{p.title}</div>
+                      <p class="mt-1 line-clamp-2 font-sans text-xs text-on-surface-variant">{p.excerpt}</p>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )
+          }
+        </div>
+      </section>
     )
   }
 

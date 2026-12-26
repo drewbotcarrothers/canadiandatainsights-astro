@@ -1,0 +1,248 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ReleaseAlertBox from '../components/ReleaseAlertBox.astro';
+import ChartCardExport from '../components/tools/ChartCardExport';
+import popEstRaw from '../data/statcan/population-estimates.json';
+import { breadcrumbJsonLd, SITE_URL } from '../lib/seo';
+
+interface PopRow {
+  geo: string;
+  population: number;
+  previousPopulation: number | null;
+  yoyPct: number | null;
+}
+
+const popData = popEstRaw as {
+  referenceYear: string;
+  tableId: string;
+  sourceUrl: string;
+  geographies: PopRow[];
+};
+
+const canadaEst = popData.geographies.find((g) => g.geo === 'Canada');
+const topMetros = popData.geographies
+  .filter(
+    (g) =>
+      g.geo.includes('(CMA)') &&
+      !g.geo.includes(' part,') &&
+      !g.geo.startsWith('All ')
+  )
+  .sort((a, b) => b.population - a.population)
+  .slice(0, 15)
+  .map((g) => {
+    const m = g.geo.match(/^(.+?)\s*\(CMA\),\s*(.+)$/);
+    return {
+      name: m ? m[1].trim() : g.geo,
+      province: m ? m[2].trim() : '',
+      population: g.population,
+      yoyPct: g.yoyPct,
+    };
+  });
+
+const chartItems = topMetros.slice(0, 10).map((m) => ({
+  label: m.name,
+  value: m.population,
+  formattedValue: `${(m.population / 1_000_000).toFixed(2)}M`,
+}));
+
+const releaseWaves = [
+  {
+    wave: 'Wave 1 · Early 2027',
+    topic: 'Population & Dwelling Counts',
+    details:
+      'Official 2026 headcounts and 2021–2026 growth rates for Canada, all 13 provinces/territories, CMAs, and 5,000+ municipalities.',
+    status: 'Next up',
+  },
+  {
+    wave: 'Wave 2 · Spring 2027',
+    topic: 'Age, Sex at Birth, Gender & Type of Dwelling',
+    details:
+      'Updated median age, working-age share, seniors (65+), and single-detached vs. apartment dwelling mix.',
+    status: 'Scheduled',
+  },
+  {
+    wave: 'Wave 3 · Summer 2027',
+    topic: 'Families, Households, Marital Status & Income',
+    details:
+      'Updated household sizes, median/average individual and household incomes, and low-income prevalence.',
+    status: 'Scheduled',
+  },
+  {
+    wave: 'Wave 4 · Fall 2027',
+    topic: 'Housing, Immigration, Language, Education & Labour',
+    details:
+      'Shelter-cost-to-income ratios, renter vs. owner shares, immigration cohorts, work-from-home, and commute modes.',
+    status: 'Scheduled',
+  },
+];
+
+const title = '2026 Canadian Census Tracker: Release Schedule, Pre-Release Estimates & City Updates';
+const description = `Track the 2026 Canadian Census release schedule from Statistics Canada, compare pre-release ${popData.referenceYear} metro population estimates (${canadaEst ? `${(canadaEst.population / 1_000_000).toFixed(2)}M` : '41.6M'} national total), and get embargo-day city growth rankings.`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: '2026 Canadian Census', path: '/census-2026/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url: `${SITE_URL}/census-2026/`,
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath="/census-2026/" jsonLd={jsonLd}>
+  <section class="bg-surface-soft py-10 sm:py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">2026 Census Tracker</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · May 2026 Census Release Hub
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        2026 Canadian Census Tracker
+      </h1>
+      <p class="mt-4 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant sm:text-lg">
+        Statistics Canada conducted the 2026 Census of Population in May 2026, with the first official
+        municipality-level population and dwelling counts scheduled to begin releasing in early 2027. Every
+        one of our 702 Canadian community profiles, 165 city comparisons, and city rankings will update on
+        release morning.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Pre-Release National Estimate ({popData.referenceYear})
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            {canadaEst ? Math.round(canadaEst.population).toLocaleString('en-CA') : '—'}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            July 1, {popData.referenceYear} StatCan estimate ({canadaEst?.yoyPct != null ? `+${canadaEst.yoyPct.toFixed(2)}% YoY` : ''})
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            Profiles Ready for Update
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            702 places
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Canada, 13 provinces/territories, and 688 municipalities
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            First Release Wave
+          </span>
+          <div class="mt-1 font-heading text-2xl font-extrabold text-primary">Early 2027</div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            2026 Population &amp; Dwelling Counts (2021 → 2026 growth)
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-12 px-4 sm:px-6">
+      <!-- Expected Release Waves -->
+      <div>
+        <h2 class="mb-5 font-heading text-2xl font-bold text-primary">
+          2026 Census Release Roadmap (2027)
+        </h2>
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+          {releaseWaves.map((w) => (
+            <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-tertiary">
+                  {w.wave}
+                </span>
+                <span class="rounded-full bg-surface-soft px-2.5 py-0.5 font-sans text-[10px] font-bold uppercase tracking-wider text-primary">
+                  {w.status}
+                </span>
+              </div>
+              <h3 class="mt-1.5 font-heading text-lg font-bold text-primary">{w.topic}</h3>
+              <p class="mt-1.5 font-sans text-sm leading-relaxed text-on-surface-variant">{w.details}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Pre-Release Metro Preview -->
+      <div>
+        <div class="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+          <div>
+            <h2 class="font-heading text-2xl font-bold text-primary">
+              Pre-Census Benchmark: Canada’s 15 Largest Metro Areas ({popData.referenceYear} Estimates)
+            </h2>
+            <p class="mt-1 font-sans text-sm text-on-surface-variant">
+              Official Statistics Canada July 1, {popData.referenceYear} demographic estimates (Table{' '}
+              {popData.tableId}) ahead of the 2026 Census final counts.
+            </p>
+          </div>
+          <a
+            href="/rankings/2025-metro-population-estimates/"
+            class="font-sans text-xs font-semibold text-primary hover:underline"
+          >
+            See all metro areas →
+          </a>
+        </div>
+
+        <ChartCardExport
+          client:load
+          title={`Canada’s Largest Metro Areas Ahead of 2026 Census (${popData.referenceYear} Est.)`}
+          subtitle={`July 1, ${popData.referenceYear} CMA population estimates · StatCan Table ${popData.tableId}`}
+          source={`Statistics Canada, Table ${popData.tableId} (${popData.referenceYear})`}
+          items={chartItems}
+          filename={`cdi-census-2026-preview-metros-${popData.referenceYear}.png`}
+          compact
+        />
+
+        <div class="mt-6 overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+          <table class="w-full border-collapse text-left font-sans text-sm">
+            <thead>
+              <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                <th class="px-4 py-3">#</th>
+                <th class="px-4 py-3">Metro Area (CMA)</th>
+                <th class="px-4 py-3">Province</th>
+                <th class="px-4 py-3 text-right">{popData.referenceYear} Estimate</th>
+                <th class="px-4 py-3 text-right">1-Year Growth</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/30">
+              {topMetros.map((m, idx) => (
+                <tr class="hover:bg-surface-soft/60">
+                  <td class="px-4 py-3 font-semibold tabular-nums text-on-surface-variant">{idx + 1}</td>
+                  <td class="px-4 py-3 font-semibold text-primary">{m.name}</td>
+                  <td class="px-4 py-3 text-on-surface-variant">{m.province}</td>
+                  <td class="px-4 py-3 text-right font-bold tabular-nums text-on-surface">
+                    {Math.round(m.population).toLocaleString('en-CA')}
+                  </td>
+                  <td class="px-4 py-3 text-right font-semibold tabular-nums text-primary">
+                    {m.yoyPct != null ? `${m.yoyPct > 0 ? '+' : ''}${m.yoyPct.toFixed(2)}%` : '—'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <ReleaseAlertBox heading="Get notified the morning 2026 Census city numbers drop" />
+    </div>
+  </section>
+</Layout>

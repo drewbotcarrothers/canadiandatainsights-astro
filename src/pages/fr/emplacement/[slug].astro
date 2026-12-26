@@ -1,0 +1,366 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import {
+  getAllLocations,
+  getLocationBySlug,
+  generateSlug,
+  displayName as toDisplayName,
+  type LocationData,
+} from '../../../lib/locations';
+import { getCityLiveStats } from '../../../lib/city-live-stats';
+import { breadcrumbJsonLd, SITE_URL } from '../../../lib/seo';
+
+export async function getStaticPaths() {
+  const locations = await getAllLocations();
+  const seen = new Set<string>();
+  const paths: { params: { slug: string } }[] = [];
+  for (const loc of locations) {
+    const slug = generateSlug(loc.GEO_NAME, loc.PROVINCE);
+    const isTarget =
+      loc.GEO_LEVEL === 'Country' ||
+      slug === 'quebec' ||
+      loc.PROVINCE === 'Quebec';
+    if (!isTarget || seen.has(slug)) continue;
+    seen.add(slug);
+    paths.push({ params: { slug } });
+  }
+  return paths;
+}
+
+const { slug } = Astro.params;
+const allLocations = await getAllLocations();
+const loc = await getLocationBySlug(slug!);
+if (!loc) throw new Error(`Emplacement introuvable : ${slug}`);
+
+const d = loc as LocationData;
+const name = toDisplayName(d.GEO_NAME);
+const isCountry = d.GEO_LEVEL === 'Country';
+const isProvince = d.GEO_LEVEL === 'Province' || d.GEO_LEVEL === 'Territory';
+const liveStats = getCityLiveStats(name, d.PROVINCE as string | undefined, isProvince, isCountry);
+
+const fmtNum = (n: number | null | undefined) =>
+  n != null ? Math.round(n).toLocaleString('fr-CA') : '—';
+const fmtMoney = (n: number | null | undefined) =>
+  n != null ? `${Math.round(n).toLocaleString('fr-CA')} $` : '—';
+const fmtPct = (n: number | null | undefined, signed = false) => {
+  if (n == null) return '—';
+  const sign = signed && n > 0 ? '+' : '';
+  return `${sign}${n.toFixed(1).replace('.', ',')} %`;
+};
+
+const langTotal = (d.LANG_KNOWLEDGE_TOTAL as number) || 0;
+const frOnlyPct =
+  langTotal > 0 && d.LANG_KNOWLEDGE_FR_ONLY != null
+    ? ((d.LANG_KNOWLEDGE_FR_ONLY as number) / langTotal) * 100
+    : null;
+const bilingualPct =
+  langTotal > 0 && d.LANG_KNOWLEDGE_EN_AND_FR != null
+    ? ((d.LANG_KNOWLEDGE_EN_AND_FR as number) / langTotal) * 100
+    : null;
+const enOnlyPct =
+  langTotal > 0 && d.LANG_KNOWLEDGE_EN_ONLY != null
+    ? ((d.LANG_KNOWLEDGE_EN_ONLY as number) / langTotal) * 100
+    : null;
+
+// Peer Quebec municipalities of similar size
+const peerCities = !isProvince && !isCountry
+  ? allLocations
+      .filter(
+        (l) =>
+          l.GEO_LEVEL === 'Census subdivision' &&
+          l.PROVINCE === 'Quebec' &&
+          generateSlug(l.GEO_NAME, l.PROVINCE) !== slug &&
+          l.POP_2021 != null
+      )
+      .sort(
+        (a, b) =>
+          Math.abs((a.POP_2021 ?? 0) - (d.POP_2021 ?? 0)) -
+          Math.abs((b.POP_2021 ?? 0) - (d.POP_2021 ?? 0))
+      )
+      .slice(0, 6)
+      .map((l) => ({
+        name: toDisplayName(l.GEO_NAME),
+        slug: generateSlug(l.GEO_NAME, l.PROVINCE),
+        pop: l.POP_2021 ?? 0,
+      }))
+  : isProvince
+    ? allLocations
+        .filter((l) => l.GEO_LEVEL === 'Census subdivision' && l.PROVINCE === 'Quebec')
+        .sort((a, b) => (b.POP_2021 ?? 0) - (a.POP_2021 ?? 0))
+        .slice(0, 12)
+        .map((l) => ({
+          name: toDisplayName(l.GEO_NAME),
+          slug: generateSlug(l.GEO_NAME, l.PROVINCE),
+          pop: l.POP_2021 ?? 0,
+        }))
+    : [];
+
+const title = `${name} : Population, revenu médian, loyer et emploi (Statistique Canada)`;
+const description = `Profil statistique officiel de ${name} selon Statistique Canada : population (${fmtNum(d.POP_2021)}), croissance (${fmtPct(d.POP_CHANGE_PCT, true)}), revenu médian des ménages (${fmtMoney(d.HH_INCOME_MEDIAN_AFTER_TAX)}), taux d'emploi et données de logement.`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Accueil (FR)', path: '/fr/' },
+    ...(isCountry || isProvince ? [] : [{ name: 'Québec', path: '/fr/emplacement/quebec/' }]),
+    { name, path: `/fr/emplacement/${slug}/` },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    inLanguage: 'fr-CA',
+    url: `${SITE_URL}/fr/emplacement/${slug}/`,
+  },
+];
+---
+
+<Layout
+  lang="fr-CA"
+  title={title}
+  description={description}
+  canonicalPath={`/fr/emplacement/${slug}/`}
+  alternates={[
+    { lang: 'en-CA', path: `/location/${slug}/` },
+    { lang: 'fr-CA', path: `/fr/emplacement/${slug}/` },
+  ]}
+  jsonLd={jsonLd}
+>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <nav
+          class="flex flex-wrap items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+          aria-label="Fil d'Ariane"
+        >
+          <a href="/fr/" class="no-underline hover:text-primary">Accueil</a>
+          {!isCountry && !isProvince && (
+            <>
+              <span class="opacity-40">/</span>
+              <a href="/fr/emplacement/quebec/" class="no-underline hover:text-primary">Québec</a>
+            </>
+          )}
+          <span class="opacity-40">/</span>
+          <span class="font-bold text-primary">{name}</span>
+        </nav>
+        <a
+          href={`/location/${slug}/`}
+          class="rounded-md border border-border/60 bg-surface px-3 py-1 font-sans text-xs font-semibold text-primary no-underline hover:border-primary"
+        >
+          English profile
+        </a>
+      </div>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Profil Statistique Canada · {isCountry ? 'Pays' : isProvince ? 'Province' : 'Québec'}
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        {name} : Données démographiques et économiques
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        {name} compte <strong>{fmtNum(d.POP_2021)} habitants</strong> au Recensement de 2021
+        {d.POP_CHANGE_PCT != null ? ` (${fmtPct(d.POP_CHANGE_PCT, true)} depuis 2016)` : ''}. Le revenu
+        médian après impôt des ménages s'établit à{' '}
+        <strong>{fmtMoney(d.HH_INCOME_MEDIAN_AFTER_TAX)}</strong> et l'âge médian est de{' '}
+        <strong>{d.POP_MEDIAN_AGE != null ? `${(d.POP_MEDIAN_AGE as number).toFixed(1).replace('.', ',')} ans` : '—'}</strong>.
+      </p>
+
+      <!-- Key Census KPI Cards -->
+      <div class="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-tertiary">
+            Population (2021)
+          </span>
+          <div class="mt-1 font-heading text-2xl font-extrabold tabular-nums text-primary sm:text-3xl">
+            {fmtNum(d.POP_2021)}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Variation 2016–2021 : {fmtPct(d.POP_CHANGE_PCT, true)}
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">
+            Revenu médian (ménage)
+          </span>
+          <div class="mt-1 font-heading text-2xl font-extrabold tabular-nums text-primary sm:text-3xl">
+            {fmtMoney(d.HH_INCOME_MEDIAN_AFTER_TAX)}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Après impôt · Individuel : {fmtMoney(d.INCOME_MEDIAN_AFTER_TAX)}
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">
+            Taux d'emploi
+          </span>
+          <div class="mt-1 font-heading text-2xl font-extrabold tabular-nums text-primary sm:text-3xl">
+            {fmtPct(d.LABOUR_EMPLOYMENT_RATE as number | null)}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Chômage (Recensement) : {fmtPct(d.LABOUR_UNEMPLOYMENT_RATE as number | null)}
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">
+            Âge médian
+          </span>
+          <div class="mt-1 font-heading text-2xl font-extrabold tabular-nums text-primary sm:text-3xl">
+            {d.POP_MEDIAN_AGE != null ? `${(d.POP_MEDIAN_AGE as number).toFixed(1).replace('.', ',')} ans` : '—'}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            Logements privés : {fmtNum(d.TOTAL_PRIVATE_DWELLINGS)}
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest 2025/2026 Post-Census Stats when published -->
+  {
+    (liveStats.rent || liveStats.crime || liveStats.population) && (
+      <section class="border-y border-border/30 bg-background py-8 sm:py-10">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <p class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Mises à jour annuelles · Statistique Canada et SCHL
+          </p>
+          <h2 class="mt-1 font-heading text-2xl font-bold text-primary">
+            Loyers, sécurité et population récente — {name}
+          </h2>
+          <div class="mt-5 grid grid-cols-1 gap-4 md:grid-cols-3">
+            {liveStats.rent && (
+              <div class="rounded-xl border border-border/40 bg-surface p-5 shadow-sm">
+                <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-tertiary">
+                  Loyer moyen SCHL ({liveStats.rent.referenceYear})
+                </span>
+                <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                  {fmtMoney(liveStats.rent.twoBed ?? liveStats.rent.oneBed)} / mois
+                </div>
+                <p class="mt-1 font-sans text-xs text-on-surface-variant">
+                  1 ch. : {fmtMoney(liveStats.rent.oneBed)} · 2 ch. : {fmtMoney(liveStats.rent.twoBed)} · 3 ch. : {fmtMoney(liveStats.rent.threeBed)}
+                </p>
+              </div>
+            )}
+            {liveStats.crime && (
+              <div class="rounded-xl border border-border/40 bg-surface p-5 shadow-sm">
+                <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-tertiary">
+                  Indice de gravité de la criminalité ({liveStats.crime.referenceYear})
+                </span>
+                <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                  {liveStats.crime.csi.toFixed(1).replace('.', ',')}
+                </div>
+                <p class="mt-1 font-sans text-xs text-on-surface-variant">
+                  Crimes violents : {liveStats.crime.violentCsi != null ? liveStats.crime.violentCsi.toFixed(1).replace('.', ',') : '—'} · Tableau {liveStats.crime.tableId}
+                </p>
+              </div>
+            )}
+            {liveStats.population && (
+              <div class="rounded-xl border border-border/40 bg-surface p-5 shadow-sm">
+                <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-tertiary">
+                  Population métropolitaine ({liveStats.population.referenceYear})
+                </span>
+                <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+                  {fmtNum(liveStats.population.population)}
+                </div>
+                <p class="mt-1 font-sans text-xs text-on-surface-variant">
+                  Variation sur 1 an : {fmtPct(liveStats.population.yoyPct, true)} · Tableau {liveStats.population.tableId}
+                </p>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <!-- Languages & Household Details -->
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6">
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div class="rounded-xl border border-border/40 bg-surface p-6 shadow-sm">
+          <h2 class="mb-4 font-heading text-xl font-bold text-primary">Langues officielles</h2>
+          <dl class="space-y-2.5 font-sans text-sm">
+            <div class="flex justify-between border-b border-border/20 pb-2">
+              <dt class="text-on-surface-variant">Français seulement</dt>
+              <dd class="font-bold tabular-nums text-on-surface">{fmtPct(frOnlyPct)}</dd>
+            </div>
+            <div class="flex justify-between border-b border-border/20 pb-2">
+              <dt class="text-on-surface-variant">Bilingue (français et anglais)</dt>
+              <dd class="font-bold tabular-nums text-primary">{fmtPct(bilingualPct)}</dd>
+            </div>
+            <div class="flex justify-between">
+              <dt class="text-on-surface-variant">Anglais seulement</dt>
+              <dd class="font-bold tabular-nums text-on-surface">{fmtPct(enOnlyPct)}</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="rounded-xl border border-border/40 bg-surface p-6 shadow-sm">
+          <h2 class="mb-4 font-heading text-xl font-bold text-primary">Revenus et ménages</h2>
+          <dl class="space-y-2.5 font-sans text-sm">
+            <div class="flex justify-between border-b border-border/20 pb-2">
+              <dt class="text-on-surface-variant">Revenu médian des ménages (après impôt)</dt>
+              <dd class="font-bold tabular-nums text-primary">{fmtMoney(d.HH_INCOME_MEDIAN_AFTER_TAX)}</dd>
+            </div>
+            <div class="flex justify-between border-b border-border/20 pb-2">
+              <dt class="text-on-surface-variant">Revenu moyen des ménages (après impôt)</dt>
+              <dd class="font-bold tabular-nums text-on-surface">{fmtMoney(d.HH_INCOME_AVG_AFTER_TAX)}</dd>
+            </div>
+            <div class="flex justify-between">
+              <dt class="text-on-surface-variant">Taux de faible revenu (MFR-ApI)</dt>
+              <dd class="font-bold tabular-nums text-on-surface">{fmtPct(d.LOW_INCOME_PCT as number | null)}</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="flex flex-wrap gap-3 font-sans text-sm">
+        <a
+          href={`/fr/calculatrices/centile-revenu/?loc=${slug}`}
+          class="inline-flex min-h-[42px] items-center rounded-md bg-primary px-5 py-2 font-semibold text-white no-underline hover:bg-primary/90"
+        >
+          Calculatrice de centile de revenu à {name} →
+        </a>
+        <a
+          href={`/compare/?a=${slug}`}
+          class="inline-flex min-h-[42px] items-center rounded-md border border-primary/40 bg-surface px-5 py-2 font-semibold text-primary no-underline hover:bg-primary/5"
+        >
+          Comparer {name} avec une autre ville →
+        </a>
+        <a
+          href={`/location/${slug}/`}
+          class="inline-flex min-h-[42px] items-center rounded-md border border-border/60 bg-surface px-5 py-2 font-semibold text-on-surface-variant no-underline hover:text-primary"
+        >
+          Voir le profil détaillé complet (EN) →
+        </a>
+      </div>
+
+      <!-- Peer Quebec Cities -->
+      {
+        peerCities.length > 0 && (
+          <div>
+            <h2 class="mb-4 font-heading text-xl font-bold text-primary">
+              {isProvince ? 'Principales villes du Québec' : 'Municipalités comparables au Québec'}
+            </h2>
+            <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+              {peerCities.map((c) => (
+                <a
+                  href={`/fr/emplacement/${c.slug}/`}
+                  class="rounded-lg border border-border/40 bg-surface p-3.5 no-underline shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+                >
+                  <div class="truncate font-heading text-sm font-bold text-primary">{c.name}</div>
+                  <div class="mt-0.5 font-sans text-xs tabular-nums text-on-surface-variant">
+                    {fmtNum(c.pop)} hab.
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+        )
+      }
+    </div>
+  </section>
+</Layout>
