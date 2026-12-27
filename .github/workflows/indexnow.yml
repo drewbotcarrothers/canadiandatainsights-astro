@@ -1,0 +1,68 @@
+name: IndexNow after deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout deployed branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'push' && github.sha || 'main' }}
+          fetch-depth: 0
+
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build current sitemap
+        run: npm run build
+
+      - name: Save current sitemap
+        run: cp dist/sitemap.xml /tmp/sitemap-current.xml
+
+      - name: Build previous sitemap
+        id: previous
+        run: |
+          if git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
+            git worktree add /tmp/prev HEAD~1
+            if git diff --quiet HEAD~1 HEAD -- package.json package-lock.json; then
+              ln -s "$GITHUB_WORKSPACE/node_modules" /tmp/prev/node_modules
+            else
+              (cd /tmp/prev && npm ci)
+            fi
+            (cd /tmp/prev && npm run build)
+            cp /tmp/prev/dist/sitemap.xml /tmp/sitemap-previous.xml
+            echo "available=true" >> "$GITHUB_OUTPUT"
+            echo "base=$(git rev-parse HEAD~1)" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Wait for Hostinger deploy and submit changed URLs
+        run: |
+          args=(--wait-live --soft --allow-empty)
+          if [ "${{ steps.previous.outputs.available }}" = "true" ]; then
+            args+=(--changed-from /tmp/sitemap-previous.xml --git-base "${{ steps.previous.outputs.base }}")
+          else
+            args+=(--since "$(date -u +%F)")
+          fi
+          node scripts/indexnow.mjs "${args[@]}"
