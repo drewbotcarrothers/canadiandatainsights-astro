@@ -25,6 +25,93 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Rogers Breach Exposed Names, Not Bank Details — But Privacy Watchdog Data Shows Breaches Reached 20.3 Million Canadians",
+    slug: "canadian-news-roundup-2026-12-27",
+    date: "December 27, 2026",
+    category: "News",
+    readTime: "5 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-27.webp",
+    chartType: 'bar',
+    chartTitle: "How unauthorized access happened in business breaches reported to the Privacy Commissioner, 2025-26 (% of unauthorized-access breaches)",
+    chartData: [
+      { name: "Cybersecurity incident", value: 68 },
+      { name: "Social engineering", value: 13 },
+      { name: "Employee misuse of access", value: 8 },
+    ],
+    excerpt: "Rogers says a third party may have accessed the names, addresses, emails, phone numbers and account numbers of some internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador — but no financial information or passwords. The Privacy Commissioner of Canada's latest annual report shows business breach reports affected 20.3 million Canadians in 2025-26, and experts warn that 'limited' data is exactly what scammers use to sound legitimate.",
+    content: `
+<p><strong>TL;DR:</strong> Rogers is warning some of its internet and television customers in <strong>Ontario, New Brunswick and Newfoundland and Labrador</strong> that a third party may have accessed their <strong>names, addresses, email addresses, phone numbers and Rogers account numbers</strong>. The company says no financial information, credit card numbers, dates of birth or passwords were involved, and it has not said how many customers are affected. The breach led CTV National News heading into Sunday and was trending on Google in Canada. The bigger picture comes from the <strong>Office of the Privacy Commissioner of Canada</strong>: businesses filed <strong>696 breach reports</strong> affecting <strong>20.3 million Canadians</strong> in 2025-26, and <strong>unauthorized access</strong> was behind <strong>78%</strong> of business breaches. Even without bank details, exposed contact and account information can make phishing calls, texts and emails far more convincing.</p>
+
+<h2 id="rogers-customer-data-breach-opc-20m-canadians">What Rogers has disclosed</h2>
+<ul>
+<li><strong>Who may be affected:</strong> Rogers says it identified a cybersecurity incident that may affect some of its internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador. A third party gained unauthorized access to an internal system used by employees serving customers in those provinces (<a href="https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997" target="_blank" rel="noopener">CBC News / The Canadian Press</a>).</li>
+<li><strong>What may have been accessed:</strong> Names, addresses, emails, phone numbers and account numbers, according to Rogers spokesperson Sarah Schmidt. The breach did <strong>not</strong> include financial information such as credit card numbers, dates of birth or passwords (<a href="https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident/" target="_blank" rel="noopener">The Globe and Mail / CP</a>).</li>
+<li><strong>Timing:</strong> Rogers says it identified the incident on <strong>Dec. 20</strong> through "proactive monitoring," secured the platform and began an investigation, and has engaged law enforcement. Customers began receiving notification emails on Saturday, Dec. 26, six days later. Rogers says its investigation "is ongoing to assess impacts and next steps."</li>
+<li><strong>What Rogers hasn't said:</strong> The company has not disclosed how many customers are affected, how the intruder got in, or how long the third party had access.</li>
+<li><strong>Why "limited" data still matters:</strong> Technology analyst Carmi Levy, who received the Rogers email himself, told <a href="https://www.ctvnews.ca/sci-tech/article/rogers-warns-customers-of-cyberattack-what-could-hackers-do-with-your-account-number/" target="_blank" rel="noopener">CTV News</a> that names, addresses, emails and account numbers are "enough" for criminals to customize messages — for example, calling to offer "a better deal" while knowing just enough about you to sound like they are from Rogers. Rogers says it never contacts customers to ask for passwords or login codes.</li>
+<li><strong>Part of a wider wave:</strong> CTV News notes the Rogers incident is the latest in a string of breaches, including Bell Canada in mid-November (now under investigation by the privacy commissioner), Flair Airlines, Indigo and Ikea Canada, and Canadian Blood Services, which suspended online bookings after detecting a cybersecurity incident. HelloFresh said Friday that unauthorized actors used artificial intelligence to access some customer information. In March 2026, Rogers and its subsidiary Fido were also affected by a data breach (<a href="https://www.theglobeandmail.com/business/article-rogers-freedom-mobile-data-breaches-telecom-quebecor/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
+</ul>
+
+<h2>What the privacy watchdog's breach ledger shows</h2>
+<p>The <a href="https://www.priv.gc.ca/en/opc-actions-and-decisions/ar_index/202526/ar_202526/" target="_blank" rel="noopener">Office of the Privacy Commissioner of Canada's 2025-2026 annual report</a> (tabled June 4, 2026) puts individual breach notices in national context. In the fiscal year ended March 31, 2026, the office received <strong>696 breach reports from businesses affecting 20,328,495 Canadians</strong>, plus 451 reports from federal government institutions affecting 48,159 Canadians. Because affected people are counted breach by breach, the same person can be counted more than once.</p>
+
+<table>
+<thead><tr><th>Privacy Commissioner breach reports, 2025-26</th><th>Figure</th></tr></thead>
+<tbody>
+<tr><td>Breach reports from businesses (PIPEDA)</td><td>696</td></tr>
+<tr><td><strong>Canadians affected by business breaches</strong></td><td><strong>20,328,495</strong></td></tr>
+<tr><td>Business breaches caused by unauthorized access</td><td>78%</td></tr>
+<tr><td>— of those, cybersecurity incidents</td><td>68%</td></tr>
+<tr><td>— of those, social engineering attacks</td><td>13%</td></tr>
+<tr><td>— of those, employees misusing access</td><td>8%</td></tr>
+<tr><td>Business breach reports from the financial sector</td><td>24%</td></tr>
+<tr><td>Business breaches assessed as likely a real risk of significant harm</td><td>58%</td></tr>
+</tbody>
+</table>
+
+<ul>
+<li><strong>Hacking is the main route in:</strong> Unauthorized access accounted for <strong>78%</strong> of business breaches reported to the commissioner, and more than two-thirds of those (<strong>68%</strong>) were the result of a cybersecurity incident.</li>
+<li><strong>Social engineering is the next risk:</strong> <strong>13%</strong> of unauthorized-access breaches came from social engineering — tricking people into handing over access — which is precisely the follow-on risk experts flag after a contact-details breach.</li>
+<li><strong>Counts cover only federally reported breaches:</strong> Breaches at provincially regulated bodies and organizations covered by Alberta, B.C. or Quebec private-sector privacy laws are reported to provincial regulators, so the federal tally is not the whole picture.</li>
+</ul>
+
+<h2>The fraud backdrop: most fraud never reaches police</h2>
+<ul>
+<li><strong>Fraud remains well above pre-pandemic levels:</strong> <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm" target="_blank" rel="noopener">Statistics Canada's police-reported crime statistics for 2025</a> show the rate of total fraud (general fraud, identity theft and identity fraud) fell 4% to <strong>492 incidents per 100,000 population</strong> — but that was still <strong>61% higher than in 2015</strong>. StatCan notes that many frauds go unreported to police.</li>
+<li><strong>Only about 1 in 10 victims report:</strong> According to StatCan's <a href="https://www.statcan.gc.ca/o1/en/plus/7905-how-much-fraud-affecting-canadians-and-canadian-businesses" target="_blank" rel="noopener">summary of fraud data</a>, the 2019 General Social Survey found just <strong>11%</strong> of fraud victims reported the most serious fraud they experienced to police.</li>
+<li><strong>Identity fraud tops the reports:</strong> The <a href="https://antifraudcentre-centreantifraude.ca/features-vedette/2026/02/top-fraud-2025-fraudes-plus-courantes-eng.htm" target="_blank" rel="noopener">Canadian Anti-Fraud Centre</a> received more than <strong>112,000 fraud reports</strong> involving more than <strong>$704 million</strong> in reported losses in 2025. <strong>Identity fraud</strong> was the most frequently reported type, with <strong>8,403 reports</strong>.</li>
+<li><strong>Businesses see the same pattern:</strong> StatCan's <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261021/dq261021b-eng.htm" target="_blank" rel="noopener">Canadian Survey of Cyber Security and Cybercrime</a> found about one in six (16%) Canadian businesses were hit by cyber security incidents in 2025, and scams and fraud were a method of attack for <strong>55%</strong> of those impacted.</li>
+</ul>
+
+<h2>Why it matters</h2>
+<p>For affected customers, the immediate financial exposure appears limited: Rogers says no banking or credit card information was taken. The practical risk is what comes next — calls, texts or emails that use a real name, address and account number to pose as Rogers or another trusted company, especially over a holiday stretch when many companies are running lean. With business breaches reported to the federal privacy watchdog touching 20.3 million Canadians in a single year, the safest habit is to treat any unexpected contact asking for passwords, login codes or payment details as suspicious, and to contact the company directly through its official channels.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997" target="_blank" rel="noopener">CBC News / The Canadian Press — Rogers warns customer data may have been accessed in cybersecurity incident (Dec. 26, 2026)</a></li>
+<li><a href="https://www.ctvnews.ca/sci-tech/article/rogers-warns-customers-of-cyberattack-what-could-hackers-do-with-your-account-number/" target="_blank" rel="noopener">CTV News — Rogers warns customers of cyberattack. What could hackers do with your account number? (Dec. 26, 2026)</a></li>
+<li><a href="https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident/" target="_blank" rel="noopener">The Globe and Mail / CP — Rogers reports cybersecurity incident, warns customer data may have been accessed</a></li>
+<li><a href="https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/" target="_blank" rel="noopener">Global News — Rogers says customer data may have been accessed in cyberattack</a></li>
+<li><a href="https://www.theglobeandmail.com/business/article-rogers-freedom-mobile-data-breaches-telecom-quebecor/" target="_blank" rel="noopener">The Globe and Mail — Rogers and Freedom Mobile say they suffered data breaches in recent weeks (March 27, 2026)</a></li>
+<li><a href="https://www.priv.gc.ca/en/opc-actions-and-decisions/ar_index/202526/ar_202526/" target="_blank" rel="noopener">Office of the Privacy Commissioner of Canada — 2025-2026 Annual Report to Parliament</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily — Police-reported crime statistics in Canada, 2025</a></li>
+<li><a href="https://www.statcan.gc.ca/o1/en/plus/7905-how-much-fraud-affecting-canadians-and-canadian-businesses" target="_blank" rel="noopener">Statistics Canada — How much is fraud affecting Canadians and Canadian businesses?</a></li>
+<li><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261021/dq261021b-eng.htm" target="_blank" rel="noopener">Statistics Canada, The Daily — Impact of cybercrime on Canadian businesses, 2025</a></li>
+<li><a href="https://antifraudcentre-centreantifraude.ca/features-vedette/2026/02/top-fraud-2025-fraudes-plus-courantes-eng.htm" target="_blank" rel="noopener">Canadian Anti-Fraud Centre — Top 10 frauds in 2025</a></li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Boxing Day appears to be losing some momentum:</strong> Shoppers at Toronto's Eaton Centre and West Edmonton Mall said discounts were weaker than in past years, though retail analyst Bruce Winder said the day is still among the busiest shopping days of the fourth quarter (<a href="https://www.theglobeandmail.com/canada/article-canada-boxing-day-momentum-consumers/" target="_blank" rel="noopener">The Globe and Mail / CP</a>).</li>
+<li><strong>EV rebate claims top $460 million, but sales still lag:</strong> Canadians claimed $460 million in federal EV rebates through November, while EVs accounted for 11% of new car sales in 2026 to date (<a href="https://www.cbc.ca/news/politics/canadians-claim-ev-rebates-november-9.7474995" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>B.C. windstorm cuts power and cancels ferries:</strong> Thousands were without power and ferries were cancelled after a windstorm hit the B.C. coast over the Boxing Day weekend (<a href="https://www.cbc.ca/news/canada/british-columbia/bc-boxing-day-weather-9.7475024" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>HelloFresh says hackers used AI to access customer data:</strong> The meal-kit company said names, mailing and billing addresses, email addresses, phone numbers and order information may have been accessed (<a href="https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997" target="_blank" rel="noopener">CBC News / CP</a>).</li>
+<li><strong>Trade-deal sentiment ahead of Jan. 1 tariffs:</strong> A Global News / Ipsos poll released Saturday found 55% of Canadians want Ottawa to delay a new U.S. trade deal until Donald Trump leaves office, days before U.S. tariffs on Canadian autos and steel are slated to rise to 50% on Jan. 1, 2027 (<a href="https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/" target="_blank" rel="noopener">Global News</a>).</li>
+</ul>
+`
+  },
+  {
     title: "55% of Canadians Want to Wait Out Trump on a U.S. Trade Deal — StatCan Data Shows Why Waiting Isn't Free",
     slug: "canadian-news-roundup-2026-12-26",
     date: "December 26, 2026",
