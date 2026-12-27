@@ -148,6 +148,8 @@ Client helper: `src/lib/analytics.ts` (`trackEvent`). Custom events fire only wh
 
 After a deploy, `scripts/indexnow.mjs` posts `{ host, key, keyLocation, urlList }` to `https://api.indexnow.org/indexnow`. Bing, Yandex, Seznam, Naver, and other IndexNow engines share that submission.
 
+Pushes to `main` auto-deploy on Hostinger. The **IndexNow after deploy** GitHub Action then waits until the live sitemap and key file match that deploy, and submits new or updated URLs. It compares the new sitemap with the previous commit, and also includes release-day StatsCan routes (`/data/cpi/`, `/data/jobs/`, `/data/housing-starts/`, `/inflation/`) when those data files change. Dataset ingest workflows call the same Action after they push refreshed JSON, because those `GITHUB_TOKEN` commits do not start a second `push` workflow. A transient IndexNow HTTP error is retried and does not roll back the deploy.
+
 Ownership is the key file `public/5483b424e775519ba341576afe2b02dc.txt`. The file contains only the key. `npm run build` copies it to the site root, and IndexNow fetches `https://canadiandatainsights.com/5483b424e775519ba341576afe2b02dc.txt` before accepting URLs. Submit only after that URL returns the key (HTTP 200). A 403 usually means the key file is not live yet.
 
 ```bash
@@ -162,6 +164,9 @@ npm run indexnow
 
 # Print the payload without sending
 npm run indexnow -- --dry-run
+
+# After a deploy: URLs whose sitemap lastmod changed, plus routes from the git diff
+npm run indexnow -- --changed-from previous-sitemap.xml --git-base HEAD~1 --wait-live --soft --allow-empty
 ```
 
 HTTP 200 or 202 means the batch was accepted. IndexNow allows up to 10,000 URLs per request; longer lists are sent in batches.
