@@ -25,6 +25,91 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "U.S. Strikes Cuba and Ottawa Tells Canadians There to Shelter in Place — Canadian Visits to Cuba Had Already Fallen 44%",
+    slug: "canadian-news-roundup-2026-12-28",
+    date: "December 28, 2026",
+    category: "News",
+    readTime: "5 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-28.webp",
+    chartType: 'bar',
+    chartTitle: "Visits to Cuba by Canadian residents, first quarter (thousands)",
+    chartData: [
+      { name: "Q1 2024", value: 394 },
+      { name: "Q1 2025", value: 225 },
+      { name: "Q1 2026", value: 127 },
+    ],
+    excerpt: "President Donald Trump says the U.S. launched a 'precision strike' on Cuba, and Global Affairs Canada updated its travel advice at 5:22 a.m. ET to tell Canadians in Cuba to shelter in place until further notice. Statistics Canada data show Canadian visits to Cuba had already dropped sharply: 127,000 in the first quarter of 2026, down 44% from a year earlier and 68% from the first quarter of 2024.",
+    content: `
+<p><strong>TL;DR:</strong> President Donald Trump said early Monday that the United States launched a <strong>"precision strike"</strong> on Cuba, which he said destroyed a Cuban military facility and a naval shipyard in the <strong>Port of Havana</strong>. Cuban President Miguel Díaz-Canel said one person was injured. At <strong>5:22 a.m. ET</strong>, Global Affairs Canada updated its Cuba travel advice: the situation "could escalate quickly," and Canadians in Cuba should <strong>shelter in place until further notice</strong>. The strike leads Canadian morning headlines. Statistics Canada data show the Canadian travel link to Cuba had already shrunk: Canadian residents made <strong>127,000 visits</strong> to Cuba in the first quarter of 2026, down <strong>44%</strong> from a year earlier. All Canadian airlines have suspended service to Cuba.</p>
+
+<h2 id="us-strike-cuba-canadians-shelter-in-place-statcan-visits">What happened in Havana</h2>
+<ul>
+<li><strong>The strike:</strong> In a social media post early Monday, Trump said the U.S. military and U.S. Southern Command launched a "precision strike against Cuba to eliminate its offensive drone and missile program." He said a Cuban military facility and naval shipyard in the Port of Havana were "destroyed" (<a href="https://www.cbc.ca/news/world/trump-us-cuba-9.7475509" target="_blank" rel="noopener">CBC News / The Associated Press</a>).</li>
+<li><strong>The claim is disputed:</strong> The AP noted it was not clear whether Cuba has such a drone and missile program, and U.S. military officials have not publicly highlighted any military threat from Cuba during Trump's time in office.</li>
+<li><strong>Cuba's account:</strong> Díaz-Canel said one person was injured and infrastructure was damaged, calling the attack "limited but completely unjustified." Cuba's Foreign Ministry called it a flagrant violation of international law and the UN Charter, saying "Cuba poses no threat whatsoever to the United States or any other country."</li>
+<li><strong>The backdrop:</strong> Tensions escalated in 2026 after the Trump administration cut off Cuba's fuel supply, pushing the island into a deep economic crisis. The AP described Monday's attack as the most direct confrontation between the U.S. and Cuba since the failed Bay of Pigs invasion more than six decades ago.</li>
+<li><strong>Reaction:</strong> U.S. lawmakers from both parties questioned military action without authorization from Congress. China said the attack "threatens peace and security in Latin America and the Caribbean," and Brazil called for an "immediate cessation of hostilities."</li>
+</ul>
+
+<h2>What Ottawa is telling Canadians</h2>
+<ul>
+<li><strong>Shelter in place:</strong> Canada's <a href="https://travel.gc.ca/destinations/cuba" target="_blank" rel="noopener">travel advice for Cuba</a> was updated at 5:22 a.m. ET on Dec. 28 to add information on the military strike in the Port of Havana. It says: "The current situation in Cuba is tense and could escalate quickly. If you are in Cuba, shelter in place until further notice and monitor developments closely through local and international media."</li>
+<li><strong>Risk level unchanged:</strong> The advisory remains <strong>"Avoid non-essential travel"</strong> because of worsening shortages of fuel, electricity, food, water and medicine. Ottawa says its ability to provide consular services through the Embassy of Canada in Havana may become limited if the situation deteriorates.</li>
+<li><strong>No Canadian airline service:</strong> The advisory says all Canadian airlines have suspended service to Cuba until further notice. Commercial flights remain available through international airlines, but "they may become limited on short notice."</li>
+<li><strong>Sunday's statement:</strong> On Dec. 27, Foreign Affairs Minister Anita Anand <a href="https://www.canada.ca/en/global-affairs/news/2026/12/statement-by-the-minister-of-foreign-affairs-on-the-situation-in-cuba.html" target="_blank" rel="noopener">called on all parties</a> to pursue a diplomatic resolution that respects international law, and urged Canadians to avoid all non-essential travel to Cuba. She said Canada has committed $13.5 million in development and humanitarian assistance for Cubans since February 2026.</li>
+<li><strong>Former envoy weighs in:</strong> Former UN ambassador Bob Rae urged the Carney government to work with allies to convince the U.S. to end its blockade and refrain from military intervention (<a href="https://ca.news.yahoo.com/news-today-u-strikes-cuba-091500627.html" target="_blank" rel="noopener">The Canadian Press</a>).</li>
+</ul>
+
+<h2>The data: Canadian visits to Cuba were already falling fast</h2>
+<p>Statistics Canada's <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410008101" target="_blank" rel="noopener">National Travel Survey (table 24-10-0081-01)</a> counts visits to Cuba by Canadian residents. The first quarter is Cuba's peak season for Canadian travellers, which makes the year-over-year comparison clean.</p>
+
+<table>
+<thead><tr><th>Canadian-resident visits to Cuba</th><th>Visits</th></tr></thead>
+<tbody>
+<tr><td>First quarter 2024</td><td>394,000</td></tr>
+<tr><td>First quarter 2025</td><td>225,000</td></tr>
+<tr><td><strong>First quarter 2026</strong></td><td><strong>127,000</strong></td></tr>
+<tr><td>Full year 2019</td><td>1,101,000</td></tr>
+<tr><td>Full year 2024</td><td>781,000</td></tr>
+<tr><td>Full year 2025</td><td>706,000</td></tr>
+</tbody>
+</table>
+
+<ul>
+<li><strong>Down 44% in a year:</strong> First-quarter visits fell from 225,000 in 2025 to 127,000 in 2026, a drop of <strong>43.6%</strong>. Compared with the first quarter of 2024 (394,000), visits are down <strong>67.8%</strong>.</li>
+<li><strong>Well below pre-pandemic levels:</strong> Canadian residents made about <strong>1.10 million</strong> visits to Cuba in 2019, compared with <strong>706,000</strong> in 2025.</li>
+<li><strong>Quebec and Ontario dominate:</strong> Of the 706,000 visits in 2025, <strong>425,000</strong> originated in Quebec and <strong>193,000</strong> in Ontario. In the first quarter of 2026, Quebec accounted for 57,000 visits and Ontario for 56,000. Some provincial figures carry higher sampling variability, and several smaller provinces are suppressed by Statistics Canada.</li>
+<li><strong>Spending:</strong> Canadian residents spent <strong>$157.4 million</strong> on visits to Cuba in the first quarter of 2026, about <strong>$1,242 per visit</strong>.</li>
+<li><strong>Data limits:</strong> The survey's latest published quarter for Cuba is the first quarter of 2026; the second-quarter 2026 estimate is too unreliable to publish. The figures count visits, not unique people.</li>
+</ul>
+
+<h2>Why it matters</h2>
+<p>For Canadians, the immediate issue is safety and getting reliable information. Ottawa is telling Canadians already in Cuba to shelter in place, and it continues to advise against non-essential travel. With no Canadian airline flying to Cuba, anyone who needs to leave depends on international carriers whose flights Ottawa warns could be limited on short notice. The travel data show how much the relationship had already changed: the winter flow of Canadian visitors to Cuba is roughly a third of what it was two winters ago. Canadians with family, friends or travel plans tied to Cuba should rely on the official travel advice page and the Registration of Canadians Abroad service for updates.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.cbc.ca/news/world/trump-us-cuba-9.7475509" target="_blank" rel="noopener">CBC News / The Associated Press — Trump says the U.S. has carried out a 'precision strike' on Cuba (Dec. 28, 2026)</a></li>
+<li><a href="https://travel.gc.ca/destinations/cuba" target="_blank" rel="noopener">Government of Canada — Cuba travel advice (updated Dec. 28, 2026, 5:22 a.m. ET)</a></li>
+<li><a href="https://www.canada.ca/en/global-affairs/news/2026/12/statement-by-the-minister-of-foreign-affairs-on-the-situation-in-cuba.html" target="_blank" rel="noopener">Global Affairs Canada — Statement by the Minister of Foreign Affairs on the Situation in Cuba (Dec. 27, 2026)</a></li>
+<li><a href="https://ca.news.yahoo.com/news-today-u-strikes-cuba-091500627.html" target="_blank" rel="noopener">The Canadian Press — In the news today: U.S. strikes on Cuba, Quebec snow warning, rebuilding the NDP (Dec. 28, 2026)</a></li>
+<li><a href="https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/" target="_blank" rel="noopener">Reuters — Trump says US hit military targets in Cuba (Dec. 28, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410008101" target="_blank" rel="noopener">Statistics Canada — Table 24-10-0081-01: Visits, nights and expenditures for Canadian residents travelling abroad by country of visit and province of trip origin</a></li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Three in five Canadians oppose the Stellantis deal:</strong> A Nanos Research survey for CTV News found three in five Canadians oppose the deal that would give Stellantis up to $477 million over three years to keep its idle Brampton plant; just 6% support it outright (<a href="https://www.ctvnews.ca/politics/article/majority-of-canadians-oppose-477m-government-stellantis-deal-nanos/" target="_blank" rel="noopener">CTV News</a>).</li>
+<li><strong>U.S. auto sector dreads the Jan. 1 tariff threat:</strong> U.S. analysts warn that doubling U.S. duties on Canadian vehicles, parts and steel to 50% on New Year's Day could be "catastrophic" for manufacturers on both sides of the border, though no executive order has been issued (<a href="https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Snow and ice pellets for much of Quebec:</strong> Environment Canada is warning of snow, ice pellets and strong winds across much of Quebec through Tuesday evening, while parts of Nova Scotia and New Brunswick brace for more wet and windy weather (<a href="https://ca.news.yahoo.com/news-today-u-strikes-cuba-091500627.html" target="_blank" rel="noopener">The Canadian Press</a>).</li>
+<li><strong>UniUni receivership strands holiday packages:</strong> Last-mile delivery company UniUni left packages stranded during the holiday rush after being placed into receivership (<a href="https://www.theglobeandmail.com/canada/article-delivery-uniuni-leaves-packages-stranded-holiday-rush-receivership/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
+<li><strong>Health Canada reviewing plasma donation oversight:</strong> The Globe and Mail reports Health Canada is reviewing oversight of plasma donation following donor deaths (<a href="https://www.theglobeandmail.com/canada/article-health-canada-reviewing-plasma-donation-oversight-following-donor/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
+<li><strong>One in five GTA residents expect holiday debt to follow them into 2027:</strong> An Angus Reid survey for Your Neighbourhood Credit Union suggests one in five GTA residents expect to carry debt from holiday spending into the new year (<a href="https://www.ctvnews.ca/toronto/article/one-in-five-gta-residents-plan-to-carry-holiday-debt-into-2027/" target="_blank" rel="noopener">CTV News</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-27/">Rogers breach exposed names, not bank details — but privacy watchdog data shows breaches reached 20.3 million Canadians</a>.</li>
+</ul>
+`
+  },
+  {
     title: "Rogers Breach Exposed Names, Not Bank Details — But Privacy Watchdog Data Shows Breaches Reached 20.3 Million Canadians",
     slug: "canadian-news-roundup-2026-12-27",
     date: "December 27, 2026",
