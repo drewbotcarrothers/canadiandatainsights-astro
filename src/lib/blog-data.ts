@@ -25,6 +25,109 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Canada Permanent Residents: 662,000 Planned for 2027 — Far Above Any Year Since 1946, but Some Applicants Still Wait",
+    slug: "canadian-news-roundup-2026-12-29",
+    date: "December 29, 2026",
+    category: "News",
+    readTime: "5 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-29.webp",
+    chartType: 'bar',
+    chartTitle: "Immigrants to Canada by year, and planned 2027 admissions",
+    chartData: [
+      { name: "2022", value: 437612 },
+      { name: "2023", value: 471817 },
+      { name: "2024", value: 483654 },
+      { name: "2025", value: 393781 },
+      { name: "2027 plan", value: 662000 },
+    ],
+    excerpt: "Ottawa plans to admit around 662,000 permanent residents in 2027 through its regular target and one-time measures, while some applicants remain in limbo. Statistics Canada data show that total would be about 68% higher than in 2025 and above every full year since 1946.",
+    content: `
+<p><strong>TL;DR:</strong> The federal government plans to admit around <strong>662,000 permanent residents in 2027</strong>, beginning Friday, by adding one-time measures to clear its application backlog to the regular target of 380,000, <a href="https://www.ctvnews.ca/canada/article/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/" target="_blank" rel="noopener">The Canadian Press</a> reported Tuesday. Many of these people already live in Canada, but other applicants say they are still waiting years for a decision. Statistics Canada data show the 2027 total would be about <strong>68%</strong> higher than the 393,781 immigrants recorded in 2025 and well above the highest full year in its series going back to 1946.</p>
+
+<h2 id="canada-2027-permanent-residents-662000-statcan-record">What Ottawa plans for 2027</h2>
+<ul>
+<li><strong>Regular target:</strong> The <a href="https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html" target="_blank" rel="noopener">2027-2029 Immigration Levels Plan</a>, published in November, sets permanent resident admissions at <strong>380,000</strong> for each of the next three years. The Canadian Press reports that about half of these admissions are expected to be people already working or studying in Canada.</li>
+<li><strong>A new time-limited measure:</strong> Immigration, Refugees and Citizenship Canada (IRCC) says an additional measure will help <strong>up to 200,000 people</strong> already living in Canada become permanent residents. It is split evenly between up to 100,000 workers, selected with provinces and territories, and up to 100,000 humanitarian cases. The Canadian Press describes this measure as upwards of 200,000.</li>
+<li><strong>Who is in the humanitarian group:</strong> It includes about 32,000 people on the Hong Kong permanent residence pathway and nearly 19,000 from the Ukraine Family Reunification Pathway, according to The Canadian Press.</li>
+<li><strong>More one-time admissions:</strong> About 77,000 additional permanent residents are expected in 2027 through two earlier one-time measures, one for protected persons and one for workers. Those measures were announced in Budget 2025 and cover 2026 and 2027.</li>
+<li><strong>The total:</strong> The Canadian Press puts the combined 2027 figure at around <strong>662,000</strong>.</li>
+<li><strong>The government's argument:</strong> Because the new time-limited measure covers people already in Canada, <a href="https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html" target="_blank" rel="noopener">IRCC says</a> it will make the immigration system more efficient without increasing pressure on services and infrastructure. The department's backgrounder also says permanent resident admissions are to stay below 1% of Canada's population <strong>beyond 2027</strong>.</li>
+</ul>
+
+<h2>Who could still be left waiting</h2>
+<ul>
+<li><strong>A 10-year wait:</strong> Roksolana Kryshtanovych came to Toronto after fleeing Ukraine in 2022. She applied on humanitarian and compassionate grounds and told The Canadian Press she learned the waiting period in that stream is 10 years. Her application is not part of the Ukrainian family reunification pathway. She lost her marketing job earlier this year and says she will need to renew her work permit at the end of March.</li>
+<li><strong>Biometrics delays:</strong> She has waited more than a year for IRCC to send her a letter asking for fingerprints and other biometric information. The government's target for that step is one to two months.</li>
+<li><strong>Few regular humanitarian admissions:</strong> About 5,000 new permanent residents are admitted each year on humanitarian and compassionate grounds.</li>
+<li><strong>Ukrainians outside the special pathway:</strong> About 150,000 people who came through the Canada-Ukraine authorization for emergency travel now live in Canada. Immigration Deputy Minister Ted Gallivan told a parliamentary committee in November that those outside the family reunification stream need to use the regular process.</li>
+<li><strong>Economic applicants are stuck too:</strong> Weifeng Ye, who moved to <a href="/location/saskatoon/">Saskatoon</a> in 2022 and applied for permanent residence in July 2024, said his file was sent for a security screen in January 2025 and nothing has happened since. He said the delay cost him the chance to buy a second business and means his daughter will have to pay international tuition.</li>
+<li><strong>Security screening:</strong> A December report from the National Security and Intelligence Review Agency found that the Canadian Security Intelligence Service does not have enough staff to handle all immigration screening files in a timely manner, and recommended a plan to address the backlog.</li>
+</ul>
+
+<h2>The data: 2027 would exceed every year since 1946</h2>
+<p>Statistics Canada's <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710004001" target="_blank" rel="noopener">international migration estimates (table 17-10-0040-01)</a>, updated Dec. 16, count immigrants who have been granted the right to live in Canada permanently. The table below compares calendar-year totals with the 2027 plan.</p>
+
+<table>
+<thead><tr><th>Year</th><th>Immigrants / permanent residents</th></tr></thead>
+<tbody>
+<tr><td>2019</td><td>341,174</td></tr>
+<tr><td>2020</td><td>184,594</td></tr>
+<tr><td>2021</td><td>406,046</td></tr>
+<tr><td>2022</td><td>437,612</td></tr>
+<tr><td>2023</td><td>471,817</td></tr>
+<tr><td>2024</td><td>483,654</td></tr>
+<tr><td>2025</td><td>393,781</td></tr>
+<tr><td>2027 regular target</td><td>380,000</td></tr>
+<tr><td><strong>2027 planned total, including one-time measures</strong></td><td><strong>about 662,000</strong></td></tr>
+</tbody>
+</table>
+
+<ul>
+<li><strong>Well above 2025:</strong> About 662,000 would be <strong>68.1%</strong> more than the 393,781 immigrants recorded in 2025.</li>
+<li><strong>Above the 2024 peak:</strong> The highest full calendar year in this Statistics Canada series, which starts in 1946, was 2024, with 483,654 immigrants. The 2027 total would be <strong>36.9%</strong> higher than that.</li>
+<li><strong>The regular target alone is not an increase:</strong> At 380,000, the regular target is 3.5% below 2025. The one-time measures account for roughly <strong>282,000</strong> admissions, or about <strong>42%</strong> of the combined 2027 total.</li>
+<li><strong>2026 so far:</strong> Statistics Canada recorded 310,179 immigrants from January through September 2026, almost exactly the same as the 310,726 in the same nine months of 2025. Figures for April through September 2026 are preliminary.</li>
+<li><strong>Where immigrants settled in 2025:</strong> <a href="/location/ontario/">Ontario</a> received 169,703 (43.1%), followed by <a href="/location/quebec/">Quebec</a> with 60,132 (15.3%), Alberta with 51,619 and British Columbia with 50,673.</li>
+<li><strong>Comparing the sources:</strong> The 2027 figure is a reported plan, not a completed count. Statistics Canada notes that its demographic estimates and IRCC's data are not fully comparable because of differences in methods.</li>
+</ul>
+
+<h2>How large is the waiting pool?</h2>
+<p>Immigration department data cited by The Canadian Press show the following permanent residency applications:</p>
+<table>
+<thead><tr><th>Stream</th><th>Applications</th></tr></thead>
+<tbody>
+<tr><td>Protected persons (as of Oct. 31, 2026)</td><td>more than 286,000</td></tr>
+<tr><td>Economic</td><td>nearly 236,000</td></tr>
+<tr><td>Family</td><td>almost 167,000</td></tr>
+</tbody>
+</table>
+<p>Protected persons make up the largest of these three groups. Over the next three years, IRCC plans for the economic category to account for 64.4% of admissions under its regular targets.</p>
+
+<h2>Why it matters</h2>
+<p>For people waiting on permanent residence, the difference between being included in a one-time measure and being left out can affect their jobs, their ability to renew permits and what their children pay for school. Employers also face uncertainty when a worker's status is unresolved. The headline numbers can look contradictory: Ottawa describes its regular immigration target as stable at 380,000, while the additional measures push the expected 2027 total far above recent years. Many of those additional admissions change the status of people already living here, so the total should not be read as the number of new arrivals.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.ctvnews.ca/canada/article/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/" target="_blank" rel="noopener">The Canadian Press via CTV News — With immigration surge coming, some permanent resident applicants are still in limbo (Dec. 29, 2026)</a></li>
+<li><a href="https://www.pentictonherald.ca/news/national_news/article_38769df8-8eb7-5155-adec-a914f67590de.html" target="_blank" rel="noopener">The Canadian Press — In the news today: immigration limbo, Scott Moe on 2027, Schultz hat trick at juniors (Dec. 29, 2026)</a></li>
+<li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html" target="_blank" rel="noopener">Immigration, Refugees and Citizenship Canada — Supplementary Information for the 2027-2029 Immigration Levels Plan</a></li>
+<li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html" target="_blank" rel="noopener">Immigration, Refugees and Citizenship Canada — Building a stronger Canada through a well-managed, predictable immigration system</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710004001" target="_blank" rel="noopener">Statistics Canada — Table 17-10-0040-01: Estimates of the components of international migration, quarterly</a></li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Three days until the threatened U.S. tariff increase:</strong> President Donald Trump has threatened to double U.S. tariffs on Canadian vehicles, auto parts and steel to 50% on Jan. 1 (<a href="https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Bank of Canada governor signals further rate hikes are unlikely:</strong> Tiff Macklem told Global News it is a fair assessment that further increases in 2027 are unlikely. The key interest rate is 2.75%, and the next decision is Jan. 28 (<a href="https://globalnews.ca/news/12208495/bank-of-canada-no-more-interest-hikes-tiff-macklem/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>Winter storm cuts power in Quebec:</strong> About 90,000 Quebec homes were without electricity Tuesday morning, and the storm affected Montreal's REM transit line (<a href="https://ici.radio-canada.ca/article/info/2310031/tempete-neige-hivernale-pannes-courant-electricite" target="_blank" rel="noopener">Radio-Canada</a>).</li>
+<li><strong>Canadian Blood Services asks for walk-in donors:</strong> The agency took its appointment booking systems offline after a Dec. 21 cybersecurity incident and is urging eligible donors to walk in this week (<a href="https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>CRA crackdown in trucking:</strong> The Canada Revenue Agency has issued $129 million in reassessments and levied almost $22 million in penalties and interest on trucking businesses (<a href="https://www.theglobeandmail.com/canada/article-cra-revenue-surge-crackdown-trucking-companies-self-employed-drivers/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-28/">U.S. Strikes Cuba and Ottawa Tells Canadians There to Shelter in Place — Canadian Visits to Cuba Had Already Fallen 44%</a>.</li>
+</ul>
+`
+  },
+  {
     title: "U.S. Strikes Cuba and Ottawa Tells Canadians There to Shelter in Place — Canadian Visits to Cuba Had Already Fallen 44%",
     slug: "canadian-news-roundup-2026-12-28",
     date: "December 28, 2026",
