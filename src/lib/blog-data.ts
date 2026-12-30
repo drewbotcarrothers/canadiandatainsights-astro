@@ -25,6 +25,101 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Canada Life Satisfaction: Nova Scotia Ranks Last, but Young Adults Took the Biggest Hit Since 2015",
+    slug: "canada-life-satisfaction-nova-scotia-ranks-last-2026",
+    date: "December 30, 2026",
+    category: "News",
+    readTime: "5 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-30.webp",
+    chartType: 'bar',
+    chartTitle: "Adults satisfied or very satisfied with life, Canada (%)",
+    chartData: [
+      { name: "2015", value: 92.8 },
+      { name: "2019", value: 93.0 },
+      { name: "2021", value: 92.0 },
+      { name: "2022", value: 86.9 },
+      { name: "2023", value: 85.0 },
+      { name: "2024", value: 83.6 },
+      { name: "2025", value: 83.7 },
+    ],
+    excerpt: "Nova Scotia now reports the lowest life satisfaction of any province, CBC News reported Wednesday. Statistics Canada data show the decline is national: 83.7% of Canadian adults said they were satisfied or very satisfied with life in 2025, down from 92.8% in 2015, and adults aged 18 to 34 fell the furthest.",
+    content: `
+<p><strong>TL;DR:</strong> Nova Scotians are less likely than residents of any other province to say they are satisfied with their lives, <a href="https://www.cbc.ca/news/canada/nova-scotia/nova-scotians-report-the-lowest-life-satisfaction-among-all-provinces-why-9.7475633" target="_blank" rel="noopener">CBC News</a> reported Wednesday, citing the 2025 Canadian Community Health Survey. Only <strong>80.7%</strong> of Nova Scotia adults said they were satisfied or very satisfied, compared with <strong>83.7%</strong> nationally. But Statistics Canada's data show this is not just a Nova Scotia story: the national rate has dropped about <strong>9 points since 2015</strong>, every province is lower, and adults aged 18 to 34 went from the most satisfied age group to among the least.</p>
+
+<h2 id="canada-life-satisfaction-nova-scotia-lowest-statcan-2025">What the new report says</h2>
+<ul>
+<li><strong>Nova Scotia ranks last:</strong> In the 2025 survey, 80.7% of Nova Scotians aged 18 and older said they were satisfied or very satisfied with their lives, below the national average of 83.7% and below every other province, according to CBC News.</li>
+<li><strong>A steep drop:</strong> The Nova Scotia rate was 91.8% in 2015, and the national rate was 92.8%.</li>
+<li><strong>Stress is high too:</strong> 23% of Nova Scotians said most days were "quite a bit or extremely stressful," second only to Alberta at 25.5%. Nova Scotians also reported the lowest perceived physical and mental health in the country, CBC reported.</li>
+<li><strong>No single cause:</strong> Taylor Hill, director of the Socio-Ecological Well-Being Research Lab at the University of Dundee and an adjunct professor at Dalhousie University, told CBC her earlier research in Nova Scotia found mental health, neighbourhood environment, having enough time, sense of community, physical health and financial security were most linked to well-being. Worries about affording groceries or heating bills can spill into mental health, she said.</li>
+<li><strong>Young people are the alarm:</strong> Danny Graham of Engage Nova Scotia called falling life satisfaction among young people a "five-bell alarm." His organization ran a 300-question quality of life survey in 2026, with results expected early in 2027.</li>
+</ul>
+
+<h2>The data: the decline is national</h2>
+<p>Statistics Canada's <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310090501" target="_blank" rel="noopener">health indicator statistics (table 13-10-0905-01)</a>, released Oct. 20, 2026, track the share of adults who say they are satisfied or very satisfied with life. The rate held between 92% and 93% from 2015 to 2021, then fell 5.1 points in a single year and has not recovered.</p>
+
+<table>
+<thead><tr><th>Year</th><th>Canada</th><th>Nova Scotia</th></tr></thead>
+<tbody>
+<tr><td>2015</td><td>92.8%</td><td>91.8%</td></tr>
+<tr><td>2019</td><td>93.0%</td><td>91.7%</td></tr>
+<tr><td>2021</td><td>92.0%</td><td>92.0%</td></tr>
+<tr><td>2022</td><td>86.9%</td><td>85.1%</td></tr>
+<tr><td>2023</td><td>85.0%</td><td>80.8%</td></tr>
+<tr><td>2024</td><td>83.6%</td><td>82.3%</td></tr>
+<tr><td><strong>2025</strong></td><td><strong>83.7%</strong></td><td><strong>80.7%</strong></td></tr>
+</tbody>
+</table>
+
+<h3>Every province, 2025</h3>
+<table>
+<thead><tr><th>Province</th><th>2025</th><th>2015</th><th>Change (points)</th></tr></thead>
+<tbody>
+<tr><td><a href="/location/quebec/">Quebec</a></td><td>88.5%</td><td>93.3%</td><td>-4.8</td></tr>
+<tr><td>Newfoundland and Labrador</td><td>86.1%</td><td>90.1%</td><td>-4.0</td></tr>
+<tr><td>New Brunswick</td><td>85.9%</td><td>89.5%</td><td>-3.6</td></tr>
+<tr><td>Prince Edward Island</td><td>85.0%</td><td>93.8%</td><td>-8.8</td></tr>
+<tr><td>Manitoba</td><td>84.8%</td><td>92.0%</td><td>-7.2</td></tr>
+<tr><td>Saskatchewan</td><td>84.0%</td><td>92.0%</td><td>-8.0</td></tr>
+<tr><td>British Columbia</td><td>83.2%</td><td>92.6%</td><td>-9.4</td></tr>
+<tr><td>Alberta</td><td>82.5%</td><td>93.4%</td><td>-10.9</td></tr>
+<tr><td><a href="/location/ontario/">Ontario</a></td><td>81.5%</td><td>93.0%</td><td>-11.5</td></tr>
+<tr><td>Nova Scotia</td><td>80.7%</td><td>91.8%</td><td>-11.1</td></tr>
+</tbody>
+</table>
+
+<ul>
+<li><strong>Ontario is close behind:</strong> At 81.5%, Ontario is second-lowest and has the largest drop of any province since 2015, 11.5 points. Alberta fell 10.9 points.</li>
+<li><strong>Quebec holds up best:</strong> Quebec is the highest province at 88.5%, the only one above 87%.</li>
+<li><strong>The generation flip:</strong> In 2015, adults aged 18 to 34 were the most satisfied age group nationally, at 95.9%. By 2025 they were at 82.0%, down <strong>13.9 points</strong>. Adults 35 to 49 fell 10.4 points, to 83.0%, and those 50 to 64 fell 8.9 points, to 82.2%. Seniors 65 and older barely moved, from 89.7% to 88.2%, and are now the most satisfied group.</li>
+<li><strong>Men and women:</strong> 84.3% of men and 83.2% of women said they were satisfied in 2025, down from 93.0% and 92.6% in 2015.</li>
+<li><strong>In people, not percentages:</strong> Statistics Canada estimates 27.5 million adults were satisfied or very satisfied in 2025. Working back from the rates, that leaves roughly <strong>5.4 million adults</strong> who did not say so, compared with roughly 2 million in 2015. These are CDI calculations from the published rate and count, so treat them as approximate.</li>
+<li><strong>Stress did not rise as much:</strong> Nationally, 22.5% of adults said most days were quite a bit or extremely stressful in 2025, almost the same as 22.2% in 2015. Nova Scotia's rate rose from 18.3% to 23.0% and Alberta's from 20.7% to 25.5% over the same period.</li>
+<li><strong>Read with care:</strong> These are survey estimates with confidence intervals, so differences of a point or so between provinces may not be statistically meaningful. "Not satisfied or very satisfied" also does not mean "dissatisfied"; it includes people who answered neutrally.</li>
+</ul>
+
+<h2>Why it matters</h2>
+<p>Life satisfaction is one of the few measures that tries to capture how people feel about their lives overall, not just their income or health. The national drop since 2021 lines up with the period of high inflation, rising interest rates and housing costs, though the survey itself does not say why people answered as they did, and the experts CBC spoke with said the causes are hard to untangle. The fact that young adults fell the furthest while seniors held steady points to pressures that hit people early in their working and renting lives harder. For Nova Scotia, the numbers are a warning, but they are also part of a national pattern rather than an outlier.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.cbc.ca/news/canada/nova-scotia/nova-scotians-report-the-lowest-life-satisfaction-among-all-provinces-why-9.7475633" target="_blank" rel="noopener">CBC News — Nova Scotians report the lowest life satisfaction among all provinces. Why? (Dec. 30, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310090501" target="_blank" rel="noopener">Statistics Canada — Table 13-10-0905-01: Health indicator statistics, annual estimates</a></li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Ottawa urges Canadians in Cuba to leave if they can:</strong> Global Affairs Canada says about 1,632 Canadians are registered in Cuba and its ability to provide consular help is extremely limited after this week's U.S. air strikes (<a href="https://www.theglobeandmail.com/canada/article-canadians-in-cuba-united-states-strikes/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
+<li><strong>Public service office attendance:</strong> Starting in January, deputy ministers must report on and personally attest to their departments' compliance with the four-day in-office rule (<a href="https://nationalpost.com/news/canadian-politics/federal-public-servants-office-attendance/" target="_blank" rel="noopener">National Post</a>).</li>
+<li><strong>Alberta's regulated online gambling:</strong> Private online casinos and sportsbooks have reported $318 million in revenue since the market launched in July, with about 592,000 registered accounts (<a href="https://ca.news.yahoo.com/news-today-ai-stock-caution-092320246.html" target="_blank" rel="noopener">The Canadian Press</a>).</li>
+<li><strong>Quebec storm outages persist:</strong> Power outages continued Wednesday morning in parts of Quebec after the season's first major snowstorm (<a href="https://www.theglobeandmail.com/canada/article-quebec-weather-snowstorm-power-outages/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
+<li><strong>Nurse killed at Ottawa mental health centre:</strong> A woman died after a stabbing at the Royal Ottawa, police said (<a href="https://www.cbc.ca/news/canada/ottawa/nurse-hospital-police-9.7476586" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canada-permanent-residents-662000-planned-2027-2026/">Canada Permanent Residents: 662,000 Planned for 2027 — Far Above Any Year Since 1946, but Some Applicants Still Wait</a>.</li>
+</ul>
+`
+  },
+  {
     title: "Canada Permanent Residents: 662,000 Planned for 2027 — Far Above Any Year Since 1946, but Some Applicants Still Wait",
     slug: "canada-permanent-residents-662000-planned-2027-2026",
     date: "December 29, 2026",
