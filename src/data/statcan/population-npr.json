@@ -1,0 +1,434 @@
+{
+  "retrieved": "2026-12-30",
+  "quarterlyPopulation": {
+    "tableId": "17-10-0009-01",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901",
+    "latestQuarter": "2026-10-01",
+    "previousQuarter": "2026-07-01",
+    "yearAgoQuarter": "2025-10-01",
+    "geographies": [
+      {
+        "geo": "Canada",
+        "population": 41859936,
+        "qoqPct": 0.15,
+        "yoyPct": 0.33,
+        "yoyChange": 136013
+      },
+      {
+        "geo": "Ontario",
+        "population": 16283081,
+        "qoqPct": 0.13,
+        "yoyPct": 0.18,
+        "yoyChange": 30058
+      },
+      {
+        "geo": "Quebec",
+        "population": 9071046,
+        "qoqPct": 0.04,
+        "yoyPct": -0.0,
+        "yoyChange": -264
+      },
+      {
+        "geo": "British Columbia",
+        "population": 5717969,
+        "qoqPct": 0.13,
+        "yoyPct": 0.02,
+        "yoyChange": 1367
+      },
+      {
+        "geo": "Alberta",
+        "population": 5117816,
+        "qoqPct": 0.33,
+        "yoyPct": 1.3,
+        "yoyChange": 65483
+      },
+      {
+        "geo": "Manitoba",
+        "population": 1519968,
+        "qoqPct": 0.17,
+        "yoyPct": 0.49,
+        "yoyChange": 7401
+      },
+      {
+        "geo": "Saskatchewan",
+        "population": 1281014,
+        "qoqPct": 0.2,
+        "yoyPct": 0.87,
+        "yoyChange": 11044
+      },
+      {
+        "geo": "Nova Scotia",
+        "population": 1105798,
+        "qoqPct": 0.22,
+        "yoyPct": 0.68,
+        "yoyChange": 7456
+      },
+      {
+        "geo": "New Brunswick",
+        "population": 886694,
+        "qoqPct": 0.36,
+        "yoyPct": 0.99,
+        "yoyChange": 8725
+      },
+      {
+        "geo": "Newfoundland and Labrador",
+        "population": 553156,
+        "qoqPct": 0.13,
+        "yoyPct": 0.3,
+        "yoyChange": 1630
+      },
+      {
+        "geo": "Prince Edward Island",
+        "population": 183586,
+        "qoqPct": 0.33,
+        "yoyPct": 0.55,
+        "yoyChange": 998
+      },
+      {
+        "geo": "Yukon",
+        "population": 50602,
+        "qoqPct": 0.49,
+        "yoyPct": 2.39,
+        "yoyChange": 1180
+      },
+      {
+        "geo": "Northwest Territories",
+        "population": 45973,
+        "qoqPct": 0.15,
+        "yoyPct": -0.14,
+        "yoyChange": -65
+      },
+      {
+        "geo": "Nunavut",
+        "population": 43233,
+        "qoqPct": 0.33,
+        "yoyPct": 2.37,
+        "yoyChange": 1000
+      }
+    ],
+    "canadaHistory": [
+      {
+        "quarter": "2022-01-01",
+        "population": 38559788
+      },
+      {
+        "quarter": "2022-04-01",
+        "population": 38678014
+      },
+      {
+        "quarter": "2022-07-01",
+        "population": 38945628
+      },
+      {
+        "quarter": "2022-10-01",
+        "population": 39278574
+      },
+      {
+        "quarter": "2023-01-01",
+        "population": 39477134
+      },
+      {
+        "quarter": "2023-04-01",
+        "population": 39684191
+      },
+      {
+        "quarter": "2023-07-01",
+        "population": 40022704
+      },
+      {
+        "quarter": "2023-10-01",
+        "population": 40439108
+      },
+      {
+        "quarter": "2024-01-01",
+        "population": 40670178
+      },
+      {
+        "quarter": "2024-04-01",
+        "population": 40912561
+      },
+      {
+        "quarter": "2024-07-01",
+        "population": 41162593
+      },
+      {
+        "quarter": "2024-10-01",
+        "population": 41373096
+      },
+      {
+        "quarter": "2025-01-01",
+        "population": 41435888
+      },
+      {
+        "quarter": "2025-04-01",
+        "population": 41495432
+      },
+      {
+        "quarter": "2025-07-01",
+        "population": 41608982
+      },
+      {
+        "quarter": "2025-10-01",
+        "population": 41723923
+      },
+      {
+        "quarter": "2026-01-01",
+        "population": 41716698
+      },
+      {
+        "quarter": "2026-04-01",
+        "population": 41718064
+      },
+      {
+        "quarter": "2026-07-01",
+        "population": 41798407
+      },
+      {
+        "quarter": "2026-10-01",
+        "population": 41859936
+      }
+    ]
+  },
+  "nonPermanentResidents": {
+    "tableId": "17-10-0121-01",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710012101",
+    "latestQuarter": "2026-10-01",
+    "yearAgoQuarter": "2025-10-01",
+    "geographies": [
+      {
+        "geo": "Canada",
+        "total": 2712591,
+        "workOnly": 1506829,
+        "studyOnly": 410132,
+        "workAndStudy": 147300,
+        "asylumClaimants": 141713,
+        "qoqPct": -2.4,
+        "yoyPct": -7.8,
+        "yoyChange": -230358,
+        "pctOfPopulation": 6.48
+      },
+      {
+        "geo": "Ontario",
+        "total": 1204033,
+        "workOnly": 689732,
+        "studyOnly": 158887,
+        "workAndStudy": 60481,
+        "asylumClaimants": 68672,
+        "qoqPct": -3.4,
+        "yoyPct": -9.1,
+        "yoyChange": -120887,
+        "pctOfPopulation": 7.39
+      },
+      {
+        "geo": "Quebec",
+        "total": 528655,
+        "workOnly": 222297,
+        "studyOnly": 63504,
+        "workAndStudy": 28248,
+        "asylumClaimants": 55143,
+        "qoqPct": -0.6,
+        "yoyPct": -5.1,
+        "yoyChange": -28703,
+        "pctOfPopulation": 5.83
+      },
+      {
+        "geo": "British Columbia",
+        "total": 451564,
+        "workOnly": 269576,
+        "studyOnly": 93795,
+        "workAndStudy": 30200,
+        "asylumClaimants": 7945,
+        "qoqPct": -3.0,
+        "yoyPct": -9.5,
+        "yoyChange": -47216,
+        "pctOfPopulation": 7.9
+      },
+      {
+        "geo": "Alberta",
+        "total": 272453,
+        "workOnly": 166276,
+        "studyOnly": 41871,
+        "workAndStudy": 12400,
+        "asylumClaimants": 7429,
+        "qoqPct": -2.5,
+        "yoyPct": -6.8,
+        "yoyChange": -19913,
+        "pctOfPopulation": 5.32
+      },
+      {
+        "geo": "Manitoba",
+        "total": 79269,
+        "workOnly": 47428,
+        "studyOnly": 15720,
+        "workAndStudy": 4541,
+        "asylumClaimants": 1158,
+        "qoqPct": -1.4,
+        "yoyPct": -9.4,
+        "yoyChange": -8255,
+        "pctOfPopulation": 5.22
+      },
+      {
+        "geo": "Nova Scotia",
+        "total": 56727,
+        "workOnly": 37410,
+        "studyOnly": 10949,
+        "workAndStudy": 3472,
+        "asylumClaimants": 333,
+        "qoqPct": 1.8,
+        "yoyPct": -1.1,
+        "yoyChange": -631,
+        "pctOfPopulation": 5.13
+      },
+      {
+        "geo": "Saskatchewan",
+        "total": 47580,
+        "workOnly": 29388,
+        "studyOnly": 10012,
+        "workAndStudy": 2869,
+        "asylumClaimants": 405,
+        "qoqPct": -1.9,
+        "yoyPct": -5.5,
+        "yoyChange": -2789,
+        "pctOfPopulation": 3.71
+      },
+      {
+        "geo": "New Brunswick",
+        "total": 41051,
+        "workOnly": 24953,
+        "studyOnly": 8364,
+        "workAndStudy": 3446,
+        "asylumClaimants": 403,
+        "qoqPct": 1.0,
+        "yoyPct": 1.1,
+        "yoyChange": 441,
+        "pctOfPopulation": 4.63
+      },
+      {
+        "geo": "Newfoundland and Labrador",
+        "total": 16637,
+        "workOnly": 10036,
+        "studyOnly": 3846,
+        "workAndStudy": 975,
+        "asylumClaimants": 148,
+        "qoqPct": -0.3,
+        "yoyPct": -8.6,
+        "yoyChange": -1572,
+        "pctOfPopulation": 3.01
+      },
+      {
+        "geo": "Prince Edward Island",
+        "total": 10870,
+        "workOnly": 6850,
+        "studyOnly": 2857,
+        "workAndStudy": 593,
+        "asylumClaimants": 28,
+        "qoqPct": -1.7,
+        "yoyPct": -6.0,
+        "yoyChange": -698,
+        "pctOfPopulation": 5.92
+      },
+      {
+        "geo": "Yukon",
+        "total": 2154,
+        "workOnly": 1712,
+        "studyOnly": 221,
+        "workAndStudy": 50,
+        "asylumClaimants": 20,
+        "qoqPct": 3.6,
+        "yoyPct": -7.9,
+        "yoyChange": -185,
+        "pctOfPopulation": 4.26
+      },
+      {
+        "geo": "Northwest Territories",
+        "total": 1277,
+        "workOnly": 1008,
+        "studyOnly": 95,
+        "workAndStudy": 20,
+        "asylumClaimants": 21,
+        "qoqPct": 5.0,
+        "yoyPct": 2.6,
+        "yoyChange": 32,
+        "pctOfPopulation": 2.78
+      },
+      {
+        "geo": "Nunavut",
+        "total": 321,
+        "workOnly": 163,
+        "studyOnly": 11,
+        "workAndStudy": 5,
+        "asylumClaimants": 8,
+        "qoqPct": -3.6,
+        "yoyPct": 5.9,
+        "yoyChange": 18,
+        "pctOfPopulation": 0.74
+      }
+    ],
+    "canadaHistory": [
+      {
+        "quarter": "2023-01-01",
+        "total": 1893217
+      },
+      {
+        "quarter": "2023-04-01",
+        "total": 1974989
+      },
+      {
+        "quarter": "2023-07-01",
+        "total": 2196877
+      },
+      {
+        "quarter": "2023-10-01",
+        "total": 2505089
+      },
+      {
+        "quarter": "2024-01-01",
+        "total": 2649906
+      },
+      {
+        "quarter": "2024-04-01",
+        "total": 2785509
+      },
+      {
+        "quarter": "2024-07-01",
+        "total": 2900083
+      },
+      {
+        "quarter": "2024-10-01",
+        "total": 2984285
+      },
+      {
+        "quarter": "2025-01-01",
+        "total": 2952596
+      },
+      {
+        "quarter": "2025-04-01",
+        "total": 2925722
+      },
+      {
+        "quarter": "2025-07-01",
+        "total": 2934388
+      },
+      {
+        "quarter": "2025-10-01",
+        "total": 2942949
+      },
+      {
+        "quarter": "2026-01-01",
+        "total": 2863151
+      },
+      {
+        "quarter": "2026-04-01",
+        "total": 2798649
+      },
+      {
+        "quarter": "2026-07-01",
+        "total": 2779774
+      },
+      {
+        "quarter": "2026-10-01",
+        "total": 2712591
+      }
+    ]
+  }
+}
