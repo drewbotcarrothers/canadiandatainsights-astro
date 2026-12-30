@@ -26,7 +26,7 @@ export interface BlogPost {
 const existingBlogPosts: BlogPost[] = [
   {
     title: "Canada Permanent Residents: 662,000 Planned for 2027 — Far Above Any Year Since 1946, but Some Applicants Still Wait",
-    slug: "canadian-news-roundup-2026-12-29",
+    slug: "canada-permanent-residents-662000-planned-2027-2026",
     date: "December 29, 2026",
     category: "News",
     readTime: "5 min read",
@@ -123,13 +123,13 @@ const existingBlogPosts: BlogPost[] = [
 <li><strong>Winter storm cuts power in Quebec:</strong> About 90,000 Quebec homes were without electricity Tuesday morning, and the storm affected Montreal's REM transit line (<a href="https://ici.radio-canada.ca/article/info/2310031/tempete-neige-hivernale-pannes-courant-electricite" target="_blank" rel="noopener">Radio-Canada</a>).</li>
 <li><strong>Canadian Blood Services asks for walk-in donors:</strong> The agency took its appointment booking systems offline after a Dec. 21 cybersecurity incident and is urging eligible donors to walk in this week (<a href="https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905" target="_blank" rel="noopener">CBC News</a>).</li>
 <li><strong>CRA crackdown in trucking:</strong> The Canada Revenue Agency has issued $129 million in reassessments and levied almost $22 million in penalties and interest on trucking businesses (<a href="https://www.theglobeandmail.com/canada/article-cra-revenue-surge-crackdown-trucking-companies-self-employed-drivers/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
-<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-28/">U.S. Strikes Cuba and Ottawa Tells Canadians There to Shelter in Place — Canadian Visits to Cuba Had Already Fallen 44%</a>.</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/u-s-strikes-cuba-ottawa-tells-canadians-2026/">U.S. Strikes Cuba and Ottawa Tells Canadians There to Shelter in Place — Canadian Visits to Cuba Had Already Fallen 44%</a>.</li>
 </ul>
 `
   },
   {
     title: "U.S. Strikes Cuba and Ottawa Tells Canadians There to Shelter in Place — Canadian Visits to Cuba Had Already Fallen 44%",
-    slug: "canadian-news-roundup-2026-12-28",
+    slug: "u-s-strikes-cuba-ottawa-tells-canadians-2026",
     date: "December 28, 2026",
     category: "News",
     readTime: "5 min read",
@@ -208,13 +208,13 @@ const existingBlogPosts: BlogPost[] = [
 <li><strong>UniUni receivership strands holiday packages:</strong> Last-mile delivery company UniUni left packages stranded during the holiday rush after being placed into receivership (<a href="https://www.theglobeandmail.com/canada/article-delivery-uniuni-leaves-packages-stranded-holiday-rush-receivership/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
 <li><strong>Health Canada reviewing plasma donation oversight:</strong> The Globe and Mail reports Health Canada is reviewing oversight of plasma donation following donor deaths (<a href="https://www.theglobeandmail.com/canada/article-health-canada-reviewing-plasma-donation-oversight-following-donor/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
 <li><strong>One in five GTA residents expect holiday debt to follow them into 2027:</strong> An Angus Reid survey for Your Neighbourhood Credit Union suggests one in five GTA residents expect to carry debt from holiday spending into the new year (<a href="https://www.ctvnews.ca/toronto/article/one-in-five-gta-residents-plan-to-carry-holiday-debt-into-2027/" target="_blank" rel="noopener">CTV News</a>).</li>
-<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-27/">Rogers breach exposed names, not bank details — but privacy watchdog data shows breaches reached 20.3 million Canadians</a>.</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/rogers-breach-exposed-names-bank-details-privacy-2026/">Rogers breach exposed names, not bank details — but privacy watchdog data shows breaches reached 20.3 million Canadians</a>.</li>
 </ul>
 `
   },
   {
     title: "Rogers Breach Exposed Names, Not Bank Details — But Privacy Watchdog Data Shows Breaches Reached 20.3 Million Canadians",
-    slug: "canadian-news-roundup-2026-12-27",
+    slug: "rogers-breach-exposed-names-bank-details-privacy-2026",
     date: "December 27, 2026",
     category: "News",
     readTime: "5 min read",
@@ -301,7 +301,7 @@ const existingBlogPosts: BlogPost[] = [
   },
   {
     title: "55% of Canadians Want to Wait Out Trump on a U.S. Trade Deal — StatCan Data Shows Why Waiting Isn't Free",
-    slug: "canadian-news-roundup-2026-12-26",
+    slug: "55-canadians-want-wait-trump-u-s-2026",
     date: "December 26, 2026",
     category: "News",
     readTime: "5 min read",
@@ -379,7 +379,7 @@ const existingBlogPosts: BlogPost[] = [
   },
   {
     title: "Federal Deficit Shrinks 40% to $11.0B Through October — but Ottawa's Interest-Bearing Debt Rose $83.4B to $2.08T in Seven Months",
-    slug: "canadian-news-roundup-2026-12-25",
+    slug: "federal-deficit-shrinks-40-11-0b-2026",
     date: "December 25, 2026",
     category: "News",
     readTime: "5 min read",
@@ -457,7 +457,7 @@ const existingBlogPosts: BlogPost[] = [
   },
   {
     title: "Bank of Canada Confirms Holiday Cash-Withdrawal Surge as Notes in Circulation Hit a Record $127.5B — While 78% of Canadians Keep Zero Emergency Cash at Home",
-    slug: "canadian-news-roundup-2026-12-24",
+    slug: "bank-canada-confirms-holiday-cash-withdrawal-surge-2026",
     date: "December 24, 2026",
     category: "News",
     readTime: "4 min read",
@@ -510,7 +510,7 @@ const existingBlogPosts: BlogPost[] = [
   },
   {
     title: "Canada's October GDP Drops at 8:30 ET After September's Worst Slide Since 2022 — Even a +0.2% Rebound Barely Clears Q3",
-    slug: "canadian-news-roundup-2026-12-23",
+    slug: "canadas-october-gdp-drops-8-30-et-2026",
     date: "December 23, 2026",
     category: "News",
     readTime: "4 min read",
@@ -571,14 +571,14 @@ const existingBlogPosts: BlogPost[] = [
 <li><strong>Cyberattacks hit Blood Services and Alberta:</strong> Canadian Blood Services shut down an online system after a cybersecurity breach, while Alberta government portals and digital systems went offline in the wake of a cyberattack that may affect about 350,000 Albertans (<a href="https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/" target="_blank" rel="noopener">Globe and Mail</a>, <a href="https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879" target="_blank" rel="noopener">CBC News</a>).</li>
 <li><strong>Holiday winter storms:</strong> Winter storms across Canada — including a daily December snowfall record in Calgary and special weather statements across southern Ontario and Ottawa — are threatening pre-Christmas travel (<a href="https://www.theglobeandmail.com/" target="_blank" rel="noopener">Globe and Mail</a>, <a href="https://globalnews.ca/" target="_blank" rel="noopener">Global News</a>).</li>
 <li><strong>Food banks become permanent:</strong> The Globe and Mail examined how food banks, once meant as a stopgap, have become a permanent institution in Canada after usage more than doubled since 2019 (<a href="https://www.theglobeandmail.com/" target="_blank" rel="noopener">Globe and Mail</a>).</li>
-<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-22/">Airport workers protest privatization at Canada's four biggest airports — those four handled 70.7% of Canada's air passengers in 2025</a>.</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/airport-workers-protest-privatization-canadas-four-2026/">Airport workers protest privatization at Canada's four biggest airports — those four handled 70.7% of Canada's air passengers in 2025</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial or business advice.</em></p>
 `,
   },
   {
     title: "Airport Workers Protest Privatization at Canada's Four Biggest Airports — Those Four Handled 70.7% of Canada's Air Passengers in 2025",
-    slug: "canadian-news-roundup-2026-12-22",
+    slug: "airport-workers-protest-privatization-canadas-four-2026",
     date: "December 22, 2026",
     category: "News",
     readTime: "4 min read",
@@ -646,14 +646,14 @@ const existingBlogPosts: BlogPost[] = [
 <li><strong>C-39 becomes law:</strong> The Building Canada Strong Act received royal assent despite opposition from First Nations leaders, who pledged to keep fighting it (<a href="https://www.cbc.ca/news" target="_blank" rel="noopener">CBC News</a>).</li>
 <li><strong>Black Hawk deal cleared:</strong> The U.S. Congress cleared a Black Hawk helicopter sale to Canada, a package Global News valued at $1.8 billion, after a trade-war delay (<a href="https://globalnews.ca/" target="_blank" rel="noopener">Global News</a>).</li>
 <li><strong>Coming Wednesday:</strong> Statistics Canada releases October GDP by industry on Dec. 23.</li>
-<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-21/">No snow, no lifts: Ontario ski hills sit idle before Christmas</a>.</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/no-snow-no-lifts-ontario-ski-hills-2026/">No snow, no lifts: Ontario ski hills sit idle before Christmas</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial or business advice.</em></p>
 `,
   },
   {
     title: "No Snow, No Lifts: Ontario Ski Hills Sit Idle Before Christmas — Last Poor-Snow Season, Ontario Ski Revenue Fell 7.7%",
-    slug: "canadian-news-roundup-2026-12-21",
+    slug: "no-snow-no-lifts-ontario-ski-hills-2026",
     date: "December 21, 2026",
     category: "News",
     readTime: "4 min read",
@@ -713,14 +713,14 @@ const existingBlogPosts: BlogPost[] = [
 <li><strong>Newfoundland storm:</strong> A winter storm knocked out power to more than <strong>3,000 customers</strong> near Gander and closed schools in central and western Newfoundland, with 40 to 70 cm of snow forecast for central Newfoundland and gusts up to 140 km/h on parts of the southern Avalon (<a href="https://www.cbc.ca/news/canada/newfoundland-labrador/winter-storm-knocks-out-power-and-closes-schools-in-central-and-western-newfoundland-9.7469928" target="_blank" rel="noopener">CBC News</a>).</li>
 <li><strong>Temporary residents and removals:</strong> Advocates say the Canada Border Services Agency is pursuing out-of-status temporary residents more aggressively as Ottawa works toward its goal of cutting temporary residents to 5% of the population by the end of 2027; temporary residents were 6.5% of the population, and nearly 1.94 million study, work and visitor permits are slated to expire by the end of 2026 (<a href="https://www.thestar.com/news/canada/temporary-residents-in-canada-without-status-surprised-by-unusually-aggressive-removal-efforts/article_6a16fc6f-ddc1-48e3-b0ff-87742ed4120a.html" target="_blank" rel="noopener">Toronto Star</a>).</li>
 <li><strong>Keystone XL claim dismissed:</strong> An international tribunal dismissed Alberta's claim for at least <strong>$1.6 billion</strong> over the cancelled Keystone XL pipeline, and Alberta must pay the U.S. State Department <strong>US$1.6 million</strong> in legal fees (<a href="https://www.cbc.ca/news/canada/calgary/bakx-kxl-alberta-icsid-keystone-xl-nafta-9.7469859" target="_blank" rel="noopener">CBC News</a>).</li>
-<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-20/">Asking rents fell 4.1% across Canada — but tenants are paying 5.6% more</a>.</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/asking-rents-fell-4-1-across-canada-2026/">Asking rents fell 4.1% across Canada — but tenants are paying 5.6% more</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial or business advice.</em></p>
 `,
   },
   {
     title: "Asking Rents Fell 4.1% Across Canada — but Tenants Are Paying 5.6% More. Here's Why",
-    slug: "canadian-news-roundup-2026-12-20",
+    slug: "asking-rents-fell-4-1-across-canada-2026",
     date: "December 20, 2026",
     category: "News",
     readTime: "4 min read",
@@ -781,14 +781,14 @@ const existingBlogPosts: BlogPost[] = [
 <li><strong>Alberta cyberattack estimate:</strong> The Alberta government says about <strong>350,000 people</strong> may be affected by the cyberattack on provincial systems revealed Dec. 16, and will offer credit monitoring; exposed data may include names, birthdates, addresses, health-care and social insurance numbers (<a href="https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879" target="_blank" rel="noopener">CBC News</a>).</li>
 <li><strong>Carney defends Stellantis funding:</strong> In a year-end CTV interview, the prime minister defended <strong>$423 million</strong> in federal funding for Stellantis as a response to an "external shock" from U.S. tariffs, saying "there are not guarantees in the economy" (<a href="https://www.ctvnews.ca/politics/article/analysis-what-will-this-trade-war-cost-canadians/" target="_blank" rel="noopener">CTV News</a>). He also insisted Canadians support the Building Canada Strong Act (Bill C-39), pointing to byelection wins.</li>
 <li><strong>Neurological disease burden:</strong> UBC research finds neurological diseases account for about <strong>1 in 6 deaths</strong> in Canada, with Parkinson's prevalence rising from an estimated 19,800 in 1990 to 98,400 in 2023 (<a href="https://www.ctvnews.ca/health/article/neurological-diseases-the-cause-of-around-1-in-6-deaths-in-canada-research/" target="_blank" rel="noopener">CTV News</a>).</li>
-<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-19/">Air Transat's parent warns it may not survive 12 months after a $358M loss — even as planes stayed 85% full</a>.</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/air-transat-warns-may-survive-12-months-2026/">Air Transat's parent warns it may not survive 12 months after a $358M loss — even as planes stayed 85% full</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial or housing advice.</em></p>
 `,
   },
   {
     title: "Air Transat Warns It May Not Survive 12 Months After $358M Loss — Even as Planes Stayed 85% Full",
-    slug: "canadian-news-roundup-2026-12-19",
+    slug: "air-transat-warns-may-survive-12-months-2026",
     date: "December 19, 2026",
     category: "News",
     readTime: "4 min read",
@@ -848,17 +848,17 @@ const existingBlogPosts: BlogPost[] = [
 <h2>Also today</h2>
 <ul>
 <li><strong>StatCan Retail Trade (Oct. 2026):</strong> Released Friday morning, Canadian retail sales fell <strong>1.0% to $74.4 billion</strong> (-1.3% in volume terms), dropping in <strong>9 of 10 provinces</strong> (only P.E.I. rose, +0.5%) and 7 of 9 subsectors, led by motor vehicle dealers (-2.5%) and e-commerce (-2.0%). The sole big gainer? <strong>Gasoline stations and fuel vendors (+1.1%)</strong> — up for a third straight month as higher fuel prices squeeze household budgets. StatCan's advance estimate points to another <strong>-0.2%</strong> dip in November (<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm" target="_blank" rel="noopener">Statistics Canada</a>).</li>
-<li><strong>Bank of Canada payment-outage warning:</strong> Governor Tiff Macklem warned Friday that AI-assisted cyberattacks could take electronic payment systems offline for days and urged Canadians to "be prepared" with some cash on hand (<a href="https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/" target="_blank" rel="noopener">Global News</a>) — echoing Ottawa's emergency cash checklist we broke down <a href="/blog/canadian-news-roundup-2026-12-17/">on Dec. 17</a>.</li>
+<li><strong>Bank of Canada payment-outage warning:</strong> Governor Tiff Macklem warned Friday that AI-assisted cyberattacks could take electronic payment systems offline for days and urged Canadians to "be prepared" with some cash on hand (<a href="https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/" target="_blank" rel="noopener">Global News</a>) — echoing Ottawa's emergency cash checklist we broke down <a href="/blog/ottawa-says-keep-emergency-cash-cyberattack-theres-2026/">on Dec. 17</a>.</li>
 <li><strong>Porter Airlines averts holiday strike:</strong> Porter and its 920 pilots (ALPA) reached a tentative contract agreement ahead of the walkout deadline, keeping 288 daily flights running over the holidays (<a href="https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034" target="_blank" rel="noopener">CBC News</a>).</li>
 <li><strong>TTC leadership shakeup:</strong> Toronto Transit Commission CEO Mandeep Lali was ousted Friday following a special board meeting (<a href="https://globalnews.ca/news/12198352/mandeep-lali-ttc-ceo-special-board-meeting/" target="_blank" rel="noopener">Global News</a>).</li>
-<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-18/">CPP &amp; OAS arrive early on Dec. 22 — leaving a 36-day wait to Jan. 27 (and what the 2027 raise actually pays)</a>.</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/cpp-oas-arrive-early-dec-22-2026/">CPP &amp; OAS arrive early on Dec. 22 — leaving a 36-day wait to Jan. 27 (and what the 2027 raise actually pays)</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial or travel advice.</em></p>
 `,
   },
   {
     title: "CPP & OAS Arrive Early on Dec. 22 — Leaving a 36-Day Wait to Jan. 27 (and What the 2027 Raise Actually Pays)",
-    slug: "canadian-news-roundup-2026-12-18",
+    slug: "cpp-oas-arrive-early-dec-22-2026",
     date: "December 18, 2026",
     category: "News",
     readTime: "4 min read",
@@ -922,7 +922,7 @@ const existingBlogPosts: BlogPost[] = [
 <li><strong>Alberta cyberattack update:</strong> Alberta officials confirmed hackers stole roughly 500 GB of data, exposing Albertans' health-care numbers, SINs and addresses (<a href="https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321" target="_blank" rel="noopener">CBC News</a>).</li>
 <li><strong>Tariff warning:</strong> U.S. Ambassador Pete Hoekstra said Canada should take President Trump's Jan. 1 50% auto tariff threat "very seriously," while noting it could be delayed if trade talks progress (<a href="https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697" target="_blank" rel="noopener">CBC News</a>).</li>
 <li><strong>Lawful access bill &amp; ethics fine:</strong> The federal government's lawful access bill (Bill C-22) received royal assent (<a href="https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004" target="_blank" rel="noopener">CBC News</a>), and PM Mark Carney admitted a disclosure error after a $100 fine over his friendship with Telesat's CEO (<a href="https://www.ctvnews.ca/politics/article/pm-carney-says-telesat-ethics-breach-was-his-mistake/" target="_blank" rel="noopener">CTV News</a>).</li>
-<li><strong>Yesterday's post:</strong> <a href="/blog/canadian-news-roundup-2026-12-17/">Ottawa says keep emergency cash for a cyberattack: $3,032 in bank notes per Canadian vs. $141 in the average wallet</a>.</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/ottawa-says-keep-emergency-cash-cyberattack-theres-2026/">Ottawa says keep emergency cash for a cyberattack: $3,032 in bank notes per Canadian vs. $141 in the average wallet</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial advice.</em></p>
 `,
@@ -930,7 +930,7 @@ const existingBlogPosts: BlogPost[] = [
 
  {
  title: "Ottawa Says Keep Emergency Cash for a Cyberattack. There's $3,032 in Bank Notes per Canadian, but the Average Wallet Holds $141",
- slug: "canadian-news-roundup-2026-12-17",
+ slug: "ottawa-says-keep-emergency-cash-cyberattack-theres-2026",
  date: "December 17, 2026",
  category: "News",
  readTime: "4 min read",
@@ -991,14 +991,14 @@ const existingBlogPosts: BlogPost[] = [
 <li>Porter Airlines and its pilots reached a tentative deal Wednesday night, averting a holiday strike (<a href="https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034" target="_blank" rel="noopener">CBC News</a>).</li>
 <li>B.C.'s deficit is now forecast above $14 billion in the fall update; the finance minister says it will take years to fix (<a href="https://www.cbc.ca/news/canada/british-columbia/bc-deficit-14b-finance-minister-9.7464515" target="_blank" rel="noopener">CBC News</a>).</li>
 <li>Canada's population grew just 0.1% in the third quarter, to 41,859,936 on Oct. 1, the second-slowest third quarter on record (<a href="https://www.cbc.ca/news/business/canada-population-growth-second-slowest-9.7464244" target="_blank" rel="noopener">CBC News</a>).</li>
-<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-16/">Last year's population 'drop' turned out to be growth</a>.</li>
+<li>Yesterday's post: <a href="/blog/canadas-population-last-years-drop-turned-growth-2026/">Last year's population 'drop' turned out to be growth</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial advice.</em></p>
 `,
  },
  {
  title: "Canada's Population: Last Year's 'Drop' Turned Out to Be Growth. Today's Number Lands at 8:30",
- slug: "canadian-news-roundup-2026-12-16",
+ slug: "canadas-population-last-years-drop-turned-growth-2026",
  date: "December 16, 2026",
  category: "News",
  readTime: "4 min read",
@@ -1053,14 +1053,14 @@ const existingBlogPosts: BlogPost[] = [
 <li>Prime Minister Mark Carney said Canada-U.S. trade talks have made no progress since November. Donald Trump said the U.S. will "probably" make a deal with Canada, but it must be "fair" (<a href="https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/" target="_blank" rel="noopener">Global News</a>).</li>
 <li>Porter Airlines pilots could strike as early as Thursday evening; the union says talks are "making progress" (<a href="https://www.cbc.ca/news/business/porter-airlines-strike-9.7462351" target="_blank" rel="noopener">CBC News</a>).</li>
 <li>Indigo says some customers' personal information was accessed in a recent cyberattack (<a href="https://globalnews.ca/news/12194112/indigo-cyberattack/" target="_blank" rel="noopener">Global News</a>).</li>
-<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-15/">Home prices are down, but the monthly payment is up</a>.</li>
+<li>Yesterday's post: <a href="/blog/canadas-average-home-19000-cheaper-monthly-payment-2026/">Home prices are down, but the monthly payment is up</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial advice. We will update it after the 8:30 a.m. ET release.</em></p>
 `,
  },
  {
  title: "Canada's Average Home Is $19,000 Cheaper. The Monthly Payment Is Higher.",
- slug: "canadian-news-roundup-2026-12-15",
+ slug: "canadas-average-home-19000-cheaper-monthly-payment-2026",
  date: "December 15, 2026",
  category: "News",
  readTime: "4 min read",
@@ -1121,14 +1121,14 @@ const existingBlogPosts: BlogPost[] = [
 <h2>Also today</h2>
 <ul>
 <li>Porter Airlines pilots filed a 72-hour strike notice Monday evening, so a strike could start as soon as Thursday evening. Porter says talks continue and it does not expect disruptions (<a href="https://www.cbc.ca/news/canada/porter-airlines-strike-notice-9.7461805" target="_blank" rel="noopener">CBC News</a>).</li>
-<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-14/">November inflation preview</a>. The actual result came in at 2.4%.</li>
+<li>Yesterday's post: <a href="/blog/november-inflation-lands-8-30-m-economists-2026/">November inflation preview</a>. The actual result came in at 2.4%.</li>
 </ul>
 <p><em>This post is for information only and is not financial advice.</em></p>
 `,
  },
  {
  title: "November Inflation Lands at 8:30 a.m. Economists See 2.6%. That Needs Prices to Fall About 0.4% in One Month.",
- slug: "canadian-news-roundup-2026-12-14",
+ slug: "november-inflation-lands-8-30-m-economists-2026",
  date: "December 14, 2026",
  category: "News",
  readTime: "4 min read",
@@ -1198,14 +1198,14 @@ const existingBlogPosts: BlogPost[] = [
 <h2>Also today</h2>
 <ul>
 <li>Former prime minister Paul Martin, who balanced the federal budget as finance minister in the 1990s, has died at 88 (<a href="https://www.cbc.ca/news/politics/paul-martin-former-prime-minister-dead-88-years-old-9.7460070" target="_blank" rel="noopener">CBC News</a>).</li>
-<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-13/">Canada-India trade deal cuts tariffs on 95% of trade</a>.</li>
+<li>Yesterday's post: <a href="/blog/canada-india-trade-deal-cuts-tariffs-95-2026/">Canada-India trade deal cuts tariffs on 95% of trade</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial advice.</em></p>
 `,
  },
  {
  title: "Canada-India Trade Deal Cuts Tariffs on 95% of Trade. India Buys Just 0.6% of Our Exports Today.",
- slug: "canadian-news-roundup-2026-12-13",
+ slug: "canada-india-trade-deal-cuts-tariffs-95-2026",
  date: "December 13, 2026",
  category: "News",
  readTime: "4 min read",
@@ -1252,14 +1252,14 @@ const existingBlogPosts: BlogPost[] = [
 <h2>Also today</h2>
 <ul>
 <li>Carney is in Miami for the AI-focused G20 summit. U.S. officials say a trade deal is not expected before early 2027 (<a href="https://globalnews.ca/news/12190559/canada-us-unlikely-sign-trade-deal-g20/" target="_blank" rel="noopener">Global News</a>).</li>
-<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-12/">"29,000 died on waitlists" is a count, not a cause</a>.</li>
+<li>Yesterday's post: <a href="/blog/29000-died-waitlists-count-cause-checked-against-2026/">"29,000 died on waitlists" is a count, not a cause</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial advice.</em></p>
 `,
  },
  {
  title: "\"29,000 Died on Waitlists\" Is a Count, Not a Cause. We Checked It Against Every Death in Canada.",
- slug: "canadian-news-roundup-2026-12-12",
+ slug: "29000-died-waitlists-count-cause-checked-against-2026",
  date: "December 12, 2026",
  category: "News",
  readTime: "5 min read",
@@ -1319,14 +1319,14 @@ const existingBlogPosts: BlogPost[] = [
 <h2>Also today</h2>
 <ul>
 <li>Porter Airlines pilots can legally strike from Monday, but as of Friday no 72-hour notice had been filed and both sides reported progress (<a href="https://globalnews.ca/news/12189336/porter-pilot-strike-potential-talks-continue/" target="_blank" rel="noopener">Global News</a>).</li>
-<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-11/">Stellantis keeps its Brampton plant with up to $159M a year in public money</a>.</li>
+<li>Yesterday's post: <a href="/blog/stellantis-keeps-empty-brampton-plant-taxpayers-pay-2026/">Stellantis keeps its Brampton plant with up to $159M a year in public money</a>.</li>
 </ul>
 <p><em>This post is for information only and is not medical or financial advice.</em></p>
 `,
  },
  {
  title: "Stellantis Keeps Its Empty Brampton Plant. Taxpayers Pay Up to $159M a Year, About $72,000 Per Laid-Off Worker.",
- slug: "canadian-news-roundup-2026-12-11",
+ slug: "stellantis-keeps-empty-brampton-plant-taxpayers-pay-2026",
  date: "December 11, 2026",
  category: "News",
  readTime: "5 min read",
@@ -1382,14 +1382,14 @@ const existingBlogPosts: BlogPost[] = [
 <ul>
 <li>Bell and Telus said service was being restored after a cellular outage in Ontario and Manitoba.</li>
 <li>Dollarama raised its full-year outlook after third-quarter sales rose 6.7%, with comparable store sales in Canada up 4.6% (<a href="https://www.newswire.ca/news-releases/dollarama-reports-fiscal-2027-third-quarter-results-869223501.html" target="_blank" rel="noopener">Dollarama</a>).</li>
-<li>Yesterday's post: <a href="/blog/canadian-news-roundup-2026-12-10/">the U.S. move to shut Canadian firms out of federal contracts</a>.</li>
+<li>Yesterday's post: <a href="/blog/trump-wants-canadian-firms-u-s-government-2026/">the U.S. move to shut Canadian firms out of federal contracts</a>.</li>
 </ul>
 <p><em>This post is for information only and is not financial advice.</em></p>
 `,
  },
  {
  title: "Trump Wants Canadian Firms Out of U.S. Government Contracts. The Slice He's Targeting Is Already Down 68%.",
- slug: "canadian-news-roundup-2026-12-10",
+ slug: "trump-wants-canadian-firms-u-s-government-2026",
  date: "December 10, 2026",
  category: "News",
  readTime: "5 min read",
@@ -1441,7 +1441,7 @@ const existingBlogPosts: BlogPost[] = [
 
 <h2>Also today</h2>
 <ul>
-<li>The Bank of Canada raised its key rate by a quarter point to <strong>2.75%</strong> on Wednesday, its second straight hike, as expected. Our <a href="/blog/canadian-news-roundup-2026-12-09/">Dec. 9 post</a> has inflation by province.</li>
+<li>The Bank of Canada raised its key rate by a quarter point to <strong>2.75%</strong> on Wednesday, its second straight hike, as expected. Our <a href="/blog/bank-canada-raises-rate-2-75-again-2026/">Dec. 9 post</a> has inflation by province.</li>
 <li>The government released "North Star: Canada's Foreign Policy", its first foreign policy in more than 20 years, which aims to diversify ties beyond the U.S.</li>
 <li>Indian Prime Minister Narendra Modi arrives for his first state visit to Canada in more than a decade.</li>
 </ul>
@@ -1450,7 +1450,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Bank of Canada Raises Rate to 2.75% Again. Inflation Is 5.9% in Nova Scotia but 2.5% in Ontario.",
- slug: "canadian-news-roundup-2026-12-09",
+ slug: "bank-canada-raises-rate-2-75-again-2026",
  date: "December 9, 2026",
  category: "News",
  readTime: "5 min read",
@@ -1546,7 +1546,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Quebec Has 20+ Suspected Femicides This Year. Police Counted 19 Women and Girls Killed in All of 2025.",
- slug: "canadian-news-roundup-2026-12-06",
+ slug: "quebec-20-suspected-femicides-year-police-counted-2026",
  date: "December 6, 2026",
  category: "News",
  readTime: "5 min read",
@@ -1620,7 +1620,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Calgary's 28 New LRT Trains Are Stuck in California Over a $49-Million Counter-Tariff. Who Pays?",
- slug: "canadian-news-roundup-2026-12-05",
+ slug: "calgarys-28-new-lrt-trains-stuck-california-2026",
  date: "December 5, 2026",
  category: "News",
  readTime: "5 min read",
@@ -1683,7 +1683,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Canada Added 24,000 Jobs in November. Youth Unemployment Is Still Stuck at 13.4%",
- slug: "canadian-news-roundup-2026-12-04",
+ slug: "canada-added-24000-jobs-november-youth-unemployment-2026",
  date: "December 4, 2026",
  category: "News",
  readTime: "5 min read",
@@ -1784,7 +1784,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Groceries Could Cost a Family Up to $602 More in 2027. StatCan Shows Prices Are Up 32% Since 2020",
- slug: "canadian-news-roundup-2026-12-03",
+ slug: "groceries-could-cost-family-602-2027-statcan-2026",
  date: "December 3, 2026",
  category: "News",
  readTime: "9 min read",
@@ -1932,7 +1932,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Canada Gets a D+ for Kids' Physical Activity. Only 19% of Teens Stay Within Screen-Time Limits",
- slug: "canadian-news-roundup-2026-12-02",
+ slug: "canada-gets-d-kids-physical-activity-only-2026",
  date: "December 2, 2026",
  category: "News",
  readTime: "5 min read",
@@ -2016,7 +2016,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "AI-Assisted Hackers Got Into Ottawa's Networks. Only 11% of Canadian Businesses Use AI to Fight Back",
- slug: "canadian-news-roundup-2026-12-01",
+ slug: "ai-assisted-hackers-got-ottawas-networks-only-2026",
  date: "December 1, 2026",
  category: "News",
  readTime: "5 min read",
@@ -2108,7 +2108,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Canada's Economy Beat Forecasts in Q3. Output Per Person Finally Tops 2022",
- slug: "canadian-news-roundup-2026-11-30",
+ slug: "canadas-economy-beat-forecasts-q3-output-per-2026",
  date: "November 30, 2026",
  category: "News",
  readTime: "6 min read",
@@ -2210,7 +2210,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Maple Washing Fines Hit Loblaws and Walmart. $10,000 Is About 7 Seconds of Loblaw Grocery Sales",
- slug: "canadian-news-roundup-2026-11-29",
+ slug: "maple-washing-fines-hit-loblaws-walmart-10000-2026",
  date: "November 29, 2026",
  category: "News",
  readTime: "5 min read",
@@ -2301,7 +2301,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Ottawa Will Miss Its Temporary Resident Target. Hitting 5% Means 690,000 Fewer People",
- slug: "canadian-news-roundup-2026-11-28",
+ slug: "ottawa-miss-temporary-resident-target-hitting-5-2026",
  date: "November 28, 2026",
  category: "News",
  readTime: "5 min read",
@@ -2387,7 +2387,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Supreme Court Upholds Bill 21. Quebec's Catholic Share Fell 21 Points in a Decade",
- slug: "canadian-news-roundup-2026-11-27",
+ slug: "supreme-court-upholds-bill-21-quebecs-catholic-2026",
  date: "November 27, 2026",
  category: "News",
  readTime: "8 min read",
@@ -2562,7 +2562,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Montreal's 9.8% Tax Hike Is Triple Inflation. What It Really Costs Owners and Renters",
- slug: "canadian-news-roundup-2026-11-26",
+ slug: "montreals-9-8-tax-hike-triple-inflation-2026",
  date: "November 26, 2026",
  category: "News",
  readTime: "5 min read",
@@ -2639,7 +2639,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "The Pentagon Says Canada's Military Isn't Ready. Ottawa's Own Report Agrees",
- slug: "canadian-news-roundup-2026-11-25",
+ slug: "the-pentagon-says-canadas-military-isnt-ready-2026",
  date: "November 25, 2026",
  category: "News",
  readTime: "5 min read",
@@ -2709,7 +2709,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Macklem Admits the Bank Was Too Slow. Mortgage Delinquencies Hit a 13-Year High",
- slug: "canadian-news-roundup-2026-11-24",
+ slug: "macklem-admits-bank-too-slow-mortgage-delinquencies-2026",
  date: "November 24, 2026",
  category: "News",
  readTime: "6 min read",
@@ -2794,7 +2794,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "U.S. Says a Canada Trade Deal Is 'Fairly Close.' The Auto Tariff Decides It",
- slug: "canadian-news-roundup-2026-11-23",
+ slug: "u-s-says-canada-trade-deal-fairly-2026",
  date: "November 23, 2026",
  category: "News",
  readTime: "5 min read",
@@ -2874,7 +2874,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Hegseth's Secret Memo on Canada: What the Pentagon Restricted, and What It Didn't",
- slug: "canadian-news-roundup-2026-11-22",
+ slug: "hegseths-secret-memo-canada-pentagon-restricted-2026",
  date: "November 22, 2026",
  category: "News",
  readTime: "5 min read",
@@ -2949,7 +2949,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "TSX Falls Into a Correction: What the AI Sell-Off Means for Your RRSP and TFSA",
- slug: "canadian-news-roundup-2026-11-21",
+ slug: "tsx-falls-correction-ai-sell-off-means-2026",
  date: "November 21, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3034,7 +3034,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Stellantis Showdown: Joly Faces Stellantis CEO Today in Last Bid to Save the Brampton Plant",
- slug: "canadian-news-roundup-2026-11-20",
+ slug: "stellantis-showdown-joly-faces-stellantis-ceo-today-2026",
  date: "November 20, 2026",
  category: "News",
  readTime: "4 min read",
@@ -3068,7 +3068,7 @@ const existingBlogPosts: BlogPost[] = [
 <h2>The fight</h2>
 <p>Prime Minister Mark Carney called the sale "a betrayal of the workers, as it is a betrayal of the obligations to Canada and by extension to all Canadians." But he also admitted he had been told of "some aspects" of the deal before it was announced, and a source told CBC the government had been engaged on it since August (<a href="https://www.cbc.ca/news/politics/stellantis-carney-deal-plant-9.7418797" target="_blank" rel="noopener">CBC News</a>).</p>
 <p>The contract itself may not be the hammer Ottawa wants. A 2023 provision says closing Brampton before 2035 is a violation unless Stellantis can show substantial evidence it took all reasonable efforts to find other work for the plant (<a href="https://www.cbc.ca/news/canada/windsor/stellantis-brampton-carney-federal-government-funding-deals-9.7417238" target="_blank" rel="noopener">CBC News</a>). Roshel says it will prioritize hiring laid-off workers, but it is not bound by Stellantis's promises to them (CP24).</p>
-<p>For background on the sale itself and what Ontario's auto jobs look like, see our <a href="/blog/canadian-news-roundup-2026-11-10/">Nov. 10 deep-dive on the Roshel deal</a>.</p>
+<p>For background on the sale itself and what Ontario's auto jobs look like, see our <a href="/blog/stellantis-sells-brampton-plant-ontarios-auto-2026/">Nov. 10 deep-dive on the Roshel deal</a>.</p>
 
 <h2>Why it matters</h2>
 <p>This is the clearest test yet of whether Ottawa can make an automaker keep its word under Trump's tariffs. If the talks fail, the fight moves toward court, hundreds of millions in public money is in dispute, and a 40-year car plant stops building cars. If they succeed, taxpayers will likely be asked to pay again. Either way, 2,200 families are waiting on today's answer.</p>
@@ -3103,7 +3103,7 @@ const existingBlogPosts: BlogPost[] = [
 
  {
  title: "Military Pauses Most Cadet Activities Until April to Save Money, as Ottawa Pours Billions Into Defence",
- slug: "canadian-news-roundup-2026-11-19",
+ slug: "military-pauses-cadet-activities-until-april-save-2026",
  date: "November 19, 2026",
  category: "News",
  readTime: "4 min read",
@@ -3160,7 +3160,7 @@ const existingBlogPosts: BlogPost[] = [
 
  {
  title: "Budget Watchdog: Ottawa Spent 96% of Its Windfall, and Interest Is Now the Fastest-Growing Bill",
- slug: "canadian-news-roundup-2026-11-18",
+ slug: "budget-watchdog-ottawa-spent-96-windfall-interest-2026",
  date: "November 18, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3220,7 +3220,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Carney and Xi Cut Tariffs on $400 Million in Pork and Seafood, but There's No Auto Plant Deal",
- slug: "canadian-news-roundup-2026-11-17",
+ slug: "carney-xi-cut-tariffs-400-million-pork-2026",
  date: "November 17, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3281,7 +3281,7 @@ const existingBlogPosts: BlogPost[] = [
 
  {
  title: "Carney Says Canada Could Turn to Chinese Automakers if Trump Talks Fail, a Day Before He Meets Xi",
- slug: "canadian-news-roundup-2026-11-16",
+ slug: "carney-says-canada-could-turn-chinese-automakers-2026",
  date: "November 16, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3342,7 +3342,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "CFB Wainwright Fire: A Fifth Soldier Dies, and the Promised Inquiry Still Hasn't Been Convened",
- slug: "canadian-news-roundup-2026-11-15",
+ slug: "cfb-wainwright-fire-fifth-soldier-dies-promised-2026",
  date: "November 15, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3409,7 +3409,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "FAA Ground Stop: Hundreds of Canadian Flights Cancelled, and Why You Get a Rebooking, Not a Cheque",
- slug: "canadian-news-roundup-2026-11-14",
+ slug: "faa-ground-stop-hundreds-canadian-flights-cancelled-2026",
  date: "November 14, 2026",
  category: "News",
  readTime: "6 min read",
@@ -3483,7 +3483,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Microsoft Outage: Toronto Hospitals, City Hall, Via Rail and Federal Offices Lose Email as Day 2 Begins",
- slug: "canadian-news-roundup-2026-11-13",
+ slug: "microsoft-outage-toronto-hospitals-city-hall-via-2026",
  date: "November 13, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3537,7 +3537,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "World Juniors 2026: Ottawa Bars Russian Players Even With Valid Visas, Defying a Sports-Court Order",
- slug: "canadian-news-roundup-2026-11-12",
+ slug: "world-juniors-2026-ottawa-bars-russian-players",
  date: "November 12, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3593,7 +3593,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Remembrance Day 2026: Four Soldiers Died Training at CFB Wainwright. Canada Still Wants Answers",
- slug: "canadian-news-roundup-2026-11-11",
+ slug: "remembrance-day-2026-four-soldiers-died-training",
  date: "November 11, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3654,7 +3654,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Stellantis Sells Its Brampton Plant: Ontario's Auto Assembly Jobs Are Down 37% Since 2001",
- slug: "canadian-news-roundup-2026-11-10",
+ slug: "stellantis-sells-brampton-plant-ontarios-auto-2026",
  date: "November 10, 2026",
  category: "News",
  readTime: "6 min read",
@@ -3723,7 +3723,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Gun Ban at the Supreme Court: Firearm Homicides Fell to 221 in 2025, the Fewest Since 2015",
- slug: "canadian-news-roundup-2026-11-09",
+ slug: "gun-ban-supreme-court-firearm-homicides-fell-2026",
  date: "November 9, 2026",
  category: "News",
  readTime: "6 min read",
@@ -3793,7 +3793,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Quebec Ends Universal Free Flu Shots: 7,046,190 Residents Under 65 Lose Automatic Coverage",
- slug: "canadian-news-roundup-2026-11-08",
+ slug: "quebec-ends-universal-free-flu-shots-7046190-2026",
  date: "November 8, 2026",
  category: "News",
  readTime: "6 min read",
@@ -3858,7 +3858,7 @@ const existingBlogPosts: BlogPost[] = [
 
  {
  title: "Budget 2026's 'RRSP-for-Life': 449,576 Canadians Turn 71 This Year",
- slug: "canadian-news-roundup-2026-11-07",
+ slug: "budget-2026s-rrsp-life-449576-canadians-turn",
  date: "November 7, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3920,7 +3920,7 @@ const existingBlogPosts: BlogPost[] = [
 
  {
  title: "Canada Spends $665 Per Capita on Defence. Budget 2026 Charts $157B by 2030",
- slug: "canadian-news-roundup-2026-11-06",
+ slug: "canada-spends-665-per-capita-defence-budget-2026",
  date: "November 6, 2026",
  category: "News",
  readTime: "5 min read",
@@ -3984,7 +3984,7 @@ const existingBlogPosts: BlogPost[] = [
 
  {
  title: "Sherritt Lays Off 47% of Canadian Staff. Canada Has Only Three Nickel Refineries",
- slug: "canadian-news-roundup-2026-11-05",
+ slug: "sherritt-lays-off-47-canadian-staff-canada-2026",
  date: "November 5, 2026",
  category: "News",
  readTime: "5 min read",
@@ -4039,7 +4039,7 @@ const existingBlogPosts: BlogPost[] = [
 
  {
  title: "Toys R Us Returns Inside Staples. Canadian Toy Prices Are Still Below 2002 Levels",
- slug: "canadian-news-roundup-2026-11-04",
+ slug: "toys-r-us-returns-inside-staples-canadian-2026",
  date: "November 4, 2026",
  category: "News",
  readTime: "5 min read",
@@ -4099,7 +4099,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Hackers Hit Europe's Supermarket Fridges. Canadians Spend $309 Million a Day at Grocery Stores",
- slug: "canadian-news-roundup-2026-11-03",
+ slug: "hackers-hit-europes-supermarket-fridges-canadians-2026",
  date: "November 3, 2026",
  category: "News",
  readTime: "5 min read",
@@ -4171,7 +4171,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Metal in Halloween Candy: RCMP Investigate in Happy Valley-Goose Bay, One of N.L.'s Youngest Towns",
- slug: "canadian-news-roundup-2026-11-02",
+ slug: "metal-halloween-candy-rcmp-investigate-happy-valley-2026",
  date: "November 2, 2026",
  category: "News",
  readTime: "5 min read",
@@ -4230,7 +4230,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Canadian News Deep-Dives — November 1, 2026: Ebola's Canadian Angle, WestJet's Fuel Alarm, the Bridle Path Home Invasion",
- slug: "canadian-news-roundup-2026-11-01",
+ slug: "canadian-news-deep-dives-november-1-2026",
  date: "November 1, 2026",
  category: "News",
  readTime: "8 min read",
@@ -4724,7 +4724,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Canadian News Deep-Dives — October 31, 2026: Canada's EU 'Associate Member' Push, a Record El Niño Winter, Backstreet Boys Seat Refunds",
- slug: "canadian-news-roundup-2026-10-31",
+ slug: "canadian-news-deep-dives-october-31-2026",
  date: "October 31, 2026",
  category: "News",
  readTime: "8 min read",
@@ -5078,7 +5078,7 @@ const existingBlogPosts: BlogPost[] = [
 
  {
  title: "Canadian News Deep-Dives — October 30, 2026: Ottawa's $1.6B Cohere Stake, 735 CRA Job Notices, Who Falls Back Nov. 1",
- slug: "canadian-news-roundup-2026-10-30",
+ slug: "canadian-news-deep-dives-october-30-2026",
  date: "October 30, 2026",
  category: "News",
  readTime: "8 min read",
@@ -5337,7 +5337,7 @@ const existingBlogPosts: BlogPost[] = [
   },
   {
  title: "Canadian News Deep-Dives — October 29, 2026: Bank of Canada Hikes to 2.5%, Gillingham Wins Winnipeg, Rogers' 1.6% Card Fee",
- slug: "canadian-news-roundup-2026-10-29",
+ slug: "canadian-news-deep-dives-october-29-2026",
  date: "October 29, 2026",
  category: "News",
  readTime: "8 min read",
@@ -5550,7 +5550,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Canadian News Deep-Dives — October 28, 2026: $40M Lotto Max Ticket Expires, RBC Blocks AI Agents, Canada's First Eurovision Vote",
- slug: "canadian-news-roundup-2026-10-28",
+ slug: "canadian-news-deep-dives-october-28-2026",
  date: "October 28, 2026",
  category: "News",
  readTime: "8 min read",
@@ -5626,7 +5626,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Canadian News Deep-Dives — October 27, 2026: Chow Wins Again, Tedjo Takes Mississauga, the West Stops Falling Back",
- slug: "canadian-news-roundup-2026-10-27",
+ slug: "canadian-news-deep-dives-october-27-2026",
  date: "October 27, 2026",
  category: "News",
  readTime: "8 min read",
@@ -5698,7 +5698,7 @@ const existingBlogPosts: BlogPost[] = [
  },
  {
  title: "Canadian News Roundup — October 26, 2026: Ontario Votes, B.C. Turns Blue, Alberta Referendum Results",
- slug: "canadian-news-roundup-2026-10-26",
+ slug: "canadian-news-roundup-october-26-2026-ontario",
  date: "October 26, 2026",
  category: "News",
  readTime: "6 min read",

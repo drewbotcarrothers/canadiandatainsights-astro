@@ -222,6 +222,9 @@ function urlsFromChangedFiles(files, sitemapUrls) {
       add('/census-2026/');
       addGroup('/rankings/');
     }
+    if (file === 'src/data/statcan/population-npr.json') {
+      addAll(['/data/', '/data/population/', '/census-2026/']);
+    }
     if (
       file === 'src/data/statcan/housing.json' ||
       file === 'src/data/statcan/cmhc-rents.json' ||

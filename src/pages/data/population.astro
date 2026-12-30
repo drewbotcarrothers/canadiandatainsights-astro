@@ -1,0 +1,326 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ChartCardExport from '../../components/tools/ChartCardExport';
+import ReleaseAlertBox from '../../components/ReleaseAlertBox.astro';
+import popNprRaw from '../../data/statcan/population-npr.json';
+import { breadcrumbJsonLd, SITE_URL } from '../../lib/seo';
+
+interface QPopRow {
+  geo: string;
+  population: number;
+  qoqPct: number | null;
+  yoyPct: number | null;
+  yoyChange: number | null;
+}
+
+interface NprRow {
+  geo: string;
+  total: number;
+  workOnly: number | null;
+  studyOnly: number | null;
+  workAndStudy: number | null;
+  asylumClaimants: number | null;
+  qoqPct: number | null;
+  yoyPct: number | null;
+  yoyChange: number | null;
+  pctOfPopulation: number | null;
+}
+
+const data = popNprRaw as {
+  quarterlyPopulation: {
+    tableId: string;
+    sourceUrl: string;
+    latestQuarter: string;
+    geographies: QPopRow[];
+  };
+  nonPermanentResidents: {
+    tableId: string;
+    sourceUrl: string;
+    latestQuarter: string;
+    geographies: NprRow[];
+  };
+};
+
+const qpop = data.quarterlyPopulation;
+const npr = data.nonPermanentResidents;
+
+const caPop = qpop.geographies.find((g) => g.geo === 'Canada');
+const caNpr = npr.geographies.find((g) => g.geo === 'Canada');
+const provPop = qpop.geographies.filter((g) => g.geo !== 'Canada');
+const provNpr = npr.geographies
+  .filter((g) => g.geo !== 'Canada')
+  .sort((a, b) => (b.pctOfPopulation ?? 0) - (a.pctOfPopulation ?? 0));
+
+const fmtNum = (n: number | null | undefined) =>
+  n != null ? Math.round(n).toLocaleString('en-CA') : '—';
+const fmtSignedNum = (n: number | null | undefined) => {
+  if (n == null) return '—';
+  return `${n > 0 ? '+' : ''}${Math.round(n).toLocaleString('en-CA')}`;
+};
+const fmtSignedPct = (n: number | null | undefined, digits = 1) => {
+  if (n == null) return '—';
+  return `${n > 0 ? '+' : ''}${n.toFixed(digits)}%`;
+};
+
+const nprChartItems = provNpr.slice(0, 10).map((r) => ({
+  label: r.geo,
+  value: r.pctOfPopulation ?? 0,
+  formattedValue: r.pctOfPopulation != null ? `${r.pctOfPopulation.toFixed(2)}%` : '—',
+}));
+
+const title = `Canada Population (${qpop.latestQuarter}) & Non-Permanent Residents by Province — StatCan`;
+const description = `Official Statistics Canada quarterly population (${fmtNum(caPop?.population)}, ${fmtSignedPct(caPop?.yoyPct, 2)} YoY) and Non-Permanent Residents (${fmtNum(caNpr?.total)}, ${caNpr?.pctOfPopulation?.toFixed(2)}% of population, ${fmtSignedPct(caNpr?.yoyPct)} YoY) across all 13 provinces and territories.`;
+
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Data', path: '/data/' },
+    { name: 'Population & Non-Permanent Residents', path: '/data/population/' },
+  ]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: title,
+    description,
+    url: `${SITE_URL}/data/population/`,
+    creator: { '@type': 'Organization', name: 'Statistics Canada' },
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath="/data/population/" jsonLd={jsonLd}>
+  <section class="bg-surface-soft py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav
+        class="mb-4 flex items-center gap-2 font-sans text-[11px] uppercase tracking-widest text-on-surface-variant"
+        aria-label="Breadcrumb"
+      >
+        <a href="/" class="no-underline hover:text-primary">Home</a>
+        <span class="opacity-40">/</span>
+        <a href="/data/" class="no-underline hover:text-primary">Data</a>
+        <span class="opacity-40">/</span>
+        <span class="font-bold text-primary">Population &amp; NPRs</span>
+      </nav>
+
+      <p class="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-tertiary">
+        Statistics Canada · Tables {qpop.tableId} &amp; {npr.tableId} · As of {qpop.latestQuarter}
+      </p>
+      <h1 class="font-heading text-3xl font-bold tracking-tight text-primary sm:text-5xl">
+        Canada Population &amp; Non-Permanent Residents Tracker
+      </h1>
+      <p class="mt-3 max-w-3xl font-sans text-base leading-relaxed text-on-surface-variant">
+        Quarterly Statistics Canada population estimates alongside Non-Permanent Resident (NPR) counts —
+        including work permit holders, study permit holders, and asylum claimants — across every province and
+        territory.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Canada Population ({qpop.latestQuarter})
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            {fmtNum(caPop?.population)}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            {fmtSignedNum(caPop?.yoyChange)} ({fmtSignedPct(caPop?.yoyPct, 2)} YoY)
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-tertiary">
+            Non-Permanent Residents
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            {fmtNum(caNpr?.total)}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            {fmtSignedNum(caNpr?.yoyChange)} ({fmtSignedPct(caNpr?.yoyPct)} YoY)
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            NPR Share of Population
+          </span>
+          <div class="mt-1 font-heading text-3xl font-extrabold tabular-nums text-primary">
+            {caNpr?.pctOfPopulation != null ? `${caNpr.pctOfPopulation.toFixed(2)}%` : '—'}
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            QoQ change: {fmtSignedPct(caNpr?.qoqPct)}
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border/50 bg-surface p-5 shadow-sm">
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">
+            Work &amp; Study Permits
+          </span>
+          <div class="mt-1 font-heading text-2xl font-extrabold tabular-nums text-primary">
+            {fmtNum(caNpr?.workOnly)} work
+          </div>
+          <p class="mt-1 font-sans text-xs text-on-surface-variant">
+            {fmtNum(caNpr?.studyOnly)} study · {fmtNum(caNpr?.asylumClaimants)} asylum
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="mx-auto max-w-6xl space-y-12 px-4 sm:px-6">
+      <ChartCardExport
+        client:load
+        title={`Non-Permanent Residents as % of Population (${npr.latestQuarter})`}
+        subtitle={`Provinces & territories · Statistics Canada Tables ${qpop.tableId} & ${npr.tableId}`}
+        source={`Statistics Canada, Tables ${qpop.tableId} & ${npr.tableId} (${npr.latestQuarter})`}
+        items={nprChartItems}
+        filename={`cdi-npr-share-canada-${npr.latestQuarter}.png`}
+        compact
+      />
+
+      <!-- Quarterly Population by Province -->
+      <div>
+        <h2 class="mb-4 font-heading text-2xl font-bold text-primary">
+          Quarterly Population by Province &amp; Territory ({qpop.latestQuarter})
+        </h2>
+        <div class="overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+          <table class="w-full border-collapse text-left font-sans text-sm">
+            <thead>
+              <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                <th class="px-4 py-3">Province / Territory</th>
+                <th class="px-4 py-3 text-right">Population</th>
+                <th class="px-4 py-3 text-right">1-Year Change</th>
+                <th class="px-4 py-3 text-right">YoY %</th>
+                <th class="px-4 py-3 text-right">QoQ %</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/30">
+              {caPop && (
+                <tr class="bg-primary/5 font-semibold">
+                  <td class="px-4 py-3 text-primary">Canada</td>
+                  <td class="px-4 py-3 text-right tabular-nums text-primary">{fmtNum(caPop.population)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtSignedNum(caPop.yoyChange)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtSignedPct(caPop.yoyPct, 2)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtSignedPct(caPop.qoqPct, 2)}</td>
+                </tr>
+              )}
+              {provPop.map((r) => (
+                <tr class="hover:bg-surface-soft/60">
+                  <td class="px-4 py-3 font-semibold text-primary">{r.geo}</td>
+                  <td class="px-4 py-3 text-right font-bold tabular-nums text-on-surface">
+                    {fmtNum(r.population)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtSignedNum(r.yoyChange)}
+                  </td>
+                  <td class="px-4 py-3 text-right font-semibold tabular-nums text-primary">
+                    {fmtSignedPct(r.yoyPct, 2)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtSignedPct(r.qoqPct, 2)}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Non-Permanent Residents by Province -->
+      <div>
+        <h2 class="mb-4 font-heading text-2xl font-bold text-primary">
+          Non-Permanent Residents by Province &amp; Permit Type ({npr.latestQuarter})
+        </h2>
+        <div class="overflow-x-auto rounded-xl border border-border/50 bg-surface shadow-sm">
+          <table class="w-full border-collapse text-left font-sans text-sm">
+            <thead>
+              <tr class="border-b border-border/60 bg-surface-soft text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                <th class="px-4 py-3">Province / Territory</th>
+                <th class="px-4 py-3 text-right">Total NPRs</th>
+                <th class="px-4 py-3 text-right">% of Pop.</th>
+                <th class="px-4 py-3 text-right">YoY %</th>
+                <th class="px-4 py-3 text-right">Work Only</th>
+                <th class="px-4 py-3 text-right">Study Only</th>
+                <th class="px-4 py-3 text-right">Asylum</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/30">
+              {caNpr && (
+                <tr class="bg-primary/5 font-semibold">
+                  <td class="px-4 py-3 text-primary">Canada</td>
+                  <td class="px-4 py-3 text-right tabular-nums text-primary">{fmtNum(caNpr.total)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">
+                    {caNpr.pctOfPopulation != null ? `${caNpr.pctOfPopulation.toFixed(2)}%` : '—'}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtSignedPct(caNpr.yoyPct)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtNum(caNpr.workOnly)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtNum(caNpr.studyOnly)}</td>
+                  <td class="px-4 py-3 text-right tabular-nums">{fmtNum(caNpr.asylumClaimants)}</td>
+                </tr>
+              )}
+              {provNpr.map((r) => (
+                <tr class="hover:bg-surface-soft/60">
+                  <td class="px-4 py-3 font-semibold text-primary">{r.geo}</td>
+                  <td class="px-4 py-3 text-right font-bold tabular-nums text-on-surface">
+                    {fmtNum(r.total)}
+                  </td>
+                  <td class="px-4 py-3 text-right font-semibold tabular-nums text-primary">
+                    {r.pctOfPopulation != null ? `${r.pctOfPopulation.toFixed(2)}%` : '—'}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtSignedPct(r.yoyPct)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtNum(r.workOnly)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtNum(r.studyOnly)}
+                  </td>
+                  <td class="px-4 py-3 text-right tabular-nums text-on-surface-variant">
+                    {fmtNum(r.asylumClaimants)}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-4 font-sans text-sm">
+        <a href="/data/migration/" class="font-semibold text-primary hover:underline">
+          Interprovincial Migration Tracker →
+        </a>
+        <a href="/census-2026/" class="font-semibold text-primary hover:underline">
+          2026 Canadian Census Tracker →
+        </a>
+        <a href="/rankings/2025-metro-population-estimates/" class="font-semibold text-primary hover:underline">
+          Metro Population Estimates →
+        </a>
+      </div>
+
+      <p class="font-sans text-xs text-on-surface-variant">
+        Sources:{' '}
+        <a
+          href={qpop.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Statistics Canada, Table {qpop.tableId}
+        </a>
+        {' & '}
+        <a
+          href={npr.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-primary underline underline-offset-2"
+        >
+          Table {npr.tableId}
+        </a>
+        .
+      </p>
+
+      <ReleaseAlertBox compact />
+    </div>
+  </section>
+</Layout>

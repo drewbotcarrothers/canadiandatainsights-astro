@@ -66,6 +66,7 @@ export const GET: APIRoute = async () => {
     { path: '/data/tuition-fees/', lastmod: STATIC_LASTMOD },
     { path: '/data/life-expectancy/', lastmod: STATIC_LASTMOD },
     { path: '/data/interest-rates/', lastmod: STATIC_LASTMOD },
+    { path: '/data/population/', lastmod: STATIC_LASTMOD },
     { path: '/fr/', lastmod: homeDate },
     { path: '/fr/inflation/', lastmod: inflationDate },
     { path: '/fr/classements/', lastmod: STATIC_LASTMOD },
