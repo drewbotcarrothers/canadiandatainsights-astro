@@ -1,9 +1,9 @@
 {
-  "retrieved": "2026-12-23",
+  "retrieved": "2026-12-30",
   "boc": {
     "sourceUrl": "https://www.bankofcanada.ca/rates/interest-rates/canadian-interest-rates/",
     "policyRate": {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "value": 2.75
     },
     "previousPolicyChange": {
@@ -12,7 +12,7 @@
     },
     "policyChanges": [
       {
-        "date": "2026-12-22",
+        "date": "2026-12-29",
         "value": 2.75
       },
       {
@@ -100,12 +100,12 @@
         "value": 0.5
       },
       {
-        "date": "2021-03-05",
+        "date": "2021-03-12",
         "value": 0.25
       }
     ],
     "bond5Year": {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "value": 3.43
     },
     "bond5YearMonthly": [
@@ -166,12 +166,12 @@
         "value": 3.46
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-29",
         "value": 3.43
       }
     ],
     "primeRate": {
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "value": 4.95
     }
   },
