@@ -1,0 +1,49 @@
+name: Refresh StatCan Quarterly Population & Non-Permanent Residents
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Run monthly on the 24th at 15:00 UTC (StatCan publishes quarterly pop/NPR late Mar/Jun/Sep/Dec)
+    - cron: '0 15 24 * *'
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ingest StatCan quarterly population & NPR tables
+        run: python3 scripts/datasets/ingest_population_npr_statcan.py
+
+      - name: Commit updated JSON if changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/statcan/population-npr.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh StatCan quarterly population and non-permanent residents"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No population/NPR changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  indexnow:
+    needs: ingest
+    if: needs.ingest.outputs.changed == 'true'
+    uses: ./.github/workflows/indexnow.yml
+    permissions:
+      contents: read
