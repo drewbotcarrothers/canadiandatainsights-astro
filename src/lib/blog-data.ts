@@ -25,6 +25,137 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Canada Auto Tariffs: U.S.-Bound Auto Exports Already Down 12.3% Ahead of Jan. 1 Deadline",
+    slug: "canada-us-auto-tariffs-exports-by-province-2026",
+    date: "December 31, 2026",
+    category: "News",
+    readTime: "7 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2026-12-31.webp",
+    chartType: 'bar',
+    chartTitle: "Domestic exports of motor vehicles and parts to the United States, January to October ($ billions)",
+    chartData: [
+      { name: "2024", value: 63.13 },
+      { name: "2025", value: 60.93 },
+      { name: "2026", value: 55.36 },
+    ],
+    excerpt: "Today is the last day before U.S. President Donald Trump's threatened Jan. 1 increase in tariffs on Canadian vehicles and auto parts to 50%. Statistics Canada data show domestic auto exports to the U.S. were already down 12.3% in January to October 2026 compared with the same months of 2024.",
+    content: `
+<p><strong>TL;DR:</strong> Today is the last day before U.S. President Donald Trump's threatened increase in tariffs on Canadian vehicles and auto parts, from 25% to 50%, which he said would take effect Jan. 1 if no trade deal is reached. As of Thursday morning, Canadian outlets reported that no formal order imposing the increase had been signed. The auto sector is already shipping less south: Statistics Canada data show domestic exports of motor vehicles and parts to the U.S. were <strong>$55.36 billion</strong> from January to October 2026, down <strong>12.3%</strong> from the same months of 2024, before the current trade war.</p>
+
+<h2 id="trump-auto-tariff-deadline-statcan-exports-2026">What is happening with the Jan. 1 tariff deadline</h2>
+<p>Tomorrow, the United States could double its tariff on Canadian-made vehicles and auto parts. That puts factory jobs, especially in Ontario, and the businesses that supply those plants at risk. The production chain also runs in both directions: parts can cross the border up to eight times before they end up in a finished vehicle, Flavio Volpe of the Automotive Parts Manufacturers' Association told <a href="https://www.ctvnews.ca/world/trumps-tariffs/article/canadas-auto-industry-cautiously-optimistic-as-trumps-tariff-increase-looms/" target="_blank" rel="noopener">CTV News</a>.</p>
+<ul>
+<li><strong>The threat:</strong> Trump announced in late August, after talks on an interim trade agreement collapsed, that tariffs on Canadian vehicles and auto parts would rise from 25% to 50% effective Jan. 1, <a href="https://nationalpost.com/news/canada/canadian-auto-sector-hopes-for-off-ramp-from-trumps-50-tariff/" target="_blank" rel="noopener">National Post reported</a>.</li>
+<li><strong>Not yet enacted:</strong> As of this morning's reports, Trump had not signed an executive order or proclamation implementing the increase, and the White House did not respond to CTV News' request for comment.</li>
+<li><strong>Talks continue:</strong> A spokesperson for Canada-U.S. Trade Minister Dominic LeBlanc said Wednesday that Canada is working to secure the best outcome for workers and businesses. Any arrangement, the spokesperson said, must lower tariffs, support Canadian workers and protect Canada's sovereignty.</li>
+<li><strong>What Canada wants:</strong> Canada is seeking relief from U.S. Section 232 tariffs on steel, aluminum and autos. Prime Minister Mark Carney has also said he will not accept an agreement without the removal of Section 338 tariffs on more than $27 billion worth of Canadian goods.</li>
+<li><strong>The stakes for factories:</strong> Volpe said a 50% tariff on auto parts would shut the industry down on both sides of the border within a week. He estimated that about $100 million worth of auto parts cross the border in either direction each day.</li>
+<li><strong>Industry hopes to avoid the increase:</strong> Brian Kingston, president of the Canadian Vehicle Manufacturers' Association, said he is confident a mutually beneficial deal can be reached. Ontario Premier Doug Ford said Wednesday he had not heard any update.</li>
+<li><strong>Not every vehicle pays the full headline rate:</strong> National Post reported that exemptions for U.S. content under CUSMA bring the current effective tariff on most Canadian auto products to around 12.5%.</li>
+</ul>
+
+<h2>The data: auto exports are already falling</h2>
+<p>Statistics Canada's <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017501" target="_blank" rel="noopener">international merchandise trade by province and commodity (table 12-10-0175-01)</a>, released Dec. 8, 2026, shows domestic exports of motor vehicles and parts. Domestic exports are goods made in Canada, so they leave out imported goods that Canada re-exports.</p>
+<p>The latest data run through October 2026. To compare like with like, the figures below cover January to October of each year. Values are in Canadian dollars, not adjusted for inflation.</p>
+
+<table>
+<thead><tr><th>January to October</th><th>Auto exports to U.S.</th><th>Auto exports to all countries</th><th>U.S. share</th></tr></thead>
+<tbody>
+<tr><td>2024</td><td>$63.13B</td><td>$67.13B</td><td>94.0%</td></tr>
+<tr><td>2025</td><td>$60.93B</td><td>$65.16B</td><td>93.5%</td></tr>
+<tr><td><strong>2026</strong></td><td>$55.36B</td><td>$60.35B</td><td>91.7%</td></tr>
+</tbody>
+</table>
+
+<ul>
+<li><strong>Two consecutive declines:</strong> Domestic auto exports to the U.S. fell from $63.13 billion in January to October 2024 to $60.93 billion in 2025 and $55.36 billion in 2026. That is $7.76 billion less than in 2024, and a drop of 9.1% from last year alone.</li>
+<li><strong>Autos diverged from other exports:</strong> Canada's total domestic goods exports to the U.S. were $453.77 billion in January to October 2026, almost the same as $453.98 billion in 2024. Motor vehicles and parts went from 13.9% to 12.2% of those exports.</li>
+<li><strong>Other markets are still small:</strong> Domestic auto exports to countries other than the U.S. rose 24.4%, from $4.01 billion to $4.98 billion, between January to October 2024 and the same period in 2026. That gain of $0.98 billion replaced only a fraction of the $7.76 billion decline in exports to the U.S.</li>
+<li><strong>Imports from the U.S. fell too:</strong> Canada imported $63.39 billion in motor vehicles and parts from the U.S. in January to October 2026, down 9.8% from $70.30 billion in 2024.</li>
+</ul>
+
+<h3>Where the exports come from</h3>
+<p>Domestic exports of motor vehicles and parts to the United States, January to October:</p>
+<table>
+<thead><tr><th>Province</th><th>2024</th><th>2025</th><th>2026</th><th>Change, 2024 to 2026</th></tr></thead>
+<tbody>
+<tr><td><a href="/location/ontario/">Ontario</a></td><td>$54.33B</td><td>$52.67B</td><td>$49.24B</td><td>-9.4%</td></tr>
+<tr><td><a href="/location/quebec/">Quebec</a></td><td>$5.31B</td><td>$4.36B</td><td>$2.75B</td><td>-48.2%</td></tr>
+<tr><td><a href="/location/nova-scotia/">Nova Scotia</a></td><td>$1.26B</td><td>$1.30B</td><td>$1.32B</td><td>+4.6%</td></tr>
+<tr><td><a href="/location/manitoba/">Manitoba</a></td><td>$1.04B</td><td>$1.27B</td><td>$917M</td><td>-11.6%</td></tr>
+<tr><td>Alberta</td><td>$464M</td><td>$569M</td><td>$626M</td><td>+34.7%</td></tr>
+<tr><td>British Columbia</td><td>$477M</td><td>$563M</td><td>$350M</td><td>-26.7%</td></tr>
+<tr><td>Saskatchewan</td><td>$172M</td><td>$163M</td><td>$127M</td><td>-26.3%</td></tr>
+<tr><td>Prince Edward Island</td><td>$13M</td><td>$9.7M</td><td>$15M</td><td>+10.1%</td></tr>
+<tr><td>New Brunswick</td><td>$49M</td><td>$27M</td><td>$14M</td><td>-70.6%</td></tr>
+<tr><td>Newfoundland and Labrador</td><td>$0.4M</td><td>$0.3M</td><td>$0.7M</td><td>n/a</td></tr>
+</tbody>
+</table>
+<p>The percentage change for Newfoundland and Labrador is omitted because its exports were under $10 million.</p>
+
+<ul>
+<li><strong>Ontario carries almost all of it:</strong> Ontario accounted for $49.24 billion, or 88.9%, of domestic auto exports to the U.S. in January to October 2026. Its exports fell $5.09 billion, or 9.4%, from 2024, the largest dollar decline of any province.</li>
+<li><strong>Quebec has the steepest drop among larger exporters:</strong> Quebec's auto exports to the U.S. fell 48.2%, from $5.31 billion to $2.75 billion. Quebec alone accounts for 33% of the national dollar decline.</li>
+<li><strong>Manitoba is down too:</strong> Manitoba fell from $1.04 billion to $917 million, or 11.6%.</li>
+<li><strong>A few provinces grew:</strong> Alberta, Nova Scotia and Prince Edward Island exported more than in 2024, all from much smaller starting points.</li>
+</ul>
+
+<h3>Finished vehicles fell, while parts held up</h3>
+<p>A separate Statistics Canada table, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210016301" target="_blank" rel="noopener">12-10-0163-01</a>, breaks exports to all countries into more detail. It includes re-exports, so its totals differ from the domestic export figures above.</p>
+<table>
+<thead><tr><th>Exports to all countries, January to October</th><th>2024</th><th>2025</th><th>2026</th><th>Change, 2024 to 2026</th></tr></thead>
+<tbody>
+<tr><td>Passenger cars and light trucks</td><td>$42.97B</td><td>$39.82B</td><td>$35.59B</td><td>-17.2%</td></tr>
+<tr><td>Medium and heavy trucks, buses, and other motor vehicles</td><td>$4.68B</td><td>$5.56B</td><td>$3.52B</td><td>-24.9%</td></tr>
+<tr><td>Tires; motor vehicle engines and motor vehicle parts</td><td>$23.08B</td><td>$23.24B</td><td>$24.42B</td><td>+5.8%</td></tr>
+</tbody>
+</table>
+
+<h3>Parts makers have fewer workers than in 2024</h3>
+<p><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410020101" target="_blank" rel="noopener">Payroll employment data from Statistics Canada (table 14-10-0201-01)</a>, released Dec. 23, 2026, show 101,000 people working in motor vehicle manufacturing and motor vehicle parts manufacturing in October 2026. That is 4,220 fewer than in October 2024 (-4.0%). These are unadjusted payroll counts, so the comparison uses the same month of each year. The latest figures may be revised.</p>
+<table>
+<thead><tr><th>Region</th><th>Industry</th><th>Oct. 2024</th><th>Oct. 2025</th><th>Oct. 2026</th><th>Change, 2024 to 2026</th></tr></thead>
+<tbody>
+<tr><td>Canada</td><td>Motor vehicle manufacturing</td><td>35,941</td><td>36,035</td><td>36,005</td><td>+64</td></tr>
+<tr><td>Canada</td><td>Motor vehicle parts manufacturing</td><td>69,279</td><td>65,550</td><td>64,995</td><td>-4,284</td></tr>
+<tr><td>Ontario</td><td>Motor vehicle manufacturing</td><td>28,810</td><td>29,522</td><td>29,521</td><td>+711</td></tr>
+<tr><td>Ontario</td><td>Motor vehicle parts manufacturing</td><td>62,241</td><td>58,776</td><td>58,730</td><td>-3,511</td></tr>
+<tr><td>Quebec</td><td>Motor vehicle manufacturing</td><td>5,053</td><td>4,304</td><td>4,460</td><td>-593</td></tr>
+<tr><td>Quebec</td><td>Motor vehicle parts manufacturing</td><td>4,623</td><td>4,515</td><td>4,121</td><td>-502</td></tr>
+</tbody>
+</table>
+<p>Nationally, the decline is concentrated in parts manufacturing, which had 4,284 fewer employees in October 2026 than in October 2024. Motor vehicle manufacturing employment was 36,005, compared with 35,941. In Ontario, vehicle manufacturing and parts manufacturing together employed 88,251 people in October 2026, or 87.4% of the national total for those two industries.</p>
+
+<h2>Why it matters</h2>
+<p>Canada enters the deadline with its auto exports still heavily dependent on one buyer. Even after two years of decline, 91.7% of domestic exports of motor vehicles and parts went to the United States in the first ten months of 2026. By comparison, 67.9% of all Canadian domestic goods exports went to the U.S.</p>
+<p>For workers, the main risk is lost shifts or plant shutdowns if the higher tariff takes effect. Volpe warned that Canada would likely retaliate, which would raise costs on trade in both directions. For households, higher trade costs can feed into the price of vehicles and repairs, although the size of any increase would depend on which goods are ultimately covered.</p>
+<p>The trade and employment data alone do not show how much of the change was caused by tariffs; demand, model changes and currency movements can also affect these figures. What to watch next is whether Washington publishes a formal order, announces a delay or reaches a deal with Canada. That will determine whether the Jan. 1 deadline changes anything for Canadian plants.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://nationalpost.com/news/canada/canadian-auto-sector-hopes-for-off-ramp-from-trumps-50-tariff/" target="_blank" rel="noopener">National Post — Canadian auto sector hopes for off-ramp from Trump's 50% tariff (Dec. 31, 2026)</a></li>
+<li><a href="https://www.ctvnews.ca/world/trumps-tariffs/article/canadas-auto-industry-cautiously-optimistic-as-trumps-tariff-increase-looms/" target="_blank" rel="noopener">CTV News — Canada's auto industry cautiously optimistic as Trump's tariff increase looms (Dec. 31, 2026)</a></li>
+<li><a href="https://www.theglobeandmail.com/canada/article-morning-update-the-state-of-trade/" target="_blank" rel="noopener">The Globe and Mail — Morning Update: The state of trade (Dec. 31, 2026)</a></li>
+<li><a href="https://toronto.citynews.ca/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/" target="_blank" rel="noopener">The Canadian Press via CityNews — From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026 (Dec. 31, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017501" target="_blank" rel="noopener">Statistics Canada — Table 12-10-0175-01: International merchandise trade by province, commodity, and Principal Trading Partners</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210016301" target="_blank" rel="noopener">Statistics Canada — Table 12-10-0163-01: International merchandise trade by commodity, monthly</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410020101" target="_blank" rel="noopener">Statistics Canada — Table 14-10-0201-01: Employment by industry, monthly, unadjusted for seasonality</a></li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Tax changes coming in 2027:</strong> Federal income tax brackets are increasing by 2.6% for 2027, and Finance Canada is taking public feedback until Jan. 29 on proposed tax measures in Budget 2026 (<a href="https://globalnews.ca/news/12210044/tax-changes-2027-canada/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>The weaker loonie changes stock market returns:</strong> As of Dec. 30, the S&amp;P/TSX composite was up about 11.6% this year, ahead of the S&amp;P 500's 7.2%. In Canadian dollars, however, the S&amp;P 500 returned approximately 12.6% (<a href="https://www.cbc.ca/news/business/2027-tsx-versus-us-stocks-9.7477454" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Canadians name U.S. tensions the top story of 2026:</strong> In a new Ipsos poll, 37% chose the collapse of Canada-U.S. trade talks and military relations as the year's top news story in Canada (<a href="https://globalnews.ca/news/12201176/top-news-stories-canada-ipsos-poll/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>Canada again declines to back U.S. strikes on Cuba:</strong> Foreign Affairs Minister Anita Anand told U.S. Secretary of State Marco Rubio that Canada wants Cuba to become a more open, pluralistic and democratic society (<a href="https://www.theglobeandmail.com/canada/article-morning-update-the-state-of-trade/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
+<li><strong>Unsafe ice warnings in northern Ontario:</strong> Fire officials and police are warning people to stay off lakes, ponds and waterways after warmer weather (<a href="https://www.cbc.ca/news/canada/sudbury/ice-conditions-northern-ontario-9.7477516" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Cybersecurity incident at Quebec's cannabis retailer:</strong> The SQDC suspended its website and online ordering after a cybersecurity incident at an outside technology provider (<a href="https://www.cbc.ca/news/canada/montreal/cannabis-sqdc-website-9.7477520" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canada-life-satisfaction-nova-scotia-ranks-last-2026/">Canada Life Satisfaction: Nova Scotia Ranks Last, but Young Adults Took the Biggest Hit Since 2015</a>.</li>
+</ul>
+`
+  },
+  {
     title: "Canada Life Satisfaction: Nova Scotia Ranks Last, but Young Adults Took the Biggest Hit Since 2015",
     slug: "canada-life-satisfaction-nova-scotia-ranks-last-2026",
     date: "December 30, 2026",
