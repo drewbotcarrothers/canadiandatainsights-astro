@@ -25,6 +25,129 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Canada Auto Tariffs: We Buy $1.41 in U.S. Auto Parts for Every $1 We Sell There",
+    slug: "canada-us-auto-parts-tariffs-35-percent-2027",
+    date: "January 1, 2027",
+    category: "News",
+    readTime: "7 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2027-01-01.webp",
+    chartType: 'bar',
+    chartTitle: "Canada's trade in motor vehicle engines and auto parts with the United States, 2025 ($ billions)",
+    chartData: [
+      { name: "Exports to U.S.", value: 22.08 },
+      { name: "Imports from U.S.", value: 31.08 },
+    ],
+    excerpt: "Trump signed a proclamation to set 35% tariffs on Canadian passenger vehicles and core auto parts, but neither that rate nor the threatened 50% rate began on Jan. 1. In 2025, Canada imported $31.08 billion in engines and auto parts from the U.S. and exported $22.08 billion there.",
+    content: `
+<p><strong>TL;DR:</strong> U.S. President Donald Trump signed a proclamation on Dec. 31 to raise tariffs on Canadian passenger vehicles to 35% and tariff Canadian core automobile parts at 35%, including parts covered by the Canada-United States-Mexico Agreement (CUSMA). The threatened 50% rate did not begin on Jan. 1, and the 35% rate has no start date yet. Statistics Canada data show Canada imported <strong>$31.08 billion</strong> in engines and auto parts from the U.S. in 2025, compared with <strong>$22.08 billion</strong> exported there. That makes broader retaliation costly for Canadian factories and businesses too.</p>
+
+<h2 id="trump-35-percent-auto-tariffs-parts-trade-2027">What happened to the Jan. 1 auto tariff deadline</h2>
+<p>The 50% U.S. tariff that Trump had threatened for Jan. 1 did not take effect overnight. Instead, he signed a proclamation on New Year's Eve setting a lower, but still higher, rate: 35%. A major change concerns auto parts. Under the proclamation, Canadian core automobile parts will face the tariff even if they qualify under CUSMA.</p>
+<p>For Canadian parts plants, that puts their largest market at risk. For Canadian buyers and drivers, any Canadian counter-tariff could raise the cost of imported vehicles and parts. Ottawa said it was reviewing the U.S. decision and had not announced a new retaliatory measure.</p>
+<ul>
+<li><strong>Vehicles:</strong> The tariff on Canadian passenger vehicles rises from 25% to 35%. Vehicles that qualify under CUSMA continue to pay only on their non-U.S. content (<a href="https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/" target="_blank" rel="noopener">White House proclamation</a>).</li>
+<li><strong>Parts:</strong> Core automobile parts from Canada will be tariffed at 35%. CUSMA-qualifying parts can deduct U.S. content, but importers must declare that content to U.S. Customs and Border Protection when the goods enter the country. <a href="https://nationalpost.com/news/trump-to-raise-tariffs-on-canadian-autos-parts/" target="_blank" rel="noopener">National Post</a> reported that extending the tariff to previously exempt parts could be a logistical headache.</li>
+<li><strong>Not included:</strong> CBC News reported that the increase does not cover heavy-duty trucks.</li>
+<li><strong>Timing:</strong> The new tariffs take effect within one week after the U.S. Commerce Department publishes a notice in the Federal Register. CBC reported that no such notice had been published. A senior Canadian government source told Radio-Canada the change was expected "likely in two weeks."</li>
+<li><strong>Canada's response:</strong> Prime Minister Mark Carney called the move "entirely unjustified" and said Canada would take appropriate action if the tariffs are implemented.</li>
+<li><strong>Ontario's call:</strong> Ontario Premier Doug Ford said Canada needs to fight back with a 35% tariff on U.S. vehicles (<a href="https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Room for a deal:</strong> Trump said on Thursday that the U.S. would "probably" make a deal with Canada. The White House also asked Commerce Secretary Howard Lutnick to develop incentives for new or expanded U.S. auto plants.</li>
+</ul>
+
+<h2>What 35% means on a shipment</h2>
+<p>The business importing the goods pays the tariff. It can absorb that cost, negotiate with suppliers or pass it on to customers.</p>
+<p>Consider a hypothetical Canadian-made vehicle imported into the U.S. with a value of $40,000, of which $10,000 is U.S. content. If it qualifies under CUSMA, the tariff applies to the remaining $30,000. These figures are an illustration, not an average price.</p>
+<table>
+<thead><tr><th>Illustrative tariff on $30,000 of non-U.S. content</th><th>Duty paid by importer</th></tr></thead>
+<tbody>
+<tr><td>Current 25%</td><td>$7,500</td></tr>
+<tr><td>Planned 35%</td><td>$10,500</td></tr>
+<tr><td>Previously threatened 50%</td><td>$15,000</td></tr>
+</tbody>
+</table>
+
+<p>The planned increase would add $3,000 in duty on that vehicle. A CUSMA-qualifying part that previously entered duty-free would see a larger jump. A hypothetical $1,000 of non-U.S. content would go from no auto tariff to $350.</p>
+
+<h2>Canada depends on the U.S. to buy its auto parts</h2>
+<p>Our <a href="/blog/canada-us-auto-tariffs-exports-by-province-2026/">Dec. 31 post</a> looked at overall auto exports by province. Today's analysis separates parts from finished vehicles and looks at trade in both directions.</p>
+<p>Statistics Canada's <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017201" target="_blank" rel="noopener">annual trade table 12-10-0172-01</a>, released Nov. 4, 2026, provides a breakdown of auto trade by product and trading partner for 2025. That year, the United States received $22.08 billion of Canada's $24.44 billion in exports of motor vehicle engines and motor vehicle parts. That is <strong>90.3%</strong>, or about 9 in every 10 dollars.</p>
+<p>Mexico was a distant second at $1.57 billion. Canada exported only $2.37 billion of these parts to all countries outside the U.S. combined. Replacing the U.S. market quickly would be difficult.</p>
+
+<h2>Canada buys even more auto parts from the U.S.</h2>
+<p>The same table shows more of this trade coming north. In 2025, Canada imported $31.08 billion in engines and auto parts from the U.S. That is $9.00 billion more than it exported to the U.S., or <strong>$1.41 imported for every $1 exported</strong>.</p>
+<table>
+<thead><tr><th>Canada-U.S. auto trade, 2025</th><th>Exports to U.S.</th><th>Imports from U.S.</th><th>Difference</th></tr></thead>
+<tbody>
+<tr><td>Motor vehicle engines and motor vehicle parts</td><td>$22.08 billion</td><td>$31.08 billion</td><td>Canada imported $9.00 billion more</td></tr>
+<tr><td>Passenger cars and light trucks</td><td>$42.60 billion</td><td>$31.97 billion</td><td>Canada exported $10.62 billion more</td></tr>
+<tr><td>Tires</td><td>$2.74 billion</td><td>$1.94 billion</td><td>Canada exported $0.81 billion more</td></tr>
+<tr><td>Medium and heavy trucks, buses, and other motor vehicles</td><td>$6.07 billion</td><td>$12.53 billion</td><td>Canada imported $6.45 billion more</td></tr>
+<tr><td>All motor vehicles and parts</td><td>$73.49 billion</td><td>$77.52 billion</td><td>Canada imported $4.03 billion more</td></tr>
+</tbody>
+</table>
+
+<p>Canada exported more passenger cars and light trucks to the U.S. than it imported from there in 2025. For engines and parts, the balance runs the other way. Across all motor vehicles and parts, Canada imported more from the U.S. than it exported.</p>
+<p>This complicates decisions about retaliation. Ontario's premier called for a 35% tariff on U.S. vehicles, not necessarily on all auto parts. If Canada also put counter-tariffs on engines and parts, those duties would apply to a larger flow of goods than the parts Canada sends south. The White House cited Canada's retaliatory tariffs on the American automotive industry as its reason for the new proclamation.</p>
+<p>Canadian manufacturers use imported engines and components to assemble vehicles. Higher costs on those inputs can make Canadian-built vehicles more expensive, and drivers could pay more if replacement parts become costlier. How much reaches consumers would depend on which products Ottawa chooses and whether it grants exemptions.</p>
+<table>
+<thead><tr><th>Engines and auto parts, year</th><th>Exports to U.S.</th><th>Imports from U.S.</th><th>U.S. share of all Canadian exports</th></tr></thead>
+<tbody>
+<tr><td>2019</td><td>$18.42 billion</td><td>$29.43 billion</td><td>88.9%</td></tr>
+<tr><td>2024</td><td>$22.00 billion</td><td>$30.52 billion</td><td>90.2%</td></tr>
+<tr><td>2025</td><td>$22.08 billion</td><td>$31.08 billion</td><td>90.3%</td></tr>
+</tbody>
+</table>
+
+<p>The imbalance is not new. Canada imported more engines and auto parts from the U.S. than it exported there in 2019, 2024 and 2025. Between 2024 and 2025, exports of these parts to the U.S. were nearly flat (+0.4%), while imports rose 1.8%.</p>
+
+<h2>The latest data: parts trade grew in 2026</h2>
+<p>The more recent monthly <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210016301" target="_blank" rel="noopener">Statistics Canada table 12-10-0163-01</a> tracks engines and auto parts for all countries combined. From January to October 2026, Canada exported $21.96 billion of these goods and imported $40.89 billion. In the same months of 2024, exports were $20.79 billion and imports were $38.68 billion.</p>
+<p>Parts makers entered the new year with growing export values, unlike the makers of finished passenger cars and light trucks, whose exports fell. The new U.S. plan puts this relatively resilient part of the industry under pressure.</p>
+
+<h2>Canada's auto imports are shifting away from the U.S.</h2>
+<p>For all motor vehicles and parts, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017501" target="_blank" rel="noopener">Statistics Canada table 12-10-0175-01</a> provides 2026 data by country. Canada's imports from the U.S. fell between January to October 2024 and the same period of 2026, while imports from other countries rose.</p>
+<table>
+<thead><tr><th>Canadian imports of motor vehicles and parts, January to October</th><th>2024</th><th>2025</th><th>2026</th><th>Change, 2024 to 2026</th></tr></thead>
+<tbody>
+<tr><td>United States</td><td>$70.30 billion</td><td>$67.54 billion</td><td>$63.39 billion</td><td>−9.8%</td></tr>
+<tr><td>Mexico</td><td>$17.80 billion</td><td>$19.92 billion</td><td>$21.89 billion</td><td>+23.0%</td></tr>
+<tr><td>Japan</td><td>$8.79 billion</td><td>$8.80 billion</td><td>$11.54 billion</td><td>+31.2%</td></tr>
+<tr><td>South Korea</td><td>$6.98 billion</td><td>$7.68 billion</td><td>$8.90 billion</td><td>+27.5%</td></tr>
+<tr><td>All countries except U.S.</td><td>$50.94 billion</td><td>$52.91 billion</td><td>$61.20 billion</td><td>+20.2%</td></tr>
+<tr><td>All countries</td><td>$121.24 billion</td><td>$120.45 billion</td><td>$124.59 billion</td><td>+2.8%</td></tr>
+</tbody>
+</table>
+
+<p>The U.S. share of Canada's motor vehicle and parts imports dropped from <strong>58.0%</strong> in January to October 2024 to <strong>50.9%</strong> in the same months of 2026. Imports from Mexico, Japan and South Korea all increased.</p>
+<p>Canada therefore has a more varied set of alternative suppliers than it has alternative customers for its own auto parts. Still, the U.S. remained the largest single source.</p>
+
+<h2>What to watch next</h2>
+<p>The first signal will be a Federal Register notice from the Commerce Department, which would start the one-week countdown. Other developments to watch are a trade deal that delays or cancels the increase and Ottawa's response. The details of any Canadian counter-tariffs will determine whether the cost lands mainly on imported U.S. vehicles or also on the parts Canadian factories and repair shops use.</p>
+<p>All trade values are in Canadian dollars and are not adjusted for inflation. The Statistics Canada categories do not exactly match the list of goods in the U.S. proclamation and do not separate U.S. content from other content, so they cannot be used to calculate the actual tariff bill. Changes in trade may also reflect demand, production shifts and currency movements.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/" target="_blank" rel="noopener">White House — Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States (Dec. 31, 2026)</a></li>
+<li><a href="https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/" target="_blank" rel="noopener">White House fact sheet — Tariffs on Canadian passenger vehicles and core automobile parts (Dec. 31, 2026)</a></li>
+<li><a href="https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575" target="_blank" rel="noopener">CBC News — White House plans tariffs hike on Canadian automobiles, parts to 35% (Dec. 31, 2026)</a></li>
+<li><a href="https://nationalpost.com/news/trump-to-raise-tariffs-on-canadian-autos-parts/" target="_blank" rel="noopener">National Post — Trump to raise tariffs on Canadian autos, parts to 35% (Dec. 31, 2026)</a></li>
+<li><a href="https://www.ctvnews.ca/world/trumps-tariffs/article/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/" target="_blank" rel="noopener">CTV News — Trump to hit Canada with 35 per cent tariff on vehicles, auto parts (Dec. 31, 2026)</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017201" target="_blank" rel="noopener">Statistics Canada — Table 12-10-0172-01: Canadian international merchandise trade by principal trading partner, and by product section and group, customs-based, annual</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210016301" target="_blank" rel="noopener">Statistics Canada — Table 12-10-0163-01: International merchandise trade by commodity, monthly</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017501" target="_blank" rel="noopener">Statistics Canada — Table 12-10-0175-01: International merchandise trade by province, commodity, and Principal Trading Partners</a></li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Copper tariff starts today:</strong> A 15% U.S. tariff on refined copper imports takes effect Jan. 1 and is set to rise to 30% on Jan. 1, 2028. Canada is one of the largest suppliers of refined copper to the U.S. (<a href="https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Tax changes in 2027:</strong> The personal income tax filing and payment deadline is set to become May 15 for everyone starting with the 2027 tax year, meaning the change first applies in 2028. This coming tax season keeps the existing deadlines (<a href="https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Alberta cyberattack:</strong> Alberta's technology minister said attackers used the province's wildfire system to breach personal data (<a href="https://www.theglobeandmail.com/canada/alberta/article-alberta-wildfire-cyberattack-data-breach-nate-glubish/" target="_blank" rel="noopener">The Globe and Mail</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canada-us-auto-tariffs-exports-by-province-2026/">Canada Auto Tariffs: U.S.-Bound Auto Exports Already Down 12.3% Ahead of Jan. 1 Deadline</a>.</li>
+</ul>
+`
+  },
+  {
     title: "Canada Auto Tariffs: U.S.-Bound Auto Exports Already Down 12.3% Ahead of Jan. 1 Deadline",
     slug: "canada-us-auto-tariffs-exports-by-province-2026",
     date: "December 31, 2026",
