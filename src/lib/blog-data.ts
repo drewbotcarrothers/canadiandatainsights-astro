@@ -25,6 +25,132 @@ export interface BlogPost {
 
 const existingBlogPosts: BlogPost[] = [
   {
+    title: "Canada Middle East Travel Warnings: 96,980 Residents Were Born in the Five Affected Countries",
+    slug: "canada-middle-east-travel-warnings-israel-uae-2027",
+    date: "January 2, 2027",
+    category: "News",
+    readTime: "6 min read",
+    author: "Andrew",
+    heroImage: "/images/blog/canadian-news-roundup-2027-01-02.webp",
+    chartType: 'bar',
+    chartTitle: "People born in Israel, Jordan, Oman, Qatar or the UAE, by province, 2021 Census",
+    chartData: [
+      { name: "Ontario", value: 62095 },
+      { name: "Quebec", value: 11365 },
+      { name: "Alberta", value: 8665 },
+      { name: "British Columbia", value: 8355 }
+    ],
+    excerpt: "Ottawa raised travel warnings for Israel, Jordan, Oman, Qatar and the UAE after renewed strikes on Iran. The 2021 Census counted 96,980 residents born in those five countries, 64.0% of them in Ontario.",
+    content: `
+<p><strong>TL;DR:</strong> Global Affairs Canada raised its travel risk levels on the evening of Jan. 1 after the United States and Israel renewed attacks on Iran and Tehran fired retaliatory strikes. Canadians should now avoid all travel to Israel and avoid non-essential travel to Jordan, Oman, Qatar and the United Arab Emirates. The 2021 Census counted <strong>96,980 people living in Canada who were born in those five countries</strong>, 64.0% of them in Ontario.</p>
+
+<h2 id="canada-middle-east-travel-warnings-census-2027">Ottawa raises travel warnings for five Middle East countries</h2>
+<p>The new warnings affect Canadians in the region, people with booked trips and families trying to reach relatives. Israel is at Canada's highest risk level. Ben Gurion International Airport is closed, and all flights to and from Israel are cancelled until further notice.</p>
+<p>Canada told Canadians in Israel and Jerusalem to shelter in place. If they judge it safe, they should leave by the earliest available commercial option. The government says its ability to provide consular services during an active conflict is limited. It also told Canadians in Israel and Palestine to make contingency plans that do not rely on government evacuations or assisted departures (<a href="https://ca.finance.yahoo.com/news/canada-raises-travel-risk-levels-032447361.html" target="_blank" rel="noopener">The Canadian Press</a>).</p>
+<p>The changes followed joint U.S. and Israeli strikes on Iran on Jan. 1, after a months-long lull, and retaliatory strikes by Tehran (<a href="https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106" target="_blank" rel="noopener">CBC News</a>). The first of the five advisories, for Israel, was updated at 9:48 p.m. ET. The last, for the UAE, was updated at 10:59 p.m. ET. The government said all other travel risk levels remained unchanged.</p>
+
+<table>
+<thead><tr><th>Destination</th><th>Current advice from Global Affairs Canada</th></tr></thead>
+<tbody>
+<tr><td><a href="https://travel.gc.ca/destinations/israel" target="_blank" rel="noopener">Israel and Jerusalem</a></td><td>Avoid all travel. Shelter in place, or leave by the earliest available commercial option if it is safe.</td></tr>
+<tr><td><a href="https://travel.gc.ca/destinations/jordan" target="_blank" rel="noopener">Jordan</a></td><td>Avoid non-essential travel. Avoid all travel near the borders with Iraq and Syria and in parts of the northeast.</td></tr>
+<tr><td><a href="https://travel.gc.ca/destinations/oman" target="_blank" rel="noopener">Oman</a></td><td>Avoid non-essential travel. Avoid all travel within 10 km of the border with Yemen.</td></tr>
+<tr><td><a href="https://travel.gc.ca/destinations/qatar" target="_blank" rel="noopener">Qatar</a></td><td>Avoid non-essential travel.</td></tr>
+<tr><td><a href="https://travel.gc.ca/destinations/united-arab-emirates" target="_blank" rel="noopener">United Arab Emirates</a></td><td>Avoid non-essential travel.</td></tr>
+<tr><td><a href="https://travel.gc.ca/destinations/iran" target="_blank" rel="noopener">Iran</a></td><td>Avoid all travel. Canadians in Iran should shelter in place.</td></tr>
+</tbody>
+</table>
+
+<p>Canada also updated its existing advice for Iran at 2:52 a.m. ET on Jan. 2. It said drone and missile attacks had resumed and struck targets in Iran, including civilian infrastructure. Canada's consular services in Iran are extremely limited, and the government warned of connectivity problems there.</p>
+
+<h2>What travellers should do now</h2>
+<ul>
+<li><strong>Travel insurance:</strong> The Government of Canada says many travel insurance policies will not cover people who travel to regions where it advises avoiding non-essential travel or all travel. Contact your insurer about your coverage, and your airline or booking provider about cancelling or changing a trip (<a href="https://travel.gc.ca/travelling/documents/travel-insurance" target="_blank" rel="noopener">Government of Canada travel insurance guidance</a>).</li>
+<li><strong>Connecting flights:</strong> Check the advice for every destination and transit point before travelling. The government warns that border restrictions, flight cancellations and airspace closures can happen without warning.</li>
+<li><strong>Registration:</strong> Sign up for <a href="https://travel.gc.ca/travelling/registration" target="_blank" rel="noopener">Registration of Canadians Abroad</a>. If a Canadian citizen or permanent resident in the Middle East cannot register, a loved one can register on their behalf.</li>
+<li><strong>Emergency help:</strong> Global Affairs Canada's 24/7 Emergency Watch and Response Centre can be reached at +1-613-996-8885 or by email at SOS@international.gc.ca (<a href="https://www.international.gc.ca/world-monde/issues_development-enjeux_developpement/response_conflict-reponse_conflits/crisis-crises/middle-east-moyen-orient.aspx?lang=eng" target="_blank" rel="noopener">information for Canadians in the Middle East</a>).</li>
+</ul>
+<p>People in Israel are advised to locate nearby shelters and keep enough cash, medication, food, fuel and water in case they need to shelter in place. In the UAE, the government warns that missiles, drones and other projectiles could strike anywhere in the region.</p>
+<p>The conflict could also affect households that are not travelling. CBC reported that traders added about 6% to oil futures on New Year's Eve in anticipation of renewed fighting. CBC put the Canadian average gas price at 137.5 cents a litre on Jan. 1.</p>
+
+<h2>The data: people in Canada born in the affected countries</h2>
+<p>The news reports reviewed for this article do not say how many Canadians are currently in the five countries. CDI combined country-of-birth figures from <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810030201" target="_blank" rel="noopener">Statistics Canada's 2021 Census table 98-10-0302-01</a> to show how many people living in Canada were born in those countries and where they lived.</p>
+<p>The UAE and Israel accounted for most of the 96,980 residents born in the five countries. The census counted 35,180 people born in the UAE and 33,840 born in Israel. Another 213,160 residents were born in Iran, where Canada continues to advise against all travel. Together, the six countries account for <strong>310,140 residents</strong>.</p>
+
+<table>
+<thead><tr><th>Country of birth</th><th>People living in Canada, 2021 Census</th><th>Canadian citizens among them</th></tr></thead>
+<tbody>
+<tr><td>United Arab Emirates</td><td>35,180</td><td>21,820</td></tr>
+<tr><td>Israel</td><td>33,840</td><td>25,175</td></tr>
+<tr><td>Jordan</td><td>20,050</td><td>13,120</td></tr>
+<tr><td>Qatar</td><td>4,955</td><td>2,990</td></tr>
+<tr><td>Oman</td><td>2,955</td><td>1,695</td></tr>
+<tr><td><strong>Five countries with raised risk levels</strong></td><td><strong>96,980</strong></td><td><strong>64,800</strong></td></tr>
+<tr><td>Iran</td><td>213,160</td><td>146,735</td></tr>
+<tr><td><strong>Total, six countries</strong></td><td><strong>310,140</strong></td><td><strong>211,535</strong></td></tr>
+</tbody>
+</table>
+
+<p>These figures describe people living in Canada during the 2021 Census. They do not count people who are abroad now. They also exclude people born in Canada who have family or other ties to the region.</p>
+
+<h2>Nearly two-thirds of those born in the five countries lived in Ontario</h2>
+<table>
+<thead><tr><th>Province</th><th>Born in the five countries</th><th>Share of Canada total</th><th>Born in Iran</th></tr></thead>
+<tbody>
+<tr><td>Ontario</td><td>62,095</td><td>64.0%</td><td>117,415</td></tr>
+<tr><td>Quebec</td><td>11,365</td><td>11.7%</td><td>25,755</td></tr>
+<tr><td>Alberta</td><td>8,665</td><td>8.9%</td><td>10,485</td></tr>
+<tr><td>British Columbia</td><td>8,355</td><td>8.6%</td><td>54,015</td></tr>
+<tr><td>Other provinces and territories (remainder)</td><td>6,500</td><td>6.7%</td><td>5,490</td></tr>
+</tbody>
+</table>
+<p>Ontario had 62,095 residents born in the five countries, or 64.0% of the national total. The Toronto census metropolitan area alone had 42,625, or 44.0%. Montréal had 10,590 and Vancouver had 6,785.</p>
+<p>Iran-born residents were also most numerous in Ontario (117,415). British Columbia was second, with 54,015, followed by Quebec with 25,755. Census counts are randomly rounded, so components may not add exactly to totals. See CDI's <a href="/data/migration/">migration data</a> and <a href="/data/population/">population data</a> for broader national trends.</p>
+
+<h2>Travel and trade between Canada and the five countries</h2>
+<p>Canada recorded 123,940 visitors from the five countries in 2025, up from 107,610 in 2024, according to <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005001" target="_blank" rel="noopener">Statistics Canada table 24-10-0050-01</a>. From January to October 2026, the count was 107,038, compared with 109,132 in the same months of 2025, a decline of 1.9%. Visitors from Israel fell 9.1%, from 52,612 to 47,840, while visitors from the UAE rose 5.6%.</p>
+<p>In 2025, Canada exported $3.96 billion in goods to the five countries and imported $2.55 billion, for a total of <strong>$6.51 billion</strong> (<a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017101" target="_blank" rel="noopener">Statistics Canada table 12-10-0171-01</a>). The UAE received 71.8% of those exports.</p>
+
+<table>
+<thead><tr><th>Country</th><th>Canadian exports, 2025</th><th>Canadian imports, 2025</th><th>Visitors to Canada, 2025</th></tr></thead>
+<tbody>
+<tr><td>United Arab Emirates</td><td>$2.84 billion</td><td>$679 million</td><td>46,441</td></tr>
+<tr><td>Israel</td><td>$751 million</td><td>$1.38 billion</td><td>58,617</td></tr>
+<tr><td>Qatar</td><td>$142 million</td><td>$213 million</td><td>9,756</td></tr>
+<tr><td>Jordan</td><td>$105 million</td><td>$169 million</td><td>7,050</td></tr>
+<tr><td>Oman</td><td>$121 million</td><td>$101 million</td><td>2,076</td></tr>
+<tr><td><strong>Five-country total</strong></td><td><strong>$3.96 billion</strong></td><td><strong>$2.55 billion</strong></td><td><strong>123,940</strong></td></tr>
+</tbody>
+</table>
+
+<p>U.S. President Donald Trump was scheduled to hold a news conference at 9 a.m. ET on Saturday, Jan. 2, according to CBC. Canadians with travel plans should recheck Global Affairs Canada's advisories and their flight status before leaving.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://ca.finance.yahoo.com/news/canada-raises-travel-risk-levels-032447361.html" target="_blank" rel="noopener">The Canadian Press — Canada raises travel risk levels in Middle East amid military strikes</a></li>
+<li><a href="https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106" target="_blank" rel="noopener">CBC News — Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran</a></li>
+<li><a href="https://www.theglobeandmail.com/canada/article-ottawa-raises-middle-east-travel-risk-levels-amid-renewed-military/" target="_blank" rel="noopener">The Globe and Mail — Ottawa raises Middle East travel risk levels amid renewed military strikes</a></li>
+<li><a href="https://www.international.gc.ca/world-monde/issues_development-enjeux_developpement/response_conflict-reponse_conflits/crisis-crises/middle-east-moyen-orient.aspx?lang=eng" target="_blank" rel="noopener">Government of Canada — Situation in the Middle East: Information for Canadians in the region</a></li>
+<li>Government of Canada travel advice — <a href="https://travel.gc.ca/destinations/israel" target="_blank" rel="noopener">Israel and Palestine</a>, <a href="https://travel.gc.ca/destinations/jordan" target="_blank" rel="noopener">Jordan</a>, <a href="https://travel.gc.ca/destinations/oman" target="_blank" rel="noopener">Oman</a>, <a href="https://travel.gc.ca/destinations/qatar" target="_blank" rel="noopener">Qatar</a>, <a href="https://travel.gc.ca/destinations/united-arab-emirates" target="_blank" rel="noopener">United Arab Emirates</a>, <a href="https://travel.gc.ca/destinations/iran" target="_blank" rel="noopener">Iran</a></li>
+<li><a href="https://travel.gc.ca/travelling/documents/travel-insurance" target="_blank" rel="noopener">Government of Canada — Travel insurance</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810030201" target="_blank" rel="noopener">Statistics Canada — Table 98-10-0302-01: Immigrant status and period of immigration by place of birth and citizenship</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005001" target="_blank" rel="noopener">Statistics Canada — Table 24-10-0050-01: Non-resident visitors entering Canada, by country of residence</a></li>
+<li><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017101" target="_blank" rel="noopener">Statistics Canada — Table 12-10-0171-01: Canadian international merchandise trade by country and by product section, annual</a></li>
+<li><a href="/sources/">Canadian Data Insights — Sources</a></li>
+</ul>
+
+<h2>Also today</h2>
+<ul>
+<li><strong>Auto tariffs:</strong> Canada-U.S. Trade Minister Dominic LeBlanc said Canada would not accept a trade deal that is not in its long-term economic interest. Talks were expected to continue over the weekend (<a href="https://www.ctvnews.ca/world/trumps-tariffs/article/leblanc-says-canada-wont-accept-bad-trade-deal-despite-new-us-tariff-threat/" target="_blank" rel="noopener">CTV News</a>).</li>
+<li><strong>Cabinet and furniture tariffs:</strong> Higher U.S. tariffs took effect Jan. 1: 50% on wooden kitchen cabinets, bathroom vanities and specified wooden components, and 30% on upholstered wood-frame seating. Both had been 25% (<a href="https://www.cbc.ca/news/canada/british-columbia/cabinets-vanities-upholstered-seating-tariffs-9.7479078" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Remote border crossings:</strong> Local leaders in Ontario are criticizing the federal decision, effective Dec. 1, to end a program that let pre-approved travellers use permits at remote border crossings (<a href="https://www.ctvnews.ca/canada/article/canada-shut-down-its-longtime-remote-border-crossing-program-some-local-leaders-dont-agree/" target="_blank" rel="noopener">CTV News</a>).</li>
+<li><strong>Ontario battery rules:</strong> New Ontario fire-code rules on storing, charging and modifying lithium-ion batteries are now in effect (<a href="https://www.cbc.ca/news/canada/toronto/new-lithium-ion-battery-rules-9.7464316" target="_blank" rel="noopener">CBC News</a>).</li>
+<li><strong>Housing:</strong> Canadian home sales and listings have slowed this winter, leaving many buyers and sellers waiting (<a href="https://globalnews.ca/news/12203326/canada-toronto-housing-real-estate-winter/" target="_blank" rel="noopener">Global News</a>).</li>
+<li><strong>Yesterday's post:</strong> <a href="/blog/canada-us-auto-parts-tariffs-35-percent-2027/">Canada Auto Tariffs: We Buy $1.41 in U.S. Auto Parts for Every $1 We Sell There</a>.</li>
+</ul>
+`
+  },
+  {
     title: "Canada Auto Tariffs: We Buy $1.41 in U.S. Auto Parts for Every $1 We Sell There",
     slug: "canada-us-auto-parts-tariffs-35-percent-2027",
     date: "January 1, 2027",
